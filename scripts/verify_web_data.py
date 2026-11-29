@@ -143,6 +143,16 @@ def verify():
     duplicate_nuzul = []
     duplicate_irab = []
 
+    # True 3-layer depth tracking
+    generic_sn_count = 0
+    short_jalalayn_count = 0
+    total_wbw = 0
+    total_tahqeeq = 0
+    total_munasabat = 0
+    total_irab = 0
+    total_bahouth_words = 0
+    surahs_with_8_sec = 0
+
     for s in surahs:
         sid = s["id"]
         s_info = ruku_map[str(sid)]
@@ -151,6 +161,12 @@ def verify():
         meta_f = s_dir / "meta.json"
         assert meta_f.exists(), f"Surah {sid} meta.json missing"
         meta = json.loads(meta_f.read_text(encoding="utf-8"))
+
+        intro_f = BASE_DIR / s_info["dir_name"] / "00_সূরা-পরিচিতি.md"
+        if intro_f.exists():
+            intro_txt = intro_f.read_text(encoding="utf-8")
+            if "## ৭." in intro_txt or "## ৮." in intro_txt or "## 7." in intro_txt or "## 8." in intro_txt:
+                surahs_with_8_sec += 1
 
         for r_entry in meta["rukus"]:
             rid = r_entry["ruku_id"]
@@ -238,6 +254,23 @@ def verify():
                         duplicate_irab.append((sid, rid, a_num, irab_seen[ir]))
                     else:
                         irab_seen[ir] = a_num
+
+                # 6. True 3-layer depth tracking metrics
+                if "এই রুকুর আয়াতসমূহ সংশ্লিষ্ট ঐতিহাসিক" in sn:
+                    generic_sn_count += 1
+                jl = a.get("jalalayn", "")
+                if "রুকুর জালালাইন সারসংক্ষেপ" in jl and len(jl) < 350:
+                    short_jalalayn_count += 1
+                if (a.get("word_translation") or "").strip():
+                    total_wbw += 1
+                if a.get("tahqeeq"):
+                    total_tahqeeq += 1
+                if a.get("munasabat"):
+                    total_munasabat += 1
+                if ir and not ir.startswith("*[উৎস:"):
+                    total_irab += 1
+                if a.get("bahouth_words"):
+                    total_bahouth_words += 1
 
     print(f"✓ Total Rukus Checked: {total_rukus_checked} / 259")
     print(f"✓ Total Ayahs Checked: {total_ayahs_checked} / 3445")
@@ -442,6 +475,16 @@ def verify():
     print("HONEST SCHOLARLY AUDIT STATUS (from audit_results.json):")
     print(f"  • Gold Standard Rukus: {gold_rukus} / 259 (audited against all 16 academic standards)")
     print(f"  • Needs Work Rukus:    {needs_work_rukus} / 259")
+    print("=" * 70)
+    print("TRUE 3-LAYER ACADEMIC DEPTH METRICS (SURAH 24 TO 114):")
+    print(f"  • Generic Shan-e-Nuzul stubs:        {generic_sn_count} (target: 0)")
+    print(f"  • Short Jalalayn stubs (<350 chars): {short_jalalayn_count} (target: 0)")
+    print(f"  • Ayahs with Word Translation:       {total_wbw} / {total_ayahs_checked} ({total_wbw*100/max(1, total_ayahs_checked):.1f}%)")
+    print(f"  • Ayahs with Tahqeeq JSON:           {total_tahqeeq} / {total_ayahs_checked} ({total_tahqeeq*100/max(1, total_ayahs_checked):.1f}%)")
+    print(f"  • Ayahs with Munasabat:              {total_munasabat} / {total_ayahs_checked} ({total_munasabat*100/max(1, total_ayahs_checked):.1f}%)")
+    print(f"  • Ayahs with Irab parsed:            {total_irab} / {total_ayahs_checked} ({total_irab*100/max(1, total_ayahs_checked):.1f}%)")
+    print(f"  • Ayahs with Bahouth Words:          {total_bahouth_words} / {total_ayahs_checked} ({total_bahouth_words*100/max(1, total_ayahs_checked):.1f}%)")
+    print(f"  • Surahs with 8-Section Intro:       {surahs_with_8_sec} / {len(surahs)}")
     print("=" * 70)
     print("ALL VERIFICATIONS COMPLETED SUCCESSFULLY WITH 100% SCHOLARLY INTEGRITY!")
 

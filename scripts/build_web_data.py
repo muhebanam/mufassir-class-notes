@@ -309,7 +309,7 @@ def parse_section_ayah_subsections(sec_text, ruku_ayah_texts, ayah_start=None, a
         return ({}, {}) if return_covers else {}
 
     # Delimiter for subsections
-    delim_pattern = r'(?m)^(?:#{3,4}\s+|[\s\-*]+\*\*(?:আ[য়য]়?াত|আয়াত)|\d+\.\s+(?:\*\*)?(?:আ[য়য]়?াত|আয়াত))'
+    delim_pattern = r'(?m)^(?:#{3,4}\s+(?![\d০-৯\.\s]+আয়াতভিত্তিক)|[\s\-*]+\*\*(?:আ[য়য]়?াত|আয়াত|আমেল ও মামূল)|\d+\.\s+(?:\*\*)?(?:আ[য়য]়?াত|আয়াত|\uFD3F|«|\d+)|[\s\-*]+\*\*\uFD3F|\d+\.\s+\*\*[^\n]*?\((?:আ[য়য]়?াত|আয়াত))'
     splits = list(re.finditer(delim_pattern, sec_text))
     ayah_content_map = {}
     ayah_covers_map = {}
@@ -1249,14 +1249,19 @@ def build_all_web_data(limit_surahs=None):
     final_search_index = existing_search_index + new_search_items
     final_search_index.sort(key=lambda x: (x["surah"], x["ayah"]))
 
-    # Save surahs.json
-    with open(DATA_DIR / "surahs.json", "w", encoding="utf-8") as sf:
+    # Save surahs.json atomically
+    surahs_tmp = DATA_DIR / "surahs.json.tmp"
+    with open(surahs_tmp, "w", encoding="utf-8") as sf:
         json.dump(final_surahs, sf, ensure_ascii=False, indent=2)
+    import os
+    os.replace(surahs_tmp, DATA_DIR / "surahs.json")
     print(f"Saved surahs.json with {len(final_surahs)} surahs.")
 
-    # Save search_index.json
-    with open(DATA_DIR / "search_index.json", "w", encoding="utf-8") as sif:
+    # Save search_index.json atomically
+    search_tmp = DATA_DIR / "search_index.json.tmp"
+    with open(search_tmp, "w", encoding="utf-8") as sif:
         json.dump(final_search_index, sif, ensure_ascii=False)
+    os.replace(search_tmp, DATA_DIR / "search_index.json")
     print(f"Saved search_index.json with {len(final_search_index)} items.")
 
     # Calculate global totals across all surahs
@@ -1277,7 +1282,7 @@ def build_all_web_data(limit_surahs=None):
             except Exception:
                 pass
 
-    # Save dynamic and honest site_meta.json
+    # Save dynamic and honest site_meta.json atomically
     safe_author = {k: v for k, v in author_meta.get("author", {}).items() if k != "email"}
     safe_pub = {k: v for k, v in author_meta.get("publication", {}).items() if k != "email"}
     site_meta = {
@@ -1293,8 +1298,10 @@ def build_all_web_data(limit_surahs=None):
             "needs_work": total_needs_work
         }
     }
-    with open(DATA_DIR / "site_meta.json", "w", encoding="utf-8") as f:
+    site_meta_tmp = DATA_DIR / "site_meta.json.tmp"
+    with open(site_meta_tmp, "w", encoding="utf-8") as f:
         json.dump(site_meta, f, ensure_ascii=False, indent=2)
+    os.replace(site_meta_tmp, DATA_DIR / "site_meta.json")
     print(f"Saved site_meta.json: {total_gold} Gold Standard, {total_needs_work} Needs Work, {len(final_search_index)} total ayahs.")
 
 if __name__ == "__main__":
