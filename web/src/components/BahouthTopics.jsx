@@ -1,13 +1,17 @@
 import React, { useState, useEffect } from 'react';
 import { 
   Tag, Search, Filter, ChevronDown, ChevronUp, 
-  BookOpen, Layers, Sparkles, Globe, Target
+  BookOpen, Layers, Sparkles, Globe, Target, Loader2, ExternalLink
 } from 'lucide-react';
+
+const topicDetailCache = {};
 
 export default function BahouthTopics({ ayah }) {
   const [activeFilter, setActiveFilter] = useState('all'); // 'all', 'global', 'local'
   const [searchQuery, setSearchQuery] = useState('');
   const [expandedTopics, setExpandedTopics] = useState({});
+  const [loadedTopicData, setLoadedTopicData] = useState({});
+  const [loadingTopicId, setLoadingTopicId] = useState(null);
   const [sortBy, setSortBy] = useState('relevance'); // 'relevance', 'ayah_count', 'topic_id'
 
   // Load topics from ayah.topics (injected by build pipeline)
@@ -43,8 +47,26 @@ export default function BahouthTopics({ ayah }) {
 
   const filteredTopics = getFilteredTopics();
 
-  const toggleExpand = (topicId) => {
-    setExpandedTopics(prev => ({ ...prev, [topicId]: !prev[topicId] }));
+  const toggleExpand = async (topicId) => {
+    const willExpand = !expandedTopics[topicId];
+    setExpandedTopics(prev => ({ ...prev, [topicId]: willExpand }));
+    if (willExpand && !loadedTopicData[topicId] && !topicDetailCache[topicId]) {
+      setLoadingTopicId(topicId);
+      try {
+        const res = await fetch(`/data/topics/t${topicId}.json`);
+        if (res.ok) {
+          const data = await res.json();
+          topicDetailCache[topicId] = data;
+          setLoadedTopicData(prev => ({ ...prev, [topicId]: data }));
+        }
+      } catch (e) {
+        // silent fallback to embedded summary
+      } finally {
+        setLoadingTopicId(null);
+      }
+    } else if (willExpand && topicDetailCache[topicId] && !loadedTopicData[topicId]) {
+      setLoadedTopicData(prev => ({ ...prev, [topicId]: topicDetailCache[topicId] }));
+    }
   };
 
   const formatAyahRange = (ayahs) => {
@@ -208,17 +230,51 @@ export default function BahouthTopics({ ayah }) {
                   <div className="px-4 pb-4 border-t border-gray-100 dark:border-gray-700 bg-gray-50/50 dark:bg-gray-700/30 animate-in slide-in-from-top-2 duration-200">
                     <div className="space-y-3 pt-3">
                       
-                      {/* Global Concordance */}
-                      {hasGlobalData && (
+                      {/* Global Concordance (Live from /data/topics/t{id}.json) */}
+                      {(hasGlobalData || loadedTopicData[topic.topic_id]?.verses?.length > 0 || loadingTopicId === topic.topic_id) && (
                         <div className="bg-emerald-50/70 dark:bg-emerald-950/30 rounded-xl p-3 border border-emerald-100 dark:border-emerald-900/40 space-y-2">
-                          <div className="flex items-center gap-2 text-xs font-bold text-emerald-900 dark:text-emerald-300 font-bengali">
-                            <Globe className="w-3.5 h-3.5 text-emerald-600" />
-                            <span>গ্লোবাল সমানুপাতিক (কুরআন-ব্যাপি)</span>
+                          <div className="flex items-center justify-between gap-2 text-xs font-bold text-emerald-900 dark:text-emerald-300 font-bengali">
+                            <span className="flex items-center gap-2">
+                              <Globe className="w-3.5 h-3.5 text-emerald-600" />
+                              <span>গ্লোবাল সমানুপাতিক (কুরআন-ব্যাপী)</span>
+                            </span>
+                            {loadingTopicId === topic.topic_id && (
+                              <Loader2 className="w-3.5 h-3.5 animate-spin text-emerald-600" />
+                            )}
                           </div>
                           <p className="text-xs text-gray-700 dark:text-gray-300 font-bengali">
-                            এই বিষয় পূরণ কুরআনে <strong className="font-mono">{topic.global_ayah_count}</strong>টি আয়াতে আবির্ভূত হয়েছে।
+                            এই বিষয়টি কুরআনে <strong className="font-mono">{loadedTopicData[topic.topic_id]?.count || topic.global_ayah_count || 0}</strong>টি আয়াতে এসেছে।
                           </p>
-                          {topic.global_ayahs && topic.global_ayahs.length > 0 && (
+                          {loadedTopicData[topic.topic_id]?.verses?.length > 0 ? (
+                            <div className="space-y-1.5 max-h-56 overflow-y-auto pr-1">
+                              {loadedTopicData[topic.topic_id].verses.slice(0, 12).map((v, i) => (
+                                <div key={i} className="p-2 rounded-lg bg-white dark:bg-gray-800 border border-emerald-100 dark:border-emerald-900/50 text-xs space-y-1">
+                                  <div className="flex items-center justify-between gap-2">
+                                    <span className="font-mono font-bold text-emerald-700 dark:text-emerald-300">
+                                      {v.surah}:{v.ayah}
+                                    </span>
+                                    {v.surah >= 24 && v.surah <= 114 && (
+                                      <button
+                                        onClick={() => { window.location.hash = `#${v.surah}/${v.ayah}`; }}
+                                        className="inline-flex items-center gap-1 text-[10px] font-bengali text-amber-700 dark:text-amber-300 hover:underline"
+                                      >
+                                        <span>তাফসীর</span>
+                                        <ExternalLink className="w-2.5 h-2.5" />
+                                      </button>
+                                    )}
+                                  </div>
+                                  <p className="font-arabic text-sm text-gray-800 dark:text-gray-200 text-right leading-relaxed" dir="rtl">
+                                    {v.text_raw}
+                                  </p>
+                                </div>
+                              ))}
+                              {loadedTopicData[topic.topic_id].verses.length > 12 && (
+                                <p className="text-[11px] font-bengali text-gray-500 dark:text-gray-400 text-center">
+                                  আরও {loadedTopicData[topic.topic_id].verses.length - 12}টি আয়াত (হেডারের বিষয়সূচী বাটন থেকে সবগুলো দেখুন)
+                                </p>
+                              )}
+                            </div>
+                          ) : topic.global_ayahs && topic.global_ayahs.length > 0 && (
                             <div className="flex flex-wrap gap-1.5">
                               {topic.global_ayahs.slice(0, 8).map((v, i) => (
                                 <span

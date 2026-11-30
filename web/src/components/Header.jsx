@@ -1,5 +1,5 @@
 import React from 'react';
-import { BookOpen, Search, FileText, UserCheck, Moon, Sun, Sparkles, Compass } from 'lucide-react';
+import { BookOpen, Search, FileText, UserCheck, Moon, Sun, Sparkles, Compass, Tag } from 'lucide-react';
 import { toBn } from '../utils/helpers';
 
 export default function Header({
@@ -13,6 +13,7 @@ export default function Header({
   onSelectRuku,
   onOpenSidebar,
   onOpenSearch,
+  onOpenTopics,
   onOpenSettings,
   onOpenNotes,
   onOpenAuthor,
@@ -134,6 +135,18 @@ export default function Header({
             <Search className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
             <span className="hidden lg:inline text-xs font-mono text-gray-400">Ctrl+K</span>
           </button>
+
+          {/* Bahouth 508-Topic Explorer */}
+          {onOpenTopics && (
+            <button
+              onClick={onOpenTopics}
+              className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-amber-800 dark:text-amber-300 bg-amber-50/70 dark:bg-amber-950/40 hover:bg-amber-100 dark:hover:bg-amber-900/50 border border-amber-200/80 dark:border-amber-800/80 transition"
+              title="বাহাউথ বিষয়ভিত্তিক কুরআন সূচী (৫০৮টি বিষয়)"
+            >
+              <Tag className="w-4 h-4 text-amber-600 dark:text-amber-400" />
+              <span className="hidden xl:inline text-xs font-bold font-bengali">বিষয়সূচী</span>
+            </button>
+          )}
 
           {/* Notes Drawer */}
           <button

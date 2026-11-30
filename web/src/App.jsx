@@ -14,6 +14,7 @@ import SettingsModal, { QURAN_COLOR_OPTIONS } from './components/SettingsModal';
 import NotesDrawer from './components/NotesDrawer';
 import AuthorModal from './components/AuthorModal';
 import SurahSidebar from './components/SurahSidebar';
+import TopicExplorerModal from './components/TopicExplorerModal';
 
 export default function App() {
   // Global Data
@@ -45,6 +46,7 @@ export default function App() {
   // Modals & Sidebar
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
   const [isSearchOpen, setIsSearchOpen] = useState(false);
+  const [isTopicsOpen, setIsTopicsOpen] = useState(false);
   const [isSettingsOpen, setIsSettingsOpen] = useState(false);
   const [isNotesOpen, setIsNotesOpen] = useState(false);
   const [isAuthorOpen, setIsAuthorOpen] = useState(false);
@@ -342,6 +344,7 @@ export default function App() {
         setIsSearchOpen((prev) => !prev);
       } else if (e.key === 'Escape') {
         setIsSearchOpen(false);
+        setIsTopicsOpen(false);
         setIsSettingsOpen(false);
         setIsNotesOpen(false);
         setIsAuthorOpen(false);
@@ -368,6 +371,7 @@ export default function App() {
         onSelectRuku={handleSelectRuku}
         onOpenSidebar={() => setIsSidebarOpen(true)}
         onOpenSearch={() => setIsSearchOpen(true)}
+        onOpenTopics={() => setIsTopicsOpen(true)}
         onOpenSettings={() => setIsSettingsOpen(true)}
         onOpenNotes={() => setIsNotesOpen(true)}
         onOpenAuthor={() => setIsAuthorOpen(true)}
@@ -540,6 +544,11 @@ export default function App() {
       <AuthorModal
         isOpen={isAuthorOpen}
         onClose={() => setIsAuthorOpen(false)}
+      />
+
+      <TopicExplorerModal
+        isOpen={isTopicsOpen}
+        onClose={() => setIsTopicsOpen(false)}
       />
     </div>
   );
