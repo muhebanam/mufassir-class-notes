@@ -45,10 +45,12 @@ def cmd_validate_map(proj, args):
 def cmd_status(proj, args):
     audit = (read_json(proj.cfg.audit_path, {}) or {}).get("rukus", {})
     sids = [args.surah] if args.surah else sorted(proj.ruku_map)
-    tot = {"gold": 0, "digital_verified": 0, "needs_work": 0, "unaudited": 0}
+    tot = {"gold": 0, "digital_verified": 0, "digital_verified_prose": 0,
+           "needs_work": 0, "unaudited": 0}
     for sid in sids:
         s = proj.surah(sid)
-        c = {"gold": 0, "digital_verified": 0, "needs_work": 0, "unaudited": 0}
+        c = {"gold": 0, "digital_verified": 0, "digital_verified_prose": 0,
+             "needs_work": 0, "unaudited": 0}
         tinfo = []
         for rid in range(1, len(s.rukus) + 1):
             st = audit.get(proj.audit_key(sid, rid), {}).get("status", "unaudited")
@@ -58,7 +60,7 @@ def cmd_status(proj, args):
                 tinfo.append(f"r{rid}:{sum(t.status == 'done' for t in tasks)}/{len(tasks)}")
         for k in c:
             tot[k] = tot.get(k, 0) + c[k]
-        print(f"সূরা {sid:3d} {s.name_bn:<14} রুকু {len(s.rukus):2d} | gold {c['gold']} | digital {c['digital_verified']} | needs_work {c['needs_work']} | unaudited {c['unaudited']}"
+        print(f"সূরা {sid:3d} {s.name_bn:<14} রুকু {len(s.rukus):2d} | gold {c['gold']} | digital {c['digital_verified']} | prose {c['digital_verified_prose']} | needs_work {c['needs_work']} | unaudited {c['unaudited']}"
               + (f" | টাস্ক {' '.join(tinfo[:6])}" if tinfo and args.surah else ""))
     print(f"\nমোট: {tot}")
     return 0

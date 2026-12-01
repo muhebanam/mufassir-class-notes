@@ -1267,6 +1267,7 @@ def build_all_web_data(limit_surahs=None):
     # Calculate global totals across all surahs
     total_gold = 0
     total_needs_work = 0
+    total_prose = 0
     total_rukus = 0
     for s in final_surahs:
         m_file = DATA_DIR / str(s["id"]) / "meta.json"
@@ -1277,6 +1278,8 @@ def build_all_web_data(limit_surahs=None):
                     total_rukus += 1
                     if r.get("status") == "gold":
                         total_gold += 1
+                    elif r.get("status") == "digital_verified_prose":
+                        total_prose += 1
                     else:
                         total_needs_work += 1
             except Exception:
@@ -1295,6 +1298,7 @@ def build_all_web_data(limit_surahs=None):
         "total_ayahs": len(final_search_index),
         "status_counts": {
             "gold": total_gold,
+            "digital_verified_prose": total_prose,
             "needs_work": total_needs_work
         }
     }
@@ -1302,7 +1306,7 @@ def build_all_web_data(limit_surahs=None):
     with open(site_meta_tmp, "w", encoding="utf-8") as f:
         json.dump(site_meta, f, ensure_ascii=False, indent=2)
     os.replace(site_meta_tmp, DATA_DIR / "site_meta.json")
-    print(f"Saved site_meta.json: {total_gold} Gold Standard, {total_needs_work} Needs Work, {len(final_search_index)} total ayahs.")
+    print(f"Saved site_meta.json: {total_gold} Gold, {total_prose} Digital-verified (prose), {total_needs_work} Needs Work, {len(final_search_index)} total ayahs.")
 
 if __name__ == "__main__":
     import argparse

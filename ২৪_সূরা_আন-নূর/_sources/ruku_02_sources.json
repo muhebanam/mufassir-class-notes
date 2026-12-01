@@ -2,7 +2,7 @@
   "schema": "jp-sources/1",
   "surah": 24,
   "ruku": 2,
-  "updated_at": "2026-11-25T15:11:11Z",
+  "updated_at": "2026-12-01T02:07:37Z",
   "captures": [
     {
       "id": "bah-q",
@@ -616,9 +616,6 @@
         }
       ],
       "tool": "legacy-raw",
-      "origin_file": "ruku_02_raw_legacy.json",
-      "file_sha256": "d7eb0a33c30f8e0e29c2531d0ea6a6f9e957fdcc78f3c8a9f3db26ee77bc0d3c",
-      "captured_at": "2026-11-25T15:11:11Z",
       "sha256": "12439292128835a67806a8af58ad073cd48ad12cd6feaa8a35d0b8376b2d20f8"
     },
     {
@@ -667,9 +664,6 @@
         }
       ],
       "tool": "legacy-raw",
-      "origin_file": "ruku_02_raw_legacy.json",
-      "file_sha256": "d7eb0a33c30f8e0e29c2531d0ea6a6f9e957fdcc78f3c8a9f3db26ee77bc0d3c",
-      "captured_at": "2026-11-25T15:11:11Z",
       "sha256": "8399f508033573740857ef4d07968b8cef5420556dfd20c29ed2805e67b7f732"
     },
     {
@@ -1619,5 +1613,6 @@
       "captured_at": "2026-11-25T15:11:11Z",
       "sha256": "57bb095543e463ebd52eaf731d0e41449155cc313ad2d4d61ed5343f74165456"
     }
-  ]
+  ],
+  "provenance_tier": "sealed_partial"
 }

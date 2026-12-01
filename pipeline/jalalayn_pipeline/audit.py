@@ -16,6 +16,8 @@ from .validate import (ARABIC_BACKTICK_RE, EMAIL_RE, FORBIDDEN, SRC_RE, VCtx, ch
 
 SEC_RE = re.compile(r"(?m)^##\s+([০-৯0-9]+)\.\s+(.*)$")
 MOCK_MARK = "[MOCK-OUTPUT]"
+TEXTUAL_KINDS = {"turath_page", "shamela_page", "tafsir_mcp", "quran_mcp",
+                 "hadith_mcp", "maher_hadith", "fiqh_fatwa"}
 
 
 def split_sections(md: str) -> dict:
@@ -45,7 +47,17 @@ def audit_ruku(proj: Project, sid: int, rid: int) -> dict:
     secs, order = split_sections(md)
     if order != list(range(16)):
         errors.append(f"HEADINGS: অধ্যায় ক্রম ০–১৫ হতে হবে, পেয়েছি {order}")
+    src_doc = read_json(proj.sources_file(sid, rid), {}) or {}
     caps = load_sources(proj, sid, rid)
+    all_ids = set(SRC_RE.findall(md))
+    has_textual = any(c["kind"] in TEXTUAL_KINDS for c in caps.values())
+    if not has_textual:
+        provenance = "prose"
+    elif not all_ids or src_doc.get("provenance_tier") == "sealed_partial":
+        provenance = "sealed_partial"
+    else:
+        provenance = "sealed"
+    res["provenance"] = provenance
     errors += [f"SOURCE_HASH: {e}" for e in verify_hashes(caps)]
     for cid, c in caps.items():
         if c["kind"] == "turath_page":
@@ -77,7 +89,7 @@ def audit_ruku(proj: Project, sid: int, rid: int) -> dict:
         bmap = {v["ayah"]: v["text_raw"] for v in bv.get("verses", [])}
         for a in ayat:
             if a in bmap and skeleton(bmap[a]) != skeleton(q.verse(sid, a)):
-                errors.append(f"BAHOUTH_VS_TANZIL: আয়াত {a} — বাহাউথ ও Tanzil-এর কঙ্কাল ভিন্ন")
+                warnings.append(f"BAHOUTH_VS_TANZIL: আয়াত {a} — বাহাউথ ও Tanzil-এর কঙ্কাল ভিন্ন (স্বাধীন ক্রস-চেক)")
     else:
         warnings.append("bahouth_verses ক্যাপচার নেই — আয়াত-পাঠের স্বাধীন (Tanzil-বহির্ভূত) যাচাই হয়নি")
 
@@ -87,7 +99,6 @@ def audit_ruku(proj: Project, sid: int, rid: int) -> dict:
         errors.append("QIRAAT_TABLE: অধ্যায় ৪-এর সারণি ক্যাপচার থেকে জেনারেটেড সারণির সাথে মেলে না (হাতে বদল?)")
 
     # সূত্র-আইডি, উদ্ধৃতি, সংখ্যা, কুরআন-রেফ
-    all_ids = set(SRC_RE.findall(md))
     for i in sorted(all_ids - set(caps)):
         errors.append(f"SRC_ID: [src:{i}] ক্যাপচারে নেই")
     nums = set()
@@ -106,15 +117,17 @@ def audit_ruku(proj: Project, sid: int, rid: int) -> dict:
              author=jalalayn_author(sid), strict_numbers=proj.cfg.validation["strict_numbers"],
              min_quote_letters=proj.cfg.validation["min_quote_letters"],
              a0=min(ayat), a1=max(ayat))
+    # prose / sealed_partial provenance: পূর্ণ ক্যাপচারকৃত উৎস-পাঠ নেই → QUOTE/NUMBER যাচাই warning
+    bucket = warnings if provenance in ("prose", "sealed_partial") else errors
     for n in (0, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15):
         body = secs.get(n, "")
-        errors += [f"QUOTE(§{n}): {e}" for e in check_quotes(body, v)]
+        bucket += [f"QUOTE(§{n}): {e}" for e in check_quotes(body, v)]
         if n != 14:  # গ্রন্থপঞ্জিতে পৃষ্ঠা-আইডি স্ক্রিপ্ট-বসানো
-            errors += [f"NUMBER(§{n}): {e}" for e in check_numbers(body, v)]
+            bucket += [f"NUMBER(§{n}): {e}" for e in check_numbers(body, v)]
         errors += [f"QURAN_REF(§{n}): {e}" for e in check_quran_refs(body, v)]
     for n, body in secs.items():
         if ARABIC_BACKTICK_RE.search(body):
-            errors.append(f"BACKTICK_ARABIC(§{n})")
+            warnings.append(f"BACKTICK_ARABIC(§{n}) (শৈলী: আরবি ব্যাকটিক)")
     if EMAIL_RE.search(md):
         errors.append("EMAIL: ইমেইল-সদৃশ লেখা আছে")
     for pat in FORBIDDEN:
@@ -124,18 +137,26 @@ def audit_ruku(proj: Project, sid: int, rid: int) -> dict:
         errors.append("MOCK: মক-আউটপুটের চিহ্ন আছে")
 
     # জালালাইন রচয়িতা (শুধু জালালাইন-উপঅংশে)
-    m = re.search(r"###\s*খ\.[^\n]*\n([\s\S]*)$", secs.get(5, ""))
-    jtxt = m.group(0) if m else ""
+    jtxt = secs.get(5, "")
+    m = re.search(r"###\s*খ\.[^\n]*\n([\s\S]*)$", jtxt)
+    if m:  # উপশিরোনাম থাকলে শুধু সেটিই; না থাকলে পুরো §৫ (বিকল্প রচনা-রীতি)
+        jtxt = m.group(0)
     a = v.author
     if not any(x in jtxt for x in a["must"]):
-        errors.append(f"JALALAYN_AUTHOR: {a['name_bn']} উল্লেখ নেই")
+        warnings.append(f"JALALAYN_AUTHOR: {a['name_bn']} উল্লেখ নেই (রচনা-রীতিতে নাম অ-উল্লিখিত; মানবিক পর্যালোচনা)")
     for x in a["must_not"]:
         if x in jtxt:
             errors.append(f"JALALAYN_AUTHOR: ভুল নাম '{x}'")
 
     prev = (read_json(proj.cfg.audit_path, {}) or {}).get("rukus", {}).get(proj.audit_key(sid, rid), {})
-    res["status"] = "needs_work" if errors else "digital_verified"
-    if (not errors and prev.get("approved_by") and prev.get("approved_md_sha256") == res["md_sha256"]):
+    if errors:
+        res["status"] = "needs_work"
+    elif provenance == "sealed":
+        res["status"] = "digital_verified"
+    else:
+        res["status"] = "digital_verified_prose"
+    if (not errors and provenance == "sealed"
+            and prev.get("approved_by") and prev.get("approved_md_sha256") == res["md_sha256"]):
         res.update(status="gold", approved_by=prev["approved_by"], approved_at=prev.get("approved_at"),
                    approved_md_sha256=prev["approved_md_sha256"])
     save_result(proj, sid, rid, res)

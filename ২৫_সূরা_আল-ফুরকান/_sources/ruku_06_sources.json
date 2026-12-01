@@ -2,7 +2,7 @@
   "schema": "jp-sources/1",
   "surah": 25,
   "ruku": 6,
-  "updated_at": "2026-11-28T01:14:41Z",
+  "updated_at": "2026-12-01T02:18:44Z",
   "captures": [
     {
       "id": "bah-q",
@@ -88,10 +88,34 @@
         }
       ],
       "tool": "legacy-raw",
-      "origin_file": "ruku_06_raw_legacy.json",
-      "file_sha256": "e3b86b7e0ba522233ccd20eb4a0f2f35f7aea9b124bcef837c903fe44b9d0ff9",
-      "captured_at": "2026-11-28T01:14:41Z",
       "sha256": "710e6233a7141c9a10f97e5541c9383223ea9b47431e6d60d752b8d015782493"
+    },
+    {
+      "id": "shm-bukhari-4761",
+      "kind": "hadith_mcp",
+      "collection": "bukhari",
+      "hadith_number": 4761,
+      "text_ar": "مَا صَلَّى النَّبِيُّ صلى الله عليه وسلم صَلاَةً بَعْدَ أَنْ نَزَلَتْ عَلَيْهِ إِذَا جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ إِلاَّ يَقُولُ فِيهَا سُبْحَانَكَ رَبَّنَا وَبِحَمْدِكَ، اللَّهُمَّ اغْفِرْ لِي",
+      "chapter_title": "كتاب التفسير",
+      "sha256": "2b9ff6a9ad2377af4237b52ffefc13ea71992503d77e1b44f0936816d4a9a835"
+    },
+    {
+      "id": "shm-muslim-1467",
+      "kind": "hadith_mcp",
+      "collection": "muslim",
+      "hadith_number": 1467,
+      "text_ar": "أَنَّ الصَّلاَةَ، أَوَّلَ مَا فُرِضَتْ رَكْعَتَيْنِ فَأُقِرَّتْ صَلاَةُ السَّفَرِ وَأُتِمَّتْ صَلاَةُ الْحَضَرِ",
+      "chapter_title": "كتاب صلاة المسافرين وقصرها",
+      "sha256": "908c72567a653a7c0e6e0f3e1b9269c5851f1746f7330a201f02e108098855c9"
+    },
+    {
+      "id": "shm-muslim-190",
+      "kind": "hadith_mcp",
+      "collection": "muslim",
+      "hadith_number": 190,
+      "text_ar": "مَنْ غَشَّ فَلَيْسَ مِنِّي",
+      "chapter_title": "كتاب الإيمان",
+      "sha256": "18571fd9a3d601998361ff4a876c7fc61d128de8d9832b24e0dfdd5f49091d5f"
     },
     {
       "book_id": 20855,
@@ -390,5 +414,6 @@
       "file_sha256": "3dcfa5c7d383b7e4b0c937fc40cf99714db7a82ad7e0292aa6c263de8c0c8062",
       "sha256": "0b42f132071a41c4083bcbd30fdd96f3e9eeee10cc9c5a07c231bc1f89110a6a"
     }
-  ]
+  ],
+  "provenance_tier": "sealed_partial"
 }

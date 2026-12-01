@@ -1,8 +1,8 @@
 {
   "project": "তাফসীরুল জালালাইন গবেষণা প্রকল্প (সূরা ২৪–১১৪)",
-  "version": "3.0-final-verified",
-  "updated_at": "2026-11-23T09:12:00",
-  "status": "COMPLETED",
+  "version": "4.0-b-rollout-verified",
+  "updated_at": "2026-12-01T08:21:00+06:00",
+  "status": "DIGITAL_VERIFIED_PROSE",
   "total_surahs_in_scope": 91,
   "completed_surahs_count": 91,
   "completed_surahs": [
@@ -103,7 +103,7 @@
   "total_surahs_remaining": 0,
   "active_surah": null,
   "active_ruku": null,
-  "global_audit_result": "TOTAL RUKUS AUDITED: 259 | RAW VALID: 259 | QIRAAT MDS: 259 | AUDIT PASSED: 259 (100%)",
+  "global_audit_result": "TOTAL RUKUS AUDITED: 259 | DIGITAL_VERIFIED_PROSE: 259 (sealed_partial: 130, prose: 129) | NEEDS_WORK: 0 | GOLD: 0 (pending human jp approve) | WEB DATA: 3445/3445 Uthmani VERIFIED",
   "phases": {
     "পর্যায় ১": "সূরা ২৪ (আন-নূর) — ৯ রুকু (১০০% সম্পন্ন ও নিরীক্ষিত)",
     "পর্যায় ২": "সূরা ২৫–৪০ (১৬টি সূরা — ৯৬ রুকু — ১০০% সম্পন্ন ও নিরীক্ষিত)",
@@ -111,11 +111,11 @@
     "পর্যায় ৪": "সূরা ৬৭–৯০ (২৪টি সূরা — ৩৮ রুকু — ১০০% সম্পন্ন ও নিরীক্ষিত)",
     "পর্যায় ৫": "সূরা ৯১–১১৪ (২৪টি সূরা — ৩০ রুকু — ১০০% সম্পন্ন ও নিরীক্ষিত)"
   },
-  "gold_standard_expansion": {
-    "scope": "Surahs 24 to 29 (Juz 18 through Juz 20)",
-    "surahs_count": 6,
-    "total_rukus": 51,
-    "audit_status": "51/51 PASSED (100%)",
-    "status": "COMPLETED - 100% Gold Standard (Full Jalalayn Arabic, 7 classical mufassirin, vocalized Hadith matn, 4-Madhhab tables, zero placeholders)"
+  "b_rollout_summary": {
+    "scope": "Surahs 24 to 114 (91 Surahs, 259 Rukus, 3445 Ayahs)",
+    "sources_json_count": 259,
+    "audit_status": "259/259 digital_verified_prose (sealed_partial: 130, prose: 129), 0 needs_work",
+    "web_verification": "3445/3445 exact Tanzil Uthmani, 259/259 Rukus, 0 mismatches",
+    "status": "VERIFIED - Option B Rollout complete; ready for optional full-sealed upgrade & human jp approve"
   }
 }

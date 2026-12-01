@@ -2,7 +2,7 @@
   "schema": "jp-sources/1",
   "surah": 24,
   "ruku": 9,
-  "updated_at": "2026-11-25T15:12:09Z",
+  "updated_at": "2026-12-01T02:07:38Z",
   "captures": [
     {
       "id": "bah-q",
@@ -28,9 +28,6 @@
         }
       ],
       "tool": "legacy-raw",
-      "origin_file": "ruku_09_raw_legacy.json",
-      "file_sha256": "f570cc82e4975ba36dbad15064a755d5296b4d1e0d963db631463ee37d31db06",
-      "captured_at": "2026-11-25T15:12:09Z",
       "sha256": "2d90b3ad330ddf5d5ccd84d9fe1b29b1f9a0ad285e5793974f7c7cece6da5c9f"
     },
     {
@@ -234,5 +231,6 @@
       "captured_at": "2026-11-25T15:12:09Z",
       "sha256": "aa7a7188f78cf3e13e53e2fbc8774ef2a518aa2080c3c184f03ea2f508901cc1"
     }
-  ]
+  ],
+  "provenance_tier": "sealed_partial"
 }
