@@ -163,10 +163,31 @@ def audit_ruku(proj: Project, sid: int, rid: int) -> dict:
     return res
 
 
+STATUSES = ("gold", "digital_verified", "digital_verified_prose", "needs_work", "unaudited")
+
+
+def recompute_summary(d: dict) -> dict:
+    """rukus-এর প্রকৃত স্ট্যাটাস থেকে summary পুনর্গণনা করে (কখনো stale থাকবে না)।"""
+    counts = {k: 0 for k in STATUSES}
+    for r in d.get("rukus", {}).values():
+        st = r.get("status", "unaudited")
+        counts[st] = counts.get(st, 0) + 1
+    d["summary"] = {
+        "total_rukus": sum(counts.values()),
+        "gold": counts["gold"],
+        "digital_verified": counts["digital_verified"],
+        "digital_verified_prose": counts["digital_verified_prose"],
+        "needs_work": counts["needs_work"],
+        "unaudited": counts["unaudited"],
+    }
+    return d
+
+
 def save_result(proj: Project, sid: int, rid: int, res: dict) -> None:
     d = read_json(proj.cfg.audit_path, {}) or {}
     d.setdefault("rukus", {})
     d["rukus"][proj.audit_key(sid, rid)] = res
+    recompute_summary(d)
     write_json(proj.cfg.audit_path, d)
 
 

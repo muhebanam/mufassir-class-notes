@@ -371,9 +371,13 @@ def audit_all_rukus(base_dir: Path | None = None) -> dict:
     results["summary"]["gold"] = passed
     results["summary"]["needs_work"] = failed
 
-    out_p = base_dir / "00_প্রজেক্ট_তথ্য" / "audit_results.json"
+    # NOTE: এই লিগ্যাসি স্ক্রিপ্ট authoritative audit_results.json আর লিখবে না।
+    # নতুন পাইপলাইন (pipeline/jp.py audit) provenance-tier সহ ফাইলটি রক্ষণাবেক্ষণ করে;
+    # এখানে overwrite করলে gold/provenance তথ্য হারিয়ে যেত। তাই আলাদা ফাইলে লেখা হয়।
+    out_p = base_dir / "00_প্রজেক্ট_তথ্য" / "audit_results.legacy.json"
     with open(out_p, "w", encoding="utf-8") as f:
         json.dump(results, f, ensure_ascii=False, indent=2)
+    print("⚠ লিগ্যাসি অডিট — ফলাফল audit_results.legacy.json-এ লেখা হয়েছে (authoritative: pipeline/jp.py audit)।")
 
     return results
 

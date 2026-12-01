@@ -24,7 +24,17 @@ Verifies:
 
 import json
 import re
+import sys
 from pathlib import Path
+
+# Ensure UTF-8 output on Windows consoles (✓/⚠ চিহ্ন cp1252-এ crash করে)
+if sys.stdout.encoding != "utf-8":
+    try:
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+        sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+    except Exception:
+        pass
+
 from utils import (
     clean_arabic,
     strip_basmala,
