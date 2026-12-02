@@ -95,7 +95,48 @@
         "verse_key": "56-75",
         "text_raw": "فَلَا أُقْسِمُ بِمَوَاقِعِ النُّجُومِ"
       },
-      "bahouth_words": null,
+      "bahouth_words": {
+        "verse_key": "56-75",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 69178,
+            "word_order_in_verse": 1,
+            "word_raw": "فَلَا",
+            "plain_text_raw": "۞ فَلَآ",
+            "root_token_raw": "/لا/",
+            "norm": "۞ فلآ",
+            "match": "none"
+          },
+          {
+            "word_id": 69179,
+            "word_order_in_verse": 2,
+            "word_raw": "أُقْسِمُ",
+            "plain_text_raw": "أُقْسِمُ",
+            "root_token_raw": "/قسم/",
+            "norm": "اقسم",
+            "match": "none"
+          },
+          {
+            "word_id": 69180,
+            "word_order_in_verse": 3,
+            "word_raw": "بِمَوَاقِعِ",
+            "plain_text_raw": "بِمَوَٰقِعِ",
+            "root_token_raw": "/وقع/",
+            "norm": "بموقع",
+            "match": "none"
+          },
+          {
+            "word_id": 69181,
+            "word_order_in_verse": 4,
+            "word_raw": "النُّجُومِ",
+            "plain_text_raw": "ٱلنُّجُومِ",
+            "root_token_raw": "/نجم/",
+            "norm": "النجوم",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -113,11 +154,106 @@
           "raw_text": "@حمزة وَالكسائي وَخلف العاشر/قرأ بإسكان الواو، بلا ألف.@باقي الرواة/قرؤوا بفتح الواو، وألف بعدها."
         }
       ],
+      "tahqeeq": [
+        {
+          "word": "أُقْسِمُ",
+          "meaning_bn": "আমি শপথ করছি",
+          "word_type": "فعل",
+          "prefix_suffix_note": "لَا অতিরিক্ত বা তাকীদের জন্য এসেছে (যায়েদাহ/মুয়াক্কিদাহ)",
+          "morphology": {
+            "sighah": "واحد متكلم",
+            "bahas": "مضارع معروف",
+            "bab": "إِفْعَال",
+            "jins": "صحيح",
+            "root": "(ق . س . م)",
+            "masdar": "اَلْإِقْسَامُ",
+            "masdar_meaning": "শপথ করা; কসম খাওয়া",
+            "singular_plural": null
+          },
+          "taleel_or_irab": "মুদারির সীগাহ, মারফু দম্মা দ্বারা। 'লা' শব্দটি কসমকে জোরালো করতে ব্যবহৃত হয়েছে।",
+          "lexical_depth_bn": "কুরআনে 'লা উকসিমু' মূলত শপথের বিষয়বস্তুর গুরুত্ব ও অকাট্যতাকে চরমভাবে জোরদার করার আরবি অলঙ্কারিক রীতি।",
+          "classical_notes": [
+            {
+              "scholar_or_book": "মুফরাদাতুল কুরআন (ইমাম রাগেব)",
+              "note": "الْقَسَمُ: الْحَلِفُ، وَأَصْلُهُ مِنَ الْقَسَامَةِ، وَلَا أُقْسِمُ تَأْكِيدٌ لِلْقَسَمِ كَأَنَّهُ أَمْرٌ بَيِّنٌ لَا يَحْتَاجُ إِلَى يَمِينٍ."
+            }
+          ]
+        },
+        {
+          "word": "النُّجُومِ",
+          "meaning_bn": "তারকারাজির দিকে",
+          "word_type": "اسم",
+          "prefix_suffix_note": "مجرور بفي",
+          "morphology": {
+            "sighah": null,
+            "bahas": null,
+            "bab": null,
+            "jins": "صحيح",
+            "root": "(ن . ج . م)",
+            "masdar": "اَلنَّجْمُ",
+            "masdar_meaning": "আকাশের নক্ষত্র",
+            "singular_plural": "একবচন: نَجْمٌ | বহুবচন: نُجُومٌ"
+          },
+          "taleel_or_irab": "اسم مجرور بفي وعلامة جره الكسرة الظاهرة.",
+          "lexical_depth_bn": "তার জাতি জ্যোতিষশাস্ত্রে বিশ্বাসী ছিল বলে তিনি তারকার দিকে তাকিয়ে অসুস্থতার কথা বলেন যেন তাঁকে মেলায় না নেয়।",
+          "classical_notes": [
+            {
+              "scholar_or_book": "তাফসীরুল জালালাইন",
+              "note": "نَظْرَةَ مُتَفَكِّرٍ أَوْ مُوهِمٍ لَهُمْ أَنَّهُ يَنْظُرُ فِي عِلْمِ النُّجُومِ."
+            }
+          ]
+        }
+      ],
       "munasabat": {
         "prev_ayah_link": "চারটি সৃষ্টিতাত্ত্বিক নিদর্শনের পর কুরআনের সত্যতা প্রমাণে নক্ষত্ররাজির অবস্থানের মহাবিস্ময়কর শপথ।",
         "current_ayah_focus": "নক্ষত্ররাজির পতনের ও দূরবর্তী অবস্থানের শপথ।",
         "next_ayah_link": "এই শপথের মহত্ত্ব ও গুরুত্ব তুলে ধরা।",
         "source": "তাফসীর তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69178,
+          "word_order_in_verse": 1,
+          "word_raw": "فَلَا",
+          "plain_text_raw": "۞ فَلَآ",
+          "root_token_raw": "/لا/",
+          "norm": "۞ فلآ",
+          "match": "none"
+        },
+        {
+          "word_id": 69179,
+          "word_order_in_verse": 2,
+          "word_raw": "أُقْسِمُ",
+          "plain_text_raw": "أُقْسِمُ",
+          "root_token_raw": "/قسم/",
+          "norm": "اقسم",
+          "match": "none"
+        },
+        {
+          "word_id": 69180,
+          "word_order_in_verse": 3,
+          "word_raw": "بِمَوَاقِعِ",
+          "plain_text_raw": "بِمَوَٰقِعِ",
+          "root_token_raw": "/وقع/",
+          "norm": "بموقع",
+          "match": "none"
+        },
+        {
+          "word_id": 69181,
+          "word_order_in_verse": 4,
+          "word_raw": "النُّجُومِ",
+          "plain_text_raw": "ٱلنُّجُومِ",
+          "root_token_raw": "/نجم/",
+          "norm": "النجوم",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 2,
+        "bahouth_total": 4
       }
     },
     {
@@ -197,7 +333,59 @@
         "verse_key": "56-76",
         "text_raw": "وَإِنَّهُ لَقَسَمٌ لَوْ تَعْلَمُونَ عَظِيمٌ"
       },
-      "bahouth_words": null,
+      "bahouth_words": {
+        "verse_key": "56-76",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 69182,
+            "word_order_in_verse": 1,
+            "word_raw": "وَإِنَّهُ",
+            "plain_text_raw": "وَإِنَّهُۥ",
+            "root_token_raw": "/إنّ/",
+            "norm": "وانهۥ",
+            "match": "none"
+          },
+          {
+            "word_id": 69183,
+            "word_order_in_verse": 2,
+            "word_raw": "لَقَسَمٌ",
+            "plain_text_raw": "لَقَسَمࣱ",
+            "root_token_raw": "/قسم/",
+            "norm": "لقسمࣱ",
+            "match": "none"
+          },
+          {
+            "word_id": 69184,
+            "word_order_in_verse": 3,
+            "word_raw": "لَوْ",
+            "plain_text_raw": "لَّوْ",
+            "root_token_raw": "/لو/",
+            "norm": "لو",
+            "match": "none"
+          },
+          {
+            "word_id": 69185,
+            "word_order_in_verse": 4,
+            "word_raw": "تَعْلَمُونَ",
+            "plain_text_raw": "تَعْلَمُونَ",
+            "root_token_raw": "/علم/",
+            "norm": "تعلمون",
+            "match": "none"
+          },
+          {
+            "word_id": 69186,
+            "word_order_in_verse": 5,
+            "word_raw": "عَظِيمٌ",
+            "plain_text_raw": "عَظِيمٌ",
+            "root_token_raw": "/عظم/",
+            "norm": "عظيم",
+            "match": "text",
+            "site_meaning_bn": "যা অতি মহা ও মহিমান্বিত।",
+            "site_arabic": "عَظِيمٌ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -215,11 +403,112 @@
           "raw_text": "@ورش عن نافع/قرأ بالنقل وصلاً ووقفا.@خلف عن حمزة/قرأ بالسكت وعدمه وصلاً، ووقف بالسكت، والنقل، وتركهما.@خلاد عن حمزة/قرأ بترك السكت وصلاً، ووقف بالنقل والتحقيق.@باقي الرواة/قرؤوا بترك السكت مع تحقيق الهمزة وصلاً ووقفا."
         }
       ],
+      "tahqeeq": [
+        {
+          "word": "تَعْلَمُونَ",
+          "meaning_bn": "তোমরা জানতে পারবে",
+          "word_type": "فعل",
+          "prefix_suffix_note": "سَوْفَ ভবিষ্যতের জন্য, ونَ جمع علامة",
+          "morphology": {
+            "sighah": "جمع مذكر حاضر",
+            "bahas": "إثبات فعل مضارع معروف",
+            "bab": "سَمِعَ",
+            "jins": "صحيح",
+            "root": "(ع . ل . م)",
+            "masdar": "اَلْعِلْمُ",
+            "masdar_meaning": "স্পষ্ট জানা বা অবগত হওয়া",
+            "singular_plural": null
+          },
+          "taleel_or_irab": "فعل مضارع مرفوع بثبوت النون لأنه من الأفعال الخمسة، والواو فاعل।",
+          "lexical_depth_bn": "عِلْمٌ অর্থ চক্ষু উন্মীলিত হয়ে চাক্ষুষ সত্যের মুখোমুখি হওয়া। মৃত্যুর প্রাক্কালে সত্য অবলোকন করা।",
+          "classical_notes": [
+            {
+              "scholar_or_book": "তাফসীরে ইবনে কাসীর",
+              "note": "মৃত্যুর সময় এবং রূহ কবজের মুহূর্তে এই উদাসীনতার অশুভ পরিণাম উন্মোচিত হবে।"
+            }
+          ]
+        },
+        {
+          "word": "عَظِيمٌ",
+          "meaning_bn": "যা অতি মহা ও মহিমান্বিত।",
+          "word_type": "اسم",
+          "prefix_suffix_note": "সিফাত হিসেবে মারফূ",
+          "morphology": {
+            "sighah": null,
+            "bahas": null,
+            "bab": null,
+            "jins": "صحيح",
+            "root": "(ع . ظ . م)",
+            "masdar": null,
+            "masdar_meaning": null,
+            "singular_plural": "একবচন: عَظِيمٌ | বহুবচন: عُظَمَاءُ"
+          },
+          "taleel_or_irab": "عَذَابٌ শব্দের সিফাত (نعت) হিসেবে মারফূ বিয যম্মাহ।",
+          "lexical_depth_bn": "মুনাফিক সর্দার আব্দুল্লাহ ইবনে উবাই ও তার দোসরদের জন্য জাহান্নামের মহাশাস্তি।",
+          "classical_notes": []
+        }
+      ],
       "munasabat": {
         "prev_ayah_link": "মৃত্যুপরবর্তী তিন দলের ফয়সালার ধারাবাহিক বিবরণ।",
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 76-এর মূল সত্য ও তাগিদ।",
         "next_ayah_link": "পরবর্তী আয়াতের সাথে ভাবগত সংযোগ।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69182,
+          "word_order_in_verse": 1,
+          "word_raw": "وَإِنَّهُ",
+          "plain_text_raw": "وَإِنَّهُۥ",
+          "root_token_raw": "/إنّ/",
+          "norm": "وانهۥ",
+          "match": "none"
+        },
+        {
+          "word_id": 69183,
+          "word_order_in_verse": 2,
+          "word_raw": "لَقَسَمٌ",
+          "plain_text_raw": "لَقَسَمࣱ",
+          "root_token_raw": "/قسم/",
+          "norm": "لقسمࣱ",
+          "match": "none"
+        },
+        {
+          "word_id": 69184,
+          "word_order_in_verse": 3,
+          "word_raw": "لَوْ",
+          "plain_text_raw": "لَّوْ",
+          "root_token_raw": "/لو/",
+          "norm": "لو",
+          "match": "none"
+        },
+        {
+          "word_id": 69185,
+          "word_order_in_verse": 4,
+          "word_raw": "تَعْلَمُونَ",
+          "plain_text_raw": "تَعْلَمُونَ",
+          "root_token_raw": "/علم/",
+          "norm": "تعلمون",
+          "match": "none"
+        },
+        {
+          "word_id": 69186,
+          "word_order_in_verse": 5,
+          "word_raw": "عَظِيمٌ",
+          "plain_text_raw": "عَظِيمٌ",
+          "root_token_raw": "/عظم/",
+          "norm": "عظيم",
+          "match": "text",
+          "site_meaning_bn": "যা অতি মহা ও মহিমান্বিত।",
+          "site_arabic": "عَظِيمٌ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 0,
+        "none": 4,
+        "site_total": 3,
+        "bahouth_total": 5
       }
     },
     {
@@ -281,7 +570,39 @@
         "verse_key": "56-77",
         "text_raw": "إِنَّهُ لَقُرْآنٌ كَرِيمٌ"
       },
-      "bahouth_words": null,
+      "bahouth_words": {
+        "verse_key": "56-77",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 69187,
+            "word_order_in_verse": 1,
+            "word_raw": "إِنَّهُ",
+            "plain_text_raw": "إِنَّهُۥ",
+            "root_token_raw": "/إنّ/",
+            "norm": "انهۥ",
+            "match": "none"
+          },
+          {
+            "word_id": 69188,
+            "word_order_in_verse": 2,
+            "word_raw": "لَقُرْآنٌ",
+            "plain_text_raw": "لَقُرْءَانࣱ",
+            "root_token_raw": "/قرأ/",
+            "norm": "لقرءانࣱ",
+            "match": "none"
+          },
+          {
+            "word_id": 69189,
+            "word_order_in_verse": 3,
+            "word_raw": "كَرِيمٌ",
+            "plain_text_raw": "كَرِيمࣱ",
+            "root_token_raw": "/كرم/",
+            "norm": "كريمࣱ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -292,11 +613,68 @@
           "raw_text": "@ابن كثير/قرأ بنقل حركة الهمزة وصلاً ووقفا.@حمزة/قرأ بتحقيق الهمزة وصلاً، ووقف بالنقل.@باقي الرواة/قرؤوا بتحقيق الهمزة وصلاً ووقفا."
         }
       ],
+      "tahqeeq": [
+        {
+          "word": "كَرِيمٌ",
+          "meaning_bn": "সম্মানজনক ও মর্যাদাপূর্ণ",
+          "word_type": "اسم",
+          "prefix_suffix_note": "সিফাত হিসেবে মারফূ",
+          "morphology": {
+            "sighah": null,
+            "bahas": null,
+            "bab": null,
+            "jins": "صحيح",
+            "root": "(ك . ر . م)",
+            "masdar": null,
+            "masdar_meaning": null,
+            "singular_plural": "একবচন: كَرِيمٌ | বহুবচন: كِرَامٌ"
+          },
+          "taleel_or_irab": "رِزْقٌ শব্দের সিফাত (نعت) হিসেবে মারফূ বিয যম্মাহ।",
+          "lexical_depth_bn": "যে নেয়ামতে কোনো কষ্ট বা খোঁটা নেই, কেবল সম্মান ও সন্তুষ্টি।",
+          "classical_notes": []
+        }
+      ],
       "munasabat": {
         "prev_ayah_link": "মহা শপথের পর মূল বক্তব্য: কুরআনের পরম মর্যাদা।",
         "current_ayah_focus": "নিশ্চয় এটি এক পরম সম্মানিত ও মহিমান্বিত কুরআন।",
         "next_ayah_link": "লাওহে মাহফূযে এর সুরক্ষিত অবস্থানের বিবরণ।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69187,
+          "word_order_in_verse": 1,
+          "word_raw": "إِنَّهُ",
+          "plain_text_raw": "إِنَّهُۥ",
+          "root_token_raw": "/إنّ/",
+          "norm": "انهۥ",
+          "match": "none"
+        },
+        {
+          "word_id": 69188,
+          "word_order_in_verse": 2,
+          "word_raw": "لَقُرْآنٌ",
+          "plain_text_raw": "لَقُرْءَانࣱ",
+          "root_token_raw": "/قرأ/",
+          "norm": "لقرءانࣱ",
+          "match": "none"
+        },
+        {
+          "word_id": 69189,
+          "word_order_in_verse": 3,
+          "word_raw": "كَرِيمٌ",
+          "plain_text_raw": "كَرِيمࣱ",
+          "root_token_raw": "/كرم/",
+          "norm": "كريمࣱ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 2,
+        "bahouth_total": 3
       }
     },
     {
@@ -331,14 +709,108 @@
         "verse_key": "56-78",
         "text_raw": "فِي كِتَابٍ مَكْنُونٍ"
       },
-      "bahouth_words": null,
+      "bahouth_words": {
+        "verse_key": "56-78",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 69190,
+            "word_order_in_verse": 1,
+            "word_raw": "فِي",
+            "plain_text_raw": "فِي",
+            "root_token_raw": "/في/",
+            "norm": "في",
+            "match": "none"
+          },
+          {
+            "word_id": 69191,
+            "word_order_in_verse": 2,
+            "word_raw": "كِتَابٍ",
+            "plain_text_raw": "كِتَٰبࣲ",
+            "root_token_raw": "/كتب/",
+            "norm": "كتبࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 69192,
+            "word_order_in_verse": 3,
+            "word_raw": "مَكْنُونٍ",
+            "plain_text_raw": "مَّكْنُونࣲ",
+            "root_token_raw": "/كنن/",
+            "norm": "مكنونࣲ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": null,
+      "tahqeeq": [
+        {
+          "word": "مَكْنُونٍ",
+          "meaning_bn": "সুরক্ষিত ও আবৃত",
+          "word_type": "اسم",
+          "prefix_suffix_note": "نعت مرفوع",
+          "morphology": {
+            "sighah": null,
+            "bahas": null,
+            "bab": null,
+            "jins": "مضاعف",
+            "root": "(ك . ن . ن)",
+            "masdar": "اَلْكِنُّ",
+            "masdar_meaning": "ধুলোবালি ও স্পর্শ থেকে সুরক্ষিত রাখা",
+            "singular_plural": "একবচন: مَكْنُونٌ"
+          },
+          "taleel_or_irab": "اسم مفعول نعت لـ«بيض» مرفوع بالضمة.",
+          "lexical_depth_bn": "উটপাখির পালকের নিচে সুরক্ষিত শুভ্র-পীত ডিমের সাথে বিশুদ্ধতার তুলনা।",
+          "classical_notes": [
+            {
+              "scholar_or_book": "তাফসীরুল জালালাইন",
+              "note": "مَصُونٌ مَسْتُورٌ لَمْ تَمَسَّهُ الْأَيْدِي."
+            }
+          ]
+        }
+      ],
       "munasabat": {
         "prev_ayah_link": "মৃত্যুপরবর্তী তিন দলের ফয়সালার ধারাবাহিক বিবরণ।",
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 78-এর মূল সত্য ও তাগিদ।",
         "next_ayah_link": "পরবর্তী আয়াতের সাথে ভাবগত সংযোগ।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69190,
+          "word_order_in_verse": 1,
+          "word_raw": "فِي",
+          "plain_text_raw": "فِي",
+          "root_token_raw": "/في/",
+          "norm": "في",
+          "match": "none"
+        },
+        {
+          "word_id": 69191,
+          "word_order_in_verse": 2,
+          "word_raw": "كِتَابٍ",
+          "plain_text_raw": "كِتَٰبࣲ",
+          "root_token_raw": "/كتب/",
+          "norm": "كتبࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 69192,
+          "word_order_in_verse": 3,
+          "word_raw": "مَكْنُونٍ",
+          "plain_text_raw": "مَّكْنُونࣲ",
+          "root_token_raw": "/كنن/",
+          "norm": "مكنونࣲ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 2,
+        "bahouth_total": 3
       }
     },
     {
@@ -381,7 +853,48 @@
         "verse_key": "56-79",
         "text_raw": "لَا يَمَسُّهُ إِلَّا الْمُطَهَّرُونَ"
       },
-      "bahouth_words": null,
+      "bahouth_words": {
+        "verse_key": "56-79",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 69193,
+            "word_order_in_verse": 1,
+            "word_raw": "لَا",
+            "plain_text_raw": "لَّا",
+            "root_token_raw": "/لا/",
+            "norm": "لا",
+            "match": "none"
+          },
+          {
+            "word_id": 69194,
+            "word_order_in_verse": 2,
+            "word_raw": "يَمَسُّهُ",
+            "plain_text_raw": "يَمَسُّهُۥٓ",
+            "root_token_raw": "/مسس/",
+            "norm": "يمسهۥٓ",
+            "match": "none"
+          },
+          {
+            "word_id": 69195,
+            "word_order_in_verse": 3,
+            "word_raw": "إِلَّا",
+            "plain_text_raw": "إِلَّا",
+            "root_token_raw": "/إلا/",
+            "norm": "الا",
+            "match": "none"
+          },
+          {
+            "word_id": 69196,
+            "word_order_in_verse": 4,
+            "word_raw": "الْمُطَهَّرُونَ",
+            "plain_text_raw": "ٱلْمُطَهَّرُونَ",
+            "root_token_raw": "/طهر/",
+            "norm": "المطهرون",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": null,
       "tahqeeq": [
@@ -415,6 +928,51 @@
         "current_ayah_focus": "পূত-পবিত্ররা ছাড়া কেউ তা স্পর্শ করতে পারবে না।",
         "next_ayah_link": "নিখিল বিশ্বের রবের পক্ষ থেকে এর নাযিল হওয়ার ঘোষণা।",
         "source": "তাফসীর কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69193,
+          "word_order_in_verse": 1,
+          "word_raw": "لَا",
+          "plain_text_raw": "لَّا",
+          "root_token_raw": "/لا/",
+          "norm": "لا",
+          "match": "none"
+        },
+        {
+          "word_id": 69194,
+          "word_order_in_verse": 2,
+          "word_raw": "يَمَسُّهُ",
+          "plain_text_raw": "يَمَسُّهُۥٓ",
+          "root_token_raw": "/مسس/",
+          "norm": "يمسهۥٓ",
+          "match": "none"
+        },
+        {
+          "word_id": 69195,
+          "word_order_in_verse": 3,
+          "word_raw": "إِلَّا",
+          "plain_text_raw": "إِلَّا",
+          "root_token_raw": "/إلا/",
+          "norm": "الا",
+          "match": "none"
+        },
+        {
+          "word_id": 69196,
+          "word_order_in_verse": 4,
+          "word_raw": "الْمُطَهَّرُونَ",
+          "plain_text_raw": "ٱلْمُطَهَّرُونَ",
+          "root_token_raw": "/طهر/",
+          "norm": "المطهرون",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 2,
+        "bahouth_total": 4
       }
     },
     {
@@ -449,14 +1007,174 @@
         "verse_key": "56-80",
         "text_raw": "تَنْزِيلٌ مِنْ رَبِّ الْعَالَمِينَ"
       },
-      "bahouth_words": null,
+      "bahouth_words": {
+        "verse_key": "56-80",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 69197,
+            "word_order_in_verse": 1,
+            "word_raw": "تَنْزِيلٌ",
+            "plain_text_raw": "تَنزِيلࣱ",
+            "root_token_raw": "/نزل/",
+            "norm": "تنزيلࣱ",
+            "match": "none"
+          },
+          {
+            "word_id": 69198,
+            "word_order_in_verse": 2,
+            "word_raw": "مِنْ",
+            "plain_text_raw": "مِّن",
+            "root_token_raw": "/مِن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 69199,
+            "word_order_in_verse": 3,
+            "word_raw": "رَبِّ",
+            "plain_text_raw": "رَّبِّ",
+            "root_token_raw": "/ربب/",
+            "norm": "رب",
+            "match": "none"
+          },
+          {
+            "word_id": 69200,
+            "word_order_in_verse": 4,
+            "word_raw": "الْعَالَمِينَ",
+            "plain_text_raw": "ٱلْعَٰلَمِينَ",
+            "root_token_raw": "/علم/",
+            "norm": "العلمين",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": null,
+      "tahqeeq": [
+        {
+          "word": "تَنْزِيلٌ",
+          "meaning_bn": "অবতীর্ণ কিতাব",
+          "word_type": "اسم",
+          "prefix_suffix_note": "خبر لمبتدأ محذوف / منصوب",
+          "morphology": {
+            "sighah": null,
+            "bahas": null,
+            "bab": null,
+            "jins": "صحيح",
+            "root": "(ن . ز . ل)",
+            "masdar": "اَلْتَّنْزِيلُ",
+            "masdar_meaning": "ধাপে ধাপে ওহী নাযিল করা",
+            "singular_plural": "একবচন: تَنْزِيلٌ"
+          },
+          "taleel_or_irab": "منصوب على المصدرية (أو مرفوع خبر لمبتدأ محذوف: هو تنزيل).",
+          "lexical_depth_bn": "আল্লাহর পরাক্রম অবাধ্যদের শাস্তির ও তাঁর দয়া মুমিনদের মুক্তির নিশ্চয়তা।",
+          "classical_notes": [
+            {
+              "scholar_or_book": "তাফসীরুল জালালাইন",
+              "note": "مُنَزَّلٌ مِنَ الْعَزِيزِ فِي انْتِقَامِهِ الرَّحِيمِ بِخَلْقِهِ."
+            }
+          ]
+        },
+        {
+          "word": "رَبِّ",
+          "meaning_bn": "প্রতিপালক / স্রষ্টা ও নিয়ন্ত্রক",
+          "word_type": "اسم",
+          "prefix_suffix_note": "خبر أو مبتدأ مؤخر",
+          "morphology": {
+            "sighah": null,
+            "bahas": null,
+            "bab": null,
+            "jins": "مضاعف",
+            "root": "(ر . ب . ب)",
+            "masdar": "اَلرُّبُوبِيَّةُ",
+            "masdar_meaning": "প্রতিপালন ও নিয়ন্ত্রণ",
+            "singular_plural": "একবচন: رَبٌّ | বহুবচন: أَرْبَابٌ"
+          },
+          "taleel_or_irab": "خبر لمبتدأ محذوف أو مبتدأ مؤخر، و«مَا» استفهامية.",
+          "lexical_depth_bn": "ফেরাউন 'রব্বুল আলামীন কী?' বলে তাচ্ছিল্য প্রকাশ করেছিল।",
+          "classical_notes": [
+            {
+              "scholar_or_book": "তাফসীরুল জালালাইন",
+              "note": "أَيُّ شَيْءٍ هُوَ — সে আবার কী জিনিস?"
+            }
+          ]
+        },
+        {
+          "word": "الْعَالَمِينَ",
+          "meaning_bn": "সমগ্র বিশ্বজগত ও সৃষ্টিকুল",
+          "word_type": "اسم",
+          "prefix_suffix_note": "مضاف إليه مجرور بالياء",
+          "morphology": {
+            "sighah": null,
+            "bahas": null,
+            "bab": null,
+            "jins": "صحيح",
+            "root": "(ع . ل . م)",
+            "masdar": "اَلْعَالَمُ",
+            "masdar_meaning": "সৃষ্টিকুল বা জগতসমূহ",
+            "singular_plural": "একবচন: عَالَمٌ | বহুবচন: عَالَمُونَ / عَالَمِينَ"
+          },
+          "taleel_or_irab": "مضاف إليه مجرور وعلامة جره الياء لأنه ملحق بجمع المذكر السالم.",
+          "lexical_depth_bn": "ফেরাউনের কথিত মিশরীয় প্রভুত্বের বিপরীতে সর্বময় বিশ্বপ্রভুর ঘোষণা।",
+          "classical_notes": [
+            {
+              "scholar_or_book": "মুফরাদাতুল কুরআন",
+              "note": "العالم: ما يُعلم به الصانع من أصناف الخلق."
+            }
+          ]
+        }
+      ],
       "munasabat": {
         "prev_ayah_link": "মৃত্যুপরবর্তী তিন দলের ফয়সালার ধারাবাহিক বিবরণ।",
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 80-এর মূল সত্য ও তাগিদ।",
         "next_ayah_link": "পরবর্তী আয়াতের সাথে ভাবগত সংযোগ।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69197,
+          "word_order_in_verse": 1,
+          "word_raw": "تَنْزِيلٌ",
+          "plain_text_raw": "تَنزِيلࣱ",
+          "root_token_raw": "/نزل/",
+          "norm": "تنزيلࣱ",
+          "match": "none"
+        },
+        {
+          "word_id": 69198,
+          "word_order_in_verse": 2,
+          "word_raw": "مِنْ",
+          "plain_text_raw": "مِّن",
+          "root_token_raw": "/مِن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 69199,
+          "word_order_in_verse": 3,
+          "word_raw": "رَبِّ",
+          "plain_text_raw": "رَّبِّ",
+          "root_token_raw": "/ربب/",
+          "norm": "رب",
+          "match": "none"
+        },
+        {
+          "word_id": 69200,
+          "word_order_in_verse": 4,
+          "word_raw": "الْعَالَمِينَ",
+          "plain_text_raw": "ٱلْعَٰلَمِينَ",
+          "root_token_raw": "/علم/",
+          "norm": "العلمين",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 2,
+        "bahouth_total": 4
       }
     },
     {
@@ -510,7 +1228,48 @@
         "verse_key": "56-81",
         "text_raw": "أَفَبِهَذَا الْحَدِيثِ أَنْتُمْ مُدْهِنُونَ"
       },
-      "bahouth_words": null,
+      "bahouth_words": {
+        "verse_key": "56-81",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 69201,
+            "word_order_in_verse": 1,
+            "word_raw": "أَفَبِهَذَا",
+            "plain_text_raw": "أَفَبِهَٰذَا",
+            "root_token_raw": "/ذا/",
+            "norm": "افبهذا",
+            "match": "none"
+          },
+          {
+            "word_id": 69202,
+            "word_order_in_verse": 2,
+            "word_raw": "الْحَدِيثِ",
+            "plain_text_raw": "ٱلْحَدِيثِ",
+            "root_token_raw": "/حدث/",
+            "norm": "الحديث",
+            "match": "none"
+          },
+          {
+            "word_id": 69203,
+            "word_order_in_verse": 3,
+            "word_raw": "أَنْتُمْ",
+            "plain_text_raw": "أَنتُم",
+            "root_token_raw": "/أنتم/",
+            "norm": "انتم",
+            "match": "none"
+          },
+          {
+            "word_id": 69204,
+            "word_order_in_verse": 4,
+            "word_raw": "مُدْهِنُونَ",
+            "plain_text_raw": "مُّدْهِنُونَ",
+            "root_token_raw": "/دهن/",
+            "norm": "مدهنون",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -521,11 +1280,77 @@
           "raw_text": "@قالون عن نافع/قرأ بصلة ميم الجمع وصلاً بخلف عنه.@أبو جعفر وَابن كثير/قرأ بصلة ميم الجمع وصلا.@باقي الرواة/قرؤوا بترك صلة ميم الجمع."
         }
       ],
+      "tahqeeq": [
+        {
+          "word": "الْحَدِيثِ",
+          "meaning_bn": "তবে কি এই মহান বাণীর প্রতি তোমরা শৈথিল্য ও তোষামোদি প্রদর্শন",
+          "word_type": "اسم",
+          "prefix_suffix_note": null,
+          "morphology": {
+            "sighah": null,
+            "bahas": null,
+            "bab": null,
+            "jins": "صحيح",
+            "root": "(ح . د . ث)",
+            "masdar": "اَلْإِحْدَاثُ",
+            "masdar_meaning": "নতুনভাবে প্রকাশ বা নাযিল করা",
+            "singular_plural": null
+          },
+          "taleel_or_irab": "আয়াতের প্রাসঙ্গিক শাব্দিক ও ব্যাকরণগত রূপ; মূলবর্ণ (ح . د . ث)।",
+          "lexical_depth_bn": "কুরআনের সূরা ও আয়াতসমূহ যেমন ক্রমান্বয়ে ঘটনার প্রেক্ষিতে নতুনভাবে অবতীর্ণ হতো, কাফিররা প্রতিটি নতুন বাণী দেখেই অবহেলা বাড়িয়ে দিত।",
+          "classical_notes": []
+        }
+      ],
       "munasabat": {
         "prev_ayah_link": "মৃত্যুপরবর্তী তিন দলের ফয়সালার ধারাবাহিক বিবরণ।",
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 81-এর মূল সত্য ও তাগিদ।",
         "next_ayah_link": "পরবর্তী আয়াতের সাথে ভাবগত সংযোগ।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69201,
+          "word_order_in_verse": 1,
+          "word_raw": "أَفَبِهَذَا",
+          "plain_text_raw": "أَفَبِهَٰذَا",
+          "root_token_raw": "/ذا/",
+          "norm": "افبهذا",
+          "match": "none"
+        },
+        {
+          "word_id": 69202,
+          "word_order_in_verse": 2,
+          "word_raw": "الْحَدِيثِ",
+          "plain_text_raw": "ٱلْحَدِيثِ",
+          "root_token_raw": "/حدث/",
+          "norm": "الحديث",
+          "match": "none"
+        },
+        {
+          "word_id": 69203,
+          "word_order_in_verse": 3,
+          "word_raw": "أَنْتُمْ",
+          "plain_text_raw": "أَنتُم",
+          "root_token_raw": "/أنتم/",
+          "norm": "انتم",
+          "match": "none"
+        },
+        {
+          "word_id": 69204,
+          "word_order_in_verse": 4,
+          "word_raw": "مُدْهِنُونَ",
+          "plain_text_raw": "مُّدْهِنُونَ",
+          "root_token_raw": "/دهن/",
+          "norm": "مدهنون",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 2,
+        "bahouth_total": 4
       }
     },
     {
@@ -609,7 +1434,48 @@
         "verse_key": "56-82",
         "text_raw": "وَتَجْعَلُونَ رِزْقَكُمْ أَنَّكُمْ تُكَذِّبُونَ"
       },
-      "bahouth_words": null,
+      "bahouth_words": {
+        "verse_key": "56-82",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 69205,
+            "word_order_in_verse": 1,
+            "word_raw": "وَتَجْعَلُونَ",
+            "plain_text_raw": "وَتَجْعَلُونَ",
+            "root_token_raw": "/جعل/",
+            "norm": "وتجعلون",
+            "match": "none"
+          },
+          {
+            "word_id": 69206,
+            "word_order_in_verse": 2,
+            "word_raw": "رِزْقَكُمْ",
+            "plain_text_raw": "رِزْقَكُمْ",
+            "root_token_raw": "/رزق/",
+            "norm": "رزقكم",
+            "match": "none"
+          },
+          {
+            "word_id": 69207,
+            "word_order_in_verse": 3,
+            "word_raw": "أَنَّكُمْ",
+            "plain_text_raw": "أَنَّكُمْ",
+            "root_token_raw": "/أنّ/",
+            "norm": "انكم",
+            "match": "none"
+          },
+          {
+            "word_id": 69208,
+            "word_order_in_verse": 4,
+            "word_raw": "تُكَذِّبُونَ",
+            "plain_text_raw": "تُكَذِّبُونَ",
+            "root_token_raw": "/كذب/",
+            "norm": "تكذبون",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -627,11 +1493,77 @@
           "raw_text": "@قالون عن نافع/قرأ بصلة ميم الجمع وصلاً بخلف عنه.@أبو جعفر وَابن كثير/قرأ بصلة ميم الجمع وصلا.@باقي الرواة/قرؤوا بترك صلة ميم الجمع."
         }
       ],
+      "tahqeeq": [
+        {
+          "word": "وَتَجْعَلُونَ",
+          "meaning_bn": "এবং আল্লাহর রিযিকের শোকর আদায় না করে মিথ্যা প্রতিপন্ন করাই",
+          "word_type": "اسم",
+          "prefix_suffix_note": null,
+          "morphology": {
+            "sighah": null,
+            "bahas": null,
+            "bab": "فَتَحَ",
+            "jins": "صحيح",
+            "root": "(ج . ع . ل)",
+            "masdar": "اَلْجَعْلُ",
+            "masdar_meaning": "নির্ধারণ করা; দেওয়া",
+            "singular_plural": null
+          },
+          "taleel_or_irab": "আয়াতের প্রাসঙ্গিক শাব্দিক ও ব্যাকরণগত রূপ; মূলবর্ণ (ج . ع . ل)।",
+          "lexical_depth_bn": "আল্লাহ যাকে হেদায়াতের নূর না দেন বিশ্বজগতের কেউ তাকে আলোর সন্ধান দিতে পারে না।",
+          "classical_notes": []
+        }
+      ],
       "munasabat": {
         "prev_ayah_link": "মৃত্যুপরবর্তী তিন দলের ফয়সালার ধারাবাহিক বিবরণ।",
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 82-এর মূল সত্য ও তাগিদ।",
         "next_ayah_link": "পরবর্তী আয়াতের সাথে ভাবগত সংযোগ।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69205,
+          "word_order_in_verse": 1,
+          "word_raw": "وَتَجْعَلُونَ",
+          "plain_text_raw": "وَتَجْعَلُونَ",
+          "root_token_raw": "/جعل/",
+          "norm": "وتجعلون",
+          "match": "none"
+        },
+        {
+          "word_id": 69206,
+          "word_order_in_verse": 2,
+          "word_raw": "رِزْقَكُمْ",
+          "plain_text_raw": "رِزْقَكُمْ",
+          "root_token_raw": "/رزق/",
+          "norm": "رزقكم",
+          "match": "none"
+        },
+        {
+          "word_id": 69207,
+          "word_order_in_verse": 3,
+          "word_raw": "أَنَّكُمْ",
+          "plain_text_raw": "أَنَّكُمْ",
+          "root_token_raw": "/أنّ/",
+          "norm": "انكم",
+          "match": "none"
+        },
+        {
+          "word_id": 69208,
+          "word_order_in_verse": 4,
+          "word_raw": "تُكَذِّبُونَ",
+          "plain_text_raw": "تُكَذِّبُونَ",
+          "root_token_raw": "/كذب/",
+          "norm": "تكذبون",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 2,
+        "bahouth_total": 4
       }
     },
     {
@@ -666,14 +1598,129 @@
         "verse_key": "56-83",
         "text_raw": "فَلَوْلَا إِذَا بَلَغَتِ الْحُلْقُومَ"
       },
-      "bahouth_words": null,
+      "bahouth_words": {
+        "verse_key": "56-83",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 69209,
+            "word_order_in_verse": 1,
+            "word_raw": "فَلَوْلَا",
+            "plain_text_raw": "فَلَوْلَآ",
+            "root_token_raw": "/لولا/",
+            "norm": "فلولآ",
+            "match": "none"
+          },
+          {
+            "word_id": 69210,
+            "word_order_in_verse": 2,
+            "word_raw": "إِذَا",
+            "plain_text_raw": "إِذَا",
+            "root_token_raw": "/إذا/",
+            "norm": "اذا",
+            "match": "none"
+          },
+          {
+            "word_id": 69211,
+            "word_order_in_verse": 3,
+            "word_raw": "بَلَغَتِ",
+            "plain_text_raw": "بَلَغَتِ",
+            "root_token_raw": "/بلغ/",
+            "norm": "بلغت",
+            "match": "text",
+            "site_meaning_bn": "এসে পৌঁছায় প্রাণ",
+            "site_arabic": "بَلَغَتِ"
+          },
+          {
+            "word_id": 69212,
+            "word_order_in_verse": 4,
+            "word_raw": "الْحُلْقُومَ",
+            "plain_text_raw": "ٱلْحُلْقُومَ",
+            "root_token_raw": "/حلقم/",
+            "norm": "الحلقوم",
+            "match": "text",
+            "site_meaning_bn": "কণ্ঠনালীতে?",
+            "site_arabic": "الْحُلْقُومَ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": null,
+      "tahqeeq": [
+        {
+          "word": "بَلَغَتِ",
+          "meaning_bn": "এসে পৌঁছায় প্রাণ",
+          "word_type": "اسم",
+          "prefix_suffix_note": null,
+          "morphology": {
+            "sighah": null,
+            "bahas": null,
+            "bab": "نَصَرَ",
+            "jins": "صحيح",
+            "root": "(ب . ل . غ)",
+            "masdar": "اَلْبُلُوغُ",
+            "masdar_meaning": "উপনীত হওয়া; পৌঁছানো",
+            "singular_plural": null
+          },
+          "taleel_or_irab": "আয়াতের প্রাসঙ্গিক শাব্দিক ও ব্যাকরণগত রূপ; মূলবর্ণ (ب . ل . غ)।",
+          "lexical_depth_bn": "শারীরিক ও মানসিক বয়ঃসন্ধিকালের সীমারেখায় পদার্পণ করা।",
+          "classical_notes": []
+        }
+      ],
       "munasabat": {
         "prev_ayah_link": "অহংকারীদের অহমিকা চূর্ণ করার চাক্ষুষ দৃশ্য: মৃত্যুর মুহূর্ত।",
         "current_ayah_focus": "প্রাণ যখন কণ্ঠনালীতে এসে ঠেকে তখন মানুষের চরম অসহায়ত্ব।",
         "next_ayah_link": "উপস্থিত পরিবারবর্গের শুধু তাকিয়ে থাকার চিত্র।",
         "source": "তাফসীর ইবনে আশূর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69209,
+          "word_order_in_verse": 1,
+          "word_raw": "فَلَوْلَا",
+          "plain_text_raw": "فَلَوْلَآ",
+          "root_token_raw": "/لولا/",
+          "norm": "فلولآ",
+          "match": "none"
+        },
+        {
+          "word_id": 69210,
+          "word_order_in_verse": 2,
+          "word_raw": "إِذَا",
+          "plain_text_raw": "إِذَا",
+          "root_token_raw": "/إذا/",
+          "norm": "اذا",
+          "match": "none"
+        },
+        {
+          "word_id": 69211,
+          "word_order_in_verse": 3,
+          "word_raw": "بَلَغَتِ",
+          "plain_text_raw": "بَلَغَتِ",
+          "root_token_raw": "/بلغ/",
+          "norm": "بلغت",
+          "match": "text",
+          "site_meaning_bn": "এসে পৌঁছায় প্রাণ",
+          "site_arabic": "بَلَغَتِ"
+        },
+        {
+          "word_id": 69212,
+          "word_order_in_verse": 4,
+          "word_raw": "الْحُلْقُومَ",
+          "plain_text_raw": "ٱلْحُلْقُومَ",
+          "root_token_raw": "/حلقم/",
+          "norm": "الحلقوم",
+          "match": "text",
+          "site_meaning_bn": "কণ্ঠনালীতে?",
+          "site_arabic": "الْحُلْقُومَ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 2,
+        "order": 0,
+        "none": 2,
+        "site_total": 3,
+        "bahouth_total": 4
       }
     },
     {
@@ -751,7 +1798,41 @@
         "verse_key": "56-84",
         "text_raw": "وَأَنْتُمْ حِينَئِذٍ تَنْظُرُونَ"
       },
-      "bahouth_words": null,
+      "bahouth_words": {
+        "verse_key": "56-84",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 69213,
+            "word_order_in_verse": 1,
+            "word_raw": "وَأَنْتُمْ",
+            "plain_text_raw": "وَأَنتُمْ",
+            "root_token_raw": "/أنتم/",
+            "norm": "وانتم",
+            "match": "none"
+          },
+          {
+            "word_id": 69214,
+            "word_order_in_verse": 2,
+            "word_raw": "حِينَئِذٍ",
+            "plain_text_raw": "حِينَئِذࣲ",
+            "root_token_raw": "/حين/إذ/",
+            "norm": "حينئذࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 69215,
+            "word_order_in_verse": 3,
+            "word_raw": "تَنْظُرُونَ",
+            "plain_text_raw": "تَنظُرُونَ",
+            "root_token_raw": "/نظر/",
+            "norm": "تنظرون",
+            "match": "text",
+            "site_meaning_bn": "শুধু অসহায় হয়ে তাকিয়ে থাকো।",
+            "site_arabic": "تَنْظُرُونَ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -776,11 +1857,70 @@
           "raw_text": "@حمزة/قرأ بتحقيق الهمزة وصلاً، ووقف بتسهيل الهمزة.@باقي الرواة/قرؤوا بتحقيق الهمزة وصلاً ووقفا."
         }
       ],
+      "tahqeeq": [
+        {
+          "word": "تَنْظُرُونَ",
+          "meaning_bn": "শুধু অসহায় হয়ে তাকিয়ে থাকো।",
+          "word_type": "اسم",
+          "prefix_suffix_note": null,
+          "morphology": {
+            "sighah": null,
+            "bahas": null,
+            "bab": "نَصَرَ (نَصْرٌ)",
+            "jins": "صحيح",
+            "root": "(ن . ظ . ر)",
+            "masdar": "اَلنَّظَرُ",
+            "masdar_meaning": "দৃষ্টিপাত করা; গভীরভাবে চিন্তা ও পর্যবেক্ষণ করা",
+            "singular_plural": null
+          },
+          "taleel_or_irab": "আয়াতের প্রাসঙ্গিক শাব্দিক ও ব্যাকরণগত রূপ; মূলবর্ণ (ن . ظ . ر)।",
+          "lexical_depth_bn": "মূল ধাতু ن-ظ-ر কেবল চর্মচক্ষুর দৃষ্টি নয়, বরং অন্তর্দৃষ্টি ও প্রজ্ঞাপূর্ণ অনুধাবন বোঝায় (تقليب البصيرة لإدراك الشيء)। কাফিরদের স্ববিরোধী আচরণে বিস্ময় প্রকাশার্থে এখানে নির্দেশ দেওয়া হয়েছে।",
+          "classical_notes": []
+        }
+      ],
       "munasabat": {
         "prev_ayah_link": "মৃত্যুপরবর্তী তিন দলের ফয়সালার ধারাবাহিক বিবরণ।",
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 84-এর মূল সত্য ও তাগিদ।",
         "next_ayah_link": "পরবর্তী আয়াতের সাথে ভাবগত সংযোগ।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69213,
+          "word_order_in_verse": 1,
+          "word_raw": "وَأَنْتُمْ",
+          "plain_text_raw": "وَأَنتُمْ",
+          "root_token_raw": "/أنتم/",
+          "norm": "وانتم",
+          "match": "none"
+        },
+        {
+          "word_id": 69214,
+          "word_order_in_verse": 2,
+          "word_raw": "حِينَئِذٍ",
+          "plain_text_raw": "حِينَئِذࣲ",
+          "root_token_raw": "/حين/إذ/",
+          "norm": "حينئذࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 69215,
+          "word_order_in_verse": 3,
+          "word_raw": "تَنْظُرُونَ",
+          "plain_text_raw": "تَنظُرُونَ",
+          "root_token_raw": "/نظر/",
+          "norm": "تنظرون",
+          "match": "text",
+          "site_meaning_bn": "শুধু অসহায় হয়ে তাকিয়ে থাকো।",
+          "site_arabic": "تَنْظُرُونَ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 0,
+        "none": 2,
+        "site_total": 2,
+        "bahouth_total": 3
       }
     },
     {
@@ -866,7 +2006,79 @@
         "verse_key": "56-85",
         "text_raw": "وَنَحْنُ أَقْرَبُ إِلَيْهِ مِنْكُمْ وَلَكِنْ لَا تُبْصِرُونَ"
       },
-      "bahouth_words": null,
+      "bahouth_words": {
+        "verse_key": "56-85",
+        "word_count": 7,
+        "words": [
+          {
+            "word_id": 69216,
+            "word_order_in_verse": 1,
+            "word_raw": "وَنَحْنُ",
+            "plain_text_raw": "وَنَحْنُ",
+            "root_token_raw": "/نحن/",
+            "norm": "ونحن",
+            "match": "none"
+          },
+          {
+            "word_id": 69217,
+            "word_order_in_verse": 2,
+            "word_raw": "أَقْرَبُ",
+            "plain_text_raw": "أَقْرَبُ",
+            "root_token_raw": "/قرب/",
+            "norm": "اقرب",
+            "match": "none"
+          },
+          {
+            "word_id": 69218,
+            "word_order_in_verse": 3,
+            "word_raw": "إِلَيْهِ",
+            "plain_text_raw": "إِلَيْهِ",
+            "root_token_raw": "/إلى/",
+            "norm": "اليه",
+            "match": "text",
+            "site_meaning_bn": "তার",
+            "site_arabic": "إِلَيْهِ"
+          },
+          {
+            "word_id": 69219,
+            "word_order_in_verse": 4,
+            "word_raw": "مِنْكُمْ",
+            "plain_text_raw": "مِنكُمْ",
+            "root_token_raw": "/مِن/",
+            "norm": "منكم",
+            "match": "text",
+            "site_meaning_bn": "তোমাদের চেয়েও",
+            "site_arabic": "مِنْكُمْ"
+          },
+          {
+            "word_id": 69220,
+            "word_order_in_verse": 5,
+            "word_raw": "وَلَكِنْ",
+            "plain_text_raw": "وَلَٰكِن",
+            "root_token_raw": "/لكن/",
+            "norm": "ولكن",
+            "match": "none"
+          },
+          {
+            "word_id": 69221,
+            "word_order_in_verse": 6,
+            "word_raw": "لَا",
+            "plain_text_raw": "لَّا",
+            "root_token_raw": "/لا/",
+            "norm": "لا",
+            "match": "none"
+          },
+          {
+            "word_id": 69222,
+            "word_order_in_verse": 7,
+            "word_raw": "تُبْصِرُونَ",
+            "plain_text_raw": "تُبْصِرُونَ",
+            "root_token_raw": "/بصر/",
+            "norm": "تبصرون",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -891,11 +2103,108 @@
           "raw_text": "@ورش عن نافع/قرأ بترقيق الراء في الحالين.@باقي الرواة/قرؤوا بتفخيم الراء."
         }
       ],
+      "tahqeeq": [
+        {
+          "word": "وَنَحْنُ",
+          "meaning_bn": "আর আমি তোমাদের চেয়েও তার অধিক নিকটবর্তী, কিন্তু তোমরা দেখতে",
+          "word_type": "اسم",
+          "prefix_suffix_note": null,
+          "morphology": {
+            "sighah": null,
+            "bahas": null,
+            "bab": null,
+            "jins": "صحيح",
+            "root": "(ن . ح . ن)",
+            "masdar": null,
+            "masdar_meaning": null,
+            "singular_plural": null
+          },
+          "taleel_or_irab": "কুরআনিক শাব্দিক রূপ; মূলবর্ণ (ن . ح . ن) (صحيح)।",
+          "lexical_depth_bn": "মূলবর্ণ (ن . ح . ن) থেকে উদ্ভূত শব্দ, যার প্রাসঙ্গিক অর্থ «আর আমি তোমাদের চেয়েও তার অধিক নিকটবর্তী, কিন্তু তোমরা দেখতে»।",
+          "classical_notes": []
+        }
+      ],
       "munasabat": {
         "prev_ayah_link": "মৃত্যুপরবর্তী তিন দলের ফয়সালার ধারাবাহিক বিবরণ।",
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 85-এর মূল সত্য ও তাগিদ।",
         "next_ayah_link": "পরবর্তী আয়াতের সাথে ভাবগত সংযোগ।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69216,
+          "word_order_in_verse": 1,
+          "word_raw": "وَنَحْنُ",
+          "plain_text_raw": "وَنَحْنُ",
+          "root_token_raw": "/نحن/",
+          "norm": "ونحن",
+          "match": "none"
+        },
+        {
+          "word_id": 69217,
+          "word_order_in_verse": 2,
+          "word_raw": "أَقْرَبُ",
+          "plain_text_raw": "أَقْرَبُ",
+          "root_token_raw": "/قرب/",
+          "norm": "اقرب",
+          "match": "none"
+        },
+        {
+          "word_id": 69218,
+          "word_order_in_verse": 3,
+          "word_raw": "إِلَيْهِ",
+          "plain_text_raw": "إِلَيْهِ",
+          "root_token_raw": "/إلى/",
+          "norm": "اليه",
+          "match": "text",
+          "site_meaning_bn": "তার",
+          "site_arabic": "إِلَيْهِ"
+        },
+        {
+          "word_id": 69219,
+          "word_order_in_verse": 4,
+          "word_raw": "مِنْكُمْ",
+          "plain_text_raw": "مِنكُمْ",
+          "root_token_raw": "/مِن/",
+          "norm": "منكم",
+          "match": "text",
+          "site_meaning_bn": "তোমাদের চেয়েও",
+          "site_arabic": "مِنْكُمْ"
+        },
+        {
+          "word_id": 69220,
+          "word_order_in_verse": 5,
+          "word_raw": "وَلَكِنْ",
+          "plain_text_raw": "وَلَٰكِن",
+          "root_token_raw": "/لكن/",
+          "norm": "ولكن",
+          "match": "none"
+        },
+        {
+          "word_id": 69221,
+          "word_order_in_verse": 6,
+          "word_raw": "لَا",
+          "plain_text_raw": "لَّا",
+          "root_token_raw": "/لا/",
+          "norm": "لا",
+          "match": "none"
+        },
+        {
+          "word_id": 69222,
+          "word_order_in_verse": 7,
+          "word_raw": "تُبْصِرُونَ",
+          "plain_text_raw": "تُبْصِرُونَ",
+          "root_token_raw": "/بصر/",
+          "norm": "تبصرون",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 2,
+        "order": 0,
+        "none": 5,
+        "site_total": 4,
+        "bahouth_total": 7
       }
     },
     {
@@ -961,7 +2270,57 @@
         "verse_key": "56-86",
         "text_raw": "فَلَوْلَا إِنْ كُنْتُمْ غَيْرَ مَدِينِينَ"
       },
-      "bahouth_words": null,
+      "bahouth_words": {
+        "verse_key": "56-86",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 69223,
+            "word_order_in_verse": 1,
+            "word_raw": "فَلَوْلَا",
+            "plain_text_raw": "فَلَوْلَآ",
+            "root_token_raw": "/لولا/",
+            "norm": "فلولآ",
+            "match": "none"
+          },
+          {
+            "word_id": 69224,
+            "word_order_in_verse": 2,
+            "word_raw": "إِنْ",
+            "plain_text_raw": "إِن",
+            "root_token_raw": "/إن/",
+            "norm": "ان",
+            "match": "none"
+          },
+          {
+            "word_id": 69225,
+            "word_order_in_verse": 3,
+            "word_raw": "كُنْتُمْ",
+            "plain_text_raw": "كُنتُمْ",
+            "root_token_raw": "/كون/",
+            "norm": "كنتم",
+            "match": "none"
+          },
+          {
+            "word_id": 69226,
+            "word_order_in_verse": 4,
+            "word_raw": "غَيْرَ",
+            "plain_text_raw": "غَيْرَ",
+            "root_token_raw": "/غير/",
+            "norm": "غير",
+            "match": "none"
+          },
+          {
+            "word_id": 69227,
+            "word_order_in_verse": 5,
+            "word_raw": "مَدِينِينَ",
+            "plain_text_raw": "مَدِينِينَ",
+            "root_token_raw": "/دين/",
+            "norm": "مدينين",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -979,11 +2338,86 @@
           "raw_text": "@ورش عن نافع/قرأ بترقيق الراء في الحالين.@باقي الرواة/قرؤوا بتفخيم الراء."
         }
       ],
+      "tahqeeq": [
+        {
+          "word": "فَلَوْلَا",
+          "meaning_bn": "তবে কেন তোমরা—যদি তোমরা হিসাব-নিকাশ ও কর্মফলের অধীন না-ই হও—",
+          "word_type": "اسم",
+          "prefix_suffix_note": null,
+          "morphology": {
+            "sighah": null,
+            "bahas": null,
+            "bab": null,
+            "jins": "أجوف",
+            "root": "(ل . و . ل . ا)",
+            "masdar": null,
+            "masdar_meaning": null,
+            "singular_plural": null
+          },
+          "taleel_or_irab": "কুরআনিক শাব্দিক রূপ; মূলবর্ণ (ل . و . ل . ا) (أجوف)।",
+          "lexical_depth_bn": "মূলবর্ণ (ل . و . ل . ا) থেকে উদ্ভূত শব্দ, যার প্রাসঙ্গিক অর্থ «তবে কেন তোমরা—যদি তোমরা হিসাব-নিকাশ ও কর্মফলের অধীন না-ই হও—»।",
+          "classical_notes": []
+        }
+      ],
       "munasabat": {
         "prev_ayah_link": "মৃত্যুপরবর্তী তিন দলের ফয়সালার ধারাবাহিক বিবরণ।",
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 86-এর মূল সত্য ও তাগিদ।",
         "next_ayah_link": "পরবর্তী আয়াতের সাথে ভাবগত সংযোগ।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69223,
+          "word_order_in_verse": 1,
+          "word_raw": "فَلَوْلَا",
+          "plain_text_raw": "فَلَوْلَآ",
+          "root_token_raw": "/لولا/",
+          "norm": "فلولآ",
+          "match": "none"
+        },
+        {
+          "word_id": 69224,
+          "word_order_in_verse": 2,
+          "word_raw": "إِنْ",
+          "plain_text_raw": "إِن",
+          "root_token_raw": "/إن/",
+          "norm": "ان",
+          "match": "none"
+        },
+        {
+          "word_id": 69225,
+          "word_order_in_verse": 3,
+          "word_raw": "كُنْتُمْ",
+          "plain_text_raw": "كُنتُمْ",
+          "root_token_raw": "/كون/",
+          "norm": "كنتم",
+          "match": "none"
+        },
+        {
+          "word_id": 69226,
+          "word_order_in_verse": 4,
+          "word_raw": "غَيْرَ",
+          "plain_text_raw": "غَيْرَ",
+          "root_token_raw": "/غير/",
+          "norm": "غير",
+          "match": "none"
+        },
+        {
+          "word_id": 69227,
+          "word_order_in_verse": 5,
+          "word_raw": "مَدِينِينَ",
+          "plain_text_raw": "مَدِينِينَ",
+          "root_token_raw": "/دين/",
+          "norm": "مدينين",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 2,
+        "bahouth_total": 5
       }
     },
     {
@@ -1037,7 +2471,48 @@
         "verse_key": "56-87",
         "text_raw": "تَرْجِعُونَهَا إِنْ كُنْتُمْ صَادِقِينَ"
       },
-      "bahouth_words": null,
+      "bahouth_words": {
+        "verse_key": "56-87",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 69228,
+            "word_order_in_verse": 1,
+            "word_raw": "تَرْجِعُونَهَا",
+            "plain_text_raw": "تَرْجِعُونَهَآ",
+            "root_token_raw": "/رجع/",
+            "norm": "ترجعونهآ",
+            "match": "none"
+          },
+          {
+            "word_id": 69229,
+            "word_order_in_verse": 2,
+            "word_raw": "إِنْ",
+            "plain_text_raw": "إِن",
+            "root_token_raw": "/إن/",
+            "norm": "ان",
+            "match": "none"
+          },
+          {
+            "word_id": 69230,
+            "word_order_in_verse": 3,
+            "word_raw": "كُنْتُمْ",
+            "plain_text_raw": "كُنتُمْ",
+            "root_token_raw": "/كون/",
+            "norm": "كنتم",
+            "match": "none"
+          },
+          {
+            "word_id": 69231,
+            "word_order_in_verse": 4,
+            "word_raw": "صَادِقِينَ",
+            "plain_text_raw": "صَٰدِقِينَ",
+            "root_token_raw": "/صدق/",
+            "norm": "صدقين",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1048,11 +2523,82 @@
           "raw_text": "@قالون عن نافع/قرأ بصلة ميم الجمع وصلاً بخلف عنه.@أبو جعفر وَابن كثير/قرأ بصلة ميم الجمع وصلا.@باقي الرواة/قرؤوا بترك صلة ميم الجمع."
         }
       ],
+      "tahqeeq": [
+        {
+          "word": "صَادِقِينَ",
+          "meaning_bn": "সত্যবাদী",
+          "word_type": "اسم",
+          "prefix_suffix_note": null,
+          "morphology": {
+            "sighah": null,
+            "bahas": null,
+            "bab": null,
+            "jins": "صحيح",
+            "root": "(ص . د . ق)",
+            "masdar": null,
+            "masdar_meaning": null,
+            "singular_plural": "একবচন: صَادِقٌ | বহুবচন: صَادِقُونَ / صَادِقِينَ"
+          },
+          "taleel_or_irab": "خبر كنتم منصوب بالياء لأنه جمع مذكر سالم.",
+          "lexical_depth_bn": "সিদক্ব অর্থ বাস্তবতার সাথে কথার হুবহু মিল থাকা।",
+          "classical_notes": [
+            {
+              "scholar_or_book": "মুফরাদাতুল কুরআন (ইমাম রাগেব)",
+              "note": "الصدق مطابقة القول للواقع وللاعتقاد معا."
+            }
+          ]
+        }
+      ],
       "munasabat": {
         "prev_ayah_link": "মৃত্যুপরবর্তী তিন দলের ফয়সালার ধারাবাহিক বিবরণ।",
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 87-এর মূল সত্য ও তাগিদ।",
         "next_ayah_link": "পরবর্তী আয়াতের সাথে ভাবগত সংযোগ।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69228,
+          "word_order_in_verse": 1,
+          "word_raw": "تَرْجِعُونَهَا",
+          "plain_text_raw": "تَرْجِعُونَهَآ",
+          "root_token_raw": "/رجع/",
+          "norm": "ترجعونهآ",
+          "match": "none"
+        },
+        {
+          "word_id": 69229,
+          "word_order_in_verse": 2,
+          "word_raw": "إِنْ",
+          "plain_text_raw": "إِن",
+          "root_token_raw": "/إن/",
+          "norm": "ان",
+          "match": "none"
+        },
+        {
+          "word_id": 69230,
+          "word_order_in_verse": 3,
+          "word_raw": "كُنْتُمْ",
+          "plain_text_raw": "كُنتُمْ",
+          "root_token_raw": "/كون/",
+          "norm": "كنتم",
+          "match": "none"
+        },
+        {
+          "word_id": 69231,
+          "word_order_in_verse": 4,
+          "word_raw": "صَادِقِينَ",
+          "plain_text_raw": "صَٰدِقِينَ",
+          "root_token_raw": "/صدق/",
+          "norm": "صدقين",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 2,
+        "bahouth_total": 4
       }
     },
     {
@@ -1100,7 +2646,57 @@
         "verse_key": "56-88",
         "text_raw": "فَأَمَّا إِنْ كَانَ مِنْ الْمُقَرَّبِينَ"
       },
-      "bahouth_words": null,
+      "bahouth_words": {
+        "verse_key": "56-88",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 69232,
+            "word_order_in_verse": 1,
+            "word_raw": "فَأَمَّا",
+            "plain_text_raw": "فَأَمَّآ",
+            "root_token_raw": "/أما/",
+            "norm": "فامآ",
+            "match": "none"
+          },
+          {
+            "word_id": 69233,
+            "word_order_in_verse": 2,
+            "word_raw": "إِنْ",
+            "plain_text_raw": "إِن",
+            "root_token_raw": "/إن/",
+            "norm": "ان",
+            "match": "none"
+          },
+          {
+            "word_id": 69234,
+            "word_order_in_verse": 3,
+            "word_raw": "كَانَ",
+            "plain_text_raw": "كَانَ",
+            "root_token_raw": "/كون/",
+            "norm": "كان",
+            "match": "none"
+          },
+          {
+            "word_id": 69235,
+            "word_order_in_verse": 4,
+            "word_raw": "مِنَ",
+            "plain_text_raw": "مِنَ",
+            "root_token_raw": "/مِن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 69236,
+            "word_order_in_verse": 5,
+            "word_raw": "الْمُقَرَّبِينَ",
+            "plain_text_raw": "ٱلْمُقَرَّبِينَ",
+            "root_token_raw": "/قرب/",
+            "norm": "المقربين",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1111,11 +2707,91 @@
           "raw_text": "@حمزة/قرأ بتحقيق الهمزة وصلاً، ووقف بتسهيل وتحقيق الهمزة.@باقي الرواة/قرؤوا بتحقيق الهمزة وصلاً ووقفا."
         }
       ],
+      "tahqeeq": [
+        {
+          "word": "الْمُقَرَّبِينَ",
+          "meaning_bn": "অত্যন্ত ঘনিষ্ঠ ও সম্মানিত সভাসদ",
+          "word_type": "اسم",
+          "prefix_suffix_note": "اسم مجرور بالياء",
+          "morphology": {
+            "sighah": null,
+            "bahas": null,
+            "bab": null,
+            "jins": "صحيح",
+            "root": "(ق . ر . ب)",
+            "masdar": "اَلتَّقْرِيبُ",
+            "masdar_meaning": "নৈকট্য ও উচ্চ মর্যাদা দান",
+            "singular_plural": "একবচন: مُقَرَّبٌ | বহুবচন: مُقَرَّبُونَ / مُقَرَّبِينَ"
+          },
+          "taleel_or_irab": "اسم مجرور بمن وعلامة جره الياء لأنه جمع مذكر سالم.",
+          "lexical_depth_bn": "অর্থের চেয়েও রাজদরবারের সান্নিধ্য লাভকে বড় প্রলোভন হিসেবে পেশ করা হয়েছে।",
+          "classical_notes": [
+            {
+              "scholar_or_book": "তাফসীরুল জালালাইন",
+              "note": "الْمُقَرَّبِينَ عِنْدِي فِي الْمَنْزِلَةِ وَالْكَرامَةِ — আমার নিকট মর্যাদা ও সম্মানে ঘনিষ্ঠ।"
+            }
+          ]
+        }
+      ],
       "munasabat": {
         "prev_ayah_link": "মৃত্যুপরবর্তী তিন দলের ফয়সালার ধারাবাহিক বিবরণ।",
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 88-এর মূল সত্য ও তাগিদ।",
         "next_ayah_link": "পরবর্তী আয়াতের সাথে ভাবগত সংযোগ।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69232,
+          "word_order_in_verse": 1,
+          "word_raw": "فَأَمَّا",
+          "plain_text_raw": "فَأَمَّآ",
+          "root_token_raw": "/أما/",
+          "norm": "فامآ",
+          "match": "none"
+        },
+        {
+          "word_id": 69233,
+          "word_order_in_verse": 2,
+          "word_raw": "إِنْ",
+          "plain_text_raw": "إِن",
+          "root_token_raw": "/إن/",
+          "norm": "ان",
+          "match": "none"
+        },
+        {
+          "word_id": 69234,
+          "word_order_in_verse": 3,
+          "word_raw": "كَانَ",
+          "plain_text_raw": "كَانَ",
+          "root_token_raw": "/كون/",
+          "norm": "كان",
+          "match": "none"
+        },
+        {
+          "word_id": 69235,
+          "word_order_in_verse": 4,
+          "word_raw": "مِنَ",
+          "plain_text_raw": "مِنَ",
+          "root_token_raw": "/مِن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 69236,
+          "word_order_in_verse": 5,
+          "word_raw": "الْمُقَرَّبِينَ",
+          "plain_text_raw": "ٱلْمُقَرَّبِينَ",
+          "root_token_raw": "/قرب/",
+          "norm": "المقربين",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 2,
+        "bahouth_total": 5
       }
     },
     {
@@ -1217,7 +2893,48 @@
         "verse_key": "56-89",
         "text_raw": "فَرَوْحٌ وَرَيْحَانٌ وَجَنَّةُ نَعِيمٍ"
       },
-      "bahouth_words": null,
+      "bahouth_words": {
+        "verse_key": "56-89",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 69237,
+            "word_order_in_verse": 1,
+            "word_raw": "فَرَوْحٌ",
+            "plain_text_raw": "فَرَوْحࣱ",
+            "root_token_raw": "/روح/",
+            "norm": "فروحࣱ",
+            "match": "none"
+          },
+          {
+            "word_id": 69238,
+            "word_order_in_verse": 2,
+            "word_raw": "وَرَيْحَانٌ",
+            "plain_text_raw": "وَرَيْحَانࣱ",
+            "root_token_raw": "/روح/",
+            "norm": "وريحانࣱ",
+            "match": "none"
+          },
+          {
+            "word_id": 69239,
+            "word_order_in_verse": 3,
+            "word_raw": "وَجَنَّةُ",
+            "plain_text_raw": "وَجَنَّتُ",
+            "root_token_raw": "/جنن/",
+            "norm": "وجنت",
+            "match": "none"
+          },
+          {
+            "word_id": 69240,
+            "word_order_in_verse": 4,
+            "word_raw": "نَعِيمٍ",
+            "plain_text_raw": "نَعِيمࣲ",
+            "root_token_raw": "/نعم/",
+            "norm": "نعيمࣲ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1256,11 +2973,77 @@
           "raw_text": "@خلف عن حمزة/قرأ بالإدغام مع ترك الغنة.@باقي الرواة/قرؤوا بالإدغام مع الغنة."
         }
       ],
+      "tahqeeq": [
+        {
+          "word": "فَرَوْحٌ",
+          "meaning_bn": "তবে তার জন্য রয়েছে অনাবিল পরম আরাম, সুবাসিত রিযিক এবং নেয়া",
+          "word_type": "اسم",
+          "prefix_suffix_note": null,
+          "morphology": {
+            "sighah": null,
+            "bahas": null,
+            "bab": null,
+            "jins": "معتل أجوف",
+            "root": "(ر . و . ح)",
+            "masdar": "اَلرُّوحُ",
+            "masdar_meaning": "প্রাণ বা পবিত্র ফিরিশতা",
+            "singular_plural": null
+          },
+          "taleel_or_irab": "আয়াতের প্রাসঙ্গিক শাব্দিক ও ব্যাকরণগত রূপ; মূলবর্ণ (ر . و . ح)।",
+          "lexical_depth_bn": "আত্মা যেমন দেহকে জীবিত রাখে, ওহী তেমনি মানব হৃদয়কে জীবিত রাখে; তাই জিবরীলকে রূহ বলা হয়েছে।",
+          "classical_notes": []
+        }
+      ],
       "munasabat": {
         "prev_ayah_link": "মৃত্যুপরবর্তী তিন দলের ফয়সালার ধারাবাহিক বিবরণ।",
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 89-এর মূল সত্য ও তাগিদ।",
         "next_ayah_link": "পরবর্তী আয়াতের সাথে ভাবগত সংযোগ।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69237,
+          "word_order_in_verse": 1,
+          "word_raw": "فَرَوْحٌ",
+          "plain_text_raw": "فَرَوْحࣱ",
+          "root_token_raw": "/روح/",
+          "norm": "فروحࣱ",
+          "match": "none"
+        },
+        {
+          "word_id": 69238,
+          "word_order_in_verse": 2,
+          "word_raw": "وَرَيْحَانٌ",
+          "plain_text_raw": "وَرَيْحَانࣱ",
+          "root_token_raw": "/روح/",
+          "norm": "وريحانࣱ",
+          "match": "none"
+        },
+        {
+          "word_id": 69239,
+          "word_order_in_verse": 3,
+          "word_raw": "وَجَنَّةُ",
+          "plain_text_raw": "وَجَنَّتُ",
+          "root_token_raw": "/جنن/",
+          "norm": "وجنت",
+          "match": "none"
+        },
+        {
+          "word_id": 69240,
+          "word_order_in_verse": 4,
+          "word_raw": "نَعِيمٍ",
+          "plain_text_raw": "نَعِيمࣲ",
+          "root_token_raw": "/نعم/",
+          "norm": "نعيمࣲ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 3,
+        "bahouth_total": 4
       }
     },
     {
@@ -1332,7 +3115,66 @@
         "verse_key": "56-90",
         "text_raw": "وَأَمَّا إِنْ كَانَ مِنْ أَصْحَابِ الْيَمِينِ"
       },
-      "bahouth_words": null,
+      "bahouth_words": {
+        "verse_key": "56-90",
+        "word_count": 6,
+        "words": [
+          {
+            "word_id": 69241,
+            "word_order_in_verse": 1,
+            "word_raw": "وَأَمَّا",
+            "plain_text_raw": "وَأَمَّآ",
+            "root_token_raw": "/أما/",
+            "norm": "وامآ",
+            "match": "none"
+          },
+          {
+            "word_id": 69242,
+            "word_order_in_verse": 2,
+            "word_raw": "إِنْ",
+            "plain_text_raw": "إِن",
+            "root_token_raw": "/إن/",
+            "norm": "ان",
+            "match": "none"
+          },
+          {
+            "word_id": 69243,
+            "word_order_in_verse": 3,
+            "word_raw": "كَانَ",
+            "plain_text_raw": "كَانَ",
+            "root_token_raw": "/كون/",
+            "norm": "كان",
+            "match": "none"
+          },
+          {
+            "word_id": 69244,
+            "word_order_in_verse": 4,
+            "word_raw": "مِنْ",
+            "plain_text_raw": "مِنْ",
+            "root_token_raw": "/مِن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 69245,
+            "word_order_in_verse": 5,
+            "word_raw": "أَصْحَابِ",
+            "plain_text_raw": "أَصْحَٰبِ",
+            "root_token_raw": "/صحب/",
+            "norm": "اصحب",
+            "match": "none"
+          },
+          {
+            "word_id": 69246,
+            "word_order_in_verse": 6,
+            "word_raw": "الْيَمِينِ",
+            "plain_text_raw": "ٱلْيَمِينِ",
+            "root_token_raw": "/يمن/",
+            "norm": "اليمين",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1350,11 +3192,100 @@
           "raw_text": "@ورش عن نافع/قرأ بالنقل وصلاً ووقفا.@خلف عن حمزة/قرأ بالسكت وعدمه وصلاً، ووقف بالسكت، والنقل، وتركهما.@خلاد عن حمزة/قرأ بترك السكت وصلاً، ووقف بالنقل والتحقيق.@باقي الرواة/قرؤوا بترك السكت مع تحقيق الهمزة وصلاً ووقفا."
         }
       ],
+      "tahqeeq": [
+        {
+          "word": "الْيَمِينِ",
+          "meaning_bn": "ডান দিক (শক্তি, শপথ বা কল্যাণের ছদ্মবেশ)",
+          "word_type": "اسم",
+          "prefix_suffix_note": "مجرور بعن",
+          "morphology": {
+            "sighah": null,
+            "bahas": null,
+            "bab": null,
+            "jins": "معتل مثال",
+            "root": "(ي . م . ن)",
+            "masdar": "اَلْيَمِينُ",
+            "masdar_meaning": "শক্তি, মর্যাদা বা শপথের দিক",
+            "singular_plural": "একবচন: يَمِينٌ | বহুবচন: أَيْمَانٌ"
+          },
+          "taleel_or_irab": "اسم مجرور بعن وعلامة جره الكسرة.",
+          "lexical_depth_bn": "অর্থাৎ ধর্ম ও কল্যাণের নামে শপথ করে বা ক্ষমতার দাপটে তারা বিভ্রান্ত করত।",
+          "classical_notes": [
+            {
+              "scholar_or_book": "তাফসীরুল জালালাইন",
+              "note": "جِهَةِ الدِّينِ وَالنَّصِيحَةِ وَالْقُوَّةِ فَتُزَيِّنُونَ لَنَا الضَّلَالَةَ."
+            }
+          ]
+        }
+      ],
       "munasabat": {
         "prev_ayah_link": "মৃত্যুপরবর্তী তিন দলের ফয়সালার ধারাবাহিক বিবরণ।",
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 90-এর মূল সত্য ও তাগিদ।",
         "next_ayah_link": "পরবর্তী আয়াতের সাথে ভাবগত সংযোগ।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69241,
+          "word_order_in_verse": 1,
+          "word_raw": "وَأَمَّا",
+          "plain_text_raw": "وَأَمَّآ",
+          "root_token_raw": "/أما/",
+          "norm": "وامآ",
+          "match": "none"
+        },
+        {
+          "word_id": 69242,
+          "word_order_in_verse": 2,
+          "word_raw": "إِنْ",
+          "plain_text_raw": "إِن",
+          "root_token_raw": "/إن/",
+          "norm": "ان",
+          "match": "none"
+        },
+        {
+          "word_id": 69243,
+          "word_order_in_verse": 3,
+          "word_raw": "كَانَ",
+          "plain_text_raw": "كَانَ",
+          "root_token_raw": "/كون/",
+          "norm": "كان",
+          "match": "none"
+        },
+        {
+          "word_id": 69244,
+          "word_order_in_verse": 4,
+          "word_raw": "مِنْ",
+          "plain_text_raw": "مِنْ",
+          "root_token_raw": "/مِن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 69245,
+          "word_order_in_verse": 5,
+          "word_raw": "أَصْحَابِ",
+          "plain_text_raw": "أَصْحَٰبِ",
+          "root_token_raw": "/صحب/",
+          "norm": "اصحب",
+          "match": "none"
+        },
+        {
+          "word_id": 69246,
+          "word_order_in_verse": 6,
+          "word_raw": "الْيَمِينِ",
+          "plain_text_raw": "ٱلْيَمِينِ",
+          "root_token_raw": "/يمن/",
+          "norm": "اليمين",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 6,
+        "site_total": 2,
+        "bahouth_total": 6
       }
     },
     {
@@ -1414,7 +3345,57 @@
         "verse_key": "56-91",
         "text_raw": "فَسَلَامٌ لَكَ مِنْ أَصْحَابِ الْيَمِينِ"
       },
-      "bahouth_words": null,
+      "bahouth_words": {
+        "verse_key": "56-91",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 69247,
+            "word_order_in_verse": 1,
+            "word_raw": "فَسَلَامٌ",
+            "plain_text_raw": "فَسَلَٰمࣱ",
+            "root_token_raw": "/سلم/",
+            "norm": "فسلمࣱ",
+            "match": "none"
+          },
+          {
+            "word_id": 69248,
+            "word_order_in_verse": 2,
+            "word_raw": "لَكَ",
+            "plain_text_raw": "لَّكَ",
+            "root_token_raw": "/ل/",
+            "norm": "لك",
+            "match": "none"
+          },
+          {
+            "word_id": 69249,
+            "word_order_in_verse": 3,
+            "word_raw": "مِنْ",
+            "plain_text_raw": "مِنْ",
+            "root_token_raw": "/مِن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 69250,
+            "word_order_in_verse": 4,
+            "word_raw": "أَصْحَابِ",
+            "plain_text_raw": "أَصْحَٰبِ",
+            "root_token_raw": "/صحب/",
+            "norm": "اصحب",
+            "match": "none"
+          },
+          {
+            "word_id": 69251,
+            "word_order_in_verse": 5,
+            "word_raw": "الْيَمِينِ",
+            "plain_text_raw": "ٱلْيَمِينِ",
+            "root_token_raw": "/يمن/",
+            "norm": "اليمين",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1425,11 +3406,91 @@
           "raw_text": "@ورش عن نافع/قرأ بالنقل وصلاً ووقفا.@خلف عن حمزة/قرأ بالسكت وعدمه وصلاً، ووقف بالسكت، والنقل، وتركهما.@خلاد عن حمزة/قرأ بترك السكت وصلاً، ووقف بالنقل والتحقيق.@باقي الرواة/قرؤوا بترك السكت مع تحقيق الهمزة وصلاً ووقفا."
         }
       ],
+      "tahqeeq": [
+        {
+          "word": "الْيَمِينِ",
+          "meaning_bn": "ডান দিক (শক্তি, শপথ বা কল্যাণের ছদ্মবেশ)",
+          "word_type": "اسم",
+          "prefix_suffix_note": "مجرور بعن",
+          "morphology": {
+            "sighah": null,
+            "bahas": null,
+            "bab": null,
+            "jins": "معتل مثال",
+            "root": "(ي . م . ن)",
+            "masdar": "اَلْيَمِينُ",
+            "masdar_meaning": "শক্তি, মর্যাদা বা শপথের দিক",
+            "singular_plural": "একবচন: يَمِينٌ | বহুবচন: أَيْمَانٌ"
+          },
+          "taleel_or_irab": "اسم مجرور بعن وعلامة جره الكسرة.",
+          "lexical_depth_bn": "অর্থাৎ ধর্ম ও কল্যাণের নামে শপথ করে বা ক্ষমতার দাপটে তারা বিভ্রান্ত করত।",
+          "classical_notes": [
+            {
+              "scholar_or_book": "তাফসীরুল জালালাইন",
+              "note": "جِهَةِ الدِّينِ وَالنَّصِيحَةِ وَالْقُوَّةِ فَتُزَيِّنُونَ لَنَا الضَّلَالَةَ."
+            }
+          ]
+        }
+      ],
       "munasabat": {
         "prev_ayah_link": "মৃত্যুপরবর্তী তিন দলের ফয়সালার ধারাবাহিক বিবরণ।",
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 91-এর মূল সত্য ও তাগিদ।",
         "next_ayah_link": "পরবর্তী আয়াতের সাথে ভাবগত সংযোগ।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69247,
+          "word_order_in_verse": 1,
+          "word_raw": "فَسَلَامٌ",
+          "plain_text_raw": "فَسَلَٰمࣱ",
+          "root_token_raw": "/سلم/",
+          "norm": "فسلمࣱ",
+          "match": "none"
+        },
+        {
+          "word_id": 69248,
+          "word_order_in_verse": 2,
+          "word_raw": "لَكَ",
+          "plain_text_raw": "لَّكَ",
+          "root_token_raw": "/ل/",
+          "norm": "لك",
+          "match": "none"
+        },
+        {
+          "word_id": 69249,
+          "word_order_in_verse": 3,
+          "word_raw": "مِنْ",
+          "plain_text_raw": "مِنْ",
+          "root_token_raw": "/مِن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 69250,
+          "word_order_in_verse": 4,
+          "word_raw": "أَصْحَابِ",
+          "plain_text_raw": "أَصْحَٰبِ",
+          "root_token_raw": "/صحب/",
+          "norm": "اصحب",
+          "match": "none"
+        },
+        {
+          "word_id": 69251,
+          "word_order_in_verse": 5,
+          "word_raw": "الْيَمِينِ",
+          "plain_text_raw": "ٱلْيَمِينِ",
+          "root_token_raw": "/يمن/",
+          "norm": "اليمين",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 2,
+        "bahouth_total": 5
       }
     },
     {
@@ -1477,7 +3538,66 @@
         "verse_key": "56-92",
         "text_raw": "وَأَمَّا إِنْ كَانَ مِنْ الْمُكَذِّبِينَ الضَّالِّينَ"
       },
-      "bahouth_words": null,
+      "bahouth_words": {
+        "verse_key": "56-92",
+        "word_count": 6,
+        "words": [
+          {
+            "word_id": 69252,
+            "word_order_in_verse": 1,
+            "word_raw": "وَأَمَّا",
+            "plain_text_raw": "وَأَمَّآ",
+            "root_token_raw": "/أما/",
+            "norm": "وامآ",
+            "match": "none"
+          },
+          {
+            "word_id": 69253,
+            "word_order_in_verse": 2,
+            "word_raw": "إِنْ",
+            "plain_text_raw": "إِن",
+            "root_token_raw": "/إن/",
+            "norm": "ان",
+            "match": "none"
+          },
+          {
+            "word_id": 69254,
+            "word_order_in_verse": 3,
+            "word_raw": "كَانَ",
+            "plain_text_raw": "كَانَ",
+            "root_token_raw": "/كون/",
+            "norm": "كان",
+            "match": "none"
+          },
+          {
+            "word_id": 69255,
+            "word_order_in_verse": 4,
+            "word_raw": "مِنَ",
+            "plain_text_raw": "مِنَ",
+            "root_token_raw": "/مِن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 69256,
+            "word_order_in_verse": 5,
+            "word_raw": "الْمُكَذِّبِينَ",
+            "plain_text_raw": "ٱلْمُكَذِّبِينَ",
+            "root_token_raw": "/كذب/",
+            "norm": "المكذبين",
+            "match": "none"
+          },
+          {
+            "word_id": 69257,
+            "word_order_in_verse": 6,
+            "word_raw": "الضَّالِّينَ",
+            "plain_text_raw": "ٱلضَّآلِّينَ",
+            "root_token_raw": "/ضلل/",
+            "norm": "الضآلين",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1488,11 +3608,124 @@
           "raw_text": "@حمزة/قرأ بتحقيق الهمزة وصلاً، ووقف بتسهيل وتحقيق الهمزة.@باقي الرواة/قرؤوا بتحقيق الهمزة وصلاً ووقفا."
         }
       ],
+      "tahqeeq": [
+        {
+          "word": "الْمُكَذِّبِينَ",
+          "meaning_bn": "মিথ্যাবাদীদের",
+          "word_type": "اسم",
+          "prefix_suffix_note": "ال হরফে তা'রীফ",
+          "morphology": {
+            "sighah": null,
+            "bahas": null,
+            "bab": null,
+            "jins": "صحيح",
+            "root": "(ك . ذ . ب)",
+            "masdar": null,
+            "masdar_meaning": null,
+            "singular_plural": "একবচন: مُكَذِّبٌ | বহুবচন: مُكَذِّبُونَ / مُكَذِّبِينَ"
+          },
+          "taleel_or_irab": "مفعول به لـ (تطع) منصوب بالياء لأنه جمع مذكر سالم.",
+          "lexical_depth_bn": "মুকাযযিবীন হলো যারা সত্য প্রকাশিত হওয়ার পরও তা অস্বীকার করে মিথ্যা বলে উড়িয়ে দেয়।",
+          "classical_notes": [
+            {
+              "scholar_or_book": "মুফরাদাতুল কুরআন (ইমাম রাগেব)",
+              "note": "المكذب الجاحد للحق بعد قيام الحجة عليه."
+            }
+          ]
+        },
+        {
+          "word": "الضَّالِّينَ",
+          "meaning_bn": "অনিচ্ছাকৃত ভুলকারী / সঠিক বিধান সম্পর্কে অনবগত (নবুওয়াত-পূর্ব)",
+          "word_type": "اسم",
+          "prefix_suffix_note": "اسم مجرور بالياء",
+          "morphology": {
+            "sighah": null,
+            "bahas": null,
+            "bab": null,
+            "jins": "مضاعف",
+            "root": "(ض . ل . ل)",
+            "masdar": "اَلضَّلَالُ",
+            "masdar_meaning": "অনিচ্ছাকৃত ভুল বা অনবহিত থাকা",
+            "singular_plural": "একবচন: ضَالٌّ | বহুবচন: ضَالُّونَ / ضَالِّينَ"
+          },
+          "taleel_or_irab": "اسم مجرور بمن وعلامة جره الياء لأنه جمع مذكر سالم.",
+          "lexical_depth_bn": "এখানে 'দাল্লীন' অর্থ ধর্মীয় পথভ্রষ্টতা নয়, বরং ঘুষিতে মৃত্যু হতে পারে এ বিষয়ে অজ্ঞতা বা অনিচ্ছাকৃত ভুল।",
+          "classical_notes": [
+            {
+              "scholar_or_book": "তাফসীরুল কুরতুবী",
+              "note": "من الجاهلين بأن الوكزة تقتل، أو من المخطئين بغير قصد القتل."
+            }
+          ]
+        }
+      ],
       "munasabat": {
         "prev_ayah_link": "মৃত্যুপরবর্তী তিন দলের ফয়সালার ধারাবাহিক বিবরণ।",
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 92-এর মূল সত্য ও তাগিদ।",
         "next_ayah_link": "পরবর্তী আয়াতের সাথে ভাবগত সংযোগ।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69252,
+          "word_order_in_verse": 1,
+          "word_raw": "وَأَمَّا",
+          "plain_text_raw": "وَأَمَّآ",
+          "root_token_raw": "/أما/",
+          "norm": "وامآ",
+          "match": "none"
+        },
+        {
+          "word_id": 69253,
+          "word_order_in_verse": 2,
+          "word_raw": "إِنْ",
+          "plain_text_raw": "إِن",
+          "root_token_raw": "/إن/",
+          "norm": "ان",
+          "match": "none"
+        },
+        {
+          "word_id": 69254,
+          "word_order_in_verse": 3,
+          "word_raw": "كَانَ",
+          "plain_text_raw": "كَانَ",
+          "root_token_raw": "/كون/",
+          "norm": "كان",
+          "match": "none"
+        },
+        {
+          "word_id": 69255,
+          "word_order_in_verse": 4,
+          "word_raw": "مِنَ",
+          "plain_text_raw": "مِنَ",
+          "root_token_raw": "/مِن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 69256,
+          "word_order_in_verse": 5,
+          "word_raw": "الْمُكَذِّبِينَ",
+          "plain_text_raw": "ٱلْمُكَذِّبِينَ",
+          "root_token_raw": "/كذب/",
+          "norm": "المكذبين",
+          "match": "none"
+        },
+        {
+          "word_id": 69257,
+          "word_order_in_verse": 6,
+          "word_raw": "الضَّالِّينَ",
+          "plain_text_raw": "ٱلضَّآلِّينَ",
+          "root_token_raw": "/ضلل/",
+          "norm": "الضآلين",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 6,
+        "site_total": 3,
+        "bahouth_total": 6
       }
     },
     {
@@ -1540,7 +3773,39 @@
         "verse_key": "56-93",
         "text_raw": "فَنُزُلٌ مِنْ حَمِيمٍ"
       },
-      "bahouth_words": null,
+      "bahouth_words": {
+        "verse_key": "56-93",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 69258,
+            "word_order_in_verse": 1,
+            "word_raw": "فَنُزُلٌ",
+            "plain_text_raw": "فَنُزُلࣱ",
+            "root_token_raw": "/نزل/",
+            "norm": "فنزلࣱ",
+            "match": "none"
+          },
+          {
+            "word_id": 69259,
+            "word_order_in_verse": 2,
+            "word_raw": "مِنْ",
+            "plain_text_raw": "مِّنْ",
+            "root_token_raw": "/مِن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 69260,
+            "word_order_in_verse": 3,
+            "word_raw": "حَمِيمٍ",
+            "plain_text_raw": "حَمِيمࣲ",
+            "root_token_raw": "/حمم/",
+            "norm": "حميمࣲ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1551,11 +3816,73 @@
           "raw_text": "@خلف عن حمزة/قرأ بالإدغام مع ترك الغنة.@باقي الرواة/قرؤوا بالإدغام مع الغنة."
         }
       ],
+      "tahqeeq": [
+        {
+          "word": "حَمِيمٍ",
+          "meaning_bn": "অন্তরঙ্গ ও দরদী বন্ধু",
+          "word_type": "اسم",
+          "prefix_suffix_note": "نعت مجرور",
+          "morphology": {
+            "sighah": null,
+            "bahas": null,
+            "bab": null,
+            "jins": "مضاعف",
+            "root": "(ح . م . م)",
+            "masdar": "اَلْحَمِيمُ",
+            "masdar_meaning": "একান্ত আপন ও সমব্যাথী বন্ধু",
+            "singular_plural": "একবচন: حَمِيمٌ | বহুবচন: أَحِمَّاءُ"
+          },
+          "taleel_or_irab": "نعت لـ«صَدِيقٍ» مجرور وعلامة جره الكسرة الظاهرة.",
+          "lexical_depth_bn": "কিয়ামতের দিন ঈমান ছাড়া সব বন্ধুত্ব শত্রুতায় পরিণত হবে।",
+          "classical_notes": [
+            {
+              "scholar_or_book": "মুফরাদাতুল কুরআন",
+              "note": "الحميم: القريب المشفق الذي يهتم لأمرك."
+            }
+          ]
+        }
+      ],
       "munasabat": {
         "prev_ayah_link": "মৃত্যুপরবর্তী তিন দলের ফয়সালার ধারাবাহিক বিবরণ।",
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 93-এর মূল সত্য ও তাগিদ।",
         "next_ayah_link": "পরবর্তী আয়াতের সাথে ভাবগত সংযোগ।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69258,
+          "word_order_in_verse": 1,
+          "word_raw": "فَنُزُلٌ",
+          "plain_text_raw": "فَنُزُلࣱ",
+          "root_token_raw": "/نزل/",
+          "norm": "فنزلࣱ",
+          "match": "none"
+        },
+        {
+          "word_id": 69259,
+          "word_order_in_verse": 2,
+          "word_raw": "مِنْ",
+          "plain_text_raw": "مِّنْ",
+          "root_token_raw": "/مِن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 69260,
+          "word_order_in_verse": 3,
+          "word_raw": "حَمِيمٍ",
+          "plain_text_raw": "حَمِيمࣲ",
+          "root_token_raw": "/حمم/",
+          "norm": "حميمࣲ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 2,
+        "bahouth_total": 3
       }
     },
     {
@@ -1639,7 +3966,30 @@
         "verse_key": "56-94",
         "text_raw": "وَتَصْلِيَةُ جَحِيمٍ"
       },
-      "bahouth_words": null,
+      "bahouth_words": {
+        "verse_key": "56-94",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 69261,
+            "word_order_in_verse": 1,
+            "word_raw": "وَتَصْلِيَةُ",
+            "plain_text_raw": "وَتَصْلِيَةُ",
+            "root_token_raw": "/صلي/",
+            "norm": "وتصليه",
+            "match": "none"
+          },
+          {
+            "word_id": 69262,
+            "word_order_in_verse": 2,
+            "word_raw": "جَحِيمٍ",
+            "plain_text_raw": "جَحِيمٍ",
+            "root_token_raw": "/جحم/",
+            "norm": "جحيم",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1664,11 +4014,59 @@
           "raw_text": "@ورش عن نافع/قرأ بالنقل وصلاً ووقفا.@خلف عن حمزة/قرأ بالسكت وعدمه وصلاً، ووقف بالسكت، والنقل، وتركهما.@خلاد عن حمزة/قرأ بترك السكت وصلاً، ووقف بالنقل والتحقيق.@باقي الرواة/قرؤوا بترك السكت مع تحقيق الهمزة وصلاً ووقفا."
         }
       ],
+      "tahqeeq": [
+        {
+          "word": "وَتَصْلِيَةُ",
+          "meaning_bn": "এবং তাকে দগ্ধ করা হবে জাহান্নামের ভয়াবহ আগুনে।",
+          "word_type": "اسم",
+          "prefix_suffix_note": null,
+          "morphology": {
+            "sighah": null,
+            "bahas": null,
+            "bab": "سَمِعَ",
+            "jins": "معتل ناقص",
+            "root": "(ص . ل . ي)",
+            "masdar": "اَلصَّلْيُ",
+            "masdar_meaning": "আগুনে পোড়া বা প্রবেশ করা",
+            "singular_plural": null
+          },
+          "taleel_or_irab": "আয়াতের প্রাসঙ্গিক শাব্দিক ও ব্যাকরণগত রূপ; মূলবর্ণ (ص . ل . ي)।",
+          "lexical_depth_bn": "صَلِيَ النَّارَ অর্থ আগুনে সরাসরি পোড়া ও অগ্নিকুণ্ডে নিক্ষিপ্ত হওয়া। السين حرف تحقيق এখানে ভবিষ্যতের নিশ্চিত বাস্তবায়ন নির্দেশ করে।",
+          "classical_notes": []
+        }
+      ],
       "munasabat": {
         "prev_ayah_link": "মৃত্যুপরবর্তী তিন দলের ফয়সালার ধারাবাহিক বিবরণ।",
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 94-এর মূল সত্য ও তাগিদ।",
         "next_ayah_link": "পরবর্তী আয়াতের সাথে ভাবগত সংযোগ।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69261,
+          "word_order_in_verse": 1,
+          "word_raw": "وَتَصْلِيَةُ",
+          "plain_text_raw": "وَتَصْلِيَةُ",
+          "root_token_raw": "/صلي/",
+          "norm": "وتصليه",
+          "match": "none"
+        },
+        {
+          "word_id": 69262,
+          "word_order_in_verse": 2,
+          "word_raw": "جَحِيمٍ",
+          "plain_text_raw": "جَحِيمٍ",
+          "root_token_raw": "/جحم/",
+          "norm": "جحيم",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 2,
+        "site_total": 1,
+        "bahouth_total": 2
       }
     },
     {
@@ -1722,7 +4120,57 @@
         "verse_key": "56-95",
         "text_raw": "إِنَّ هَذَا لَهُوَ حَقُّ الْيَقِينِ"
       },
-      "bahouth_words": null,
+      "bahouth_words": {
+        "verse_key": "56-95",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 69263,
+            "word_order_in_verse": 1,
+            "word_raw": "إِنَّ",
+            "plain_text_raw": "إِنَّ",
+            "root_token_raw": "/إنّ/",
+            "norm": "ان",
+            "match": "none"
+          },
+          {
+            "word_id": 69264,
+            "word_order_in_verse": 2,
+            "word_raw": "هَذَا",
+            "plain_text_raw": "هَٰذَا",
+            "root_token_raw": "/ذا/",
+            "norm": "هذا",
+            "match": "none"
+          },
+          {
+            "word_id": 69265,
+            "word_order_in_verse": 3,
+            "word_raw": "لَهُوَ",
+            "plain_text_raw": "لَهُوَ",
+            "root_token_raw": "/هو/",
+            "norm": "لهو",
+            "match": "none"
+          },
+          {
+            "word_id": 69266,
+            "word_order_in_verse": 4,
+            "word_raw": "حَقُّ",
+            "plain_text_raw": "حَقُّ",
+            "root_token_raw": "/حقق/",
+            "norm": "حق",
+            "match": "none"
+          },
+          {
+            "word_id": 69267,
+            "word_order_in_verse": 5,
+            "word_raw": "الْيَقِينِ",
+            "plain_text_raw": "ٱلْيَقِينِ",
+            "root_token_raw": "/يقن/",
+            "norm": "اليقين",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1733,11 +4181,115 @@
           "raw_text": "@قالون عن نافع وَأبو جعفر وَأبو عمرو وَالكسائي/قرأ بإسكان الهاء، مع ترك الوقف بهاء السكت.@يعقوب/قرأ بضم الهاء مع الوقف بهاء السكت باتفاق.@باقي الرواة/قرؤوا بضم الهاء وصلاً ووقفا."
         }
       ],
+      "tahqeeq": [
+        {
+          "word": "حَقُّ",
+          "meaning_bn": "সত্য ও অবধারিত হয়ে গেছে",
+          "word_type": "فعل",
+          "prefix_suffix_note": "فعل ماض",
+          "morphology": {
+            "sighah": "واحد مذكر غائب",
+            "bahas": "إثبات فعل ماض معروف",
+            "bab": "ضَرَبَ",
+            "jins": "مضاعف",
+            "root": "(ح . ق . ق)",
+            "masdar": "اَلْحَقُّ",
+            "masdar_meaning": "সিদ্ধান্ত চূড়ান্ত ও অনিবার্য হয়ে যাওয়া",
+            "singular_plural": null
+          },
+          "taleel_or_irab": "ماض مبني على الفتح الظاهر.",
+          "lexical_depth_bn": "স্বেচ্ছায় কুফরে অটল থাকার ফলেই তাদের ওপর আযাবের ফয়সালা হয়েছে।",
+          "classical_notes": [
+            {
+              "scholar_or_book": "তাফসীরুল জালালাইন",
+              "note": "وَجَبَ الْعَذَابُ عَلَى أَكْثَرِهِمْ فَلَا يُؤْمِنُونَ."
+            }
+          ]
+        },
+        {
+          "word": "الْيَقِينِ",
+          "meaning_bn": "সুনিশ্চিত সত্যের",
+          "word_type": "اسم",
+          "prefix_suffix_note": "مضاف إليه",
+          "morphology": {
+            "sighah": null,
+            "bahas": null,
+            "bab": null,
+            "jins": "مثال",
+            "root": "(ي . ق . ن)",
+            "masdar": "اَلْيَقِينُ",
+            "masdar_meaning": "সন্দেহহীন অকাট্য বিশ্বাস ও জ্ঞান",
+            "singular_plural": null
+          },
+          "taleel_or_irab": "مضاف إليه مجرور وعلامة جره الكسرة الظاهرة। عِلْمَ الْيَقِينِ হলো নিশ্চিত অকাট্য জ্ঞান।",
+          "lexical_depth_bn": "يَقِينٌ হলো এমন সুস্পষ্ট জ্ঞান যাতে কোনো প্রকার সংশয় বা সন্দেহের অবকাশ থাকে না।",
+          "classical_notes": [
+            {
+              "scholar_or_book": "তাফসীরুল জালালাইন",
+              "note": "عِلْمًا يَقِينًا عَاقِبَة التَّفَاخُر مَا اِشْتَغَلْتُمْ بِهِ — নিশ্চিত জ্ঞানে পরিণাম জানলে তোমরা প্রাচুর্যের মোহে লিপ্ত হতে না।"
+            }
+          ]
+        }
+      ],
       "munasabat": {
         "prev_ayah_link": "মৃত্যুপরবর্তী তিন দলের ফয়সালার ধারাবাহিক বিবরণ।",
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 95-এর মূল সত্য ও তাগিদ।",
         "next_ayah_link": "পরবর্তী আয়াতের সাথে ভাবগত সংযোগ।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69263,
+          "word_order_in_verse": 1,
+          "word_raw": "إِنَّ",
+          "plain_text_raw": "إِنَّ",
+          "root_token_raw": "/إنّ/",
+          "norm": "ان",
+          "match": "none"
+        },
+        {
+          "word_id": 69264,
+          "word_order_in_verse": 2,
+          "word_raw": "هَذَا",
+          "plain_text_raw": "هَٰذَا",
+          "root_token_raw": "/ذا/",
+          "norm": "هذا",
+          "match": "none"
+        },
+        {
+          "word_id": 69265,
+          "word_order_in_verse": 3,
+          "word_raw": "لَهُوَ",
+          "plain_text_raw": "لَهُوَ",
+          "root_token_raw": "/هو/",
+          "norm": "لهو",
+          "match": "none"
+        },
+        {
+          "word_id": 69266,
+          "word_order_in_verse": 4,
+          "word_raw": "حَقُّ",
+          "plain_text_raw": "حَقُّ",
+          "root_token_raw": "/حقق/",
+          "norm": "حق",
+          "match": "none"
+        },
+        {
+          "word_id": 69267,
+          "word_order_in_verse": 5,
+          "word_raw": "الْيَقِينِ",
+          "plain_text_raw": "ٱلْيَقِينِ",
+          "root_token_raw": "/يقن/",
+          "norm": "اليقين",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 2,
+        "bahouth_total": 5
       }
     },
     {
@@ -1791,7 +4343,52 @@
         "verse_key": "56-96",
         "text_raw": "فَسَبِّحْ بِاسْمِ رَبِّكَ الْعَظِيمِ"
       },
-      "bahouth_words": null,
+      "bahouth_words": {
+        "verse_key": "56-96",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 69268,
+            "word_order_in_verse": 1,
+            "word_raw": "فَسَبِّحْ",
+            "plain_text_raw": "فَسَبِّحْ",
+            "root_token_raw": "/سبح/",
+            "norm": "فسبح",
+            "match": "text",
+            "site_meaning_bn": "অতএব তাসবীহ পাঠ করুন",
+            "site_arabic": "فَسَبِّحْ"
+          },
+          {
+            "word_id": 69269,
+            "word_order_in_verse": 2,
+            "word_raw": "بِاسْمِ",
+            "plain_text_raw": "بِٱسْمِ",
+            "root_token_raw": "/سمو/",
+            "norm": "باسم",
+            "match": "none"
+          },
+          {
+            "word_id": 69270,
+            "word_order_in_verse": 3,
+            "word_raw": "رَبِّكَ",
+            "plain_text_raw": "رَبِّكَ",
+            "root_token_raw": "/ربب/",
+            "norm": "ربك",
+            "match": "none"
+          },
+          {
+            "word_id": 69271,
+            "word_order_in_verse": 4,
+            "word_raw": "الْعَظِيمِ",
+            "plain_text_raw": "ٱلْعَظِيمِ",
+            "root_token_raw": "/عظم/",
+            "norm": "العظيم",
+            "match": "text",
+            "site_meaning_bn": "যিনি মহামহিম।",
+            "site_arabic": "الْعَظِيمِ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1833,6 +4430,55 @@
         "current_ayah_focus": "অতএব আপনি আপনার মহামহিমান্বিত রবের নামের পবিত্রতা ঘোষণা করুন!",
         "next_ayah_link": "পরবর্তী সূরা আল-হাদীদের সূচনার সাথে নিখুঁত সেতুবন্ধন।",
         "source": "তাফসীর তাবারী ও কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69268,
+          "word_order_in_verse": 1,
+          "word_raw": "فَسَبِّحْ",
+          "plain_text_raw": "فَسَبِّحْ",
+          "root_token_raw": "/سبح/",
+          "norm": "فسبح",
+          "match": "text",
+          "site_meaning_bn": "অতএব তাসবীহ পাঠ করুন",
+          "site_arabic": "فَسَبِّحْ"
+        },
+        {
+          "word_id": 69269,
+          "word_order_in_verse": 2,
+          "word_raw": "بِاسْمِ",
+          "plain_text_raw": "بِٱسْمِ",
+          "root_token_raw": "/سمو/",
+          "norm": "باسم",
+          "match": "none"
+        },
+        {
+          "word_id": 69270,
+          "word_order_in_verse": 3,
+          "word_raw": "رَبِّكَ",
+          "plain_text_raw": "رَبِّكَ",
+          "root_token_raw": "/ربب/",
+          "norm": "ربك",
+          "match": "none"
+        },
+        {
+          "word_id": 69271,
+          "word_order_in_verse": 4,
+          "word_raw": "الْعَظِيمِ",
+          "plain_text_raw": "ٱلْعَظِيمِ",
+          "root_token_raw": "/عظم/",
+          "norm": "العظيم",
+          "match": "text",
+          "site_meaning_bn": "যিনি মহামহিম।",
+          "site_arabic": "الْعَظِيمِ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 2,
+        "order": 0,
+        "none": 2,
+        "site_total": 3,
+        "bahouth_total": 4
       }
     }
   ],

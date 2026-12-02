@@ -1860,7 +1860,66 @@
         "verse_key": "99-8",
         "text_raw": "وَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ"
       },
-      "bahouth_words": null,
+      "bahouth_words": {
+        "verse_key": "99-8",
+        "word_count": 6,
+        "words": [
+          {
+            "word_id": 77075,
+            "word_order_in_verse": 1,
+            "word_raw": "وَمَنْ",
+            "plain_text_raw": "وَمَن",
+            "root_token_raw": "/مَن/",
+            "norm": "ومن",
+            "match": "none"
+          },
+          {
+            "word_id": 77076,
+            "word_order_in_verse": 2,
+            "word_raw": "يَعْمَلْ",
+            "plain_text_raw": "يَعْمَلْ",
+            "root_token_raw": "/عمل/",
+            "norm": "يعمل",
+            "match": "none"
+          },
+          {
+            "word_id": 77077,
+            "word_order_in_verse": 3,
+            "word_raw": "مِثْقَالَ",
+            "plain_text_raw": "مِثْقَالَ",
+            "root_token_raw": "/ثقل/",
+            "norm": "مثقال",
+            "match": "none"
+          },
+          {
+            "word_id": 77078,
+            "word_order_in_verse": 4,
+            "word_raw": "ذَرَّةٍ",
+            "plain_text_raw": "ذَرَّةࣲ",
+            "root_token_raw": "/ذرر/",
+            "norm": "ذرهࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 77079,
+            "word_order_in_verse": 5,
+            "word_raw": "شَرًّا",
+            "plain_text_raw": "شَرࣰّا",
+            "root_token_raw": "/شرر/",
+            "norm": "شرࣰا",
+            "match": "none"
+          },
+          {
+            "word_id": 77080,
+            "word_order_in_verse": 6,
+            "word_raw": "يَرَهُ",
+            "plain_text_raw": "يَرَهُۥ",
+            "root_token_raw": "/رأي/",
+            "norm": "يرهۥ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1932,6 +1991,69 @@
         "current_ayah_focus": "অণু পরিমাণ মন্দ কর্মও গোপন থাকবে না, পাপী তার শাস্তি ও প্রতিফলন দেখতে পাবে।",
         "next_ayah_link": "পরবর্তী সূরা আল-আদিয়াতে মানুষের অকৃতজ্ঞতা ও সম্পদলিপ্সার চিত্রায়ন।",
         "source": "মাফাতিহুল গাইব"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 77075,
+          "word_order_in_verse": 1,
+          "word_raw": "وَمَنْ",
+          "plain_text_raw": "وَمَن",
+          "root_token_raw": "/مَن/",
+          "norm": "ومن",
+          "match": "none"
+        },
+        {
+          "word_id": 77076,
+          "word_order_in_verse": 2,
+          "word_raw": "يَعْمَلْ",
+          "plain_text_raw": "يَعْمَلْ",
+          "root_token_raw": "/عمل/",
+          "norm": "يعمل",
+          "match": "none"
+        },
+        {
+          "word_id": 77077,
+          "word_order_in_verse": 3,
+          "word_raw": "مِثْقَالَ",
+          "plain_text_raw": "مِثْقَالَ",
+          "root_token_raw": "/ثقل/",
+          "norm": "مثقال",
+          "match": "none"
+        },
+        {
+          "word_id": 77078,
+          "word_order_in_verse": 4,
+          "word_raw": "ذَرَّةٍ",
+          "plain_text_raw": "ذَرَّةࣲ",
+          "root_token_raw": "/ذرر/",
+          "norm": "ذرهࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 77079,
+          "word_order_in_verse": 5,
+          "word_raw": "شَرًّا",
+          "plain_text_raw": "شَرࣰّا",
+          "root_token_raw": "/شرر/",
+          "norm": "شرࣰا",
+          "match": "none"
+        },
+        {
+          "word_id": 77080,
+          "word_order_in_verse": 6,
+          "word_raw": "يَرَهُ",
+          "plain_text_raw": "يَرَهُۥ",
+          "root_token_raw": "/رأي/",
+          "norm": "يرهۥ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 6,
+        "site_total": 4,
+        "bahouth_total": 6
       }
     }
   ],
