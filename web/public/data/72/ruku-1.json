@@ -16,7 +16,7 @@
       "ayah_bn": "১",
       "text_uthmani": "قُلْ أُوحِىَ إِلَىَّ أَنَّهُ ٱسْتَمَعَ نَفَرٌ مِّنَ ٱلْجِنِّ فَقَالُوٓا۟ إِنَّا سَمِعْنَا قُرْءَانًا عَجَبًا",
       "text_simple": "قُلْ أُوحِىَ إِلَىَّ أَنَّهُ ٱسْتَمَعَ نَفَرٌ مِّنَ ٱلْجِنِّ فَقَالُوٓا۟ إِنَّا سَمِعْنَا قُرْءَانًا عَجَبًا",
-      "word_translation": "",
+      "word_translation": "**قُلْ** বল (হে নবী) **أُوحِىَ** \"ওহী করা হয়েছে **إِلَىَّ** আমার প্রতি **أَنَّهُ** যে **ٱسْتَمَعَ** মনযোগসহ শুনেছে **نَفَرٌۭ** একটি দল **مِّنَ** মধ্যে **ٱلْجِنِّ** জ্বীনদের **فَقَالُوٓا۟** তারা বলেছে অতঃপর **إِنَّا** \"আমরা নিশ্চয়ই **سَمِعْنَا** আমরা শুনেছি **قُرْءَانًا** কুরআন **عَجَبًۭا** বিস্ময়কর",
       "translation": "(আয়াত ১-এর মূল পাঠানুগ ভাবানুবাদ)",
       "jalalayn": "*[উৎস: আয়াত ১–২-এর যৌথ আলোচনা]*\n\n- **আয়াত ১–২:** «قُلْ أُوحِيَ إِلَيَّ أَنَّهُ اسْتَمَعَ نَفَرٌ مِنَ الْجِنِّ» كَانُوا تِسْعَةً أَوْ سَبْعَةً مِنْ جِنِّ نَصِيبِينَ حِينَ قِرَاءَتِهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي صَلَاةِ الصُّبْحِ بِبَطْنِ نَخْلَةَ «فَقَالُوا إِنَّا سَمِعْنَا قُرْآنًا عَجَبًا يَهْدِي إِلَى الرُّشْدِ فَآمَنَّا بِهِ وَلَنْ نُشْرِكَ بِرَبِّنَا أَحَدًا». বলুন: আমার প্রতি ওহী পাঠানো হয়েছে যে, নাসীসীনের সাত বা নয়জন জ্বিনের একটি দল নাখলা উপত্যকায় নবীজী ﷺ-এর ফজরের সালাতে কুরআন তিলাওয়াত গভীর মনোযোগ দিয়ে শুনেছিল। শুনে তারা স্বজাতিকে বলল: আমরা এক পরম বিস্ময়কর কুরআন শুনেছি, যা সত্যের পথ দেখায়; অতএব আমরা এতে ঈমান এনেছি এবং আমরা কখনো আমাদের রবের সাথে কাউকেও শরীক করব না।",
       "jalalayn_covers": [
@@ -170,7 +170,9 @@
             "plain_text_raw": "قُلْ",
             "root_token_raw": "/قول/",
             "norm": "قل",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "বল (হে নবী)",
+            "site_arabic": "قُلْ"
           },
           {
             "word_id": 73799,
@@ -179,7 +181,9 @@
             "plain_text_raw": "أُوحِيَ",
             "root_token_raw": "/وحي/",
             "norm": "اوحي",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "\"ওহী করা হয়েছে",
+            "site_arabic": "أُوحِىَ"
           },
           {
             "word_id": 73800,
@@ -188,7 +192,9 @@
             "plain_text_raw": "إِلَيَّ",
             "root_token_raw": "/إلى/",
             "norm": "الي",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "আমার প্রতি",
+            "site_arabic": "إِلَىَّ"
           },
           {
             "word_id": 73801,
@@ -197,7 +203,9 @@
             "plain_text_raw": "أَنَّهُ",
             "root_token_raw": "/أنّ/",
             "norm": "انه",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "যে",
+            "site_arabic": "أَنَّهُ"
           },
           {
             "word_id": 73802,
@@ -206,7 +214,9 @@
             "plain_text_raw": "ٱسْتَمَعَ",
             "root_token_raw": "/سمع/",
             "norm": "استمع",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "মনযোগসহ শুনেছে",
+            "site_arabic": "ٱسْتَمَعَ"
           },
           {
             "word_id": 73803,
@@ -215,7 +225,9 @@
             "plain_text_raw": "نَفَرࣱ",
             "root_token_raw": "/نفر/",
             "norm": "نفرࣱ",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "একটি দল",
+            "site_arabic": "نَفَرٌۭ"
           },
           {
             "word_id": 73804,
@@ -224,7 +236,9 @@
             "plain_text_raw": "مِّنَ",
             "root_token_raw": "/مِن/",
             "norm": "من",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "মধ্যে",
+            "site_arabic": "مِّنَ"
           },
           {
             "word_id": 73805,
@@ -233,7 +247,9 @@
             "plain_text_raw": "ٱلْجِنِّ",
             "root_token_raw": "/جنن/",
             "norm": "الجن",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "জ্বীনদের",
+            "site_arabic": "ٱلْجِنِّ"
           },
           {
             "word_id": 73806,
@@ -242,7 +258,9 @@
             "plain_text_raw": "فَقَالُوٓا۟",
             "root_token_raw": "/قول/",
             "norm": "فقالوٓا۟",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "তারা বলেছে অতঃপর",
+            "site_arabic": "فَقَالُوٓا۟"
           },
           {
             "word_id": 73807,
@@ -251,7 +269,9 @@
             "plain_text_raw": "إِنَّا",
             "root_token_raw": "/إنّ/",
             "norm": "انا",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "\"আমরা নিশ্চয়ই",
+            "site_arabic": "إِنَّا"
           },
           {
             "word_id": 73808,
@@ -260,7 +280,9 @@
             "plain_text_raw": "سَمِعْنَا",
             "root_token_raw": "/سمع/",
             "norm": "سمعنا",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "আমরা শুনেছি",
+            "site_arabic": "سَمِعْنَا"
           },
           {
             "word_id": 73809,
@@ -269,7 +291,9 @@
             "plain_text_raw": "قُرْءَانًا",
             "root_token_raw": "/قرأ/",
             "norm": "قرءانا",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "কুরআন",
+            "site_arabic": "قُرْءَانًا"
           },
           {
             "word_id": 73810,
@@ -278,7 +302,9 @@
             "plain_text_raw": "عَجَبࣰا",
             "root_token_raw": "/عجب/",
             "norm": "عجبࣰا",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "বিস্ময়কর",
+            "site_arabic": "عَجَبًۭا"
           }
         ]
       },
@@ -386,7 +412,9 @@
           "plain_text_raw": "قُلْ",
           "root_token_raw": "/قول/",
           "norm": "قل",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "বল (হে নবী)",
+          "site_arabic": "قُلْ"
         },
         {
           "word_id": 73799,
@@ -395,7 +423,9 @@
           "plain_text_raw": "أُوحِيَ",
           "root_token_raw": "/وحي/",
           "norm": "اوحي",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "\"ওহী করা হয়েছে",
+          "site_arabic": "أُوحِىَ"
         },
         {
           "word_id": 73800,
@@ -404,7 +434,9 @@
           "plain_text_raw": "إِلَيَّ",
           "root_token_raw": "/إلى/",
           "norm": "الي",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "আমার প্রতি",
+          "site_arabic": "إِلَىَّ"
         },
         {
           "word_id": 73801,
@@ -413,7 +445,9 @@
           "plain_text_raw": "أَنَّهُ",
           "root_token_raw": "/أنّ/",
           "norm": "انه",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "যে",
+          "site_arabic": "أَنَّهُ"
         },
         {
           "word_id": 73802,
@@ -422,7 +456,9 @@
           "plain_text_raw": "ٱسْتَمَعَ",
           "root_token_raw": "/سمع/",
           "norm": "استمع",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "মনযোগসহ শুনেছে",
+          "site_arabic": "ٱسْتَمَعَ"
         },
         {
           "word_id": 73803,
@@ -431,7 +467,9 @@
           "plain_text_raw": "نَفَرࣱ",
           "root_token_raw": "/نفر/",
           "norm": "نفرࣱ",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "একটি দল",
+          "site_arabic": "نَفَرٌۭ"
         },
         {
           "word_id": 73804,
@@ -440,7 +478,9 @@
           "plain_text_raw": "مِّنَ",
           "root_token_raw": "/مِن/",
           "norm": "من",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "মধ্যে",
+          "site_arabic": "مِّنَ"
         },
         {
           "word_id": 73805,
@@ -449,7 +489,9 @@
           "plain_text_raw": "ٱلْجِنِّ",
           "root_token_raw": "/جنن/",
           "norm": "الجن",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "জ্বীনদের",
+          "site_arabic": "ٱلْجِنِّ"
         },
         {
           "word_id": 73806,
@@ -458,7 +500,9 @@
           "plain_text_raw": "فَقَالُوٓا۟",
           "root_token_raw": "/قول/",
           "norm": "فقالوٓا۟",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "তারা বলেছে অতঃপর",
+          "site_arabic": "فَقَالُوٓا۟"
         },
         {
           "word_id": 73807,
@@ -467,7 +511,9 @@
           "plain_text_raw": "إِنَّا",
           "root_token_raw": "/إنّ/",
           "norm": "انا",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "\"আমরা নিশ্চয়ই",
+          "site_arabic": "إِنَّا"
         },
         {
           "word_id": 73808,
@@ -476,7 +522,9 @@
           "plain_text_raw": "سَمِعْنَا",
           "root_token_raw": "/سمع/",
           "norm": "سمعنا",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "আমরা শুনেছি",
+          "site_arabic": "سَمِعْنَا"
         },
         {
           "word_id": 73809,
@@ -485,7 +533,9 @@
           "plain_text_raw": "قُرْءَانًا",
           "root_token_raw": "/قرأ/",
           "norm": "قرءانا",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "কুরআন",
+          "site_arabic": "قُرْءَانًا"
         },
         {
           "word_id": 73810,
@@ -494,14 +544,16 @@
           "plain_text_raw": "عَجَبࣰا",
           "root_token_raw": "/عجب/",
           "norm": "عجبࣰا",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "বিস্ময়কর",
+          "site_arabic": "عَجَبًۭا"
         }
       ],
       "bahouth_match_stats": {
-        "text": 0,
-        "order": 0,
-        "none": 13,
-        "site_total": 0,
+        "text": 11,
+        "order": 2,
+        "none": 0,
+        "site_total": 13,
         "bahouth_total": 13
       }
     },
@@ -512,7 +564,7 @@
       "ayah_bn": "২",
       "text_uthmani": "يَهْدِىٓ إِلَى ٱلرُّشْدِ فَـَٔامَنَّا بِهِۦ ۖ وَلَن نُّشْرِكَ بِرَبِّنَآ أَحَدًا",
       "text_simple": "يَهْدِىٓ إِلَى ٱلرُّشْدِ فَـَٔامَنَّا بِهِۦ ۖ وَلَن نُّشْرِكَ بِرَبِّنَآ أَحَدًا",
-      "word_translation": "",
+      "word_translation": "**يَهْدِىٓ** পথ দেখায় **إِلَى** দিকে **ٱلرُّشْدِ** সত্যের **فَـَٔامَنَّا** আমরা ঈমান অতঃপর এনেছি **بِهِۦ ۖ** তার উপর **وَلَن** এবং কক্ষণ না **نُّشْرِكَ** শরীক আমরা করবো **بِرَبِّنَآ** আমাদের রবের সাথে **أَحَدًۭا** কাউকে",
       "translation": "(আয়াত ২-এর মূল পাঠানুগ ভাবানুবাদ)",
       "jalalayn": "*[উৎস: আয়াত ১–২-এর যৌথ আলোচনা]*\n\n- **আয়াত ১–২:** «قُلْ أُوحِيَ إِلَيَّ أَنَّهُ اسْتَمَعَ نَفَرٌ مِنَ الْجِنِّ» كَانُوا تِسْعَةً أَوْ سَبْعَةً مِنْ جِنِّ نَصِيبِينَ حِينَ قِرَاءَتِهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي صَلَاةِ الصُّبْحِ بِبَطْنِ نَخْلَةَ «فَقَالُوا إِنَّا سَمِعْنَا قُرْآنًا عَجَبًا يَهْدِي إِلَى الرُّشْدِ فَآمَنَّا بِهِ وَلَنْ نُشْرِكَ بِرَبِّنَا أَحَدًا». বলুন: আমার প্রতি ওহী পাঠানো হয়েছে যে, নাসীসীনের সাত বা নয়জন জ্বিনের একটি দল নাখলা উপত্যকায় নবীজী ﷺ-এর ফজরের সালাতে কুরআন তিলাওয়াত গভীর মনোযোগ দিয়ে শুনেছিল। শুনে তারা স্বজাতিকে বলল: আমরা এক পরম বিস্ময়কর কুরআন শুনেছি, যা সত্যের পথ দেখায়; অতএব আমরা এতে ঈমান এনেছি এবং আমরা কখনো আমাদের রবের সাথে কাউকেও শরীক করব না।",
       "jalalayn_covers": [
@@ -590,7 +642,9 @@
             "plain_text_raw": "يَهْدِيٓ",
             "root_token_raw": "/هدي/",
             "norm": "يهديٓ",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "পথ দেখায়",
+            "site_arabic": "يَهْدِىٓ"
           },
           {
             "word_id": 73812,
@@ -599,7 +653,9 @@
             "plain_text_raw": "إِلَى",
             "root_token_raw": "/إلى/",
             "norm": "الي",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "দিকে",
+            "site_arabic": "إِلَى"
           },
           {
             "word_id": 73813,
@@ -608,7 +664,9 @@
             "plain_text_raw": "ٱلرُّشْدِ",
             "root_token_raw": "/رشد/",
             "norm": "الرشد",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "সত্যের",
+            "site_arabic": "ٱلرُّشْدِ"
           },
           {
             "word_id": 73814,
@@ -617,7 +675,9 @@
             "plain_text_raw": "فَـَٔامَنَّا",
             "root_token_raw": "/أمن/",
             "norm": "فٔامنا",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "আমরা ঈমান অতঃপর এনেছি",
+            "site_arabic": "فَـَٔامَنَّا"
           },
           {
             "word_id": 73815,
@@ -626,7 +686,9 @@
             "plain_text_raw": "بِهِۦۖ",
             "root_token_raw": "/ب/",
             "norm": "بهۦۖ",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "তার উপর",
+            "site_arabic": "بِهِۦ ۖ"
           },
           {
             "word_id": 73816,
@@ -635,7 +697,9 @@
             "plain_text_raw": "وَلَن",
             "root_token_raw": "/لن/",
             "norm": "ولن",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "এবং কক্ষণ না",
+            "site_arabic": "وَلَن"
           },
           {
             "word_id": 73817,
@@ -644,7 +708,9 @@
             "plain_text_raw": "نُّشْرِكَ",
             "root_token_raw": "/شرك/",
             "norm": "نشرك",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "শরীক আমরা করবো",
+            "site_arabic": "نُّشْرِكَ"
           },
           {
             "word_id": 73818,
@@ -653,7 +719,9 @@
             "plain_text_raw": "بِرَبِّنَآ",
             "root_token_raw": "/ربب/",
             "norm": "بربنآ",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "আমাদের রবের সাথে",
+            "site_arabic": "بِرَبِّنَآ"
           },
           {
             "word_id": 73819,
@@ -662,7 +730,9 @@
             "plain_text_raw": "أَحَدࣰا",
             "root_token_raw": "/أحد/",
             "norm": "احدࣰا",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "কাউকে",
+            "site_arabic": "أَحَدًۭا"
           }
         ]
       },
@@ -699,7 +769,9 @@
           "plain_text_raw": "يَهْدِيٓ",
           "root_token_raw": "/هدي/",
           "norm": "يهديٓ",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "পথ দেখায়",
+          "site_arabic": "يَهْدِىٓ"
         },
         {
           "word_id": 73812,
@@ -708,7 +780,9 @@
           "plain_text_raw": "إِلَى",
           "root_token_raw": "/إلى/",
           "norm": "الي",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "দিকে",
+          "site_arabic": "إِلَى"
         },
         {
           "word_id": 73813,
@@ -717,7 +791,9 @@
           "plain_text_raw": "ٱلرُّشْدِ",
           "root_token_raw": "/رشد/",
           "norm": "الرشد",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "সত্যের",
+          "site_arabic": "ٱلرُّشْدِ"
         },
         {
           "word_id": 73814,
@@ -726,7 +802,9 @@
           "plain_text_raw": "فَـَٔامَنَّا",
           "root_token_raw": "/أمن/",
           "norm": "فٔامنا",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "আমরা ঈমান অতঃপর এনেছি",
+          "site_arabic": "فَـَٔامَنَّا"
         },
         {
           "word_id": 73815,
@@ -735,7 +813,9 @@
           "plain_text_raw": "بِهِۦۖ",
           "root_token_raw": "/ب/",
           "norm": "بهۦۖ",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "তার উপর",
+          "site_arabic": "بِهِۦ ۖ"
         },
         {
           "word_id": 73816,
@@ -744,7 +824,9 @@
           "plain_text_raw": "وَلَن",
           "root_token_raw": "/لن/",
           "norm": "ولن",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "এবং কক্ষণ না",
+          "site_arabic": "وَلَن"
         },
         {
           "word_id": 73817,
@@ -753,7 +835,9 @@
           "plain_text_raw": "نُّشْرِكَ",
           "root_token_raw": "/شرك/",
           "norm": "نشرك",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "শরীক আমরা করবো",
+          "site_arabic": "نُّشْرِكَ"
         },
         {
           "word_id": 73818,
@@ -762,7 +846,9 @@
           "plain_text_raw": "بِرَبِّنَآ",
           "root_token_raw": "/ربب/",
           "norm": "بربنآ",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "আমাদের রবের সাথে",
+          "site_arabic": "بِرَبِّنَآ"
         },
         {
           "word_id": 73819,
@@ -771,14 +857,16 @@
           "plain_text_raw": "أَحَدࣰا",
           "root_token_raw": "/أحد/",
           "norm": "احدࣰا",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "কাউকে",
+          "site_arabic": "أَحَدًۭا"
         }
       ],
       "bahouth_match_stats": {
-        "text": 0,
-        "order": 0,
-        "none": 9,
-        "site_total": 0,
+        "text": 6,
+        "order": 3,
+        "none": 0,
+        "site_total": 9,
         "bahouth_total": 9
       }
     },
@@ -789,7 +877,7 @@
       "ayah_bn": "৩",
       "text_uthmani": "وَأَنَّهُۥ تَعَـٰلَىٰ جَدُّ رَبِّنَا مَا ٱتَّخَذَ صَـٰحِبَةً وَلَا وَلَدًا",
       "text_simple": "وَأَنَّهُۥ تَعَـٰلَىٰ جَدُّ رَبِّنَا مَا ٱتَّخَذَ صَـٰحِبَةً وَلَا وَلَدًا",
-      "word_translation": "",
+      "word_translation": "**وَأَنَّهُۥ** এবং যে **تَعَـٰلَىٰ** অতি উচ্চ **جَدُّ** মর্যাদা **رَبِّنَا** আমাদের রবের **مَا** নাই **ٱتَّخَذَ** তিনি গ্রহণ করেন **صَـٰحِبَةًۭ** স্ত্রী **وَلَا** আর না **وَلَدًۭا** পুত্র",
       "translation": "(আয়াত ৩-এর মূল পাঠানুগ ভাবানুবাদ)",
       "jalalayn": "*[উৎস: আয়াত ৩–৫-এর যৌথ আলোচনা]*\n\n- **আয়াত ৩–৫:** «وَأَنَّهُ تَعَالَى جَدُّ رَبِّنَا» جَلَالُهُ وَعَظَمَتُهُ «مَا اتَّخَذَ صَاحِبَةً وَلَا وَلَدًا وَأَنَّهُ كَانَ يَقُولُ سَفِيهُنَا» إِبْلِيسُ «عَلَى اللَّهِ شَطَطًا» غُلُوًّا فِي الْكَذِبِ بِوَصْفِهِ بِالصَّاحِبَةِ وَالْوَلَدِ «وَأَنَّا ظَنَنَّا أَنْ لَنْ تَقُولَ الْإِنْسُ وَالْجِنُّ عَلَى اللَّهِ كَذِبًا» حَتَّى سَمِعْنَا الْقُرْآنَ فَعَلِمْنَا كَذِبَهُمْ. আমাদের রবের মর্যাদা ও মহিমা অতীব সমুচ্চ; তিনি কোনো স্ত্রী বা সন্তান গ্রহণ করেননি। আমাদের মধ্যকার নির্বোধ ইবলিস আল্লাহর ওপর চরম অপবাদ ও মিথ্যাচার রটাত। অথচ আমরা সরলভাবে বিশ্বাস করতাম যে মানুষ ও জ্বিন কখনো আল্লাহর নামে এমন ডাহা মিথ্যা বলতে পারে না!",
       "jalalayn_covers": [
@@ -918,7 +1006,9 @@
             "plain_text_raw": "وَأَنَّهُۥ",
             "root_token_raw": "/أنّ/",
             "norm": "وانهۥ",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "এবং যে",
+            "site_arabic": "وَأَنَّهُۥ"
           },
           {
             "word_id": 73821,
@@ -927,7 +1017,9 @@
             "plain_text_raw": "تَعَٰلَىٰ",
             "root_token_raw": "/علو/",
             "norm": "تعلي",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "অতি উচ্চ",
+            "site_arabic": "تَعَـٰلَىٰ"
           },
           {
             "word_id": 73822,
@@ -936,7 +1028,9 @@
             "plain_text_raw": "جَدُّ",
             "root_token_raw": "/جدد/",
             "norm": "جد",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "মর্যাদা",
+            "site_arabic": "جَدُّ"
           },
           {
             "word_id": 73823,
@@ -945,7 +1039,9 @@
             "plain_text_raw": "رَبِّنَا",
             "root_token_raw": "/ربب/",
             "norm": "ربنا",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "আমাদের রবের",
+            "site_arabic": "رَبِّنَا"
           },
           {
             "word_id": 73824,
@@ -954,7 +1050,9 @@
             "plain_text_raw": "مَا",
             "root_token_raw": "/ما/",
             "norm": "ما",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "নাই",
+            "site_arabic": "مَا"
           },
           {
             "word_id": 73825,
@@ -963,7 +1061,9 @@
             "plain_text_raw": "ٱتَّخَذَ",
             "root_token_raw": "/أخذ/",
             "norm": "اتخذ",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "তিনি গ্রহণ করেন",
+            "site_arabic": "ٱتَّخَذَ"
           },
           {
             "word_id": 73826,
@@ -972,7 +1072,9 @@
             "plain_text_raw": "صَٰحِبَةࣰ",
             "root_token_raw": "/صحب/",
             "norm": "صحبهࣰ",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "স্ত্রী",
+            "site_arabic": "صَـٰحِبَةًۭ"
           },
           {
             "word_id": 73827,
@@ -981,7 +1083,9 @@
             "plain_text_raw": "وَلَا",
             "root_token_raw": "/لا/",
             "norm": "ولا",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "আর না",
+            "site_arabic": "وَلَا"
           },
           {
             "word_id": 73828,
@@ -990,7 +1094,9 @@
             "plain_text_raw": "وَلَدࣰا",
             "root_token_raw": "/ولد/",
             "norm": "ولدࣰا",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "পুত্র",
+            "site_arabic": "وَلَدًۭا"
           }
         ]
       },
@@ -1055,7 +1161,9 @@
           "plain_text_raw": "وَأَنَّهُۥ",
           "root_token_raw": "/أنّ/",
           "norm": "وانهۥ",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "এবং যে",
+          "site_arabic": "وَأَنَّهُۥ"
         },
         {
           "word_id": 73821,
@@ -1064,7 +1172,9 @@
           "plain_text_raw": "تَعَٰلَىٰ",
           "root_token_raw": "/علو/",
           "norm": "تعلي",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "অতি উচ্চ",
+          "site_arabic": "تَعَـٰلَىٰ"
         },
         {
           "word_id": 73822,
@@ -1073,7 +1183,9 @@
           "plain_text_raw": "جَدُّ",
           "root_token_raw": "/جدد/",
           "norm": "جد",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "মর্যাদা",
+          "site_arabic": "جَدُّ"
         },
         {
           "word_id": 73823,
@@ -1082,7 +1194,9 @@
           "plain_text_raw": "رَبِّنَا",
           "root_token_raw": "/ربب/",
           "norm": "ربنا",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "আমাদের রবের",
+          "site_arabic": "رَبِّنَا"
         },
         {
           "word_id": 73824,
@@ -1091,7 +1205,9 @@
           "plain_text_raw": "مَا",
           "root_token_raw": "/ما/",
           "norm": "ما",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "নাই",
+          "site_arabic": "مَا"
         },
         {
           "word_id": 73825,
@@ -1100,7 +1216,9 @@
           "plain_text_raw": "ٱتَّخَذَ",
           "root_token_raw": "/أخذ/",
           "norm": "اتخذ",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "তিনি গ্রহণ করেন",
+          "site_arabic": "ٱتَّخَذَ"
         },
         {
           "word_id": 73826,
@@ -1109,7 +1227,9 @@
           "plain_text_raw": "صَٰحِبَةࣰ",
           "root_token_raw": "/صحب/",
           "norm": "صحبهࣰ",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "স্ত্রী",
+          "site_arabic": "صَـٰحِبَةًۭ"
         },
         {
           "word_id": 73827,
@@ -1118,7 +1238,9 @@
           "plain_text_raw": "وَلَا",
           "root_token_raw": "/لا/",
           "norm": "ولا",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "আর না",
+          "site_arabic": "وَلَا"
         },
         {
           "word_id": 73828,
@@ -1127,14 +1249,16 @@
           "plain_text_raw": "وَلَدࣰا",
           "root_token_raw": "/ولد/",
           "norm": "ولدࣰا",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "পুত্র",
+          "site_arabic": "وَلَدًۭا"
         }
       ],
       "bahouth_match_stats": {
-        "text": 0,
-        "order": 0,
-        "none": 9,
-        "site_total": 0,
+        "text": 7,
+        "order": 2,
+        "none": 0,
+        "site_total": 9,
         "bahouth_total": 9
       }
     },
@@ -1145,7 +1269,7 @@
       "ayah_bn": "৪",
       "text_uthmani": "وَأَنَّهُۥ كَانَ يَقُولُ سَفِيهُنَا عَلَى ٱللَّهِ شَطَطًا",
       "text_simple": "وَأَنَّهُۥ كَانَ يَقُولُ سَفِيهُنَا عَلَى ٱللَّهِ شَطَطًا",
-      "word_translation": "",
+      "word_translation": "**وَأَنَّهُۥ** এবং যে **كَانَ** ছিল **يَقُولُ** বলত **سَفِيهُنَا** আমাদের নির্বোধরা **عَلَى** উপর **ٱللَّهِ** আল্লাহর **شَطَطًۭا** সীমাহীন মিথ্যা",
       "translation": "(আয়াত ৪-এর মূল পাঠানুগ ভাবানুবাদ)",
       "jalalayn": "*[উৎস: আয়াত ৩–৫-এর যৌথ আলোচনা]*\n\n- **আয়াত ৩–৫:** «وَأَنَّهُ تَعَالَى جَدُّ رَبِّنَا» جَلَالُهُ وَعَظَمَتُهُ «مَا اتَّخَذَ صَاحِبَةً وَلَا وَلَدًا وَأَنَّهُ كَانَ يَقُولُ سَفِيهُنَا» إِبْلِيسُ «عَلَى اللَّهِ شَطَطًا» غُلُوًّا فِي الْكَذِبِ بِوَصْفِهِ بِالصَّاحِبَةِ وَالْوَلَدِ «وَأَنَّا ظَنَنَّا أَنْ لَنْ تَقُولَ الْإِنْسُ وَالْجِنُّ عَلَى اللَّهِ كَذِبًا» حَتَّى سَمِعْنَا الْقُرْآنَ فَعَلِمْنَا كَذِبَهُمْ. আমাদের রবের মর্যাদা ও মহিমা অতীব সমুচ্চ; তিনি কোনো স্ত্রী বা সন্তান গ্রহণ করেননি। আমাদের মধ্যকার নির্বোধ ইবলিস আল্লাহর ওপর চরম অপবাদ ও মিথ্যাচার রটাত। অথচ আমরা সরলভাবে বিশ্বাস করতাম যে মানুষ ও জ্বিন কখনো আল্লাহর নামে এমন ডাহা মিথ্যা বলতে পারে না!",
       "jalalayn_covers": [
@@ -1220,7 +1344,9 @@
             "plain_text_raw": "وَأَنَّهُۥ",
             "root_token_raw": "/أنّ/",
             "norm": "وانهۥ",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "এবং যে",
+            "site_arabic": "وَأَنَّهُۥ"
           },
           {
             "word_id": 73830,
@@ -1229,7 +1355,9 @@
             "plain_text_raw": "كَانَ",
             "root_token_raw": "/كون/",
             "norm": "كان",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "ছিল",
+            "site_arabic": "كَانَ"
           },
           {
             "word_id": 73831,
@@ -1238,7 +1366,9 @@
             "plain_text_raw": "يَقُولُ",
             "root_token_raw": "/قول/",
             "norm": "يقول",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "বলত",
+            "site_arabic": "يَقُولُ"
           },
           {
             "word_id": 73832,
@@ -1247,7 +1377,9 @@
             "plain_text_raw": "سَفِيهُنَا",
             "root_token_raw": "/سفه/",
             "norm": "سفيهنا",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "আমাদের নির্বোধরা",
+            "site_arabic": "سَفِيهُنَا"
           },
           {
             "word_id": 73833,
@@ -1256,7 +1388,9 @@
             "plain_text_raw": "عَلَى",
             "root_token_raw": "/على/",
             "norm": "علي",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "উপর",
+            "site_arabic": "عَلَى"
           },
           {
             "word_id": 73834,
@@ -1265,7 +1399,9 @@
             "plain_text_raw": "ٱللَّهِ",
             "root_token_raw": "/أله/",
             "norm": "الله",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "আল্লাহর",
+            "site_arabic": "ٱللَّهِ"
           },
           {
             "word_id": 73835,
@@ -1274,7 +1410,9 @@
             "plain_text_raw": "شَطَطࣰا",
             "root_token_raw": "/شطط/",
             "norm": "شططࣰا",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "সীমাহীন মিথ্যা",
+            "site_arabic": "شَطَطًۭا"
           }
         ]
       },
@@ -1311,7 +1449,9 @@
           "plain_text_raw": "وَأَنَّهُۥ",
           "root_token_raw": "/أنّ/",
           "norm": "وانهۥ",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "এবং যে",
+          "site_arabic": "وَأَنَّهُۥ"
         },
         {
           "word_id": 73830,
@@ -1320,7 +1460,9 @@
           "plain_text_raw": "كَانَ",
           "root_token_raw": "/كون/",
           "norm": "كان",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "ছিল",
+          "site_arabic": "كَانَ"
         },
         {
           "word_id": 73831,
@@ -1329,7 +1471,9 @@
           "plain_text_raw": "يَقُولُ",
           "root_token_raw": "/قول/",
           "norm": "يقول",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "বলত",
+          "site_arabic": "يَقُولُ"
         },
         {
           "word_id": 73832,
@@ -1338,7 +1482,9 @@
           "plain_text_raw": "سَفِيهُنَا",
           "root_token_raw": "/سفه/",
           "norm": "سفيهنا",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "আমাদের নির্বোধরা",
+          "site_arabic": "سَفِيهُنَا"
         },
         {
           "word_id": 73833,
@@ -1347,7 +1493,9 @@
           "plain_text_raw": "عَلَى",
           "root_token_raw": "/على/",
           "norm": "علي",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "উপর",
+          "site_arabic": "عَلَى"
         },
         {
           "word_id": 73834,
@@ -1356,7 +1504,9 @@
           "plain_text_raw": "ٱللَّهِ",
           "root_token_raw": "/أله/",
           "norm": "الله",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "আল্লাহর",
+          "site_arabic": "ٱللَّهِ"
         },
         {
           "word_id": 73835,
@@ -1365,14 +1515,16 @@
           "plain_text_raw": "شَطَطࣰا",
           "root_token_raw": "/شطط/",
           "norm": "شططࣰا",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "সীমাহীন মিথ্যা",
+          "site_arabic": "شَطَطًۭا"
         }
       ],
       "bahouth_match_stats": {
-        "text": 0,
-        "order": 0,
-        "none": 7,
-        "site_total": 0,
+        "text": 6,
+        "order": 1,
+        "none": 0,
+        "site_total": 7,
         "bahouth_total": 7
       }
     },
@@ -1383,7 +1535,7 @@
       "ayah_bn": "৫",
       "text_uthmani": "وَأَنَّا ظَنَنَّآ أَن لَّن تَقُولَ ٱلْإِنسُ وَٱلْجِنُّ عَلَى ٱللَّهِ كَذِبًا",
       "text_simple": "وَأَنَّا ظَنَنَّآ أَن لَّن تَقُولَ ٱلْإِنسُ وَٱلْجِنُّ عَلَى ٱللَّهِ كَذِبًا",
-      "word_translation": "",
+      "word_translation": "**وَأَنَّا** এবং আমরা যে **ظَنَنَّآ** ভেবেছিলাম **أَن** যে **لَّن** কখনও না **تَقُولَ** বলবে **ٱلْإِنسُ** মানুষ **وَٱلْجِنُّ** ও জীন্ন **عَلَى** সম্পর্কে **ٱللَّهِ** আল্লাহ **كَذِبًۭا** মিথ্যা",
       "translation": "(আয়াত ৫-এর মূল পাঠানুগ ভাবানুবাদ)",
       "jalalayn": "*[উৎস: আয়াত ৩–৫-এর যৌথ আলোচনা]*\n\n- **আয়াত ৩–৫:** «وَأَنَّهُ تَعَالَى جَدُّ رَبِّنَا» جَلَالُهُ وَعَظَمَتُهُ «مَا اتَّخَذَ صَاحِبَةً وَلَا وَلَدًا وَأَنَّهُ كَانَ يَقُولُ سَفِيهُنَا» إِبْلِيسُ «عَلَى اللَّهِ شَطَطًا» غُلُوًّا فِي الْكَذِبِ بِوَصْفِهِ بِالصَّاحِبَةِ وَالْوَلَدِ «وَأَنَّا ظَنَنَّا أَنْ لَنْ تَقُولَ الْإِنْسُ وَالْجِنُّ عَلَى اللَّهِ كَذِبًا» حَتَّى سَمِعْنَا الْقُرْآنَ فَعَلِمْنَا كَذِبَهُمْ. আমাদের রবের মর্যাদা ও মহিমা অতীব সমুচ্চ; তিনি কোনো স্ত্রী বা সন্তান গ্রহণ করেননি। আমাদের মধ্যকার নির্বোধ ইবলিস আল্লাহর ওপর চরম অপবাদ ও মিথ্যাচার রটাত। অথচ আমরা সরলভাবে বিশ্বাস করতাম যে মানুষ ও জ্বিন কখনো আল্লাহর নামে এমন ডাহা মিথ্যা বলতে পারে না!",
       "jalalayn_covers": [
@@ -1486,7 +1638,9 @@
             "plain_text_raw": "وَأَنَّا",
             "root_token_raw": "/أنّ/",
             "norm": "وانا",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "এবং আমরা যে",
+            "site_arabic": "وَأَنَّا"
           },
           {
             "word_id": 73837,
@@ -1495,7 +1649,9 @@
             "plain_text_raw": "ظَنَنَّآ",
             "root_token_raw": "/ظنن/",
             "norm": "ظننآ",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "ভেবেছিলাম",
+            "site_arabic": "ظَنَنَّآ"
           },
           {
             "word_id": 73838,
@@ -1504,7 +1660,9 @@
             "plain_text_raw": "أَن",
             "root_token_raw": "/أن/",
             "norm": "ان",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "যে",
+            "site_arabic": "أَن"
           },
           {
             "word_id": 73839,
@@ -1513,7 +1671,9 @@
             "plain_text_raw": "لَّن",
             "root_token_raw": "/لن/",
             "norm": "لن",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "কখনও না",
+            "site_arabic": "لَّن"
           },
           {
             "word_id": 73840,
@@ -1522,7 +1682,9 @@
             "plain_text_raw": "تَقُولَ",
             "root_token_raw": "/قول/",
             "norm": "تقول",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "বলবে",
+            "site_arabic": "تَقُولَ"
           },
           {
             "word_id": 73841,
@@ -1531,7 +1693,9 @@
             "plain_text_raw": "ٱلْإِنسُ",
             "root_token_raw": "/أنس/",
             "norm": "الانس",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "মানুষ",
+            "site_arabic": "ٱلْإِنسُ"
           },
           {
             "word_id": 73842,
@@ -1540,7 +1704,9 @@
             "plain_text_raw": "وَٱلْجِنُّ",
             "root_token_raw": "/جنن/",
             "norm": "والجن",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "ও জীন্ন",
+            "site_arabic": "وَٱلْجِنُّ"
           },
           {
             "word_id": 73843,
@@ -1549,7 +1715,9 @@
             "plain_text_raw": "عَلَى",
             "root_token_raw": "/على/",
             "norm": "علي",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "সম্পর্কে",
+            "site_arabic": "عَلَى"
           },
           {
             "word_id": 73844,
@@ -1558,7 +1726,9 @@
             "plain_text_raw": "ٱللَّهِ",
             "root_token_raw": "/أله/",
             "norm": "الله",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "আল্লাহ",
+            "site_arabic": "ٱللَّهِ"
           },
           {
             "word_id": 73845,
@@ -1567,7 +1737,9 @@
             "plain_text_raw": "كَذِبࣰا",
             "root_token_raw": "/كذب/",
             "norm": "كذبࣰا",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "মিথ্যা",
+            "site_arabic": "كَذِبًۭا"
           }
         ]
       },
@@ -1618,7 +1790,9 @@
           "plain_text_raw": "وَأَنَّا",
           "root_token_raw": "/أنّ/",
           "norm": "وانا",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "এবং আমরা যে",
+          "site_arabic": "وَأَنَّا"
         },
         {
           "word_id": 73837,
@@ -1627,7 +1801,9 @@
           "plain_text_raw": "ظَنَنَّآ",
           "root_token_raw": "/ظنن/",
           "norm": "ظننآ",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "ভেবেছিলাম",
+          "site_arabic": "ظَنَنَّآ"
         },
         {
           "word_id": 73838,
@@ -1636,7 +1812,9 @@
           "plain_text_raw": "أَن",
           "root_token_raw": "/أن/",
           "norm": "ان",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "যে",
+          "site_arabic": "أَن"
         },
         {
           "word_id": 73839,
@@ -1645,7 +1823,9 @@
           "plain_text_raw": "لَّن",
           "root_token_raw": "/لن/",
           "norm": "لن",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "কখনও না",
+          "site_arabic": "لَّن"
         },
         {
           "word_id": 73840,
@@ -1654,7 +1834,9 @@
           "plain_text_raw": "تَقُولَ",
           "root_token_raw": "/قول/",
           "norm": "تقول",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "বলবে",
+          "site_arabic": "تَقُولَ"
         },
         {
           "word_id": 73841,
@@ -1663,7 +1845,9 @@
           "plain_text_raw": "ٱلْإِنسُ",
           "root_token_raw": "/أنس/",
           "norm": "الانس",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "মানুষ",
+          "site_arabic": "ٱلْإِنسُ"
         },
         {
           "word_id": 73842,
@@ -1672,7 +1856,9 @@
           "plain_text_raw": "وَٱلْجِنُّ",
           "root_token_raw": "/جنن/",
           "norm": "والجن",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "ও জীন্ন",
+          "site_arabic": "وَٱلْجِنُّ"
         },
         {
           "word_id": 73843,
@@ -1681,7 +1867,9 @@
           "plain_text_raw": "عَلَى",
           "root_token_raw": "/على/",
           "norm": "علي",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "সম্পর্কে",
+          "site_arabic": "عَلَى"
         },
         {
           "word_id": 73844,
@@ -1690,7 +1878,9 @@
           "plain_text_raw": "ٱللَّهِ",
           "root_token_raw": "/أله/",
           "norm": "الله",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "আল্লাহ",
+          "site_arabic": "ٱللَّهِ"
         },
         {
           "word_id": 73845,
@@ -1699,14 +1889,16 @@
           "plain_text_raw": "كَذِبࣰا",
           "root_token_raw": "/كذب/",
           "norm": "كذبࣰا",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "মিথ্যা",
+          "site_arabic": "كَذِبًۭا"
         }
       ],
       "bahouth_match_stats": {
-        "text": 0,
-        "order": 0,
-        "none": 10,
-        "site_total": 0,
+        "text": 8,
+        "order": 2,
+        "none": 0,
+        "site_total": 10,
         "bahouth_total": 10
       }
     },
@@ -1717,7 +1909,7 @@
       "ayah_bn": "৬",
       "text_uthmani": "وَأَنَّهُۥ كَانَ رِجَالٌ مِّنَ ٱلْإِنسِ يَعُوذُونَ بِرِجَالٍ مِّنَ ٱلْجِنِّ فَزَادُوهُمْ رَهَقًا",
       "text_simple": "وَأَنَّهُۥ كَانَ رِجَالٌ مِّنَ ٱلْإِنسِ يَعُوذُونَ بِرِجَالٍ مِّنَ ٱلْجِنِّ فَزَادُوهُمْ رَهَقًا",
-      "word_translation": "",
+      "word_translation": "**وَأَنَّهُۥ** এবং যে **كَانَ** ছিল **رِجَالٌۭ** কিছু লোক **مِّنَ** মধ্যে **ٱلْإِنسِ** মানুষের **يَعُوذُونَ** আশ্রয় চাইত **بِرِجَالٍۢ** কিছু লোকের **مِّنَ** মধ্যের **ٱلْجِنِّ** জিন্নদের **فَزَادُوهُمْ** তাদের বাড়িয়েছিল এভাবে **رَهَقًۭا** অহংকার",
       "translation": "(আয়াত ৬-এর মূল পাঠানুগ ভাবানুবাদ)",
       "jalalayn": "*[উৎস: আয়াত ৬–৭-এর যৌথ আলোচনা]*\n\n- **আয়াত ৬–৭:** «وَأَنَّهُ كَانَ رِجَالٌ مِنَ الْإِنْسِ يَعُوذُونَ بِرِجَالٍ مِنَ الْجِنِّ... فَزَادُوهُمْ رَهَقًا» إِثْمًا وَطُغْيَانًا. জাহেলী যুগে মানুষ কোনো জনমানবহীন উপত্যকায় রাত কাটালে বলত: 'আমরা এই উপত্যকার প্রধান জ্বিনের আশ্রয় নিচ্ছি।' এতে জ্বিনদের অহংকার ও মানুষের পাপ-বিভ্রান্তি আরও বেড়ে গিয়েছিল।",
       "jalalayn_covers": [
@@ -1852,7 +2044,9 @@
             "plain_text_raw": "وَأَنَّهُۥ",
             "root_token_raw": "/أنّ/",
             "norm": "وانهۥ",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "এবং যে",
+            "site_arabic": "وَأَنَّهُۥ"
           },
           {
             "word_id": 73847,
@@ -1861,7 +2055,9 @@
             "plain_text_raw": "كَانَ",
             "root_token_raw": "/كون/",
             "norm": "كان",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "ছিল",
+            "site_arabic": "كَانَ"
           },
           {
             "word_id": 73848,
@@ -1870,7 +2066,9 @@
             "plain_text_raw": "رِجَالࣱ",
             "root_token_raw": "/رجل/",
             "norm": "رجالࣱ",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "কিছু লোক",
+            "site_arabic": "رِجَالٌۭ"
           },
           {
             "word_id": 73849,
@@ -1879,7 +2077,9 @@
             "plain_text_raw": "مِّنَ",
             "root_token_raw": "/مِن/",
             "norm": "من",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "মধ্যে",
+            "site_arabic": "مِّنَ"
           },
           {
             "word_id": 73850,
@@ -1888,7 +2088,9 @@
             "plain_text_raw": "ٱلْإِنسِ",
             "root_token_raw": "/أنس/",
             "norm": "الانس",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "মানুষের",
+            "site_arabic": "ٱلْإِنسِ"
           },
           {
             "word_id": 73851,
@@ -1897,7 +2099,9 @@
             "plain_text_raw": "يَعُوذُونَ",
             "root_token_raw": "/عوذ/",
             "norm": "يعوذون",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "আশ্রয় চাইত",
+            "site_arabic": "يَعُوذُونَ"
           },
           {
             "word_id": 73852,
@@ -1906,7 +2110,9 @@
             "plain_text_raw": "بِرِجَالࣲ",
             "root_token_raw": "/رجل/",
             "norm": "برجالࣲ",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "কিছু লোকের",
+            "site_arabic": "بِرِجَالٍۢ"
           },
           {
             "word_id": 73853,
@@ -1915,7 +2121,9 @@
             "plain_text_raw": "مِّنَ",
             "root_token_raw": "/مِن/",
             "norm": "من",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "মধ্যের",
+            "site_arabic": "مِّنَ"
           },
           {
             "word_id": 73854,
@@ -1924,7 +2132,9 @@
             "plain_text_raw": "ٱلْجِنِّ",
             "root_token_raw": "/جنن/",
             "norm": "الجن",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "জিন্নদের",
+            "site_arabic": "ٱلْجِنِّ"
           },
           {
             "word_id": 73855,
@@ -1933,7 +2143,9 @@
             "plain_text_raw": "فَزَادُوهُمْ",
             "root_token_raw": "/زيد/",
             "norm": "فزادوهم",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "তাদের বাড়িয়েছিল এভাবে",
+            "site_arabic": "فَزَادُوهُمْ"
           },
           {
             "word_id": 73856,
@@ -1942,7 +2154,9 @@
             "plain_text_raw": "رَهَقࣰا",
             "root_token_raw": "/رهق/",
             "norm": "رهقࣰا",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "অহংকার",
+            "site_arabic": "رَهَقًۭا"
           }
         ]
       },
@@ -2000,7 +2214,9 @@
           "plain_text_raw": "وَأَنَّهُۥ",
           "root_token_raw": "/أنّ/",
           "norm": "وانهۥ",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "এবং যে",
+          "site_arabic": "وَأَنَّهُۥ"
         },
         {
           "word_id": 73847,
@@ -2009,7 +2225,9 @@
           "plain_text_raw": "كَانَ",
           "root_token_raw": "/كون/",
           "norm": "كان",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "ছিল",
+          "site_arabic": "كَانَ"
         },
         {
           "word_id": 73848,
@@ -2018,7 +2236,9 @@
           "plain_text_raw": "رِجَالࣱ",
           "root_token_raw": "/رجل/",
           "norm": "رجالࣱ",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "কিছু লোক",
+          "site_arabic": "رِجَالٌۭ"
         },
         {
           "word_id": 73849,
@@ -2027,7 +2247,9 @@
           "plain_text_raw": "مِّنَ",
           "root_token_raw": "/مِن/",
           "norm": "من",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "মধ্যে",
+          "site_arabic": "مِّنَ"
         },
         {
           "word_id": 73850,
@@ -2036,7 +2258,9 @@
           "plain_text_raw": "ٱلْإِنسِ",
           "root_token_raw": "/أنس/",
           "norm": "الانس",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "মানুষের",
+          "site_arabic": "ٱلْإِنسِ"
         },
         {
           "word_id": 73851,
@@ -2045,7 +2269,9 @@
           "plain_text_raw": "يَعُوذُونَ",
           "root_token_raw": "/عوذ/",
           "norm": "يعوذون",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "আশ্রয় চাইত",
+          "site_arabic": "يَعُوذُونَ"
         },
         {
           "word_id": 73852,
@@ -2054,7 +2280,9 @@
           "plain_text_raw": "بِرِجَالࣲ",
           "root_token_raw": "/رجل/",
           "norm": "برجالࣲ",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "কিছু লোকের",
+          "site_arabic": "بِرِجَالٍۢ"
         },
         {
           "word_id": 73853,
@@ -2063,7 +2291,9 @@
           "plain_text_raw": "مِّنَ",
           "root_token_raw": "/مِن/",
           "norm": "من",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "মধ্যের",
+          "site_arabic": "مِّنَ"
         },
         {
           "word_id": 73854,
@@ -2072,7 +2302,9 @@
           "plain_text_raw": "ٱلْجِنِّ",
           "root_token_raw": "/جنن/",
           "norm": "الجن",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "জিন্নদের",
+          "site_arabic": "ٱلْجِنِّ"
         },
         {
           "word_id": 73855,
@@ -2081,7 +2313,9 @@
           "plain_text_raw": "فَزَادُوهُمْ",
           "root_token_raw": "/زيد/",
           "norm": "فزادوهم",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "তাদের বাড়িয়েছিল এভাবে",
+          "site_arabic": "فَزَادُوهُمْ"
         },
         {
           "word_id": 73856,
@@ -2090,14 +2324,16 @@
           "plain_text_raw": "رَهَقࣰا",
           "root_token_raw": "/رهق/",
           "norm": "رهقࣰا",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "অহংকার",
+          "site_arabic": "رَهَقًۭا"
         }
       ],
       "bahouth_match_stats": {
-        "text": 0,
-        "order": 0,
-        "none": 11,
-        "site_total": 0,
+        "text": 8,
+        "order": 3,
+        "none": 0,
+        "site_total": 11,
         "bahouth_total": 11
       }
     },
@@ -2108,7 +2344,7 @@
       "ayah_bn": "৭",
       "text_uthmani": "وَأَنَّهُمْ ظَنُّوا۟ كَمَا ظَنَنتُمْ أَن لَّن يَبْعَثَ ٱللَّهُ أَحَدًا",
       "text_simple": "وَأَنَّهُمْ ظَنُّوا۟ كَمَا ظَنَنتُمْ أَن لَّن يَبْعَثَ ٱللَّهُ أَحَدًا",
-      "word_translation": "",
+      "word_translation": "**وَأَنَّهُمْ** এবং তারা যে **ظَنُّوا۟** ভেবেছিল **كَمَا** যেমন **ظَنَنتُمْ** তোমরা ভেবেছ **أَن** যে **لَّن** কখনও না **يَبْعَثَ** পাঠাবেন **ٱللَّهُ** আল্লাহ **أَحَدًۭا** কাউকে (রাসূলরূপে)",
       "translation": "(আয়াত ৭-এর মূল পাঠানুগ ভাবানুবাদ)",
       "jalalayn": "*[উৎস: আয়াত ৬–৭-এর যৌথ আলোচনা]*\n\n- **আয়াত ৬–৭:** «وَأَنَّهُ كَانَ رِجَالٌ مِنَ الْإِنْسِ يَعُوذُونَ بِرِجَالٍ مِنَ الْجِنِّ... فَزَادُوهُمْ رَهَقًا» إِثْمًا وَطُغْيَانًا. জাহেলী যুগে মানুষ কোনো জনমানবহীন উপত্যকায় রাত কাটালে বলত: 'আমরা এই উপত্যকার প্রধান জ্বিনের আশ্রয় নিচ্ছি।' এতে জ্বিনদের অহংকার ও মানুষের পাপ-বিভ্রান্তি আরও বেড়ে গিয়েছিল।",
       "jalalayn_covers": [
@@ -2235,7 +2471,9 @@
             "plain_text_raw": "وَأَنَّهُمْ",
             "root_token_raw": "/أنّ/",
             "norm": "وانهم",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "এবং তারা যে",
+            "site_arabic": "وَأَنَّهُمْ"
           },
           {
             "word_id": 73858,
@@ -2244,7 +2482,9 @@
             "plain_text_raw": "ظَنُّوا۟",
             "root_token_raw": "/ظنن/",
             "norm": "ظنوا۟",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "ভেবেছিল",
+            "site_arabic": "ظَنُّوا۟"
           },
           {
             "word_id": 73859,
@@ -2253,7 +2493,9 @@
             "plain_text_raw": "كَمَا",
             "root_token_raw": "/ما/",
             "norm": "كما",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "যেমন",
+            "site_arabic": "كَمَا"
           },
           {
             "word_id": 73860,
@@ -2262,7 +2504,9 @@
             "plain_text_raw": "ظَنَنتُمْ",
             "root_token_raw": "/ظنن/",
             "norm": "ظننتم",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "তোমরা ভেবেছ",
+            "site_arabic": "ظَنَنتُمْ"
           },
           {
             "word_id": 73861,
@@ -2271,7 +2515,9 @@
             "plain_text_raw": "أَن",
             "root_token_raw": "/أن/",
             "norm": "ان",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "যে",
+            "site_arabic": "أَن"
           },
           {
             "word_id": 73862,
@@ -2280,7 +2526,9 @@
             "plain_text_raw": "لَّن",
             "root_token_raw": "/لن/",
             "norm": "لن",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "কখনও না",
+            "site_arabic": "لَّن"
           },
           {
             "word_id": 73863,
@@ -2289,7 +2537,9 @@
             "plain_text_raw": "يَبْعَثَ",
             "root_token_raw": "/بعث/",
             "norm": "يبعث",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "পাঠাবেন",
+            "site_arabic": "يَبْعَثَ"
           },
           {
             "word_id": 73864,
@@ -2298,7 +2548,9 @@
             "plain_text_raw": "ٱللَّهُ",
             "root_token_raw": "/أله/",
             "norm": "الله",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "আল্লাহ",
+            "site_arabic": "ٱللَّهُ"
           },
           {
             "word_id": 73865,
@@ -2307,7 +2559,9 @@
             "plain_text_raw": "أَحَدࣰا",
             "root_token_raw": "/أحد/",
             "norm": "احدࣰا",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "কাউকে (রাসূলরূপে)",
+            "site_arabic": "أَحَدًۭا"
           }
         ]
       },
@@ -2365,7 +2619,9 @@
           "plain_text_raw": "وَأَنَّهُمْ",
           "root_token_raw": "/أنّ/",
           "norm": "وانهم",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "এবং তারা যে",
+          "site_arabic": "وَأَنَّهُمْ"
         },
         {
           "word_id": 73858,
@@ -2374,7 +2630,9 @@
           "plain_text_raw": "ظَنُّوا۟",
           "root_token_raw": "/ظنن/",
           "norm": "ظنوا۟",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "ভেবেছিল",
+          "site_arabic": "ظَنُّوا۟"
         },
         {
           "word_id": 73859,
@@ -2383,7 +2641,9 @@
           "plain_text_raw": "كَمَا",
           "root_token_raw": "/ما/",
           "norm": "كما",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "যেমন",
+          "site_arabic": "كَمَا"
         },
         {
           "word_id": 73860,
@@ -2392,7 +2652,9 @@
           "plain_text_raw": "ظَنَنتُمْ",
           "root_token_raw": "/ظنن/",
           "norm": "ظننتم",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "তোমরা ভেবেছ",
+          "site_arabic": "ظَنَنتُمْ"
         },
         {
           "word_id": 73861,
@@ -2401,7 +2663,9 @@
           "plain_text_raw": "أَن",
           "root_token_raw": "/أن/",
           "norm": "ان",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "যে",
+          "site_arabic": "أَن"
         },
         {
           "word_id": 73862,
@@ -2410,7 +2674,9 @@
           "plain_text_raw": "لَّن",
           "root_token_raw": "/لن/",
           "norm": "لن",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "কখনও না",
+          "site_arabic": "لَّن"
         },
         {
           "word_id": 73863,
@@ -2419,7 +2685,9 @@
           "plain_text_raw": "يَبْعَثَ",
           "root_token_raw": "/بعث/",
           "norm": "يبعث",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "পাঠাবেন",
+          "site_arabic": "يَبْعَثَ"
         },
         {
           "word_id": 73864,
@@ -2428,7 +2696,9 @@
           "plain_text_raw": "ٱللَّهُ",
           "root_token_raw": "/أله/",
           "norm": "الله",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "আল্লাহ",
+          "site_arabic": "ٱللَّهُ"
         },
         {
           "word_id": 73865,
@@ -2437,14 +2707,16 @@
           "plain_text_raw": "أَحَدࣰا",
           "root_token_raw": "/أحد/",
           "norm": "احدࣰا",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "কাউকে (রাসূলরূপে)",
+          "site_arabic": "أَحَدًۭا"
         }
       ],
       "bahouth_match_stats": {
-        "text": 0,
-        "order": 0,
-        "none": 9,
-        "site_total": 0,
+        "text": 8,
+        "order": 1,
+        "none": 0,
+        "site_total": 9,
         "bahouth_total": 9
       }
     },
@@ -2455,7 +2727,7 @@
       "ayah_bn": "৮",
       "text_uthmani": "وَأَنَّا لَمَسْنَا ٱلسَّمَآءَ فَوَجَدْنَـٰهَا مُلِئَتْ حَرَسًا شَدِيدًا وَشُهُبًا",
       "text_simple": "وَأَنَّا لَمَسْنَا ٱلسَّمَآءَ فَوَجَدْنَـٰهَا مُلِئَتْ حَرَسًا شَدِيدًا وَشُهُبًا",
-      "word_translation": "",
+      "word_translation": "**وَأَنَّا** এবং আমরা যে **لَمَسْنَا** আমরা তালাশ করেছি **ٱلسَّمَآءَ** আসমানে **فَوَجَدْنَـٰهَا** তা আমরা পেয়েছি ফলে **مُلِئَتْ** পরিপূর্ণ **حَرَسًۭا** পাহারাদারে **شَدِيدًۭا** কঠোর **وَشُهُبًۭا** ও অগ্নিশিখা সমূহে",
       "translation": "(আয়াত ৮-এর মূল পাঠানুগ ভাবানুবাদ)",
       "jalalayn": "*[উৎস: আয়াত ৮–১০-এর যৌথ আলোচনা]*\n\n- **আয়াত ৮–১০:** «وَأَنَّا لَمَسْنَا السَّمَاءَ فَوَجَدْنَاهَا مُلِئَتْ حَرَسًا شَدِيدًا وَشُهُبًا وَأَنَّا كُنَّا نَقْعُدُ مِنْهَا مَقَاعِدَ لِلسَّمْعِ فَمَنْ يَسْتَمِعِ الْآنَ يَجِدْ لَهُ شِهَابًا رَصَدًا» مُرْتَصِدًا لَهُ لِيُحْرِقَهُ. ইতিপূর্বে আমরা আসমানের খবর শোনার জন্য বিভিন্ন ঘাটিতে বসতাম; কিন্তু মুহাম্মদ ﷺ-এর নবুওয়াতের পর আকাশ কঠোর পাহারা ও জ্বলন্ত উল্কাপিণ্ডে পরিপূর্ণ করে দেওয়া হয়েছে। এখন কেউ আড়ি পাততে গেলেই ওঁৎ পেতে থাকা উল্কাপিণ্ড এসে তাকে জ্বালিয়ে দেয়।",
       "jalalayn_covers": [
@@ -2564,7 +2836,9 @@
             "plain_text_raw": "وَأَنَّا",
             "root_token_raw": "/أنّ/",
             "norm": "وانا",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "এবং আমরা যে",
+            "site_arabic": "وَأَنَّا"
           },
           {
             "word_id": 73867,
@@ -2573,7 +2847,9 @@
             "plain_text_raw": "لَمَسْنَا",
             "root_token_raw": "/لمس/",
             "norm": "لمسنا",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "আমরা তালাশ করেছি",
+            "site_arabic": "لَمَسْنَا"
           },
           {
             "word_id": 73868,
@@ -2582,7 +2858,9 @@
             "plain_text_raw": "ٱلسَّمَآءَ",
             "root_token_raw": "/سمو/",
             "norm": "السمآء",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "আসমানে",
+            "site_arabic": "ٱلسَّمَآءَ"
           },
           {
             "word_id": 73869,
@@ -2591,7 +2869,9 @@
             "plain_text_raw": "فَوَجَدْنَٰهَا",
             "root_token_raw": "/وجد/",
             "norm": "فوجدنها",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "তা আমরা পেয়েছি ফলে",
+            "site_arabic": "فَوَجَدْنَـٰهَا"
           },
           {
             "word_id": 73870,
@@ -2600,7 +2880,9 @@
             "plain_text_raw": "مُلِئَتْ",
             "root_token_raw": "/ملأ/",
             "norm": "ملئت",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "পরিপূর্ণ",
+            "site_arabic": "مُلِئَتْ"
           },
           {
             "word_id": 73871,
@@ -2609,7 +2891,9 @@
             "plain_text_raw": "حَرَسࣰا",
             "root_token_raw": "/حرس/",
             "norm": "حرسࣰا",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "পাহারাদারে",
+            "site_arabic": "حَرَسًۭا"
           },
           {
             "word_id": 73872,
@@ -2618,7 +2902,9 @@
             "plain_text_raw": "شَدِيدࣰا",
             "root_token_raw": "/شدد/",
             "norm": "شديدࣰا",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "কঠোর",
+            "site_arabic": "شَدِيدًۭا"
           },
           {
             "word_id": 73873,
@@ -2627,7 +2913,9 @@
             "plain_text_raw": "وَشُهُبࣰا",
             "root_token_raw": "/شهب/",
             "norm": "وشهبࣰا",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "ও অগ্নিশিখা সমূহে",
+            "site_arabic": "وَشُهُبًۭا"
           }
         ]
       },
@@ -2711,7 +2999,9 @@
           "plain_text_raw": "وَأَنَّا",
           "root_token_raw": "/أنّ/",
           "norm": "وانا",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "এবং আমরা যে",
+          "site_arabic": "وَأَنَّا"
         },
         {
           "word_id": 73867,
@@ -2720,7 +3010,9 @@
           "plain_text_raw": "لَمَسْنَا",
           "root_token_raw": "/لمس/",
           "norm": "لمسنا",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "আমরা তালাশ করেছি",
+          "site_arabic": "لَمَسْنَا"
         },
         {
           "word_id": 73868,
@@ -2729,7 +3021,9 @@
           "plain_text_raw": "ٱلسَّمَآءَ",
           "root_token_raw": "/سمو/",
           "norm": "السمآء",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "আসমানে",
+          "site_arabic": "ٱلسَّمَآءَ"
         },
         {
           "word_id": 73869,
@@ -2738,7 +3032,9 @@
           "plain_text_raw": "فَوَجَدْنَٰهَا",
           "root_token_raw": "/وجد/",
           "norm": "فوجدنها",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "তা আমরা পেয়েছি ফলে",
+          "site_arabic": "فَوَجَدْنَـٰهَا"
         },
         {
           "word_id": 73870,
@@ -2747,7 +3043,9 @@
           "plain_text_raw": "مُلِئَتْ",
           "root_token_raw": "/ملأ/",
           "norm": "ملئت",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "পরিপূর্ণ",
+          "site_arabic": "مُلِئَتْ"
         },
         {
           "word_id": 73871,
@@ -2756,7 +3054,9 @@
           "plain_text_raw": "حَرَسࣰا",
           "root_token_raw": "/حرس/",
           "norm": "حرسࣰا",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "পাহারাদারে",
+          "site_arabic": "حَرَسًۭا"
         },
         {
           "word_id": 73872,
@@ -2765,7 +3065,9 @@
           "plain_text_raw": "شَدِيدࣰا",
           "root_token_raw": "/شدد/",
           "norm": "شديدࣰا",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "কঠোর",
+          "site_arabic": "شَدِيدًۭا"
         },
         {
           "word_id": 73873,
@@ -2774,14 +3076,16 @@
           "plain_text_raw": "وَشُهُبࣰا",
           "root_token_raw": "/شهب/",
           "norm": "وشهبࣰا",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "ও অগ্নিশিখা সমূহে",
+          "site_arabic": "وَشُهُبًۭا"
         }
       ],
       "bahouth_match_stats": {
-        "text": 0,
-        "order": 0,
-        "none": 8,
-        "site_total": 0,
+        "text": 4,
+        "order": 4,
+        "none": 0,
+        "site_total": 8,
         "bahouth_total": 8
       }
     },
@@ -2792,7 +3096,7 @@
       "ayah_bn": "৯",
       "text_uthmani": "وَأَنَّا كُنَّا نَقْعُدُ مِنْهَا مَقَـٰعِدَ لِلسَّمْعِ ۖ فَمَن يَسْتَمِعِ ٱلْـَٔانَ يَجِدْ لَهُۥ شِهَابًا رَّصَدًا",
       "text_simple": "وَأَنَّا كُنَّا نَقْعُدُ مِنْهَا مَقَـٰعِدَ لِلسَّمْعِ ۖ فَمَن يَسْتَمِعِ ٱلْـَٔانَ يَجِدْ لَهُۥ شِهَابًا رَّصَدًا",
-      "word_translation": "",
+      "word_translation": "**وَأَنَّا** এবং যে **كُنَّا** (আমরা) **نَقْعُدُ** আমরা বসতাম **مِنْهَا** সেখানে **مَقَـٰعِدَ** আসনগুলোতে **لِلسَّمْعِ ۖ** শুনার জন্য **فَمَن** যে কিন্তু **يَسْتَمِعِ** শুনবে **ٱلْـَٔانَ** এখন **يَجِدْ** সে পাবে **لَهُۥ** তার জন্য **شِهَابًۭا** অগ্নিশিখা **رَّصَدًۭا** পেতে রাখা",
       "translation": "(আয়াত ৯-এর মূল পাঠানুগ ভাবানুবাদ)",
       "jalalayn": "*[উৎস: আয়াত ৮–১০-এর যৌথ আলোচনা]*\n\n- **আয়াত ৮–১০:** «وَأَنَّا لَمَسْنَا السَّمَاءَ فَوَجَدْنَاهَا مُلِئَتْ حَرَسًا شَدِيدًا وَشُهُبًا وَأَنَّا كُنَّا نَقْعُدُ مِنْهَا مَقَاعِدَ لِلسَّمْعِ فَمَنْ يَسْتَمِعِ الْآنَ يَجِدْ لَهُ شِهَابًا رَصَدًا» مُرْتَصِدًا لَهُ لِيُحْرِقَهُ. ইতিপূর্বে আমরা আসমানের খবর শোনার জন্য বিভিন্ন ঘাটিতে বসতাম; কিন্তু মুহাম্মদ ﷺ-এর নবুওয়াতের পর আকাশ কঠোর পাহারা ও জ্বলন্ত উল্কাপিণ্ডে পরিপূর্ণ করে দেওয়া হয়েছে। এখন কেউ আড়ি পাততে গেলেই ওঁৎ পেতে থাকা উল্কাপিণ্ড এসে তাকে জ্বালিয়ে দেয়।",
       "jalalayn_covers": [
@@ -2909,7 +3213,9 @@
             "plain_text_raw": "وَأَنَّا",
             "root_token_raw": "/أنّ/",
             "norm": "وانا",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "এবং যে",
+            "site_arabic": "وَأَنَّا"
           },
           {
             "word_id": 73875,
@@ -2918,7 +3224,9 @@
             "plain_text_raw": "كُنَّا",
             "root_token_raw": "/كون/",
             "norm": "كنا",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "(আমরা)",
+            "site_arabic": "كُنَّا"
           },
           {
             "word_id": 73876,
@@ -2927,7 +3235,9 @@
             "plain_text_raw": "نَقْعُدُ",
             "root_token_raw": "/قعد/",
             "norm": "نقعد",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "আমরা বসতাম",
+            "site_arabic": "نَقْعُدُ"
           },
           {
             "word_id": 73877,
@@ -2936,7 +3246,9 @@
             "plain_text_raw": "مِنْهَا",
             "root_token_raw": "/مِن/",
             "norm": "منها",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "সেখানে",
+            "site_arabic": "مِنْهَا"
           },
           {
             "word_id": 73878,
@@ -2945,7 +3257,9 @@
             "plain_text_raw": "مَقَٰعِدَ",
             "root_token_raw": "/قعد/",
             "norm": "مقعد",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "আসনগুলোতে",
+            "site_arabic": "مَقَـٰعِدَ"
           },
           {
             "word_id": 73879,
@@ -2954,7 +3268,9 @@
             "plain_text_raw": "لِلسَّمْعِۖ",
             "root_token_raw": "/سمع/",
             "norm": "للسمعۖ",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "শুনার জন্য",
+            "site_arabic": "لِلسَّمْعِ ۖ"
           },
           {
             "word_id": 73880,
@@ -2963,7 +3279,9 @@
             "plain_text_raw": "فَمَن",
             "root_token_raw": "/مَن/",
             "norm": "فمن",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "যে কিন্তু",
+            "site_arabic": "فَمَن"
           },
           {
             "word_id": 73881,
@@ -2972,7 +3290,9 @@
             "plain_text_raw": "يَسْتَمِعِ",
             "root_token_raw": "/سمع/",
             "norm": "يستمع",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "শুনবে",
+            "site_arabic": "يَسْتَمِعِ"
           },
           {
             "word_id": 73882,
@@ -2981,7 +3301,9 @@
             "plain_text_raw": "ٱلْـَٔانَ",
             "root_token_raw": "/أون/",
             "norm": "الٔان",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "এখন",
+            "site_arabic": "ٱلْـَٔانَ"
           },
           {
             "word_id": 73883,
@@ -2990,7 +3312,9 @@
             "plain_text_raw": "يَجِدْ",
             "root_token_raw": "/وجد/",
             "norm": "يجد",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "সে পাবে",
+            "site_arabic": "يَجِدْ"
           },
           {
             "word_id": 73884,
@@ -2999,7 +3323,9 @@
             "plain_text_raw": "لَهُۥ",
             "root_token_raw": "/ل/",
             "norm": "لهۥ",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "তার জন্য",
+            "site_arabic": "لَهُۥ"
           },
           {
             "word_id": 73885,
@@ -3008,7 +3334,9 @@
             "plain_text_raw": "شِهَابࣰا",
             "root_token_raw": "/شهب/",
             "norm": "شهابࣰا",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "অগ্নিশিখা",
+            "site_arabic": "شِهَابًۭا"
           },
           {
             "word_id": 73886,
@@ -3017,7 +3345,9 @@
             "plain_text_raw": "رَّصَدࣰا",
             "root_token_raw": "/رصد/",
             "norm": "رصدࣰا",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "পেতে রাখা",
+            "site_arabic": "رَّصَدًۭا"
           }
         ]
       },
@@ -3068,7 +3398,9 @@
           "plain_text_raw": "وَأَنَّا",
           "root_token_raw": "/أنّ/",
           "norm": "وانا",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "এবং যে",
+          "site_arabic": "وَأَنَّا"
         },
         {
           "word_id": 73875,
@@ -3077,7 +3409,9 @@
           "plain_text_raw": "كُنَّا",
           "root_token_raw": "/كون/",
           "norm": "كنا",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "(আমরা)",
+          "site_arabic": "كُنَّا"
         },
         {
           "word_id": 73876,
@@ -3086,7 +3420,9 @@
           "plain_text_raw": "نَقْعُدُ",
           "root_token_raw": "/قعد/",
           "norm": "نقعد",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "আমরা বসতাম",
+          "site_arabic": "نَقْعُدُ"
         },
         {
           "word_id": 73877,
@@ -3095,7 +3431,9 @@
           "plain_text_raw": "مِنْهَا",
           "root_token_raw": "/مِن/",
           "norm": "منها",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "সেখানে",
+          "site_arabic": "مِنْهَا"
         },
         {
           "word_id": 73878,
@@ -3104,7 +3442,9 @@
           "plain_text_raw": "مَقَٰعِدَ",
           "root_token_raw": "/قعد/",
           "norm": "مقعد",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "আসনগুলোতে",
+          "site_arabic": "مَقَـٰعِدَ"
         },
         {
           "word_id": 73879,
@@ -3113,7 +3453,9 @@
           "plain_text_raw": "لِلسَّمْعِۖ",
           "root_token_raw": "/سمع/",
           "norm": "للسمعۖ",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "শুনার জন্য",
+          "site_arabic": "لِلسَّمْعِ ۖ"
         },
         {
           "word_id": 73880,
@@ -3122,7 +3464,9 @@
           "plain_text_raw": "فَمَن",
           "root_token_raw": "/مَن/",
           "norm": "فمن",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "যে কিন্তু",
+          "site_arabic": "فَمَن"
         },
         {
           "word_id": 73881,
@@ -3131,7 +3475,9 @@
           "plain_text_raw": "يَسْتَمِعِ",
           "root_token_raw": "/سمع/",
           "norm": "يستمع",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "শুনবে",
+          "site_arabic": "يَسْتَمِعِ"
         },
         {
           "word_id": 73882,
@@ -3140,7 +3486,9 @@
           "plain_text_raw": "ٱلْـَٔانَ",
           "root_token_raw": "/أون/",
           "norm": "الٔان",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "এখন",
+          "site_arabic": "ٱلْـَٔانَ"
         },
         {
           "word_id": 73883,
@@ -3149,7 +3497,9 @@
           "plain_text_raw": "يَجِدْ",
           "root_token_raw": "/وجد/",
           "norm": "يجد",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "সে পাবে",
+          "site_arabic": "يَجِدْ"
         },
         {
           "word_id": 73884,
@@ -3158,7 +3508,9 @@
           "plain_text_raw": "لَهُۥ",
           "root_token_raw": "/ل/",
           "norm": "لهۥ",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "তার জন্য",
+          "site_arabic": "لَهُۥ"
         },
         {
           "word_id": 73885,
@@ -3167,7 +3519,9 @@
           "plain_text_raw": "شِهَابࣰا",
           "root_token_raw": "/شهب/",
           "norm": "شهابࣰا",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "অগ্নিশিখা",
+          "site_arabic": "شِهَابًۭا"
         },
         {
           "word_id": 73886,
@@ -3176,14 +3530,16 @@
           "plain_text_raw": "رَّصَدࣰا",
           "root_token_raw": "/رصد/",
           "norm": "رصدࣰا",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "পেতে রাখা",
+          "site_arabic": "رَّصَدًۭا"
         }
       ],
       "bahouth_match_stats": {
-        "text": 0,
-        "order": 0,
-        "none": 13,
-        "site_total": 0,
+        "text": 10,
+        "order": 3,
+        "none": 0,
+        "site_total": 13,
         "bahouth_total": 13
       }
     },
@@ -3194,7 +3550,7 @@
       "ayah_bn": "১০",
       "text_uthmani": "وَأَنَّا لَا نَدْرِىٓ أَشَرٌّ أُرِيدَ بِمَن فِى ٱلْأَرْضِ أَمْ أَرَادَ بِهِمْ رَبُّهُمْ رَشَدًا",
       "text_simple": "وَأَنَّا لَا نَدْرِىٓ أَشَرٌّ أُرِيدَ بِمَن فِى ٱلْأَرْضِ أَمْ أَرَادَ بِهِمْ رَبُّهُمْ رَشَدًا",
-      "word_translation": "",
+      "word_translation": "**وَأَنَّا** এবং আমরা যে **لَا** না **نَدْرِىٓ** জানি আমরা **أَشَرٌّ** অকল্যাণ **أُرِيدَ** অভিপ্রেত **بِمَن** যারা সাথে **فِى** উপর **ٱلْأَرْضِ** যমীনের **أَمْ** কিম্বা **أَرَادَ** চান **بِهِمْ** তাদের সাথে **رَبُّهُمْ** তাদের রব **رَشَدًۭا** কল্যাণ",
       "translation": "(আয়াত ১০-এর মূল পাঠানুগ ভাবানুবাদ)",
       "jalalayn": "*[উৎস: আয়াত ৮–১০-এর যৌথ আলোচনা]*\n\n- **আয়াত ৮–১০:** «وَأَنَّا لَمَسْنَا السَّمَاءَ فَوَجَدْنَاهَا مُلِئَتْ حَرَسًا شَدِيدًا وَشُهُبًا وَأَنَّا كُنَّا نَقْعُدُ مِنْهَا مَقَاعِدَ لِلسَّمْعِ فَمَنْ يَسْتَمِعِ الْآنَ يَجِدْ لَهُ شِهَابًا رَصَدًا» مُرْتَصِدًا لَهُ لِيُحْرِقَهُ. ইতিপূর্বে আমরা আসমানের খবর শোনার জন্য বিভিন্ন ঘাটিতে বসতাম; কিন্তু মুহাম্মদ ﷺ-এর নবুওয়াতের পর আকাশ কঠোর পাহারা ও জ্বলন্ত উল্কাপিণ্ডে পরিপূর্ণ করে দেওয়া হয়েছে। এখন কেউ আড়ি পাততে গেলেই ওঁৎ পেতে থাকা উল্কাপিণ্ড এসে তাকে জ্বালিয়ে দেয়।",
       "jalalayn_covers": [
@@ -3369,7 +3725,9 @@
             "plain_text_raw": "وَأَنَّا",
             "root_token_raw": "/أنّ/",
             "norm": "وانا",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "এবং আমরা যে",
+            "site_arabic": "وَأَنَّا"
           },
           {
             "word_id": 73888,
@@ -3378,7 +3736,9 @@
             "plain_text_raw": "لَا",
             "root_token_raw": "/لا/",
             "norm": "لا",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "না",
+            "site_arabic": "لَا"
           },
           {
             "word_id": 73889,
@@ -3387,7 +3747,9 @@
             "plain_text_raw": "نَدْرِيٓ",
             "root_token_raw": "/دري/",
             "norm": "ندريٓ",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "জানি আমরা",
+            "site_arabic": "نَدْرِىٓ"
           },
           {
             "word_id": 73890,
@@ -3396,7 +3758,9 @@
             "plain_text_raw": "أَشَرٌّ",
             "root_token_raw": "/شرر/",
             "norm": "اشر",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "অকল্যাণ",
+            "site_arabic": "أَشَرٌّ"
           },
           {
             "word_id": 73891,
@@ -3405,7 +3769,9 @@
             "plain_text_raw": "أُرِيدَ",
             "root_token_raw": "/رود/",
             "norm": "اريد",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "অভিপ্রেত",
+            "site_arabic": "أُرِيدَ"
           },
           {
             "word_id": 73892,
@@ -3414,7 +3780,9 @@
             "plain_text_raw": "بِمَن",
             "root_token_raw": "/مَن/",
             "norm": "بمن",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "যারা সাথে",
+            "site_arabic": "بِمَن"
           },
           {
             "word_id": 73893,
@@ -3423,7 +3791,9 @@
             "plain_text_raw": "فِي",
             "root_token_raw": "/في/",
             "norm": "في",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "উপর",
+            "site_arabic": "فِى"
           },
           {
             "word_id": 73894,
@@ -3432,7 +3802,9 @@
             "plain_text_raw": "ٱلْأَرْضِ",
             "root_token_raw": "/أرض/",
             "norm": "الارض",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "যমীনের",
+            "site_arabic": "ٱلْأَرْضِ"
           },
           {
             "word_id": 73895,
@@ -3441,7 +3813,9 @@
             "plain_text_raw": "أَمْ",
             "root_token_raw": "/أم/",
             "norm": "ام",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "কিম্বা",
+            "site_arabic": "أَمْ"
           },
           {
             "word_id": 73896,
@@ -3450,7 +3824,9 @@
             "plain_text_raw": "أَرَادَ",
             "root_token_raw": "/رود/",
             "norm": "اراد",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "চান",
+            "site_arabic": "أَرَادَ"
           },
           {
             "word_id": 73897,
@@ -3459,7 +3835,9 @@
             "plain_text_raw": "بِهِمْ",
             "root_token_raw": "/ب/",
             "norm": "بهم",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "তাদের সাথে",
+            "site_arabic": "بِهِمْ"
           },
           {
             "word_id": 73898,
@@ -3468,7 +3846,9 @@
             "plain_text_raw": "رَبُّهُمْ",
             "root_token_raw": "/ربب/",
             "norm": "ربهم",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "তাদের রব",
+            "site_arabic": "رَبُّهُمْ"
           },
           {
             "word_id": 73899,
@@ -3477,7 +3857,9 @@
             "plain_text_raw": "رَشَدࣰا",
             "root_token_raw": "/رشد/",
             "norm": "رشدࣰا",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "কল্যাণ",
+            "site_arabic": "رَشَدًۭا"
           }
         ]
       },
@@ -3549,7 +3931,9 @@
           "plain_text_raw": "وَأَنَّا",
           "root_token_raw": "/أنّ/",
           "norm": "وانا",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "এবং আমরা যে",
+          "site_arabic": "وَأَنَّا"
         },
         {
           "word_id": 73888,
@@ -3558,7 +3942,9 @@
           "plain_text_raw": "لَا",
           "root_token_raw": "/لا/",
           "norm": "لا",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "না",
+          "site_arabic": "لَا"
         },
         {
           "word_id": 73889,
@@ -3567,7 +3953,9 @@
           "plain_text_raw": "نَدْرِيٓ",
           "root_token_raw": "/دري/",
           "norm": "ندريٓ",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "জানি আমরা",
+          "site_arabic": "نَدْرِىٓ"
         },
         {
           "word_id": 73890,
@@ -3576,7 +3964,9 @@
           "plain_text_raw": "أَشَرٌّ",
           "root_token_raw": "/شرر/",
           "norm": "اشر",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "অকল্যাণ",
+          "site_arabic": "أَشَرٌّ"
         },
         {
           "word_id": 73891,
@@ -3585,7 +3975,9 @@
           "plain_text_raw": "أُرِيدَ",
           "root_token_raw": "/رود/",
           "norm": "اريد",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "অভিপ্রেত",
+          "site_arabic": "أُرِيدَ"
         },
         {
           "word_id": 73892,
@@ -3594,7 +3986,9 @@
           "plain_text_raw": "بِمَن",
           "root_token_raw": "/مَن/",
           "norm": "بمن",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "যারা সাথে",
+          "site_arabic": "بِمَن"
         },
         {
           "word_id": 73893,
@@ -3603,7 +3997,9 @@
           "plain_text_raw": "فِي",
           "root_token_raw": "/في/",
           "norm": "في",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "উপর",
+          "site_arabic": "فِى"
         },
         {
           "word_id": 73894,
@@ -3612,7 +4008,9 @@
           "plain_text_raw": "ٱلْأَرْضِ",
           "root_token_raw": "/أرض/",
           "norm": "الارض",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "যমীনের",
+          "site_arabic": "ٱلْأَرْضِ"
         },
         {
           "word_id": 73895,
@@ -3621,7 +4019,9 @@
           "plain_text_raw": "أَمْ",
           "root_token_raw": "/أم/",
           "norm": "ام",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "কিম্বা",
+          "site_arabic": "أَمْ"
         },
         {
           "word_id": 73896,
@@ -3630,7 +4030,9 @@
           "plain_text_raw": "أَرَادَ",
           "root_token_raw": "/رود/",
           "norm": "اراد",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "চান",
+          "site_arabic": "أَرَادَ"
         },
         {
           "word_id": 73897,
@@ -3639,7 +4041,9 @@
           "plain_text_raw": "بِهِمْ",
           "root_token_raw": "/ب/",
           "norm": "بهم",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "তাদের সাথে",
+          "site_arabic": "بِهِمْ"
         },
         {
           "word_id": 73898,
@@ -3648,7 +4052,9 @@
           "plain_text_raw": "رَبُّهُمْ",
           "root_token_raw": "/ربب/",
           "norm": "ربهم",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "তাদের রব",
+          "site_arabic": "رَبُّهُمْ"
         },
         {
           "word_id": 73899,
@@ -3657,14 +4063,16 @@
           "plain_text_raw": "رَشَدࣰا",
           "root_token_raw": "/رشد/",
           "norm": "رشدࣰا",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "কল্যাণ",
+          "site_arabic": "رَشَدًۭا"
         }
       ],
       "bahouth_match_stats": {
-        "text": 0,
-        "order": 0,
-        "none": 13,
-        "site_total": 0,
+        "text": 12,
+        "order": 1,
+        "none": 0,
+        "site_total": 13,
         "bahouth_total": 13
       }
     },
@@ -3675,7 +4083,7 @@
       "ayah_bn": "১১",
       "text_uthmani": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًا",
       "text_simple": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًا",
-      "word_translation": "",
+      "word_translation": "**وَأَنَّا** এবং যে **مِنَّا** আমাদের মধ্যে (আছে) **ٱلصَّـٰلِحُونَ** সৎলোক (কিছু) **وَمِنَّا** আবার আমাদের **دُونَ** ছাড়াও (আছে) **ذَٰلِكَ ۖ** এ **كُنَّا** আমরা ছিলাম **طَرَآئِقَ** বিভিন্ন পথে **قِدَدًۭا** বিভক্ত",
       "translation": "(আয়াত ১১-এর মূল পাঠানুগ ভাবানুবাদ)",
       "jalalayn": "*[উৎস: আয়াত ১১–১৫-এর যৌথ আলোচনা]*\n\n- **আয়াত ১১–১৫:** «وَأَنَّا مِنَّا الصَّالِحُونَ وَمِنَّا دُونَ ذَلِكَ كُنَّا طَرَائِقَ قِدَدًا... فَمَنْ أَسْلَمَ فَأُولَئِكَ تَحَرَّوْا رَشَدًا وَأَمَّا الْقَاسِطُونَ فَكَانُوا لِجَهَنَّمَ حَطَبًا». জ্বিনদের মধ্যেও মানুষের মতো নেককার ও বদকার বিভিন্ন দল-মতের অস্তিত্ব রয়েছে। যারা ইসলাম গ্রহণ করে তারা হেদায়েতের ওপর প্রতিষ্ঠিত হয়, আর যারা কাফির ও সীমালঙ্ঘনকারী তারা জাহান্নামের জ্বালানি কাষ্ঠে পরিণত হবে।",
       "jalalayn_covers": [
@@ -3778,7 +4186,9 @@
             "plain_text_raw": "وَأَنَّا",
             "root_token_raw": "/أنّ/",
             "norm": "وانا",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "এবং যে",
+            "site_arabic": "وَأَنَّا"
           },
           {
             "word_id": 73901,
@@ -3787,7 +4197,9 @@
             "plain_text_raw": "مِنَّا",
             "root_token_raw": "/مِن/",
             "norm": "منا",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "আমাদের মধ্যে (আছে)",
+            "site_arabic": "مِنَّا"
           },
           {
             "word_id": 73902,
@@ -3796,7 +4208,9 @@
             "plain_text_raw": "ٱلصَّٰلِحُونَ",
             "root_token_raw": "/صلح/",
             "norm": "الصلحون",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "সৎলোক (কিছু)",
+            "site_arabic": "ٱلصَّـٰلِحُونَ"
           },
           {
             "word_id": 73903,
@@ -3805,7 +4219,9 @@
             "plain_text_raw": "وَمِنَّا",
             "root_token_raw": "/مِن/",
             "norm": "ومنا",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "আবার আমাদের",
+            "site_arabic": "وَمِنَّا"
           },
           {
             "word_id": 73904,
@@ -3814,7 +4230,9 @@
             "plain_text_raw": "دُونَ",
             "root_token_raw": "/دون/",
             "norm": "دون",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "ছাড়াও (আছে)",
+            "site_arabic": "دُونَ"
           },
           {
             "word_id": 73905,
@@ -3823,7 +4241,9 @@
             "plain_text_raw": "ذَٰلِكَۖ",
             "root_token_raw": "/ذا/",
             "norm": "ذلكۖ",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "এ",
+            "site_arabic": "ذَٰلِكَ ۖ"
           },
           {
             "word_id": 73906,
@@ -3832,7 +4252,9 @@
             "plain_text_raw": "كُنَّا",
             "root_token_raw": "/كون/",
             "norm": "كنا",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "আমরা ছিলাম",
+            "site_arabic": "كُنَّا"
           },
           {
             "word_id": 73907,
@@ -3841,7 +4263,9 @@
             "plain_text_raw": "طَرَآئِقَ",
             "root_token_raw": "/طرق/",
             "norm": "طرآئق",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "বিভিন্ন পথে",
+            "site_arabic": "طَرَآئِقَ"
           },
           {
             "word_id": 73908,
@@ -3850,7 +4274,9 @@
             "plain_text_raw": "قِدَدࣰا",
             "root_token_raw": "/قدد/",
             "norm": "قددࣰا",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "বিভক্ত",
+            "site_arabic": "قِدَدًۭا"
           }
         ]
       },
@@ -3908,7 +4334,9 @@
           "plain_text_raw": "وَأَنَّا",
           "root_token_raw": "/أنّ/",
           "norm": "وانا",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "এবং যে",
+          "site_arabic": "وَأَنَّا"
         },
         {
           "word_id": 73901,
@@ -3917,7 +4345,9 @@
           "plain_text_raw": "مِنَّا",
           "root_token_raw": "/مِن/",
           "norm": "منا",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "আমাদের মধ্যে (আছে)",
+          "site_arabic": "مِنَّا"
         },
         {
           "word_id": 73902,
@@ -3926,7 +4356,9 @@
           "plain_text_raw": "ٱلصَّٰلِحُونَ",
           "root_token_raw": "/صلح/",
           "norm": "الصلحون",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "সৎলোক (কিছু)",
+          "site_arabic": "ٱلصَّـٰلِحُونَ"
         },
         {
           "word_id": 73903,
@@ -3935,7 +4367,9 @@
           "plain_text_raw": "وَمِنَّا",
           "root_token_raw": "/مِن/",
           "norm": "ومنا",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "আবার আমাদের",
+          "site_arabic": "وَمِنَّا"
         },
         {
           "word_id": 73904,
@@ -3944,7 +4378,9 @@
           "plain_text_raw": "دُونَ",
           "root_token_raw": "/دون/",
           "norm": "دون",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "ছাড়াও (আছে)",
+          "site_arabic": "دُونَ"
         },
         {
           "word_id": 73905,
@@ -3953,7 +4389,9 @@
           "plain_text_raw": "ذَٰلِكَۖ",
           "root_token_raw": "/ذا/",
           "norm": "ذلكۖ",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "এ",
+          "site_arabic": "ذَٰلِكَ ۖ"
         },
         {
           "word_id": 73906,
@@ -3962,7 +4400,9 @@
           "plain_text_raw": "كُنَّا",
           "root_token_raw": "/كون/",
           "norm": "كنا",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "আমরা ছিলাম",
+          "site_arabic": "كُنَّا"
         },
         {
           "word_id": 73907,
@@ -3971,7 +4411,9 @@
           "plain_text_raw": "طَرَآئِقَ",
           "root_token_raw": "/طرق/",
           "norm": "طرآئق",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "বিভিন্ন পথে",
+          "site_arabic": "طَرَآئِقَ"
         },
         {
           "word_id": 73908,
@@ -3980,14 +4422,16 @@
           "plain_text_raw": "قِدَدࣰا",
           "root_token_raw": "/قدد/",
           "norm": "قددࣰا",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "বিভক্ত",
+          "site_arabic": "قِدَدًۭا"
         }
       ],
       "bahouth_match_stats": {
-        "text": 0,
-        "order": 0,
-        "none": 9,
-        "site_total": 0,
+        "text": 6,
+        "order": 3,
+        "none": 0,
+        "site_total": 9,
         "bahouth_total": 9
       }
     },
@@ -3998,7 +4442,7 @@
       "ayah_bn": "১২",
       "text_uthmani": "وَأَنَّا ظَنَنَّآ أَن لَّن نُّعْجِزَ ٱللَّهَ فِى ٱلْأَرْضِ وَلَن نُّعْجِزَهُۥ هَرَبًا",
       "text_simple": "وَأَنَّا ظَنَنَّآ أَن لَّن نُّعْجِزَ ٱللَّهَ فِى ٱلْأَرْضِ وَلَن نُّعْجِزَهُۥ هَرَبًا",
-      "word_translation": "",
+      "word_translation": "**وَأَنَّا** এবং আমরা যে **ظَنَنَّآ** আমরা ভেবেছিলাম **أَن** যে **لَّن** কখনও না **نُّعْجِزَ** আক্ষম আমরা কএওতে পারবো **ٱللَّهَ** আল্লাহকে **فِى** মধ্যে **ٱلْأَرْضِ** পৃথিবীর **وَلَن** এবং কখন না **نُّعْجِزَهُۥ** আমরা পরাভূত করতে পারবো তাঁকে **هَرَبًۭا** পলায়ন করে",
       "translation": "(আয়াত ১২-এর মূল পাঠানুগ ভাবানুবাদ)",
       "jalalayn": "*[উৎস: আয়াত ১১–১৫-এর যৌথ আলোচনা]*\n\n- **আয়াত ১১–১৫:** «وَأَنَّا مِنَّا الصَّالِحُونَ وَمِنَّا دُونَ ذَلِكَ كُنَّا طَرَائِقَ قِدَدًا... فَمَنْ أَسْلَمَ فَأُولَئِكَ تَحَرَّوْا رَشَدًا وَأَمَّا الْقَاسِطُونَ فَكَانُوا لِجَهَنَّمَ حَطَبًا». জ্বিনদের মধ্যেও মানুষের মতো নেককার ও বদকার বিভিন্ন দল-মতের অস্তিত্ব রয়েছে। যারা ইসলাম গ্রহণ করে তারা হেদায়েতের ওপর প্রতিষ্ঠিত হয়, আর যারা কাফির ও সীমালঙ্ঘনকারী তারা জাহান্নামের জ্বালানি কাষ্ঠে পরিণত হবে।",
       "jalalayn_covers": [
@@ -4101,7 +4545,9 @@
             "plain_text_raw": "وَأَنَّا",
             "root_token_raw": "/أنّ/",
             "norm": "وانا",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "এবং আমরা যে",
+            "site_arabic": "وَأَنَّا"
           },
           {
             "word_id": 73910,
@@ -4110,7 +4556,9 @@
             "plain_text_raw": "ظَنَنَّآ",
             "root_token_raw": "/ظنن/",
             "norm": "ظننآ",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "আমরা ভেবেছিলাম",
+            "site_arabic": "ظَنَنَّآ"
           },
           {
             "word_id": 73911,
@@ -4119,7 +4567,9 @@
             "plain_text_raw": "أَن",
             "root_token_raw": "/أن/",
             "norm": "ان",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "যে",
+            "site_arabic": "أَن"
           },
           {
             "word_id": 73912,
@@ -4128,7 +4578,9 @@
             "plain_text_raw": "لَّن",
             "root_token_raw": "/لن/",
             "norm": "لن",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "কখনও না",
+            "site_arabic": "لَّن"
           },
           {
             "word_id": 73913,
@@ -4137,7 +4589,9 @@
             "plain_text_raw": "نُّعْجِزَ",
             "root_token_raw": "/عجز/",
             "norm": "نعجز",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "আক্ষম আমরা কএওতে পারবো",
+            "site_arabic": "نُّعْجِزَ"
           },
           {
             "word_id": 73914,
@@ -4146,7 +4600,9 @@
             "plain_text_raw": "ٱللَّهَ",
             "root_token_raw": "/أله/",
             "norm": "الله",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "আল্লাহকে",
+            "site_arabic": "ٱللَّهَ"
           },
           {
             "word_id": 73915,
@@ -4155,7 +4611,9 @@
             "plain_text_raw": "فِي",
             "root_token_raw": "/في/",
             "norm": "في",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "মধ্যে",
+            "site_arabic": "فِى"
           },
           {
             "word_id": 73916,
@@ -4164,7 +4622,9 @@
             "plain_text_raw": "ٱلْأَرْضِ",
             "root_token_raw": "/أرض/",
             "norm": "الارض",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "পৃথিবীর",
+            "site_arabic": "ٱلْأَرْضِ"
           },
           {
             "word_id": 73917,
@@ -4173,7 +4633,9 @@
             "plain_text_raw": "وَلَن",
             "root_token_raw": "/لن/",
             "norm": "ولن",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "এবং কখন না",
+            "site_arabic": "وَلَن"
           },
           {
             "word_id": 73918,
@@ -4182,7 +4644,9 @@
             "plain_text_raw": "نُّعْجِزَهُۥ",
             "root_token_raw": "/عجز/",
             "norm": "نعجزهۥ",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "আমরা পরাভূত করতে পারবো তাঁকে",
+            "site_arabic": "نُّعْجِزَهُۥ"
           },
           {
             "word_id": 73919,
@@ -4191,7 +4655,9 @@
             "plain_text_raw": "هَرَبࣰا",
             "root_token_raw": "/هرب/",
             "norm": "هربࣰا",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "পলায়ন করে",
+            "site_arabic": "هَرَبًۭا"
           }
         ]
       },
@@ -4242,7 +4708,9 @@
           "plain_text_raw": "وَأَنَّا",
           "root_token_raw": "/أنّ/",
           "norm": "وانا",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "এবং আমরা যে",
+          "site_arabic": "وَأَنَّا"
         },
         {
           "word_id": 73910,
@@ -4251,7 +4719,9 @@
           "plain_text_raw": "ظَنَنَّآ",
           "root_token_raw": "/ظنن/",
           "norm": "ظننآ",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "আমরা ভেবেছিলাম",
+          "site_arabic": "ظَنَنَّآ"
         },
         {
           "word_id": 73911,
@@ -4260,7 +4730,9 @@
           "plain_text_raw": "أَن",
           "root_token_raw": "/أن/",
           "norm": "ان",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "যে",
+          "site_arabic": "أَن"
         },
         {
           "word_id": 73912,
@@ -4269,7 +4741,9 @@
           "plain_text_raw": "لَّن",
           "root_token_raw": "/لن/",
           "norm": "لن",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "কখনও না",
+          "site_arabic": "لَّن"
         },
         {
           "word_id": 73913,
@@ -4278,7 +4752,9 @@
           "plain_text_raw": "نُّعْجِزَ",
           "root_token_raw": "/عجز/",
           "norm": "نعجز",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "আক্ষম আমরা কএওতে পারবো",
+          "site_arabic": "نُّعْجِزَ"
         },
         {
           "word_id": 73914,
@@ -4287,7 +4763,9 @@
           "plain_text_raw": "ٱللَّهَ",
           "root_token_raw": "/أله/",
           "norm": "الله",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "আল্লাহকে",
+          "site_arabic": "ٱللَّهَ"
         },
         {
           "word_id": 73915,
@@ -4296,7 +4774,9 @@
           "plain_text_raw": "فِي",
           "root_token_raw": "/في/",
           "norm": "في",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "মধ্যে",
+          "site_arabic": "فِى"
         },
         {
           "word_id": 73916,
@@ -4305,7 +4785,9 @@
           "plain_text_raw": "ٱلْأَرْضِ",
           "root_token_raw": "/أرض/",
           "norm": "الارض",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "পৃথিবীর",
+          "site_arabic": "ٱلْأَرْضِ"
         },
         {
           "word_id": 73917,
@@ -4314,7 +4796,9 @@
           "plain_text_raw": "وَلَن",
           "root_token_raw": "/لن/",
           "norm": "ولن",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "এবং কখন না",
+          "site_arabic": "وَلَن"
         },
         {
           "word_id": 73918,
@@ -4323,7 +4807,9 @@
           "plain_text_raw": "نُّعْجِزَهُۥ",
           "root_token_raw": "/عجز/",
           "norm": "نعجزهۥ",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "আমরা পরাভূত করতে পারবো তাঁকে",
+          "site_arabic": "نُّعْجِزَهُۥ"
         },
         {
           "word_id": 73919,
@@ -4332,14 +4818,16 @@
           "plain_text_raw": "هَرَبࣰا",
           "root_token_raw": "/هرب/",
           "norm": "هربࣰا",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "পলায়ন করে",
+          "site_arabic": "هَرَبًۭا"
         }
       ],
       "bahouth_match_stats": {
-        "text": 0,
-        "order": 0,
-        "none": 11,
-        "site_total": 0,
+        "text": 9,
+        "order": 2,
+        "none": 0,
+        "site_total": 11,
         "bahouth_total": 11
       }
     },
@@ -4350,7 +4838,7 @@
       "ayah_bn": "১৩",
       "text_uthmani": "وَأَنَّا لَمَّا سَمِعْنَا ٱلْهُدَىٰٓ ءَامَنَّا بِهِۦ ۖ فَمَن يُؤْمِنۢ بِرَبِّهِۦ فَلَا يَخَافُ بَخْسًا وَلَا رَهَقًا",
       "text_simple": "وَأَنَّا لَمَّا سَمِعْنَا ٱلْهُدَىٰٓ ءَامَنَّا بِهِۦ ۖ فَمَن يُؤْمِنۢ بِرَبِّهِۦ فَلَا يَخَافُ بَخْسًا وَلَا رَهَقًا",
-      "word_translation": "",
+      "word_translation": "**وَأَنَّا** এবং আমরা যে **لَمَّا** যখন **سَمِعْنَا** আমরা শুনেছি **ٱلْهُدَىٰٓ** হেদায়াত **ءَامَنَّا** আমরা ঈমান এনেছি **بِهِۦ ۖ** তার উপর **فَمَن** যে অতএব **يُؤْمِنۢ** ঈমান আনবে **بِرَبِّهِۦ** তার রবের উপর **فَلَا** না অতএব **يَخَافُ** সে ভয় করবে **بَخْسًۭا** অবিচারের **وَلَا** এবং না **رَهَقًۭا** জুলুমের",
       "translation": "(আয়াত ১৩-এর মূল পাঠানুগ ভাবানুবাদ)",
       "jalalayn": "*[উৎস: আয়াত ১১–১৫-এর যৌথ আলোচনা]*\n\n- **আয়াত ১১–১৫:** «وَأَنَّا مِنَّا الصَّالِحُونَ وَمِنَّا دُونَ ذَلِكَ كُنَّا طَرَائِقَ قِدَدًا... فَمَنْ أَسْلَمَ فَأُولَئِكَ تَحَرَّوْا رَشَدًا وَأَمَّا الْقَاسِطُونَ فَكَانُوا لِجَهَنَّمَ حَطَبًا». জ্বিনদের মধ্যেও মানুষের মতো নেককার ও বদকার বিভিন্ন দল-মতের অস্তিত্ব রয়েছে। যারা ইসলাম গ্রহণ করে তারা হেদায়েতের ওপর প্রতিষ্ঠিত হয়, আর যারা কাফির ও সীমালঙ্ঘনকারী তারা জাহান্নামের জ্বালানি কাষ্ঠে পরিণত হবে।",
       "jalalayn_covers": [
@@ -4489,7 +4977,9 @@
             "plain_text_raw": "وَأَنَّا",
             "root_token_raw": "/أنّ/",
             "norm": "وانا",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "এবং আমরা যে",
+            "site_arabic": "وَأَنَّا"
           },
           {
             "word_id": 73921,
@@ -4498,7 +4988,9 @@
             "plain_text_raw": "لَمَّا",
             "root_token_raw": "/لما/",
             "norm": "لما",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "যখন",
+            "site_arabic": "لَمَّا"
           },
           {
             "word_id": 73922,
@@ -4507,7 +4999,9 @@
             "plain_text_raw": "سَمِعْنَا",
             "root_token_raw": "/سمع/",
             "norm": "سمعنا",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "আমরা শুনেছি",
+            "site_arabic": "سَمِعْنَا"
           },
           {
             "word_id": 73923,
@@ -4516,7 +5010,9 @@
             "plain_text_raw": "ٱلْهُدَىٰٓ",
             "root_token_raw": "/هدي/",
             "norm": "الهديٓ",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "হেদায়াত",
+            "site_arabic": "ٱلْهُدَىٰٓ"
           },
           {
             "word_id": 73924,
@@ -4525,7 +5021,9 @@
             "plain_text_raw": "ءَامَنَّا",
             "root_token_raw": "/أمن/",
             "norm": "ءامنا",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "আমরা ঈমান এনেছি",
+            "site_arabic": "ءَامَنَّا"
           },
           {
             "word_id": 73925,
@@ -4534,7 +5032,9 @@
             "plain_text_raw": "بِهِۦۖ",
             "root_token_raw": "/ب/",
             "norm": "بهۦۖ",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "তার উপর",
+            "site_arabic": "بِهِۦ ۖ"
           },
           {
             "word_id": 73926,
@@ -4543,7 +5043,9 @@
             "plain_text_raw": "فَمَن",
             "root_token_raw": "/مَن/",
             "norm": "فمن",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "যে অতএব",
+            "site_arabic": "فَمَن"
           },
           {
             "word_id": 73927,
@@ -4552,7 +5054,9 @@
             "plain_text_raw": "يُؤْمِنۢ",
             "root_token_raw": "/أمن/",
             "norm": "يؤمنۢ",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "ঈমান আনবে",
+            "site_arabic": "يُؤْمِنۢ"
           },
           {
             "word_id": 73928,
@@ -4561,7 +5065,9 @@
             "plain_text_raw": "بِرَبِّهِۦ",
             "root_token_raw": "/ربب/",
             "norm": "بربهۦ",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "তার রবের উপর",
+            "site_arabic": "بِرَبِّهِۦ"
           },
           {
             "word_id": 73929,
@@ -4570,7 +5076,9 @@
             "plain_text_raw": "فَلَا",
             "root_token_raw": "/لا/",
             "norm": "فلا",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "না অতএব",
+            "site_arabic": "فَلَا"
           },
           {
             "word_id": 73930,
@@ -4579,7 +5087,9 @@
             "plain_text_raw": "يَخَافُ",
             "root_token_raw": "/خوف/",
             "norm": "يخاف",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "সে ভয় করবে",
+            "site_arabic": "يَخَافُ"
           },
           {
             "word_id": 73931,
@@ -4588,7 +5098,9 @@
             "plain_text_raw": "بَخْسࣰا",
             "root_token_raw": "/بخس/",
             "norm": "بخسࣰا",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "অবিচারের",
+            "site_arabic": "بَخْسًۭا"
           },
           {
             "word_id": 73932,
@@ -4597,7 +5109,9 @@
             "plain_text_raw": "وَلَا",
             "root_token_raw": "/لا/",
             "norm": "ولا",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "এবং না",
+            "site_arabic": "وَلَا"
           },
           {
             "word_id": 73933,
@@ -4606,7 +5120,9 @@
             "plain_text_raw": "رَهَقࣰا",
             "root_token_raw": "/رهق/",
             "norm": "رهقࣰا",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "জুলুমের",
+            "site_arabic": "رَهَقًۭا"
           }
         ]
       },
@@ -4678,7 +5194,9 @@
           "plain_text_raw": "وَأَنَّا",
           "root_token_raw": "/أنّ/",
           "norm": "وانا",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "এবং আমরা যে",
+          "site_arabic": "وَأَنَّا"
         },
         {
           "word_id": 73921,
@@ -4687,7 +5205,9 @@
           "plain_text_raw": "لَمَّا",
           "root_token_raw": "/لما/",
           "norm": "لما",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "যখন",
+          "site_arabic": "لَمَّا"
         },
         {
           "word_id": 73922,
@@ -4696,7 +5216,9 @@
           "plain_text_raw": "سَمِعْنَا",
           "root_token_raw": "/سمع/",
           "norm": "سمعنا",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "আমরা শুনেছি",
+          "site_arabic": "سَمِعْنَا"
         },
         {
           "word_id": 73923,
@@ -4705,7 +5227,9 @@
           "plain_text_raw": "ٱلْهُدَىٰٓ",
           "root_token_raw": "/هدي/",
           "norm": "الهديٓ",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "হেদায়াত",
+          "site_arabic": "ٱلْهُدَىٰٓ"
         },
         {
           "word_id": 73924,
@@ -4714,7 +5238,9 @@
           "plain_text_raw": "ءَامَنَّا",
           "root_token_raw": "/أمن/",
           "norm": "ءامنا",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "আমরা ঈমান এনেছি",
+          "site_arabic": "ءَامَنَّا"
         },
         {
           "word_id": 73925,
@@ -4723,7 +5249,9 @@
           "plain_text_raw": "بِهِۦۖ",
           "root_token_raw": "/ب/",
           "norm": "بهۦۖ",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "তার উপর",
+          "site_arabic": "بِهِۦ ۖ"
         },
         {
           "word_id": 73926,
@@ -4732,7 +5260,9 @@
           "plain_text_raw": "فَمَن",
           "root_token_raw": "/مَن/",
           "norm": "فمن",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "যে অতএব",
+          "site_arabic": "فَمَن"
         },
         {
           "word_id": 73927,
@@ -4741,7 +5271,9 @@
           "plain_text_raw": "يُؤْمِنۢ",
           "root_token_raw": "/أمن/",
           "norm": "يؤمنۢ",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "ঈমান আনবে",
+          "site_arabic": "يُؤْمِنۢ"
         },
         {
           "word_id": 73928,
@@ -4750,7 +5282,9 @@
           "plain_text_raw": "بِرَبِّهِۦ",
           "root_token_raw": "/ربب/",
           "norm": "بربهۦ",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "তার রবের উপর",
+          "site_arabic": "بِرَبِّهِۦ"
         },
         {
           "word_id": 73929,
@@ -4759,7 +5293,9 @@
           "plain_text_raw": "فَلَا",
           "root_token_raw": "/لا/",
           "norm": "فلا",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "না অতএব",
+          "site_arabic": "فَلَا"
         },
         {
           "word_id": 73930,
@@ -4768,7 +5304,9 @@
           "plain_text_raw": "يَخَافُ",
           "root_token_raw": "/خوف/",
           "norm": "يخاف",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "সে ভয় করবে",
+          "site_arabic": "يَخَافُ"
         },
         {
           "word_id": 73931,
@@ -4777,7 +5315,9 @@
           "plain_text_raw": "بَخْسࣰا",
           "root_token_raw": "/بخس/",
           "norm": "بخسࣰا",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "অবিচারের",
+          "site_arabic": "بَخْسًۭا"
         },
         {
           "word_id": 73932,
@@ -4786,7 +5326,9 @@
           "plain_text_raw": "وَلَا",
           "root_token_raw": "/لا/",
           "norm": "ولا",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "এবং না",
+          "site_arabic": "وَلَا"
         },
         {
           "word_id": 73933,
@@ -4795,14 +5337,16 @@
           "plain_text_raw": "رَهَقࣰا",
           "root_token_raw": "/رهق/",
           "norm": "رهقࣰا",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "জুলুমের",
+          "site_arabic": "رَهَقًۭا"
         }
       ],
       "bahouth_match_stats": {
-        "text": 0,
-        "order": 0,
-        "none": 14,
-        "site_total": 0,
+        "text": 11,
+        "order": 3,
+        "none": 0,
+        "site_total": 14,
         "bahouth_total": 14
       }
     },
@@ -4813,7 +5357,7 @@
       "ayah_bn": "১৪",
       "text_uthmani": "وَأَنَّا مِنَّا ٱلْمُسْلِمُونَ وَمِنَّا ٱلْقَـٰسِطُونَ ۖ فَمَنْ أَسْلَمَ فَأُو۟لَـٰٓئِكَ تَحَرَّوْا۟ رَشَدًا",
       "text_simple": "وَأَنَّا مِنَّا ٱلْمُسْلِمُونَ وَمِنَّا ٱلْقَـٰسِطُونَ ۖ فَمَنْ أَسْلَمَ فَأُو۟لَـٰٓئِكَ تَحَرَّوْا۟ رَشَدًا",
-      "word_translation": "",
+      "word_translation": "**وَأَنَّا** এবং যে **مِنَّا** আমাদের মধ্যে **ٱلْمُسْلِمُونَ** মুসলমান (আছে) **وَمِنَّا** আবার আমাদের মধ্যে **ٱلْقَـٰسِطُونَ ۖ** সত্যবিমুখও (আছে) **فَمَنْ** যে অতএব **أَسْلَمَ** ইসলাম গ্রহণও করেছে **فَأُو۟لَـٰٓئِكَ** ঐসব লোক তবে **تَحَرَّوْا۟** বেছে নিয়েছে **رَشَدًۭا** সত্য পথ",
       "translation": "(আয়াত ১৪-এর মূল পাঠানুগ ভাবানুবাদ)",
       "jalalayn": "*[উৎস: আয়াত ১১–১৫-এর যৌথ আলোচনা]*\n\n- **আয়াত ১১–১৫:** «وَأَنَّا مِنَّا الصَّالِحُونَ وَمِنَّا دُونَ ذَلِكَ كُنَّا طَرَائِقَ قِدَدًا... فَمَنْ أَسْلَمَ فَأُولَئِكَ تَحَرَّوْا رَشَدًا وَأَمَّا الْقَاسِطُونَ فَكَانُوا لِجَهَنَّمَ حَطَبًا». জ্বিনদের মধ্যেও মানুষের মতো নেককার ও বদকার বিভিন্ন দল-মতের অস্তিত্ব রয়েছে। যারা ইসলাম গ্রহণ করে তারা হেদায়েতের ওপর প্রতিষ্ঠিত হয়, আর যারা কাফির ও সীমালঙ্ঘনকারী তারা জাহান্নামের জ্বালানি কাষ্ঠে পরিণত হবে।",
       "jalalayn_covers": [
@@ -4916,7 +5460,9 @@
             "plain_text_raw": "وَأَنَّا",
             "root_token_raw": "/أنّ/",
             "norm": "وانا",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "এবং যে",
+            "site_arabic": "وَأَنَّا"
           },
           {
             "word_id": 73935,
@@ -4925,7 +5471,9 @@
             "plain_text_raw": "مِنَّا",
             "root_token_raw": "/مِن/",
             "norm": "منا",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "আমাদের মধ্যে",
+            "site_arabic": "مِنَّا"
           },
           {
             "word_id": 73936,
@@ -4934,7 +5482,9 @@
             "plain_text_raw": "ٱلْمُسْلِمُونَ",
             "root_token_raw": "/سلم/",
             "norm": "المسلمون",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "মুসলমান (আছে)",
+            "site_arabic": "ٱلْمُسْلِمُونَ"
           },
           {
             "word_id": 73937,
@@ -4943,7 +5493,9 @@
             "plain_text_raw": "وَمِنَّا",
             "root_token_raw": "/مِن/",
             "norm": "ومنا",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "আবার আমাদের মধ্যে",
+            "site_arabic": "وَمِنَّا"
           },
           {
             "word_id": 73938,
@@ -4952,7 +5504,9 @@
             "plain_text_raw": "ٱلْقَٰسِطُونَۖ",
             "root_token_raw": "/قسط/",
             "norm": "القسطونۖ",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "সত্যবিমুখও (আছে)",
+            "site_arabic": "ٱلْقَـٰسِطُونَ ۖ"
           },
           {
             "word_id": 73939,
@@ -4961,7 +5515,9 @@
             "plain_text_raw": "فَمَنْ",
             "root_token_raw": "/مَن/",
             "norm": "فمن",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "যে অতএব",
+            "site_arabic": "فَمَنْ"
           },
           {
             "word_id": 73940,
@@ -4970,7 +5526,9 @@
             "plain_text_raw": "أَسْلَمَ",
             "root_token_raw": "/سلم/",
             "norm": "اسلم",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "ইসলাম গ্রহণও করেছে",
+            "site_arabic": "أَسْلَمَ"
           },
           {
             "word_id": 73941,
@@ -4979,7 +5537,9 @@
             "plain_text_raw": "فَأُو۟لَٰٓئِكَ",
             "root_token_raw": "/أولاء/",
             "norm": "فاو۟لٓئك",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "ঐসব লোক তবে",
+            "site_arabic": "فَأُو۟لَـٰٓئِكَ"
           },
           {
             "word_id": 73942,
@@ -4988,7 +5548,9 @@
             "plain_text_raw": "تَحَرَّوْا۟",
             "root_token_raw": "/حري/",
             "norm": "تحروا۟",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "বেছে নিয়েছে",
+            "site_arabic": "تَحَرَّوْا۟"
           },
           {
             "word_id": 73943,
@@ -4997,7 +5559,9 @@
             "plain_text_raw": "رَشَدࣰا",
             "root_token_raw": "/رشد/",
             "norm": "رشدࣰا",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "সত্য পথ",
+            "site_arabic": "رَشَدًۭا"
           }
         ]
       },
@@ -5048,7 +5612,9 @@
           "plain_text_raw": "وَأَنَّا",
           "root_token_raw": "/أنّ/",
           "norm": "وانا",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "এবং যে",
+          "site_arabic": "وَأَنَّا"
         },
         {
           "word_id": 73935,
@@ -5057,7 +5623,9 @@
           "plain_text_raw": "مِنَّا",
           "root_token_raw": "/مِن/",
           "norm": "منا",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "আমাদের মধ্যে",
+          "site_arabic": "مِنَّا"
         },
         {
           "word_id": 73936,
@@ -5066,7 +5634,9 @@
           "plain_text_raw": "ٱلْمُسْلِمُونَ",
           "root_token_raw": "/سلم/",
           "norm": "المسلمون",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "মুসলমান (আছে)",
+          "site_arabic": "ٱلْمُسْلِمُونَ"
         },
         {
           "word_id": 73937,
@@ -5075,7 +5645,9 @@
           "plain_text_raw": "وَمِنَّا",
           "root_token_raw": "/مِن/",
           "norm": "ومنا",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "আবার আমাদের মধ্যে",
+          "site_arabic": "وَمِنَّا"
         },
         {
           "word_id": 73938,
@@ -5084,7 +5656,9 @@
           "plain_text_raw": "ٱلْقَٰسِطُونَۖ",
           "root_token_raw": "/قسط/",
           "norm": "القسطونۖ",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "সত্যবিমুখও (আছে)",
+          "site_arabic": "ٱلْقَـٰسِطُونَ ۖ"
         },
         {
           "word_id": 73939,
@@ -5093,7 +5667,9 @@
           "plain_text_raw": "فَمَنْ",
           "root_token_raw": "/مَن/",
           "norm": "فمن",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "যে অতএব",
+          "site_arabic": "فَمَنْ"
         },
         {
           "word_id": 73940,
@@ -5102,7 +5678,9 @@
           "plain_text_raw": "أَسْلَمَ",
           "root_token_raw": "/سلم/",
           "norm": "اسلم",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "ইসলাম গ্রহণও করেছে",
+          "site_arabic": "أَسْلَمَ"
         },
         {
           "word_id": 73941,
@@ -5111,7 +5689,9 @@
           "plain_text_raw": "فَأُو۟لَٰٓئِكَ",
           "root_token_raw": "/أولاء/",
           "norm": "فاو۟لٓئك",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "ঐসব লোক তবে",
+          "site_arabic": "فَأُو۟لَـٰٓئِكَ"
         },
         {
           "word_id": 73942,
@@ -5120,7 +5700,9 @@
           "plain_text_raw": "تَحَرَّوْا۟",
           "root_token_raw": "/حري/",
           "norm": "تحروا۟",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "বেছে নিয়েছে",
+          "site_arabic": "تَحَرَّوْا۟"
         },
         {
           "word_id": 73943,
@@ -5129,14 +5711,16 @@
           "plain_text_raw": "رَشَدࣰا",
           "root_token_raw": "/رشد/",
           "norm": "رشدࣰا",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "সত্য পথ",
+          "site_arabic": "رَشَدًۭا"
         }
       ],
       "bahouth_match_stats": {
-        "text": 0,
-        "order": 0,
-        "none": 10,
-        "site_total": 0,
+        "text": 8,
+        "order": 2,
+        "none": 0,
+        "site_total": 10,
         "bahouth_total": 10
       }
     },
@@ -5147,7 +5731,7 @@
       "ayah_bn": "১৫",
       "text_uthmani": "وَأَمَّا ٱلْقَـٰسِطُونَ فَكَانُوا۟ لِجَهَنَّمَ حَطَبًا",
       "text_simple": "وَأَمَّا ٱلْقَـٰسِطُونَ فَكَانُوا۟ لِجَهَنَّمَ حَطَبًا",
-      "word_translation": "",
+      "word_translation": "**وَأَمَّا** অপরপক্ষে **ٱلْقَـٰسِطُونَ** সত্য বিমুখরা **فَكَانُوا۟** তারা অতঃপর হলো **لِجَهَنَّمَ** জাহান্নামের জন্য **حَطَبًۭا** ইন্ধন\"",
       "translation": "(আয়াত ১৫-এর মূল পাঠানুগ ভাবানুবাদ)",
       "jalalayn": "*[উৎস: আয়াত ১১–১৫-এর যৌথ আলোচনা]*\n\n- **আয়াত ১১–১৫:** «وَأَنَّا مِنَّا الصَّالِحُونَ وَمِنَّا دُونَ ذَلِكَ كُنَّا طَرَائِقَ قِدَدًا... فَمَنْ أَسْلَمَ فَأُولَئِكَ تَحَرَّوْا رَشَدًا وَأَمَّا الْقَاسِطُونَ فَكَانُوا لِجَهَنَّمَ حَطَبًا». জ্বিনদের মধ্যেও মানুষের মতো নেককার ও বদকার বিভিন্ন দল-মতের অস্তিত্ব রয়েছে। যারা ইসলাম গ্রহণ করে তারা হেদায়েতের ওপর প্রতিষ্ঠিত হয়, আর যারা কাফির ও সীমালঙ্ঘনকারী তারা জাহান্নামের জ্বালানি কাষ্ঠে পরিণত হবে।",
       "jalalayn_covers": [
@@ -5208,7 +5792,9 @@
             "plain_text_raw": "وَأَمَّا",
             "root_token_raw": "/أما/",
             "norm": "واما",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "অপরপক্ষে",
+            "site_arabic": "وَأَمَّا"
           },
           {
             "word_id": 73945,
@@ -5217,7 +5803,9 @@
             "plain_text_raw": "ٱلْقَٰسِطُونَ",
             "root_token_raw": "/قسط/",
             "norm": "القسطون",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "সত্য বিমুখরা",
+            "site_arabic": "ٱلْقَـٰسِطُونَ"
           },
           {
             "word_id": 73946,
@@ -5226,7 +5814,9 @@
             "plain_text_raw": "فَكَانُوا۟",
             "root_token_raw": "/كون/",
             "norm": "فكانوا۟",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "তারা অতঃপর হলো",
+            "site_arabic": "فَكَانُوا۟"
           },
           {
             "word_id": 73947,
@@ -5235,7 +5825,9 @@
             "plain_text_raw": "لِجَهَنَّمَ",
             "root_token_raw": "/جهنم/",
             "norm": "لجهنم",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "জাহান্নামের জন্য",
+            "site_arabic": "لِجَهَنَّمَ"
           },
           {
             "word_id": 73948,
@@ -5244,7 +5836,9 @@
             "plain_text_raw": "حَطَبࣰا",
             "root_token_raw": "/حطب/",
             "norm": "حطبࣰا",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "ইন্ধন\"",
+            "site_arabic": "حَطَبًۭا"
           }
         ]
       },
@@ -5281,7 +5875,9 @@
           "plain_text_raw": "وَأَمَّا",
           "root_token_raw": "/أما/",
           "norm": "واما",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "অপরপক্ষে",
+          "site_arabic": "وَأَمَّا"
         },
         {
           "word_id": 73945,
@@ -5290,7 +5886,9 @@
           "plain_text_raw": "ٱلْقَٰسِطُونَ",
           "root_token_raw": "/قسط/",
           "norm": "القسطون",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "সত্য বিমুখরা",
+          "site_arabic": "ٱلْقَـٰسِطُونَ"
         },
         {
           "word_id": 73946,
@@ -5299,7 +5897,9 @@
           "plain_text_raw": "فَكَانُوا۟",
           "root_token_raw": "/كون/",
           "norm": "فكانوا۟",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "তারা অতঃপর হলো",
+          "site_arabic": "فَكَانُوا۟"
         },
         {
           "word_id": 73947,
@@ -5308,7 +5908,9 @@
           "plain_text_raw": "لِجَهَنَّمَ",
           "root_token_raw": "/جهنم/",
           "norm": "لجهنم",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "জাহান্নামের জন্য",
+          "site_arabic": "لِجَهَنَّمَ"
         },
         {
           "word_id": 73948,
@@ -5317,14 +5919,16 @@
           "plain_text_raw": "حَطَبࣰا",
           "root_token_raw": "/حطب/",
           "norm": "حطبࣰا",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "ইন্ধন\"",
+          "site_arabic": "حَطَبًۭا"
         }
       ],
       "bahouth_match_stats": {
-        "text": 0,
-        "order": 0,
-        "none": 5,
-        "site_total": 0,
+        "text": 4,
+        "order": 1,
+        "none": 0,
+        "site_total": 5,
         "bahouth_total": 5
       }
     },
@@ -5335,7 +5939,7 @@
       "ayah_bn": "১৬",
       "text_uthmani": "وَأَلَّوِ ٱسْتَقَـٰمُوا۟ عَلَى ٱلطَّرِيقَةِ لَأَسْقَيْنَـٰهُم مَّآءً غَدَقًا",
       "text_simple": "وَأَلَّوِ ٱسْتَقَـٰمُوا۟ عَلَى ٱلطَّرِيقَةِ لَأَسْقَيْنَـٰهُم مَّآءً غَدَقًا",
-      "word_translation": "",
+      "word_translation": "**وَأَلَّوِ** এবং যদি **ٱسْتَقَـٰمُوا۟** তারা দৃঢ় থাকতো **عَلَى** উপর **ٱلطَّرِيقَةِ** সত্য পথের **لَأَسْقَيْنَـٰهُم** তাদের আমরা পান অবশ্যই করাতাম **مَّآءً** পানি **غَدَقًۭا** প্রচুর",
       "translation": "(আয়াত ১৬-এর মূল পাঠানুগ ভাবানুবাদ)",
       "jalalayn": "*[উৎস: আয়াত ১৬–১৯-এর যৌথ আলোচনা]*\n\n- **আয়াত ১৬–১৯:** «وَأَنَّ الْمَسَاجِدَ لِلَّهِ فَلَا تَدْعُوا مَعَ اللَّهِ أَحَدًا وَأَنَّهُ لَمَّا قَامَ عَبْدُ اللَّهِ يَدْعُوهُ كَادُوا يَكُونُونَ عَلَيْهِ لِبَدًا» جَمَاعَاتٍ مُتَرَاكِبِينَ حِرْصًا عَلَى سَمَاعِ الْقُرْآنِ. নিশ্চয়ই সকল সিজদার স্থান ও মসজিদ একমাত্র আল্লাহর জন্য; সেখানে অন্য কাউকে ডাকবে না। আর আল্লাহর বান্দা মুহাম্মদ ﷺ যখন সালাতে কুরআন পাঠ করছিলেন, তখন জ্বিনরা তাঁর চারিপাশে পশমের স্তূপের মতো উপচে পড়ে ভিড় জমিয়েছিল।",
       "jalalayn_covers": [
@@ -5450,7 +6054,9 @@
             "plain_text_raw": "وَأَلَّوِ",
             "root_token_raw": "/أن/لو/",
             "norm": "والو",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "এবং যদি",
+            "site_arabic": "وَأَلَّوِ"
           },
           {
             "word_id": 73950,
@@ -5459,7 +6065,9 @@
             "plain_text_raw": "ٱسْتَقَٰمُوا۟",
             "root_token_raw": "/قوم/",
             "norm": "استقموا۟",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "তারা দৃঢ় থাকতো",
+            "site_arabic": "ٱسْتَقَـٰمُوا۟"
           },
           {
             "word_id": 73951,
@@ -5468,7 +6076,9 @@
             "plain_text_raw": "عَلَى",
             "root_token_raw": "/على/",
             "norm": "علي",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "উপর",
+            "site_arabic": "عَلَى"
           },
           {
             "word_id": 73952,
@@ -5477,7 +6087,9 @@
             "plain_text_raw": "ٱلطَّرِيقَةِ",
             "root_token_raw": "/طرق/",
             "norm": "الطريقه",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "সত্য পথের",
+            "site_arabic": "ٱلطَّرِيقَةِ"
           },
           {
             "word_id": 73953,
@@ -5486,7 +6098,9 @@
             "plain_text_raw": "لَأَسْقَيْنَٰهُم",
             "root_token_raw": "/سقي/",
             "norm": "لاسقينهم",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "তাদের আমরা পান অবশ্যই করাতাম",
+            "site_arabic": "لَأَسْقَيْنَـٰهُم"
           },
           {
             "word_id": 73954,
@@ -5495,7 +6109,9 @@
             "plain_text_raw": "مَّآءً",
             "root_token_raw": "/موه/",
             "norm": "مآء",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "পানি",
+            "site_arabic": "مَّآءً"
           },
           {
             "word_id": 73955,
@@ -5504,7 +6120,9 @@
             "plain_text_raw": "غَدَقࣰا",
             "root_token_raw": "/غدق/",
             "norm": "غدقࣰا",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "প্রচুর",
+            "site_arabic": "غَدَقًۭا"
           }
         ]
       },
@@ -5569,7 +6187,9 @@
           "plain_text_raw": "وَأَلَّوِ",
           "root_token_raw": "/أن/لو/",
           "norm": "والو",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "এবং যদি",
+          "site_arabic": "وَأَلَّوِ"
         },
         {
           "word_id": 73950,
@@ -5578,7 +6198,9 @@
           "plain_text_raw": "ٱسْتَقَٰمُوا۟",
           "root_token_raw": "/قوم/",
           "norm": "استقموا۟",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "তারা দৃঢ় থাকতো",
+          "site_arabic": "ٱسْتَقَـٰمُوا۟"
         },
         {
           "word_id": 73951,
@@ -5587,7 +6209,9 @@
           "plain_text_raw": "عَلَى",
           "root_token_raw": "/على/",
           "norm": "علي",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "উপর",
+          "site_arabic": "عَلَى"
         },
         {
           "word_id": 73952,
@@ -5596,7 +6220,9 @@
           "plain_text_raw": "ٱلطَّرِيقَةِ",
           "root_token_raw": "/طرق/",
           "norm": "الطريقه",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "সত্য পথের",
+          "site_arabic": "ٱلطَّرِيقَةِ"
         },
         {
           "word_id": 73953,
@@ -5605,7 +6231,9 @@
           "plain_text_raw": "لَأَسْقَيْنَٰهُم",
           "root_token_raw": "/سقي/",
           "norm": "لاسقينهم",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "তাদের আমরা পান অবশ্যই করাতাম",
+          "site_arabic": "لَأَسْقَيْنَـٰهُم"
         },
         {
           "word_id": 73954,
@@ -5614,7 +6242,9 @@
           "plain_text_raw": "مَّآءً",
           "root_token_raw": "/موه/",
           "norm": "مآء",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "পানি",
+          "site_arabic": "مَّآءً"
         },
         {
           "word_id": 73955,
@@ -5623,14 +6253,16 @@
           "plain_text_raw": "غَدَقࣰا",
           "root_token_raw": "/غدق/",
           "norm": "غدقࣰا",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "প্রচুর",
+          "site_arabic": "غَدَقًۭا"
         }
       ],
       "bahouth_match_stats": {
-        "text": 0,
-        "order": 0,
-        "none": 7,
-        "site_total": 0,
+        "text": 5,
+        "order": 2,
+        "none": 0,
+        "site_total": 7,
         "bahouth_total": 7
       }
     },
@@ -5641,7 +6273,7 @@
       "ayah_bn": "১৭",
       "text_uthmani": "لِّنَفْتِنَهُمْ فِيهِ ۚ وَمَن يُعْرِضْ عَن ذِكْرِ رَبِّهِۦ يَسْلُكْهُ عَذَابًا صَعَدًا",
       "text_simple": "لِّنَفْتِنَهُمْ فِيهِ ۚ وَمَن يُعْرِضْ عَن ذِكْرِ رَبِّهِۦ يَسْلُكْهُ عَذَابًا صَعَدًا",
-      "word_translation": "",
+      "word_translation": "**لِّنَفْتِنَهُمْ** তাদের পরীক্ষা আমরা যেন করি **فِيهِ ۚ** তার মধ্যে **وَمَن** এবং যে **يُعْرِضْ** মুখ ফেরাবে **عَن** থেকে **ذِكْرِ** স্মরণ **رَبِّهِۦ** তার রবের উপর **يَسْلُكْهُ** তাকে প্রবেশ করাবে **عَذَابًۭا** আযাবে **صَعَدًۭا** দুঃসহ",
       "translation": "(আয়াত ১৭-এর মূল পাঠানুগ ভাবানুবাদ)",
       "jalalayn": "*[উৎস: আয়াত ১৬–১৯-এর যৌথ আলোচনা]*\n\n- **আয়াত ১৬–১৯:** «وَأَنَّ الْمَسَاجِدَ لِلَّهِ فَلَا تَدْعُوا مَعَ اللَّهِ أَحَدًا وَأَنَّهُ لَمَّا قَامَ عَبْدُ اللَّهِ يَدْعُوهُ كَادُوا يَكُونُونَ عَلَيْهِ لِبَدًا» جَمَاعَاتٍ مُتَرَاكِبِينَ حِرْصًا عَلَى سَمَاعِ الْقُرْآنِ. নিশ্চয়ই সকল সিজদার স্থান ও মসজিদ একমাত্র আল্লাহর জন্য; সেখানে অন্য কাউকে ডাকবে না। আর আল্লাহর বান্দা মুহাম্মদ ﷺ যখন সালাতে কুরআন পাঠ করছিলেন, তখন জ্বিনরা তাঁর চারিপাশে পশমের স্তূপের মতো উপচে পড়ে ভিড় জমিয়েছিল।",
       "jalalayn_covers": [
@@ -5768,7 +6400,9 @@
             "plain_text_raw": "لِّنَفْتِنَهُمْ",
             "root_token_raw": "/فتن/",
             "norm": "لنفتنهم",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "তাদের পরীক্ষা আমরা যেন করি",
+            "site_arabic": "لِّنَفْتِنَهُمْ"
           },
           {
             "word_id": 73957,
@@ -5777,7 +6411,9 @@
             "plain_text_raw": "فِيهِۚ",
             "root_token_raw": "/في/",
             "norm": "فيهۚ",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "তার মধ্যে",
+            "site_arabic": "فِيهِ ۚ"
           },
           {
             "word_id": 73958,
@@ -5786,7 +6422,9 @@
             "plain_text_raw": "وَمَن",
             "root_token_raw": "/مَن/",
             "norm": "ومن",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "এবং যে",
+            "site_arabic": "وَمَن"
           },
           {
             "word_id": 73959,
@@ -5795,7 +6433,9 @@
             "plain_text_raw": "يُعْرِضْ",
             "root_token_raw": "/عرض/",
             "norm": "يعرض",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "মুখ ফেরাবে",
+            "site_arabic": "يُعْرِضْ"
           },
           {
             "word_id": 73960,
@@ -5804,7 +6444,9 @@
             "plain_text_raw": "عَن",
             "root_token_raw": "/عن/",
             "norm": "عن",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "থেকে",
+            "site_arabic": "عَن"
           },
           {
             "word_id": 73961,
@@ -5813,7 +6455,9 @@
             "plain_text_raw": "ذِكْرِ",
             "root_token_raw": "/ذكر/",
             "norm": "ذكر",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "স্মরণ",
+            "site_arabic": "ذِكْرِ"
           },
           {
             "word_id": 73962,
@@ -5822,7 +6466,9 @@
             "plain_text_raw": "رَبِّهِۦ",
             "root_token_raw": "/ربب/",
             "norm": "ربهۦ",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "তার রবের উপর",
+            "site_arabic": "رَبِّهِۦ"
           },
           {
             "word_id": 73963,
@@ -5831,7 +6477,9 @@
             "plain_text_raw": "يَسْلُكْهُ",
             "root_token_raw": "/سلك/",
             "norm": "يسلكه",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "তাকে প্রবেশ করাবে",
+            "site_arabic": "يَسْلُكْهُ"
           },
           {
             "word_id": 73964,
@@ -5840,7 +6488,9 @@
             "plain_text_raw": "عَذَابࣰا",
             "root_token_raw": "/عذب/",
             "norm": "عذابࣰا",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "আযাবে",
+            "site_arabic": "عَذَابًۭا"
           },
           {
             "word_id": 73965,
@@ -5849,7 +6499,9 @@
             "plain_text_raw": "صَعَدࣰا",
             "root_token_raw": "/صعد/",
             "norm": "صعدࣰا",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "দুঃসহ",
+            "site_arabic": "صَعَدًۭا"
           }
         ]
       },
@@ -5921,7 +6573,9 @@
           "plain_text_raw": "لِّنَفْتِنَهُمْ",
           "root_token_raw": "/فتن/",
           "norm": "لنفتنهم",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "তাদের পরীক্ষা আমরা যেন করি",
+          "site_arabic": "لِّنَفْتِنَهُمْ"
         },
         {
           "word_id": 73957,
@@ -5930,7 +6584,9 @@
           "plain_text_raw": "فِيهِۚ",
           "root_token_raw": "/في/",
           "norm": "فيهۚ",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "তার মধ্যে",
+          "site_arabic": "فِيهِ ۚ"
         },
         {
           "word_id": 73958,
@@ -5939,7 +6595,9 @@
           "plain_text_raw": "وَمَن",
           "root_token_raw": "/مَن/",
           "norm": "ومن",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "এবং যে",
+          "site_arabic": "وَمَن"
         },
         {
           "word_id": 73959,
@@ -5948,7 +6606,9 @@
           "plain_text_raw": "يُعْرِضْ",
           "root_token_raw": "/عرض/",
           "norm": "يعرض",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "মুখ ফেরাবে",
+          "site_arabic": "يُعْرِضْ"
         },
         {
           "word_id": 73960,
@@ -5957,7 +6617,9 @@
           "plain_text_raw": "عَن",
           "root_token_raw": "/عن/",
           "norm": "عن",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "থেকে",
+          "site_arabic": "عَن"
         },
         {
           "word_id": 73961,
@@ -5966,7 +6628,9 @@
           "plain_text_raw": "ذِكْرِ",
           "root_token_raw": "/ذكر/",
           "norm": "ذكر",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "স্মরণ",
+          "site_arabic": "ذِكْرِ"
         },
         {
           "word_id": 73962,
@@ -5975,7 +6639,9 @@
           "plain_text_raw": "رَبِّهِۦ",
           "root_token_raw": "/ربب/",
           "norm": "ربهۦ",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "তার রবের উপর",
+          "site_arabic": "رَبِّهِۦ"
         },
         {
           "word_id": 73963,
@@ -5984,7 +6650,9 @@
           "plain_text_raw": "يَسْلُكْهُ",
           "root_token_raw": "/سلك/",
           "norm": "يسلكه",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "তাকে প্রবেশ করাবে",
+          "site_arabic": "يَسْلُكْهُ"
         },
         {
           "word_id": 73964,
@@ -5993,7 +6661,9 @@
           "plain_text_raw": "عَذَابࣰا",
           "root_token_raw": "/عذب/",
           "norm": "عذابࣰا",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "আযাবে",
+          "site_arabic": "عَذَابًۭا"
         },
         {
           "word_id": 73965,
@@ -6002,14 +6672,16 @@
           "plain_text_raw": "صَعَدࣰا",
           "root_token_raw": "/صعد/",
           "norm": "صعدࣰا",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "দুঃসহ",
+          "site_arabic": "صَعَدًۭا"
         }
       ],
       "bahouth_match_stats": {
-        "text": 0,
-        "order": 0,
-        "none": 10,
-        "site_total": 0,
+        "text": 7,
+        "order": 3,
+        "none": 0,
+        "site_total": 10,
         "bahouth_total": 10
       }
     },
@@ -6020,7 +6692,7 @@
       "ayah_bn": "১৮",
       "text_uthmani": "وَأَنَّ ٱلْمَسَـٰجِدَ لِلَّهِ فَلَا تَدْعُوا۟ مَعَ ٱللَّهِ أَحَدًا",
       "text_simple": "وَأَنَّ ٱلْمَسَـٰجِدَ لِلَّهِ فَلَا تَدْعُوا۟ مَعَ ٱللَّهِ أَحَدًا",
-      "word_translation": "",
+      "word_translation": "**وَأَنَّ** এবং যে **ٱلْمَسَـٰجِدَ** মসজিদ সমূহ **لِلَّهِ** আল্লাহর জন্যে **فَلَا** না অতএব **تَدْعُوا۟** তোমরা ডেকো **مَعَ** সাথে **ٱللَّهِ** আল্লাহর **أَحَدًۭا** কাউকে",
       "translation": "(আয়াত ১৮-এর মূল পাঠানুগ ভাবানুবাদ)",
       "jalalayn": "*[উৎস: আয়াত ১৬–১৯-এর যৌথ আলোচনা]*\n\n- **আয়াত ১৬–১৯:** «وَأَنَّ الْمَسَاجِدَ لِلَّهِ فَلَا تَدْعُوا مَعَ اللَّهِ أَحَدًا وَأَنَّهُ لَمَّا قَامَ عَبْدُ اللَّهِ يَدْعُوهُ كَادُوا يَكُونُونَ عَلَيْهِ لِبَدًا» جَمَاعَاتٍ مُتَرَاكِبِينَ حِرْصًا عَلَى سَمَاعِ الْقُرْآنِ. নিশ্চয়ই সকল সিজদার স্থান ও মসজিদ একমাত্র আল্লাহর জন্য; সেখানে অন্য কাউকে ডাকবে না। আর আল্লাহর বান্দা মুহাম্মদ ﷺ যখন সালাতে কুরআন পাঠ করছিলেন, তখন জ্বিনরা তাঁর চারিপাশে পশমের স্তূপের মতো উপচে পড়ে ভিড় জমিয়েছিল।",
       "jalalayn_covers": [
@@ -6081,7 +6753,9 @@
             "plain_text_raw": "وَأَنَّ",
             "root_token_raw": "/أنّ/",
             "norm": "وان",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "এবং যে",
+            "site_arabic": "وَأَنَّ"
           },
           {
             "word_id": 73967,
@@ -6090,7 +6764,9 @@
             "plain_text_raw": "ٱلْمَسَٰجِدَ",
             "root_token_raw": "/سجد/",
             "norm": "المسجد",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "মসজিদ সমূহ",
+            "site_arabic": "ٱلْمَسَـٰجِدَ"
           },
           {
             "word_id": 73968,
@@ -6099,7 +6775,9 @@
             "plain_text_raw": "لِلَّهِ",
             "root_token_raw": "/أله/",
             "norm": "لله",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "আল্লাহর জন্যে",
+            "site_arabic": "لِلَّهِ"
           },
           {
             "word_id": 73969,
@@ -6108,7 +6786,9 @@
             "plain_text_raw": "فَلَا",
             "root_token_raw": "/لا/",
             "norm": "فلا",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "না অতএব",
+            "site_arabic": "فَلَا"
           },
           {
             "word_id": 73970,
@@ -6117,7 +6797,9 @@
             "plain_text_raw": "تَدْعُوا۟",
             "root_token_raw": "/دعو/",
             "norm": "تدعوا۟",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "তোমরা ডেকো",
+            "site_arabic": "تَدْعُوا۟"
           },
           {
             "word_id": 73971,
@@ -6126,7 +6808,9 @@
             "plain_text_raw": "مَعَ",
             "root_token_raw": "/مع/",
             "norm": "مع",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "সাথে",
+            "site_arabic": "مَعَ"
           },
           {
             "word_id": 73972,
@@ -6135,7 +6819,9 @@
             "plain_text_raw": "ٱللَّهِ",
             "root_token_raw": "/أله/",
             "norm": "الله",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "আল্লাহর",
+            "site_arabic": "ٱللَّهِ"
           },
           {
             "word_id": 73973,
@@ -6144,7 +6830,9 @@
             "plain_text_raw": "أَحَدࣰا",
             "root_token_raw": "/أحد/",
             "norm": "احدࣰا",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "কাউকে",
+            "site_arabic": "أَحَدًۭا"
           }
         ]
       },
@@ -6207,7 +6895,9 @@
           "plain_text_raw": "وَأَنَّ",
           "root_token_raw": "/أنّ/",
           "norm": "وان",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "এবং যে",
+          "site_arabic": "وَأَنَّ"
         },
         {
           "word_id": 73967,
@@ -6216,7 +6906,9 @@
           "plain_text_raw": "ٱلْمَسَٰجِدَ",
           "root_token_raw": "/سجد/",
           "norm": "المسجد",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "মসজিদ সমূহ",
+          "site_arabic": "ٱلْمَسَـٰجِدَ"
         },
         {
           "word_id": 73968,
@@ -6225,7 +6917,9 @@
           "plain_text_raw": "لِلَّهِ",
           "root_token_raw": "/أله/",
           "norm": "لله",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "আল্লাহর জন্যে",
+          "site_arabic": "لِلَّهِ"
         },
         {
           "word_id": 73969,
@@ -6234,7 +6928,9 @@
           "plain_text_raw": "فَلَا",
           "root_token_raw": "/لا/",
           "norm": "فلا",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "না অতএব",
+          "site_arabic": "فَلَا"
         },
         {
           "word_id": 73970,
@@ -6243,7 +6939,9 @@
           "plain_text_raw": "تَدْعُوا۟",
           "root_token_raw": "/دعو/",
           "norm": "تدعوا۟",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "তোমরা ডেকো",
+          "site_arabic": "تَدْعُوا۟"
         },
         {
           "word_id": 73971,
@@ -6252,7 +6950,9 @@
           "plain_text_raw": "مَعَ",
           "root_token_raw": "/مع/",
           "norm": "مع",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "সাথে",
+          "site_arabic": "مَعَ"
         },
         {
           "word_id": 73972,
@@ -6261,7 +6961,9 @@
           "plain_text_raw": "ٱللَّهِ",
           "root_token_raw": "/أله/",
           "norm": "الله",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "আল্লাহর",
+          "site_arabic": "ٱللَّهِ"
         },
         {
           "word_id": 73973,
@@ -6270,14 +6972,16 @@
           "plain_text_raw": "أَحَدࣰا",
           "root_token_raw": "/أحد/",
           "norm": "احدࣰا",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "কাউকে",
+          "site_arabic": "أَحَدًۭا"
         }
       ],
       "bahouth_match_stats": {
-        "text": 0,
-        "order": 0,
-        "none": 8,
-        "site_total": 0,
+        "text": 7,
+        "order": 1,
+        "none": 0,
+        "site_total": 8,
         "bahouth_total": 8
       }
     },
@@ -6288,7 +6992,7 @@
       "ayah_bn": "১৯",
       "text_uthmani": "وَأَنَّهُۥ لَمَّا قَامَ عَبْدُ ٱللَّهِ يَدْعُوهُ كَادُوا۟ يَكُونُونَ عَلَيْهِ لِبَدًا",
       "text_simple": "وَأَنَّهُۥ لَمَّا قَامَ عَبْدُ ٱللَّهِ يَدْعُوهُ كَادُوا۟ يَكُونُونَ عَلَيْهِ لِبَدًا",
-      "word_translation": "",
+      "word_translation": "**وَأَنَّهُۥ** এবং যে **لَمَّا** যখন **قَامَ** দাঁড়াল **عَبْدُ** বান্দা **ٱللَّهِ** আল্লাহর **يَدْعُوهُ** তাঁকে ডাকতে **كَادُوا۟** করল (যেন) **يَكُونُونَ** তারা উপক্রম **عَلَيْهِ** তার উপর **لِبَدًۭا** ঘিরে ধরার",
       "translation": "(আয়াত ১৯-এর মূল পাঠানুগ ভাবানুবাদ)",
       "jalalayn": "*[উৎস: আয়াত ১৬–১৯-এর যৌথ আলোচনা]*\n\n- **আয়াত ১৬–১৯:** «وَأَنَّ الْمَسَاجِدَ لِلَّهِ فَلَا تَدْعُوا مَعَ اللَّهِ أَحَدًا وَأَنَّهُ لَمَّا قَامَ عَبْدُ اللَّهِ يَدْعُوهُ كَادُوا يَكُونُونَ عَلَيْهِ لِبَدًا» جَمَاعَاتٍ مُتَرَاكِبِينَ حِرْصًا عَلَى سَمَاعِ الْقُرْآنِ. নিশ্চয়ই সকল সিজদার স্থান ও মসজিদ একমাত্র আল্লাহর জন্য; সেখানে অন্য কাউকে ডাকবে না। আর আল্লাহর বান্দা মুহাম্মদ ﷺ যখন সালাতে কুরআন পাঠ করছিলেন, তখন জ্বিনরা তাঁর চারিপাশে পশমের স্তূপের মতো উপচে পড়ে ভিড় জমিয়েছিল।",
       "jalalayn_covers": [
@@ -6387,7 +7091,9 @@
             "plain_text_raw": "وَأَنَّهُۥ",
             "root_token_raw": "/أنّ/",
             "norm": "وانهۥ",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "এবং যে",
+            "site_arabic": "وَأَنَّهُۥ"
           },
           {
             "word_id": 73975,
@@ -6396,7 +7102,9 @@
             "plain_text_raw": "لَمَّا",
             "root_token_raw": "/لما/",
             "norm": "لما",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "যখন",
+            "site_arabic": "لَمَّا"
           },
           {
             "word_id": 73976,
@@ -6405,7 +7113,9 @@
             "plain_text_raw": "قَامَ",
             "root_token_raw": "/قوم/",
             "norm": "قام",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "দাঁড়াল",
+            "site_arabic": "قَامَ"
           },
           {
             "word_id": 73977,
@@ -6414,7 +7124,9 @@
             "plain_text_raw": "عَبْدُ",
             "root_token_raw": "/عبد/",
             "norm": "عبد",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "বান্দা",
+            "site_arabic": "عَبْدُ"
           },
           {
             "word_id": 73978,
@@ -6423,7 +7135,9 @@
             "plain_text_raw": "ٱللَّهِ",
             "root_token_raw": "/أله/",
             "norm": "الله",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "আল্লাহর",
+            "site_arabic": "ٱللَّهِ"
           },
           {
             "word_id": 73979,
@@ -6432,7 +7146,9 @@
             "plain_text_raw": "يَدْعُوهُ",
             "root_token_raw": "/دعو/",
             "norm": "يدعوه",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "তাঁকে ডাকতে",
+            "site_arabic": "يَدْعُوهُ"
           },
           {
             "word_id": 73980,
@@ -6441,7 +7157,9 @@
             "plain_text_raw": "كَادُوا۟",
             "root_token_raw": "/كود/",
             "norm": "كادوا۟",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "করল (যেন)",
+            "site_arabic": "كَادُوا۟"
           },
           {
             "word_id": 73981,
@@ -6450,7 +7168,9 @@
             "plain_text_raw": "يَكُونُونَ",
             "root_token_raw": "/كون/",
             "norm": "يكونون",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "তারা উপক্রম",
+            "site_arabic": "يَكُونُونَ"
           },
           {
             "word_id": 73982,
@@ -6459,7 +7179,9 @@
             "plain_text_raw": "عَلَيْهِ",
             "root_token_raw": "/على/",
             "norm": "عليه",
-            "match": "none"
+            "match": "text",
+            "site_meaning_bn": "তার উপর",
+            "site_arabic": "عَلَيْهِ"
           },
           {
             "word_id": 73983,
@@ -6468,7 +7190,9 @@
             "plain_text_raw": "لِبَدࣰا",
             "root_token_raw": "/لبد/",
             "norm": "لبدࣰا",
-            "match": "none"
+            "match": "order",
+            "site_meaning_bn": "ঘিরে ধরার",
+            "site_arabic": "لِبَدًۭا"
           }
         ]
       },
@@ -6545,7 +7269,9 @@
           "plain_text_raw": "وَأَنَّهُۥ",
           "root_token_raw": "/أنّ/",
           "norm": "وانهۥ",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "এবং যে",
+          "site_arabic": "وَأَنَّهُۥ"
         },
         {
           "word_id": 73975,
@@ -6554,7 +7280,9 @@
           "plain_text_raw": "لَمَّا",
           "root_token_raw": "/لما/",
           "norm": "لما",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "যখন",
+          "site_arabic": "لَمَّا"
         },
         {
           "word_id": 73976,
@@ -6563,7 +7291,9 @@
           "plain_text_raw": "قَامَ",
           "root_token_raw": "/قوم/",
           "norm": "قام",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "দাঁড়াল",
+          "site_arabic": "قَامَ"
         },
         {
           "word_id": 73977,
@@ -6572,7 +7302,9 @@
           "plain_text_raw": "عَبْدُ",
           "root_token_raw": "/عبد/",
           "norm": "عبد",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "বান্দা",
+          "site_arabic": "عَبْدُ"
         },
         {
           "word_id": 73978,
@@ -6581,7 +7313,9 @@
           "plain_text_raw": "ٱللَّهِ",
           "root_token_raw": "/أله/",
           "norm": "الله",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "আল্লাহর",
+          "site_arabic": "ٱللَّهِ"
         },
         {
           "word_id": 73979,
@@ -6590,7 +7324,9 @@
           "plain_text_raw": "يَدْعُوهُ",
           "root_token_raw": "/دعو/",
           "norm": "يدعوه",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "তাঁকে ডাকতে",
+          "site_arabic": "يَدْعُوهُ"
         },
         {
           "word_id": 73980,
@@ -6599,7 +7335,9 @@
           "plain_text_raw": "كَادُوا۟",
           "root_token_raw": "/كود/",
           "norm": "كادوا۟",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "করল (যেন)",
+          "site_arabic": "كَادُوا۟"
         },
         {
           "word_id": 73981,
@@ -6608,7 +7346,9 @@
           "plain_text_raw": "يَكُونُونَ",
           "root_token_raw": "/كون/",
           "norm": "يكونون",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "তারা উপক্রম",
+          "site_arabic": "يَكُونُونَ"
         },
         {
           "word_id": 73982,
@@ -6617,7 +7357,9 @@
           "plain_text_raw": "عَلَيْهِ",
           "root_token_raw": "/على/",
           "norm": "عليه",
-          "match": "none"
+          "match": "text",
+          "site_meaning_bn": "তার উপর",
+          "site_arabic": "عَلَيْهِ"
         },
         {
           "word_id": 73983,
@@ -6626,14 +7368,16 @@
           "plain_text_raw": "لِبَدࣰا",
           "root_token_raw": "/لبد/",
           "norm": "لبدࣰا",
-          "match": "none"
+          "match": "order",
+          "site_meaning_bn": "ঘিরে ধরার",
+          "site_arabic": "لِبَدًۭا"
         }
       ],
       "bahouth_match_stats": {
-        "text": 0,
-        "order": 0,
-        "none": 10,
-        "site_total": 0,
+        "text": 9,
+        "order": 1,
+        "none": 0,
+        "site_total": 10,
         "bahouth_total": 10
       }
     }
