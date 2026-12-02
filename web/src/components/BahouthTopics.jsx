@@ -53,7 +53,7 @@ export default function BahouthTopics({ ayah }) {
     if (willExpand && !loadedTopicData[topicId] && !topicDetailCache[topicId]) {
       setLoadingTopicId(topicId);
       try {
-        const res = await fetch(`/data/topics/t${topicId}.json`);
+        const res = await fetch(`${import.meta.env.BASE_URL}data/topics/t${topicId}.json`);
         if (res.ok) {
           const data = await res.json();
           topicDetailCache[topicId] = data;

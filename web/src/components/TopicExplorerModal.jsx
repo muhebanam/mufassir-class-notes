@@ -25,7 +25,7 @@ export default function TopicExplorerModal({ isOpen, onClose }) {
     if (!isOpen || topicsList.length > 0) return;
     setLoadingIndex(true);
     setIndexError(null);
-    fetch('/data/topics/index.json')
+    fetch(`${import.meta.env.BASE_URL}data/topics/index.json`)
       .then((res) => {
         if (!res.ok) throw new Error('বিষয়সূচী লোড করা যায়নি');
         return res.json();
@@ -60,7 +60,7 @@ export default function TopicExplorerModal({ isOpen, onClose }) {
     setLoadingDetail(true);
     setTopicDetail(null);
     try {
-      const res = await fetch(`/data/topics/${cacheKey}.json`);
+      const res = await fetch(`${import.meta.env.BASE_URL}data/topics/${cacheKey}.json`);
       if (!res.ok) throw new Error('বিষয়ের আয়াতসমূহ লোড করা যায়নি');
       const data = await res.json();
       topicFileCache[cacheKey] = data;

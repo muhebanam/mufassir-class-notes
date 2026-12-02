@@ -52,12 +52,12 @@ export default function WordByWordSection({
     }
     // Lookup root_id from index
     try {
-      const idxRes = await fetch('/data/roots/index.json');
+      const idxRes = await fetch(`${import.meta.env.BASE_URL}data/roots/index.json`);
       const idx = await idxRes.json();
       const entry = idx.roots?.[rootAr];
       if (!entry) return;
       const { id: rootId } = entry;
-      const res = await fetch(`/data/roots/${rootId}.json`);
+      const res = await fetch(`${import.meta.env.BASE_URL}data/roots/${rootId}.json`);
       const data = await res.json();
       rootCache.current.set(rootAr, data);
       setRootConcordance(data);

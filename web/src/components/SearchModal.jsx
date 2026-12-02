@@ -11,7 +11,7 @@ export default function SearchModal({ isOpen, onClose, onSelectAyah }) {
   useEffect(() => {
     if (isOpen && indexData.length === 0) {
       setLoading(true);
-      fetch('/data/search_index.json')
+      fetch(`${import.meta.env.BASE_URL}data/search_index.json`)
         .then(res => res.json())
         .then(data => {
           setIndexData(data);

@@ -127,8 +127,8 @@ export default function App() {
   // 1. Initial Load: Surahs & Site Meta
   useEffect(() => {
     Promise.all([
-      fetch('/data/surahs.json').then((r) => r.json()),
-      fetch('/data/site_meta.json').then((r) => r.json()).catch(() => null),
+      fetch(`${import.meta.env.BASE_URL}data/surahs.json`).then((r) => r.json()),
+      fetch(`${import.meta.env.BASE_URL}data/site_meta.json`).then((r) => r.json()).catch(() => null),
     ])
       .then(([surahsList, meta]) => {
         setSurahs(surahsList);
@@ -180,7 +180,7 @@ export default function App() {
     if (!currentSurahId) return;
     const controller = new AbortController();
     setLoading(true);
-    fetch(`/data/${currentSurahId}/meta.json`, { signal: controller.signal })
+    fetch(`${import.meta.env.BASE_URL}data/${currentSurahId}/meta.json`, { signal: controller.signal })
       .then((r) => r.json())
       .then((meta) => {
         setSurahMeta(meta);
@@ -215,7 +215,7 @@ export default function App() {
     setLoading(true);
     setRukuData(null); // Clear previous ruku data immediately to prevent leakage
 
-    fetch(`/data/${currentSurahId}/ruku-${currentRukuId}.json`, { signal: controller.signal })
+    fetch(`${import.meta.env.BASE_URL}data/${currentSurahId}/ruku-${currentRukuId}.json`, { signal: controller.signal })
       .then((r) => r.json())
       .then((data) => {
         setRukuData(data);
