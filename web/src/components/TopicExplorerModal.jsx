@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useMemo } from 'react';
 import { X, Tag, Search, ArrowLeft, ExternalLink, Loader2, BookOpen } from 'lucide-react';
 import { toBn } from '../utils/helpers';
+import { dataUrl } from '../utils/dataUrl';
 
 const topicFileCache = {};
 
@@ -25,7 +26,7 @@ export default function TopicExplorerModal({ isOpen, onClose }) {
     if (!isOpen || topicsList.length > 0) return;
     setLoadingIndex(true);
     setIndexError(null);
-    fetch(`${import.meta.env.BASE_URL}data/topics/index.json`)
+    fetch(dataUrl('topics/index.json'))
       .then((res) => {
         if (!res.ok) throw new Error('বিষয়সূচী লোড করা যায়নি');
         return res.json();
@@ -60,7 +61,7 @@ export default function TopicExplorerModal({ isOpen, onClose }) {
     setLoadingDetail(true);
     setTopicDetail(null);
     try {
-      const res = await fetch(`${import.meta.env.BASE_URL}data/topics/${cacheKey}.json`);
+      const res = await fetch(dataUrl(`topics/${cacheKey}.json`));
       if (!res.ok) throw new Error('বিষয়ের আয়াতসমূহ লোড করা যায়নি');
       const data = await res.json();
       topicFileCache[cacheKey] = data;

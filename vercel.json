@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "npm install --prefix web && npm run build --prefix web",
+  "buildCommand": "npm ci --prefix web && VITE_DATA_BASE_URL=https://raw.githubusercontent.com/muhebanam/mufassir-class-notes/main/web/public/data npm run build --prefix web && rm -rf web/dist/data",
   "outputDirectory": "web/dist",
   "framework": "vite",
   "rewrites": [

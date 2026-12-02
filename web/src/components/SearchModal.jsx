@@ -2,6 +2,7 @@ import React, { useState, useEffect, useMemo } from 'react';
 import { Search, X, BookOpen, ExternalLink } from 'lucide-react';
 import { toBn, normalizeArabic, normalizeBengali } from '../utils/helpers';
 import HighlightText from './HighlightText';
+import { dataUrl } from '../utils/dataUrl';
 
 export default function SearchModal({ isOpen, onClose, onSelectAyah }) {
   const [indexData, setIndexData] = useState([]);
@@ -11,7 +12,7 @@ export default function SearchModal({ isOpen, onClose, onSelectAyah }) {
   useEffect(() => {
     if (isOpen && indexData.length === 0) {
       setLoading(true);
-      fetch(`${import.meta.env.BASE_URL}data/search_index.json`)
+      fetch(dataUrl('search_index.json'))
         .then(res => res.json())
         .then(data => {
           setIndexData(data);

@@ -3,6 +3,7 @@ import {
   Tag, Search, Filter, ChevronDown, ChevronUp, 
   BookOpen, Layers, Sparkles, Globe, Target, Loader2, ExternalLink
 } from 'lucide-react';
+import { dataUrl } from '../utils/dataUrl';
 
 const topicDetailCache = {};
 
@@ -53,7 +54,7 @@ export default function BahouthTopics({ ayah }) {
     if (willExpand && !loadedTopicData[topicId] && !topicDetailCache[topicId]) {
       setLoadingTopicId(topicId);
       try {
-        const res = await fetch(`${import.meta.env.BASE_URL}data/topics/t${topicId}.json`);
+        const res = await fetch(dataUrl(`topics/t${topicId}.json`));
         if (res.ok) {
           const data = await res.json();
           topicDetailCache[topicId] = data;

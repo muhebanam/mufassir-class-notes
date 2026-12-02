@@ -6,6 +6,7 @@ import {
 import { parseWordByWord } from '../utils/wordByWordParser';
 import WordInspectorModal from './WordInspectorModal';
 import RootConcordanceModal from './RootConcordanceModal';
+import { dataUrl } from '../utils/dataUrl';
 
 export default function WordByWordSection({
   ayah,
@@ -52,12 +53,12 @@ export default function WordByWordSection({
     }
     // Lookup root_id from index
     try {
-      const idxRes = await fetch(`${import.meta.env.BASE_URL}data/roots/index.json`);
+      const idxRes = await fetch(dataUrl('roots/index.json'));
       const idx = await idxRes.json();
       const entry = idx.roots?.[rootAr];
       if (!entry) return;
       const { id: rootId } = entry;
-      const res = await fetch(`${import.meta.env.BASE_URL}data/roots/${rootId}.json`);
+      const res = await fetch(dataUrl(`roots/${rootId}.json`));
       const data = await res.json();
       rootCache.current.set(rootAr, data);
       setRootConcordance(data);
