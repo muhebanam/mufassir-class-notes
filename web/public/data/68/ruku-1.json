@@ -2,7 +2,7 @@
   "surah_id": 68,
   "ruku_id": 1,
   "ruku_bn": "১",
-  "status": "digital_verified_prose",
+  "status": "digital_verified",
   "ayah_start": 1,
   "ayah_end": 33,
   "ayah_range_str": "1–33",
@@ -57,10 +57,57 @@
       ],
       "irab": "### আয়াত ১:\n- **বাক্য ও গঠনরীতি:** تفصيل إعراب الآية الكريمة حسب قواعد النحو العربي.\n- **শব্দভিত্তিক ই'রাব:** مفردات الآية الكريمة في محلها الإعرابي.",
       "irab_covers": null,
-      "shane_nuzul": "### আয়াত ১:\n- **শানে নুযূল ও প্রথম সৃষ্টি কলম:** জামে তিরমিযী ও সুনানে আবূ দাঊদে হযরত উবাদা ইবনুস সামিত (রা.) থেকে বর্ণিত:\n  > عَنْ عُبَادَةَ بْنِ الصَّامِتِ رَضِيَ اللَّهُ عَنْهُ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: «إِنَّ أَوَّلَ مَا خَلَقَ اللَّهُ القَلَمَ، فَقَالَ لَهُ: اكْتُبْ، قَالَ: رَبِّ وَمَاذَا أَكْتُبُ؟ قَالَ: اكْتُبْ مَقَادِيرَ كُلِّ شَيْءٍ حَتَّى تَقُومَ السَّاعَةُ».\n  > *(রাসূলুল্লাহ ﷺ বলেছেন: নিশ্চয় আল্লাহ সর্বপ্রথম কলম সৃষ্টি করে তাকে বললেন: লেখো! কলম বলল: হে আমার রব! আমি কী লিখব? তিনি বললেন: কিয়ামত পর্যন্ত যা ঘটবে তার সমুদয় ভাগ্যলিপি লিখে রাখো।)*\n  > **উৎস ও মান:** জামে তিরমিযী (হাদীস ২১৫৫ ও ৩৩১৯—সহীহ), সুনানে আবূ দাঊদ (হাদীস ৪৭০০)।",
+      "shane_nuzul": "### আয়াত ১:\n- **শানে নুযূল ও প্রথম সৃষ্টি কলম:** জামে তিরমিযী ও সুনানে আবূ দাঊদে হযরত উবাদা ইবনুস সামিত (রা.) থেকে বর্ণিত:\n  > عَنْ عُبَادَةَ بْنِ الصَّامِتِ رَضِيَ اللَّهُ عَنْهُ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: \"إِنَّ أَوَّلَ مَا خَلَقَ اللَّهُ القَلَمَ، فَقَالَ لَهُ: اكْتُبْ، قَالَ: رَبِّ وَمَاذَا أَكْتُبُ؟ قَالَ: اكْتُبْ مَقَادِيرَ كُلِّ شَيْءٍ حَتَّى تَقُومَ السَّاعَةُ\".\n  > *(রাসূলুল্লাহ ﷺ বলেছেন: নিশ্চয় আল্লাহ সর্বপ্রথম কলম সৃষ্টি করে তাকে বললেন: লেখো! কলম বলল: হে আমার রব! আমি কী লিখব? তিনি বললেন: কিয়ামত পর্যন্ত যা ঘটবে তার সমুদয় ভাগ্যলিপি লিখে রাখো।)*\n  > **উৎস ও মান:** জামে তিরমিযী (হাদীস ২১৫৫ ও ৩৩১৯—সহীহ), সুনানে আবূ দাঊদ (হাদীস ৪৭০০)।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 564,
+        "word_count": 4,
+        "letter_count": 16,
+        "verse_key": "68-1",
+        "text_raw": "ن وَالْقَلَمِ وَمَا يَسْطُرُونَ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-1",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 72797,
+            "word_order_in_verse": 1,
+            "word_raw": "ن",
+            "plain_text_raw": "نٓۚ",
+            "root_token_raw": "/ن/",
+            "norm": "نٓۚ",
+            "match": "none"
+          },
+          {
+            "word_id": 72798,
+            "word_order_in_verse": 2,
+            "word_raw": "وَالْقَلَمِ",
+            "plain_text_raw": "وَٱلْقَلَمِ",
+            "root_token_raw": "/قلم/",
+            "norm": "والقلم",
+            "match": "none"
+          },
+          {
+            "word_id": 72799,
+            "word_order_in_verse": 3,
+            "word_raw": "وَمَا",
+            "plain_text_raw": "وَمَا",
+            "root_token_raw": "/ما/",
+            "norm": "وما",
+            "match": "none"
+          },
+          {
+            "word_id": 72800,
+            "word_order_in_verse": 4,
+            "word_raw": "يَسْطُرُونَ",
+            "plain_text_raw": "يَسْطُرُونَ",
+            "root_token_raw": "/سطر/",
+            "norm": "يسطرون",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -104,6 +151,51 @@
         "current_ayah_focus": "হুরুফে মুকাত্তাআত 'নূন', কলম এবং যা কিছু তা দিয়ে লিপিবদ্ধ করা হয় তার শপথ।",
         "next_ayah_link": "কলমের শপথের পর নবীর ওপর কুরাইশ কাফিরদের উন্মাদনার অপবাদ দ্ব্যর্থহীনভাবে খণ্ডন করা হয়েছে।",
         "source": "তাফসীরে কাবীর ও নাযমুদ দুরার"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72797,
+          "word_order_in_verse": 1,
+          "word_raw": "ن",
+          "plain_text_raw": "نٓۚ",
+          "root_token_raw": "/ن/",
+          "norm": "نٓۚ",
+          "match": "none"
+        },
+        {
+          "word_id": 72798,
+          "word_order_in_verse": 2,
+          "word_raw": "وَالْقَلَمِ",
+          "plain_text_raw": "وَٱلْقَلَمِ",
+          "root_token_raw": "/قلم/",
+          "norm": "والقلم",
+          "match": "none"
+        },
+        {
+          "word_id": 72799,
+          "word_order_in_verse": 3,
+          "word_raw": "وَمَا",
+          "plain_text_raw": "وَمَا",
+          "root_token_raw": "/ما/",
+          "norm": "وما",
+          "match": "none"
+        },
+        {
+          "word_id": 72800,
+          "word_order_in_verse": 4,
+          "word_raw": "يَسْطُرُونَ",
+          "plain_text_raw": "يَسْطُرُونَ",
+          "root_token_raw": "/سطر/",
+          "norm": "يسطرون",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -156,8 +248,64 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২:\n- **শানে নুযূল ও প্রেক্ষাপট:** কুরাইশ মুশরিকরা রাসূলুল্লাহ (ﷺ)-এর সত্য প্রচার দেখে তাঁকে 'মাজনূন' (পাগল) বলে কুৎসা রটাত। বিশেষ করে ওলীদ ইবনে মুগীরাহ ও আবু জাহেল মানুষকে বলত যে মুহাম্মদ বিকারগ্রস্ত হয়ে পড়েছে। তখন আল্লাহ তাআলা কলমের শপথ করে প্রিয় নবীর মানসিক পবিত্রতা ও নির্দোষিতা ঘোষণা করেন। (তাফসীরে তাবারী ২৪/১৩৫)।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 564,
+        "word_count": 5,
+        "letter_count": 19,
+        "verse_key": "68-2",
+        "text_raw": "مَا أَنْتَ بِنِعْمَةِ رَبِّكَ بِمَجْنُونٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-2",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 72801,
+            "word_order_in_verse": 1,
+            "word_raw": "مَا",
+            "plain_text_raw": "مَآ",
+            "root_token_raw": "/ما/",
+            "norm": "مآ",
+            "match": "none"
+          },
+          {
+            "word_id": 72802,
+            "word_order_in_verse": 2,
+            "word_raw": "أَنْتَ",
+            "plain_text_raw": "أَنتَ",
+            "root_token_raw": "/أنت/",
+            "norm": "انت",
+            "match": "none"
+          },
+          {
+            "word_id": 72803,
+            "word_order_in_verse": 3,
+            "word_raw": "بِنِعْمَةِ",
+            "plain_text_raw": "بِنِعْمَةِ",
+            "root_token_raw": "/نعم/",
+            "norm": "بنعمه",
+            "match": "none"
+          },
+          {
+            "word_id": 72804,
+            "word_order_in_verse": 4,
+            "word_raw": "رَبِّكَ",
+            "plain_text_raw": "رَبِّكَ",
+            "root_token_raw": "/ربب/",
+            "norm": "ربك",
+            "match": "none"
+          },
+          {
+            "word_id": 72805,
+            "word_order_in_verse": 5,
+            "word_raw": "بِمَجْنُونٍ",
+            "plain_text_raw": "بِمَجْنُونࣲ",
+            "root_token_raw": "/جنن/",
+            "norm": "بمجنونࣲ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -208,6 +356,60 @@
         "current_ayah_focus": "স্বীয় প্রতিপালকের অনুগ্রহে নবী করীম (ﷺ) উন্মাদ বা পাগল নন বলে অলঙ্ঘনীয় ঘোষণা।",
         "next_ayah_link": "অপবাদ খণ্ডনের পর নবীর জন্য পরকালে নিরবচ্ছিন্ন অফুরন্ত প্রতিদানের সুসংবাদ দেওয়া হয়েছে।",
         "source": "তাফসীরে ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72801,
+          "word_order_in_verse": 1,
+          "word_raw": "مَا",
+          "plain_text_raw": "مَآ",
+          "root_token_raw": "/ما/",
+          "norm": "مآ",
+          "match": "none"
+        },
+        {
+          "word_id": 72802,
+          "word_order_in_verse": 2,
+          "word_raw": "أَنْتَ",
+          "plain_text_raw": "أَنتَ",
+          "root_token_raw": "/أنت/",
+          "norm": "انت",
+          "match": "none"
+        },
+        {
+          "word_id": 72803,
+          "word_order_in_verse": 3,
+          "word_raw": "بِنِعْمَةِ",
+          "plain_text_raw": "بِنِعْمَةِ",
+          "root_token_raw": "/نعم/",
+          "norm": "بنعمه",
+          "match": "none"
+        },
+        {
+          "word_id": 72804,
+          "word_order_in_verse": 4,
+          "word_raw": "رَبِّكَ",
+          "plain_text_raw": "رَبِّكَ",
+          "root_token_raw": "/ربب/",
+          "norm": "ربك",
+          "match": "none"
+        },
+        {
+          "word_id": 72805,
+          "word_order_in_verse": 5,
+          "word_raw": "بِمَجْنُونٍ",
+          "plain_text_raw": "بِمَجْنُونࣲ",
+          "root_token_raw": "/جنن/",
+          "norm": "بمجنونࣲ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 0,
+        "bahouth_total": 5
       }
     },
     {
@@ -296,8 +498,64 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৩:\n- **শানে নুযূল:** স্বতন্ত্র শানে নুযূল নেই; কাফিরদের নির্যাতনের বিপরীতে নবীর জন্য আখেরাতের অফুরন্ত স্থায়ী প্রতিদানের সুসংবাদ।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 564,
+        "word_count": 5,
+        "letter_count": 18,
+        "verse_key": "68-3",
+        "text_raw": "وَإِنَّ لَكَ لَأَجْرًا غَيْرَ مَمْنُونٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-3",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 72806,
+            "word_order_in_verse": 1,
+            "word_raw": "وَإِنَّ",
+            "plain_text_raw": "وَإِنَّ",
+            "root_token_raw": "/إنّ/",
+            "norm": "وان",
+            "match": "none"
+          },
+          {
+            "word_id": 72807,
+            "word_order_in_verse": 2,
+            "word_raw": "لَكَ",
+            "plain_text_raw": "لَكَ",
+            "root_token_raw": "/ل/",
+            "norm": "لك",
+            "match": "none"
+          },
+          {
+            "word_id": 72808,
+            "word_order_in_verse": 3,
+            "word_raw": "لَأَجْرًا",
+            "plain_text_raw": "لَأَجْرًا",
+            "root_token_raw": "/أجر/",
+            "norm": "لاجرا",
+            "match": "none"
+          },
+          {
+            "word_id": 72809,
+            "word_order_in_verse": 4,
+            "word_raw": "غَيْرَ",
+            "plain_text_raw": "غَيْرَ",
+            "root_token_raw": "/غير/",
+            "norm": "غير",
+            "match": "none"
+          },
+          {
+            "word_id": 72810,
+            "word_order_in_verse": 5,
+            "word_raw": "مَمْنُونٍ",
+            "plain_text_raw": "مَمْنُونࣲ",
+            "root_token_raw": "/منن/",
+            "norm": "ممنونࣲ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -369,6 +627,60 @@
         "current_ayah_focus": "রাসূলুল্লাহ (ﷺ)-এর জন্য এমন প্রতিদান যা কখনো শেষ হবে না বা যার ওপর কোনো অনুগ্রহ জাহির করা হবে না।",
         "next_ayah_link": "অফুরন্ত প্রতিদানের পর নবীর সুমহান চারিত্রিক শ্রেষ্ঠত্বের ঐতিহাসিক সনদ ঘোষণা করা হয়েছে।",
         "source": "তাফসীরে কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72806,
+          "word_order_in_verse": 1,
+          "word_raw": "وَإِنَّ",
+          "plain_text_raw": "وَإِنَّ",
+          "root_token_raw": "/إنّ/",
+          "norm": "وان",
+          "match": "none"
+        },
+        {
+          "word_id": 72807,
+          "word_order_in_verse": 2,
+          "word_raw": "لَكَ",
+          "plain_text_raw": "لَكَ",
+          "root_token_raw": "/ل/",
+          "norm": "لك",
+          "match": "none"
+        },
+        {
+          "word_id": 72808,
+          "word_order_in_verse": 3,
+          "word_raw": "لَأَجْرًا",
+          "plain_text_raw": "لَأَجْرًا",
+          "root_token_raw": "/أجر/",
+          "norm": "لاجرا",
+          "match": "none"
+        },
+        {
+          "word_id": 72809,
+          "word_order_in_verse": 4,
+          "word_raw": "غَيْرَ",
+          "plain_text_raw": "غَيْرَ",
+          "root_token_raw": "/غير/",
+          "norm": "غير",
+          "match": "none"
+        },
+        {
+          "word_id": 72810,
+          "word_order_in_verse": 5,
+          "word_raw": "مَمْنُونٍ",
+          "plain_text_raw": "مَمْنُونࣲ",
+          "root_token_raw": "/منن/",
+          "norm": "ممنونࣲ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 0,
+        "bahouth_total": 5
       }
     },
     {
@@ -415,10 +727,57 @@
       ],
       "irab": "### আয়াত ৪:\n- **বাক্য ও গঠনরীতি:** تفصيل إعراب الآية الكريمة حسب قواعد النحو العربي.\n- **শব্দভিত্তিক ই'রাব:** مفردات الآية الكريمة في محلها الإعرابي.",
       "irab_covers": null,
-      "shane_nuzul": "### আয়াত ৪:\n- **শানে নুযূল ও নববী আখলাকের ঐতিহাসিক সনদ:** সহীহ মুসলিমে উম্মুল মুমিনীন হযরত আয়েশা (রা.) থেকে বর্ণিত:\n  > عَنْ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا، قَالَتْ لَمَّا سُئِلَتْ عَنْ خُلُقِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: «أَلَسْتَ تَقْرَأُ القُرْآنَ؟ كَانَ خُلُقُهُ القُرْآنَ».\n  > *(হযরত আয়েশা (রা.)-কে যখন নবী করীম ﷺ-এর চরিত্র সম্পর্কে জিজ্ঞেস করা হলো, তিনি বললেন: 'তুমি কি কুরআন পড়ো না? তাঁর চরিত্র তো ছিল সাক্ষাৎ আল-কুরআন!' অর্থাৎ কুরআনে যত মহৎ গুণের আদেশ দেওয়া হয়েছে নবীজী ﷺ ছিলেন তার জীবন্ত প্রতীক।)*\n  > **উৎস ও মান:** সহীহ মুসলিম (হাদীস ৭৪৬); সুনানে আবূ দাঊদ (হাদীস ১৩৪২)।",
+      "shane_nuzul": "### আয়াত ৪:\n- **শানে নুযূল ও নববী আখলাকের ঐতিহাসিক সনদ:** সহীহ মুসলিমে উম্মুল মুমিনীন হযরত আয়েশা (রা.) থেকে বর্ণিত:\n  > عَنْ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا، قَالَتْ لَمَّا سُئِلَتْ عَنْ خُلُقِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: \"أَلَسْتَ تَقْرَأُ القُرْآنَ؟ كَانَ خُلُقُهُ القُرْآنَ\".\n  > *(হযরত আয়েশা (রা.)-কে যখন নবী করীম ﷺ-এর চরিত্র সম্পর্কে জিজ্ঞেস করা হলো, তিনি বললেন: 'তুমি কি কুরআন পড়ো না? তাঁর চরিত্র তো ছিল সাক্ষাৎ আল-কুরআন!' অর্থাৎ কুরআনে যত মহৎ গুণের আদেশ দেওয়া হয়েছে নবীজী ﷺ ছিলেন তার জীবন্ত প্রতীক।)*\n  > **উৎস ও মান:** সহীহ মুসলিম (হাদীস ৭৪৬); সুনানে আবূ দাঊদ (হাদীস ১৩৪২)।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 564,
+        "word_count": 4,
+        "letter_count": 15,
+        "verse_key": "68-4",
+        "text_raw": "وَإِنَّكَ لَعَلَى خُلُقٍ عَظِيمٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-4",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 72811,
+            "word_order_in_verse": 1,
+            "word_raw": "وَإِنَّكَ",
+            "plain_text_raw": "وَإِنَّكَ",
+            "root_token_raw": "/إنّ/",
+            "norm": "وانك",
+            "match": "none"
+          },
+          {
+            "word_id": 72812,
+            "word_order_in_verse": 2,
+            "word_raw": "لَعَلَى",
+            "plain_text_raw": "لَعَلَىٰ",
+            "root_token_raw": "/على/",
+            "norm": "لعلي",
+            "match": "none"
+          },
+          {
+            "word_id": 72813,
+            "word_order_in_verse": 3,
+            "word_raw": "خُلُقٍ",
+            "plain_text_raw": "خُلُقٍ",
+            "root_token_raw": "/خلق/",
+            "norm": "خلق",
+            "match": "none"
+          },
+          {
+            "word_id": 72814,
+            "word_order_in_verse": 4,
+            "word_raw": "عَظِيمٍ",
+            "plain_text_raw": "عَظِيمࣲ",
+            "root_token_raw": "/عظم/",
+            "norm": "عظيمࣲ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -462,6 +821,51 @@
         "current_ayah_focus": "নিশ্চয় আপনি এক সুমহান ও অনুপম চরিত্রের সর্বোচ্চ শিখরে অধিষ্ঠিত।",
         "next_ayah_link": "নবীর চরিত্র ঘোষণার পর সত্য ও মিথ্যার পার্থক্য অচিরেই স্পষ্ট হয়ে যাবে বলে আশ্বস্ত করা হয়েছে।",
         "source": "তাফসীরে তাবারী ও সহীহ মুসলিম"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72811,
+          "word_order_in_verse": 1,
+          "word_raw": "وَإِنَّكَ",
+          "plain_text_raw": "وَإِنَّكَ",
+          "root_token_raw": "/إنّ/",
+          "norm": "وانك",
+          "match": "none"
+        },
+        {
+          "word_id": 72812,
+          "word_order_in_verse": 2,
+          "word_raw": "لَعَلَى",
+          "plain_text_raw": "لَعَلَىٰ",
+          "root_token_raw": "/على/",
+          "norm": "لعلي",
+          "match": "none"
+        },
+        {
+          "word_id": 72813,
+          "word_order_in_verse": 3,
+          "word_raw": "خُلُقٍ",
+          "plain_text_raw": "خُلُقٍ",
+          "root_token_raw": "/خلق/",
+          "norm": "خلق",
+          "match": "none"
+        },
+        {
+          "word_id": 72814,
+          "word_order_in_verse": 4,
+          "word_raw": "عَظِيمٍ",
+          "plain_text_raw": "عَظِيمࣲ",
+          "root_token_raw": "/عظم/",
+          "norm": "عظيمࣲ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -514,8 +918,37 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৫:\n- **শানে নুযূল:** স্বতন্ত্র শানে নুযূল নেই; আখেরাতে সত্য প্রকাশিত হওয়ার ভবিষ্যদ্বাণী।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 564,
+        "word_count": 2,
+        "letter_count": 13,
+        "verse_key": "68-5",
+        "text_raw": "فَسَتُبْصِرُ وَيُبْصِرُونَ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-5",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 72815,
+            "word_order_in_verse": 1,
+            "word_raw": "فَسَتُبْصِرُ",
+            "plain_text_raw": "فَسَتُبْصِرُ",
+            "root_token_raw": "/بصر/",
+            "norm": "فستبصر",
+            "match": "none"
+          },
+          {
+            "word_id": 72816,
+            "word_order_in_verse": 2,
+            "word_raw": "وَيُبْصِرُونَ",
+            "plain_text_raw": "وَيُبْصِرُونَ",
+            "root_token_raw": "/بصر/",
+            "norm": "ويبصرون",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -540,6 +973,33 @@
         "current_ayah_focus": "অচিরেই আপনি দেখতে পাবেন এবং কাফিররাও দেখতে পাবে যে তাদের মধ্যে কে প্রকৃত উন্মাদ ও বিকারগ্রস্ত।",
         "next_ayah_link": "কে সুপথপ্রাপ্ত আর কে পথভ্রষ্ট তা একমাত্র আল্লাহই সম্যক জানেন বলে পরবর্তী আয়াতে এসেছে।",
         "source": "তাফসীরে কাবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72815,
+          "word_order_in_verse": 1,
+          "word_raw": "فَسَتُبْصِرُ",
+          "plain_text_raw": "فَسَتُبْصِرُ",
+          "root_token_raw": "/بصر/",
+          "norm": "فستبصر",
+          "match": "none"
+        },
+        {
+          "word_id": 72816,
+          "word_order_in_verse": 2,
+          "word_raw": "وَيُبْصِرُونَ",
+          "plain_text_raw": "وَيُبْصِرُونَ",
+          "root_token_raw": "/بصر/",
+          "norm": "ويبصرون",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 2,
+        "site_total": 0,
+        "bahouth_total": 2
       }
     },
     {
@@ -588,8 +1048,37 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৬:\n- **শানে নুযূল:** স্বতন্ত্র শানে নুযূল নেই; কাফির ও মুমিনের মাঝে কে প্রকৃত উন্মাদ তা স্পষ্ট করার চ্যালেঞ্জ।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 564,
+        "word_count": 2,
+        "letter_count": 12,
+        "verse_key": "68-6",
+        "text_raw": "بِأَيِّكُمْ الْمَفْتُونُ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-6",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 72817,
+            "word_order_in_verse": 1,
+            "word_raw": "بِأَيْيِكُمُ",
+            "plain_text_raw": "بِأَييِّكُمُ",
+            "root_token_raw": "/أي/",
+            "norm": "باييكم",
+            "match": "none"
+          },
+          {
+            "word_id": 72818,
+            "word_order_in_verse": 2,
+            "word_raw": "الْمَفْتُونُ",
+            "plain_text_raw": "ٱلْمَفْتُونُ",
+            "root_token_raw": "/فتن/",
+            "norm": "المفتون",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -633,6 +1122,33 @@
         "current_ayah_focus": "অচিরেই আপনি দেখতে পাবেন এবং কাফিররাও দেখতে পাবে যে তাদের মধ্যে কে প্রকৃত উন্মাদ ও বিকারগ্রস্ত।",
         "next_ayah_link": "কে সুপথপ্রাপ্ত আর কে পথভ্রষ্ট তা একমাত্র আল্লাহই সম্যক জানেন বলে পরবর্তী আয়াতে এসেছে।",
         "source": "তাফসীরে কাবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72817,
+          "word_order_in_verse": 1,
+          "word_raw": "بِأَيْيِكُمُ",
+          "plain_text_raw": "بِأَييِّكُمُ",
+          "root_token_raw": "/أي/",
+          "norm": "باييكم",
+          "match": "none"
+        },
+        {
+          "word_id": 72818,
+          "word_order_in_verse": 2,
+          "word_raw": "الْمَفْتُونُ",
+          "plain_text_raw": "ٱلْمَفْتُونُ",
+          "root_token_raw": "/فتن/",
+          "norm": "المفتون",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 2,
+        "site_total": 0,
+        "bahouth_total": 2
       }
     },
     {
@@ -715,8 +1231,118 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৭:\n- **শানে নুযূল:** স্বতন্ত্র শানে নুযূল নেই; সুপথ ও ভ্রষ্টতা সম্পর্কে আল্লাহর সম্যক জ্ঞানের ঘোষণা।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 564,
+        "word_count": 11,
+        "letter_count": 39,
+        "verse_key": "68-7",
+        "text_raw": "إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَنْ ضَلَّ عَنْ سَبِيلِهِ وَهُوَ أَعْلَمُ بِالْمُهْتَدِينَ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-7",
+        "word_count": 11,
+        "words": [
+          {
+            "word_id": 72819,
+            "word_order_in_verse": 1,
+            "word_raw": "إِنَّ",
+            "plain_text_raw": "إِنَّ",
+            "root_token_raw": "/إنّ/",
+            "norm": "ان",
+            "match": "none"
+          },
+          {
+            "word_id": 72820,
+            "word_order_in_verse": 2,
+            "word_raw": "رَبَّكَ",
+            "plain_text_raw": "رَبَّكَ",
+            "root_token_raw": "/ربب/",
+            "norm": "ربك",
+            "match": "none"
+          },
+          {
+            "word_id": 72821,
+            "word_order_in_verse": 3,
+            "word_raw": "هُوَ",
+            "plain_text_raw": "هُوَ",
+            "root_token_raw": "/هو/",
+            "norm": "هو",
+            "match": "none"
+          },
+          {
+            "word_id": 72822,
+            "word_order_in_verse": 4,
+            "word_raw": "أَعْلَمُ",
+            "plain_text_raw": "أَعْلَمُ",
+            "root_token_raw": "/علم/",
+            "norm": "اعلم",
+            "match": "none"
+          },
+          {
+            "word_id": 72823,
+            "word_order_in_verse": 5,
+            "word_raw": "بِمَنْ",
+            "plain_text_raw": "بِمَن",
+            "root_token_raw": "/مَن/",
+            "norm": "بمن",
+            "match": "none"
+          },
+          {
+            "word_id": 72824,
+            "word_order_in_verse": 6,
+            "word_raw": "ضَلَّ",
+            "plain_text_raw": "ضَلَّ",
+            "root_token_raw": "/ضلل/",
+            "norm": "ضل",
+            "match": "none"
+          },
+          {
+            "word_id": 72825,
+            "word_order_in_verse": 7,
+            "word_raw": "عَنْ",
+            "plain_text_raw": "عَن",
+            "root_token_raw": "/عن/",
+            "norm": "عن",
+            "match": "none"
+          },
+          {
+            "word_id": 72826,
+            "word_order_in_verse": 8,
+            "word_raw": "سَبِيلِهِ",
+            "plain_text_raw": "سَبِيلِهِۦ",
+            "root_token_raw": "/سبل/",
+            "norm": "سبيلهۦ",
+            "match": "none"
+          },
+          {
+            "word_id": 72827,
+            "word_order_in_verse": 9,
+            "word_raw": "وَهُوَ",
+            "plain_text_raw": "وَهُوَ",
+            "root_token_raw": "/هو/",
+            "norm": "وهو",
+            "match": "none"
+          },
+          {
+            "word_id": 72828,
+            "word_order_in_verse": 10,
+            "word_raw": "أَعْلَمُ",
+            "plain_text_raw": "أَعْلَمُ",
+            "root_token_raw": "/علم/",
+            "norm": "اعلم",
+            "match": "none"
+          },
+          {
+            "word_id": 72829,
+            "word_order_in_verse": 11,
+            "word_raw": "بِالْمُهْتَدِينَ",
+            "plain_text_raw": "بِٱلْمُهْتَدِينَ",
+            "root_token_raw": "/هدي/",
+            "norm": "بالمهتدين",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -755,6 +1381,114 @@
         "current_ayah_focus": "নিশ্চয় আপনার প্রতিপালক সম্যক জানেন কে তাঁর পথ থেকে বিচ্যুত হয়েছে এবং কে সুপথপ্রাপ্ত।",
         "next_ayah_link": "আল্লাহর জ্ঞানের ঘোষণার পর মিথ্যাবাদী কাফিরদের কোনো তোষামোদ না করার কঠোর নির্দেশ দেওয়া হয়েছে।",
         "source": "নাযমুদ দুরার"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72819,
+          "word_order_in_verse": 1,
+          "word_raw": "إِنَّ",
+          "plain_text_raw": "إِنَّ",
+          "root_token_raw": "/إنّ/",
+          "norm": "ان",
+          "match": "none"
+        },
+        {
+          "word_id": 72820,
+          "word_order_in_verse": 2,
+          "word_raw": "رَبَّكَ",
+          "plain_text_raw": "رَبَّكَ",
+          "root_token_raw": "/ربب/",
+          "norm": "ربك",
+          "match": "none"
+        },
+        {
+          "word_id": 72821,
+          "word_order_in_verse": 3,
+          "word_raw": "هُوَ",
+          "plain_text_raw": "هُوَ",
+          "root_token_raw": "/هو/",
+          "norm": "هو",
+          "match": "none"
+        },
+        {
+          "word_id": 72822,
+          "word_order_in_verse": 4,
+          "word_raw": "أَعْلَمُ",
+          "plain_text_raw": "أَعْلَمُ",
+          "root_token_raw": "/علم/",
+          "norm": "اعلم",
+          "match": "none"
+        },
+        {
+          "word_id": 72823,
+          "word_order_in_verse": 5,
+          "word_raw": "بِمَنْ",
+          "plain_text_raw": "بِمَن",
+          "root_token_raw": "/مَن/",
+          "norm": "بمن",
+          "match": "none"
+        },
+        {
+          "word_id": 72824,
+          "word_order_in_verse": 6,
+          "word_raw": "ضَلَّ",
+          "plain_text_raw": "ضَلَّ",
+          "root_token_raw": "/ضلل/",
+          "norm": "ضل",
+          "match": "none"
+        },
+        {
+          "word_id": 72825,
+          "word_order_in_verse": 7,
+          "word_raw": "عَنْ",
+          "plain_text_raw": "عَن",
+          "root_token_raw": "/عن/",
+          "norm": "عن",
+          "match": "none"
+        },
+        {
+          "word_id": 72826,
+          "word_order_in_verse": 8,
+          "word_raw": "سَبِيلِهِ",
+          "plain_text_raw": "سَبِيلِهِۦ",
+          "root_token_raw": "/سبل/",
+          "norm": "سبيلهۦ",
+          "match": "none"
+        },
+        {
+          "word_id": 72827,
+          "word_order_in_verse": 9,
+          "word_raw": "وَهُوَ",
+          "plain_text_raw": "وَهُوَ",
+          "root_token_raw": "/هو/",
+          "norm": "وهو",
+          "match": "none"
+        },
+        {
+          "word_id": 72828,
+          "word_order_in_verse": 10,
+          "word_raw": "أَعْلَمُ",
+          "plain_text_raw": "أَعْلَمُ",
+          "root_token_raw": "/علم/",
+          "norm": "اعلم",
+          "match": "none"
+        },
+        {
+          "word_id": 72829,
+          "word_order_in_verse": 11,
+          "word_raw": "بِالْمُهْتَدِينَ",
+          "plain_text_raw": "بِٱلْمُهْتَدِينَ",
+          "root_token_raw": "/هدي/",
+          "norm": "بالمهتدين",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 11,
+        "site_total": 0,
+        "bahouth_total": 11
       }
     },
     {
@@ -782,8 +1516,46 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৮:\n- **শানে নুযূল:** কুরাইশ মুশরিকরা চেয়েছিল নবী যেন তাদের সাথে ধর্মীয় আপসরফায় আসেন, তার জবাবে এ নিষেধাজ্ঞা অবতীর্ণ হয়।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 564,
+        "word_count": 3,
+        "letter_count": 14,
+        "verse_key": "68-8",
+        "text_raw": "فَلَا تُطِعْ الْمُكَذِّبِينَ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-8",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 72830,
+            "word_order_in_verse": 1,
+            "word_raw": "فَلَا",
+            "plain_text_raw": "فَلَا",
+            "root_token_raw": "/لا/",
+            "norm": "فلا",
+            "match": "none"
+          },
+          {
+            "word_id": 72831,
+            "word_order_in_verse": 2,
+            "word_raw": "تُطِعِ",
+            "plain_text_raw": "تُطِعِ",
+            "root_token_raw": "/طوع/",
+            "norm": "تطع",
+            "match": "none"
+          },
+          {
+            "word_id": 72832,
+            "word_order_in_verse": 3,
+            "word_raw": "الْمُكَذِّبِينَ",
+            "plain_text_raw": "ٱلْمُكَذِّبِينَ",
+            "root_token_raw": "/كذب/",
+            "norm": "المكذبين",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": null,
       "tahqeeq": [
@@ -819,6 +1591,42 @@
         "current_ayah_focus": "মিথ্যাবাদীদের আনুগত্য না করা; তারা চায় নবী যেন আদর্শে শিথিলতা প্রদর্শন করেন যাতে তারাও নমনীয় হতে পারে।",
         "next_ayah_link": "আপসের নিষেধাজ্ঞা দেওয়ার পর কুরাইশ নেতা ওলীদের মতো অসৎ ব্যক্তিদের ৯টি জঘন্য বৈশিষ্ট্য উন্মোচন করা হয়েছে।",
         "source": "তাফসীরে ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72830,
+          "word_order_in_verse": 1,
+          "word_raw": "فَلَا",
+          "plain_text_raw": "فَلَا",
+          "root_token_raw": "/لا/",
+          "norm": "فلا",
+          "match": "none"
+        },
+        {
+          "word_id": 72831,
+          "word_order_in_verse": 2,
+          "word_raw": "تُطِعِ",
+          "plain_text_raw": "تُطِعِ",
+          "root_token_raw": "/طوع/",
+          "norm": "تطع",
+          "match": "none"
+        },
+        {
+          "word_id": 72832,
+          "word_order_in_verse": 3,
+          "word_raw": "الْمُكَذِّبِينَ",
+          "plain_text_raw": "ٱلْمُكَذِّبِينَ",
+          "root_token_raw": "/كذب/",
+          "norm": "المكذبين",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -846,8 +1654,55 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৯:\n- **শানে নুযূল ও আপসের কুপ্রস্তাব:** ইবনে আব্বাস (রা.) বলেন, কুরাইশ কাফিররা নবীজীকে প্রস্তাব দিয়েছিল: আপনি আমাদের মূর্তিদের দোষত্রুটি বলা বন্ধ করুন, তবে আমরাও আপনার আল্লাহর ইবাদত করব এবং আপনাকে সর্বোচ্চ ধন-সম্পদ দেব। তখন আল্লাহ এ আয়াত নাযিল করে তোষামোদের কূটকৌশল প্রত্যাখ্যান করেন। (তাফসীরে কুরতুবী ১৮/২২৯)।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 564,
+        "word_count": 4,
+        "letter_count": 17,
+        "verse_key": "68-9",
+        "text_raw": "وَدُّوا لَوْ تُدْهِنُ فَيُدْهِنُونَ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-9",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 72833,
+            "word_order_in_verse": 1,
+            "word_raw": "وَدُّوا",
+            "plain_text_raw": "وَدُّوا۟",
+            "root_token_raw": "/ودد/",
+            "norm": "ودوا۟",
+            "match": "none"
+          },
+          {
+            "word_id": 72834,
+            "word_order_in_verse": 2,
+            "word_raw": "لَوْ",
+            "plain_text_raw": "لَوْ",
+            "root_token_raw": "/لو/",
+            "norm": "لو",
+            "match": "none"
+          },
+          {
+            "word_id": 72835,
+            "word_order_in_verse": 3,
+            "word_raw": "تُدْهِنُ",
+            "plain_text_raw": "تُدْهِنُ",
+            "root_token_raw": "/دهن/",
+            "norm": "تدهن",
+            "match": "none"
+          },
+          {
+            "word_id": 72836,
+            "word_order_in_verse": 4,
+            "word_raw": "فَيُدْهِنُونَ",
+            "plain_text_raw": "فَيُدْهِنُونَ",
+            "root_token_raw": "/دهن/",
+            "norm": "فيدهنون",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": null,
       "munasabat": {
@@ -857,6 +1712,51 @@
         "current_ayah_focus": "মিথ্যাবাদীদের আনুগত্য না করা; তারা চায় নবী যেন আদর্শে শিথিলতা প্রদর্শন করেন যাতে তারাও নমনীয় হতে পারে।",
         "next_ayah_link": "আপসের নিষেধাজ্ঞা দেওয়ার পর কুরাইশ নেতা ওলীদের মতো অসৎ ব্যক্তিদের ৯টি জঘন্য বৈশিষ্ট্য উন্মোচন করা হয়েছে।",
         "source": "তাফসীরে ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72833,
+          "word_order_in_verse": 1,
+          "word_raw": "وَدُّوا",
+          "plain_text_raw": "وَدُّوا۟",
+          "root_token_raw": "/ودد/",
+          "norm": "ودوا۟",
+          "match": "none"
+        },
+        {
+          "word_id": 72834,
+          "word_order_in_verse": 2,
+          "word_raw": "لَوْ",
+          "plain_text_raw": "لَوْ",
+          "root_token_raw": "/لو/",
+          "norm": "لو",
+          "match": "none"
+        },
+        {
+          "word_id": 72835,
+          "word_order_in_verse": 3,
+          "word_raw": "تُدْهِنُ",
+          "plain_text_raw": "تُدْهِنُ",
+          "root_token_raw": "/دهن/",
+          "norm": "تدهن",
+          "match": "none"
+        },
+        {
+          "word_id": 72836,
+          "word_order_in_verse": 4,
+          "word_raw": "فَيُدْهِنُونَ",
+          "plain_text_raw": "فَيُدْهِنُونَ",
+          "root_token_raw": "/دهن/",
+          "norm": "فيدهنون",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -884,8 +1784,64 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১০:\n- **শানে নুযূল (১০–১৬ নং আয়াত):** ওলীদ ইবনে মুগীরাহ মাখযূমীর চরিত্র উন্মোচন প্রসঙ্গে এ আয়াতসমূহ অবতীর্ণ হয়। সে কথায় কথায় শপথ করত কিন্তু নিজের ওয়াদা রক্ষা করত না।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 564,
+        "word_count": 5,
+        "letter_count": 16,
+        "verse_key": "68-10",
+        "text_raw": "وَلَا تُطِعْ كُلَّ حَلَّافٍ مَهِينٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-10",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 72837,
+            "word_order_in_verse": 1,
+            "word_raw": "وَلَا",
+            "plain_text_raw": "وَلَا",
+            "root_token_raw": "/لا/",
+            "norm": "ولا",
+            "match": "none"
+          },
+          {
+            "word_id": 72838,
+            "word_order_in_verse": 2,
+            "word_raw": "تُطِعْ",
+            "plain_text_raw": "تُطِعْ",
+            "root_token_raw": "/طوع/",
+            "norm": "تطع",
+            "match": "none"
+          },
+          {
+            "word_id": 72839,
+            "word_order_in_verse": 3,
+            "word_raw": "كُلَّ",
+            "plain_text_raw": "كُلَّ",
+            "root_token_raw": "/كلل/",
+            "norm": "كل",
+            "match": "none"
+          },
+          {
+            "word_id": 72840,
+            "word_order_in_verse": 4,
+            "word_raw": "حَلَّافٍ",
+            "plain_text_raw": "حَلَّافࣲ",
+            "root_token_raw": "/حلف/",
+            "norm": "حلافࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 72841,
+            "word_order_in_verse": 5,
+            "word_raw": "مَهِينٍ",
+            "plain_text_raw": "مَّهِينٍ",
+            "root_token_raw": "/مهن/",
+            "norm": "مهين",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": null,
       "tahqeeq": [
@@ -921,6 +1877,60 @@
         "current_ayah_focus": "বেশি বেশি শপথকারী, লাঞ্ছিত, পরনিন্দুক, চোগলখোর, কৃপণ, সীমালঙ্ঘনকারী, কঠোর স্বভাবের ও জারজ ব্যক্তির নাক বা মুখে দাগ দেওয়ার হুঁশিয়ারি।",
         "next_ayah_link": "এই অহংকারী কাফিরদের সম্পদের অহংকারের বিপরীতে প্রাচীনকালে বাগান মালিকদের ধন-সম্পদ ধ্বংসের বাস্তব ইতিহাস তুলে ধরা হয়েছে।",
         "source": "তাফসীরে কুরতুবী ও তাফসীরে কাবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72837,
+          "word_order_in_verse": 1,
+          "word_raw": "وَلَا",
+          "plain_text_raw": "وَلَا",
+          "root_token_raw": "/لا/",
+          "norm": "ولا",
+          "match": "none"
+        },
+        {
+          "word_id": 72838,
+          "word_order_in_verse": 2,
+          "word_raw": "تُطِعْ",
+          "plain_text_raw": "تُطِعْ",
+          "root_token_raw": "/طوع/",
+          "norm": "تطع",
+          "match": "none"
+        },
+        {
+          "word_id": 72839,
+          "word_order_in_verse": 3,
+          "word_raw": "كُلَّ",
+          "plain_text_raw": "كُلَّ",
+          "root_token_raw": "/كلل/",
+          "norm": "كل",
+          "match": "none"
+        },
+        {
+          "word_id": 72840,
+          "word_order_in_verse": 4,
+          "word_raw": "حَلَّافٍ",
+          "plain_text_raw": "حَلَّافࣲ",
+          "root_token_raw": "/حلف/",
+          "norm": "حلافࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 72841,
+          "word_order_in_verse": 5,
+          "word_raw": "مَهِينٍ",
+          "plain_text_raw": "مَّهِينٍ",
+          "root_token_raw": "/مهن/",
+          "norm": "مهين",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 0,
+        "bahouth_total": 5
       }
     },
     {
@@ -976,8 +1986,46 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১১:\n- **শানে নুযূল ও চোগলখোরির ভয়াবহতা:** সহীহ বুখারী ও মুসলিমে হযরত আব্দুল্লাহ ইবনে আব্বাস (রা.) থেকে বর্ণিত:\n  > রাসূলুল্লাহ (ﷺ) দুটি কবরের পাশ দিয়ে যাওয়ার সময় বললেন: 'এদের শাস্তি দেওয়া হচ্ছে, আর তা কোনো কঠিন বিষয়ের জন্য নয়... এদের একজন চোগলখোরি করে মানুষের মাঝে বিবাদ লাগিয়ে বেড়াত।' (সহীহ বুখারী ২১৬, সহীহ মুসলিম ২৯২)।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 564,
+        "word_count": 3,
+        "letter_count": 13,
+        "verse_key": "68-11",
+        "text_raw": "هَمَّازٍ مَشَّاءٍ بِنَمِيمٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-11",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 72842,
+            "word_order_in_verse": 1,
+            "word_raw": "هَمَّازٍ",
+            "plain_text_raw": "هَمَّازࣲ",
+            "root_token_raw": "/همز/",
+            "norm": "همازࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 72843,
+            "word_order_in_verse": 2,
+            "word_raw": "مَشَّاءٍ",
+            "plain_text_raw": "مَّشَّآءِۭ",
+            "root_token_raw": "/مشي/",
+            "norm": "مشآءۭ",
+            "match": "none"
+          },
+          {
+            "word_id": 72844,
+            "word_order_in_verse": 3,
+            "word_raw": "بِنَمِيمٍ",
+            "plain_text_raw": "بِنَمِيمࣲ",
+            "root_token_raw": "/نمم/",
+            "norm": "بنميمࣲ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1021,6 +2069,42 @@
         "current_ayah_focus": "বেশি বেশি শপথকারী, লাঞ্ছিত, পরনিন্দুক, চোগলখোর, কৃপণ, সীমালঙ্ঘনকারী, কঠোর স্বভাবের ও জারজ ব্যক্তির নাক বা মুখে দাগ দেওয়ার হুঁশিয়ারি।",
         "next_ayah_link": "এই অহংকারী কাফিরদের সম্পদের অহংকারের বিপরীতে প্রাচীনকালে বাগান মালিকদের ধন-সম্পদ ধ্বংসের বাস্তব ইতিহাস তুলে ধরা হয়েছে।",
         "source": "তাফসীরে কুরতুবী ও তাফসীরে কাবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72842,
+          "word_order_in_verse": 1,
+          "word_raw": "هَمَّازٍ",
+          "plain_text_raw": "هَمَّازࣲ",
+          "root_token_raw": "/همز/",
+          "norm": "همازࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 72843,
+          "word_order_in_verse": 2,
+          "word_raw": "مَشَّاءٍ",
+          "plain_text_raw": "مَّشَّآءِۭ",
+          "root_token_raw": "/مشي/",
+          "norm": "مشآءۭ",
+          "match": "none"
+        },
+        {
+          "word_id": 72844,
+          "word_order_in_verse": 3,
+          "word_raw": "بِنَمِيمٍ",
+          "plain_text_raw": "بِنَمِيمࣲ",
+          "root_token_raw": "/نمم/",
+          "norm": "بنميمࣲ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -1073,8 +2157,55 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১২:\n- **শানে নুযূল:** ওলীদ ইবনে মুগীরাহ তার আত্মীয়দের বলত: যে ব্যক্তি মুহাম্মাদের দ্বীন গ্রহণ করবে আমি তাকে কোনো পারিবারিক সাহায্য দেব না। সে ছিল কল্যাণের পথে প্রকাশ্য বাধাদানকারী।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 564,
+        "word_count": 4,
+        "letter_count": 17,
+        "verse_key": "68-12",
+        "text_raw": "مَنَّاعٍ لِلْخَيْرِ مُعْتَدٍ أَثِيمٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-12",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 72845,
+            "word_order_in_verse": 1,
+            "word_raw": "مَنَّاعٍ",
+            "plain_text_raw": "مَّنَّاعࣲ",
+            "root_token_raw": "/منع/",
+            "norm": "مناعࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 72846,
+            "word_order_in_verse": 2,
+            "word_raw": "لِلْخَيْرِ",
+            "plain_text_raw": "لِّلْخَيْرِ",
+            "root_token_raw": "/خير/",
+            "norm": "للخير",
+            "match": "none"
+          },
+          {
+            "word_id": 72847,
+            "word_order_in_verse": 3,
+            "word_raw": "مُعْتَدٍ",
+            "plain_text_raw": "مُعْتَدٍ",
+            "root_token_raw": "/عدو/",
+            "norm": "معتد",
+            "match": "none"
+          },
+          {
+            "word_id": 72848,
+            "word_order_in_verse": 4,
+            "word_raw": "أَثِيمٍ",
+            "plain_text_raw": "أَثِيمٍ",
+            "root_token_raw": "/أثم/",
+            "norm": "اثيم",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1092,6 +2223,51 @@
         "current_ayah_focus": "বেশি বেশি শপথকারী, লাঞ্ছিত, পরনিন্দুক, চোগলখোর, কৃপণ, সীমালঙ্ঘনকারী, কঠোর স্বভাবের ও জারজ ব্যক্তির নাক বা মুখে দাগ দেওয়ার হুঁশিয়ারি।",
         "next_ayah_link": "এই অহংকারী কাফিরদের সম্পদের অহংকারের বিপরীতে প্রাচীনকালে বাগান মালিকদের ধন-সম্পদ ধ্বংসের বাস্তব ইতিহাস তুলে ধরা হয়েছে।",
         "source": "তাফসীরে কুরতুবী ও তাফসীরে কাবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72845,
+          "word_order_in_verse": 1,
+          "word_raw": "مَنَّاعٍ",
+          "plain_text_raw": "مَّنَّاعࣲ",
+          "root_token_raw": "/منع/",
+          "norm": "مناعࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 72846,
+          "word_order_in_verse": 2,
+          "word_raw": "لِلْخَيْرِ",
+          "plain_text_raw": "لِّلْخَيْرِ",
+          "root_token_raw": "/خير/",
+          "norm": "للخير",
+          "match": "none"
+        },
+        {
+          "word_id": 72847,
+          "word_order_in_verse": 3,
+          "word_raw": "مُعْتَدٍ",
+          "plain_text_raw": "مُعْتَدٍ",
+          "root_token_raw": "/عدو/",
+          "norm": "معتد",
+          "match": "none"
+        },
+        {
+          "word_id": 72848,
+          "word_order_in_verse": 4,
+          "word_raw": "أَثِيمٍ",
+          "plain_text_raw": "أَثِيمٍ",
+          "root_token_raw": "/أثم/",
+          "norm": "اثيم",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -1159,8 +2335,55 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১৩:\n- **শানে নুযূল ও 'যানিম' শব্দের অলৌকিকতা:** মুফাসসিরগণ বলেন, 'যানিম' হলো এমন ব্যক্তি যে সমাজে কোনো সম্মানিত পরিবারের সাথে নিজেকে জুড়ে দেয় কিন্তু প্রকৃতপক্ষে সে সেই বংশের নয় (জারজ সন্তান)। ওলীদ ইবনে মুগীরাহর মা তরবারির মুখে স্বীকার করেছিল যে মুগীরাহর সন্তান না হওয়ায় সে অন্যের দ্বারা এই সন্তান গর্ভে ধারণ করেছিল। কুরআনের মাধ্যমে তার এই গোপন জন্মবৃত্তান্ত উন্মোচিত হয়। (তাফসীরে তাবারী ২৪/১৪২, তাফসীরে ইবনে কাসীর ৮/১৯২)।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 564,
+        "word_count": 4,
+        "letter_count": 13,
+        "verse_key": "68-13",
+        "text_raw": "عُتُلٍّ بَعْدَ ذَلِكَ زَنِيمٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-13",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 72849,
+            "word_order_in_verse": 1,
+            "word_raw": "عُتُلٍّ",
+            "plain_text_raw": "عُتُلِّۭ",
+            "root_token_raw": "/عتل/",
+            "norm": "عتلۭ",
+            "match": "none"
+          },
+          {
+            "word_id": 72850,
+            "word_order_in_verse": 2,
+            "word_raw": "بَعْدَ",
+            "plain_text_raw": "بَعْدَ",
+            "root_token_raw": "/بعد/",
+            "norm": "بعد",
+            "match": "none"
+          },
+          {
+            "word_id": 72851,
+            "word_order_in_verse": 3,
+            "word_raw": "ذَلِكَ",
+            "plain_text_raw": "ذَٰلِكَ",
+            "root_token_raw": "/ذا/",
+            "norm": "ذلك",
+            "match": "none"
+          },
+          {
+            "word_id": 72852,
+            "word_order_in_verse": 4,
+            "word_raw": "زَنِيمٍ",
+            "plain_text_raw": "زَنِيمٍ",
+            "root_token_raw": "/زنم/",
+            "norm": "زنيم",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1178,6 +2401,51 @@
         "current_ayah_focus": "বেশি বেশি শপথকারী, লাঞ্ছিত, পরনিন্দুক, চোগলখোর, কৃপণ, সীমালঙ্ঘনকারী, কঠোর স্বভাবের ও জারজ ব্যক্তির নাক বা মুখে দাগ দেওয়ার হুঁশিয়ারি।",
         "next_ayah_link": "এই অহংকারী কাফিরদের সম্পদের অহংকারের বিপরীতে প্রাচীনকালে বাগান মালিকদের ধন-সম্পদ ধ্বংসের বাস্তব ইতিহাস তুলে ধরা হয়েছে।",
         "source": "তাফসীরে কুরতুবী ও তাফসীরে কাবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72849,
+          "word_order_in_verse": 1,
+          "word_raw": "عُتُلٍّ",
+          "plain_text_raw": "عُتُلِّۭ",
+          "root_token_raw": "/عتل/",
+          "norm": "عتلۭ",
+          "match": "none"
+        },
+        {
+          "word_id": 72850,
+          "word_order_in_verse": 2,
+          "word_raw": "بَعْدَ",
+          "plain_text_raw": "بَعْدَ",
+          "root_token_raw": "/بعد/",
+          "norm": "بعد",
+          "match": "none"
+        },
+        {
+          "word_id": 72851,
+          "word_order_in_verse": 3,
+          "word_raw": "ذَلِكَ",
+          "plain_text_raw": "ذَٰلِكَ",
+          "root_token_raw": "/ذا/",
+          "norm": "ذلك",
+          "match": "none"
+        },
+        {
+          "word_id": 72852,
+          "word_order_in_verse": 4,
+          "word_raw": "زَنِيمٍ",
+          "plain_text_raw": "زَنِيمٍ",
+          "root_token_raw": "/زنم/",
+          "norm": "زنيم",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -1248,8 +2516,64 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১৪:\n- **শানে নুযূল:** ওলীদের ছিল দশজন শক্তিশালী পুত্র এবং অফুরন্ত ধন-সম্পদ; কিন্তু সে সেই সম্পদকে আল্লাহর পথে ব্যয়ের বদলে সত্যের প্রতিরোধে ব্যবহার করত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 564,
+        "word_count": 5,
+        "letter_count": 15,
+        "verse_key": "68-14",
+        "text_raw": "أَنْ كَانَ ذَا مَالٍ وَبَنِينَ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-14",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 72853,
+            "word_order_in_verse": 1,
+            "word_raw": "أَنْ",
+            "plain_text_raw": "أَن",
+            "root_token_raw": "/أن/",
+            "norm": "ان",
+            "match": "none"
+          },
+          {
+            "word_id": 72854,
+            "word_order_in_verse": 2,
+            "word_raw": "كَانَ",
+            "plain_text_raw": "كَانَ",
+            "root_token_raw": "/كون/",
+            "norm": "كان",
+            "match": "none"
+          },
+          {
+            "word_id": 72855,
+            "word_order_in_verse": 3,
+            "word_raw": "ذَا",
+            "plain_text_raw": "ذَا",
+            "root_token_raw": "/ذو/",
+            "norm": "ذا",
+            "match": "none"
+          },
+          {
+            "word_id": 72856,
+            "word_order_in_verse": 4,
+            "word_raw": "مَالٍ",
+            "plain_text_raw": "مَالࣲ",
+            "root_token_raw": "/مول/",
+            "norm": "مالࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 72857,
+            "word_order_in_verse": 5,
+            "word_raw": "وَبَنِينَ",
+            "plain_text_raw": "وَبَنِينَ",
+            "root_token_raw": "/بنو/",
+            "norm": "وبنين",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1274,6 +2598,60 @@
         "current_ayah_focus": "বেশি বেশি শপথকারী, লাঞ্ছিত, পরনিন্দুক, চোগলখোর, কৃপণ, সীমালঙ্ঘনকারী, কঠোর স্বভাবের ও জারজ ব্যক্তির নাক বা মুখে দাগ দেওয়ার হুঁশিয়ারি।",
         "next_ayah_link": "এই অহংকারী কাফিরদের সম্পদের অহংকারের বিপরীতে প্রাচীনকালে বাগান মালিকদের ধন-সম্পদ ধ্বংসের বাস্তব ইতিহাস তুলে ধরা হয়েছে।",
         "source": "তাফসীরে কুরতুবী ও তাফসীরে কাবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72853,
+          "word_order_in_verse": 1,
+          "word_raw": "أَنْ",
+          "plain_text_raw": "أَن",
+          "root_token_raw": "/أن/",
+          "norm": "ان",
+          "match": "none"
+        },
+        {
+          "word_id": 72854,
+          "word_order_in_verse": 2,
+          "word_raw": "كَانَ",
+          "plain_text_raw": "كَانَ",
+          "root_token_raw": "/كون/",
+          "norm": "كان",
+          "match": "none"
+        },
+        {
+          "word_id": 72855,
+          "word_order_in_verse": 3,
+          "word_raw": "ذَا",
+          "plain_text_raw": "ذَا",
+          "root_token_raw": "/ذو/",
+          "norm": "ذا",
+          "match": "none"
+        },
+        {
+          "word_id": 72856,
+          "word_order_in_verse": 4,
+          "word_raw": "مَالٍ",
+          "plain_text_raw": "مَالࣲ",
+          "root_token_raw": "/مول/",
+          "norm": "مالࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 72857,
+          "word_order_in_verse": 5,
+          "word_raw": "وَبَنِينَ",
+          "plain_text_raw": "وَبَنِينَ",
+          "root_token_raw": "/بنو/",
+          "norm": "وبنين",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 0,
+        "bahouth_total": 5
       }
     },
     {
@@ -1380,8 +2758,82 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১৫:\n- **শানে নুযূল:** কাফিরদের সেই দাবি যেখানে তারা কুরআনের ওহীকে প্রাচীনকালের রূপকথা ও বানোয়াট গল্প বলত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 564,
+        "word_count": 7,
+        "letter_count": 33,
+        "verse_key": "68-15",
+        "text_raw": "إِذَا تُتْلَى عَلَيْهِ آيَاتُنَا قَالَ أَسَاطِيرُ الْأَوَّلِينَ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-15",
+        "word_count": 7,
+        "words": [
+          {
+            "word_id": 72858,
+            "word_order_in_verse": 1,
+            "word_raw": "إِذَا",
+            "plain_text_raw": "إِذَا",
+            "root_token_raw": "/إذا/",
+            "norm": "اذا",
+            "match": "none"
+          },
+          {
+            "word_id": 72859,
+            "word_order_in_verse": 2,
+            "word_raw": "تُتْلَى",
+            "plain_text_raw": "تُتْلَىٰ",
+            "root_token_raw": "/تلو/",
+            "norm": "تتلي",
+            "match": "none"
+          },
+          {
+            "word_id": 72860,
+            "word_order_in_verse": 3,
+            "word_raw": "عَلَيْهِ",
+            "plain_text_raw": "عَلَيْهِ",
+            "root_token_raw": "/على/",
+            "norm": "عليه",
+            "match": "none"
+          },
+          {
+            "word_id": 72861,
+            "word_order_in_verse": 4,
+            "word_raw": "آيَاتُنَا",
+            "plain_text_raw": "ءَايَٰتُنَا",
+            "root_token_raw": "/أيي/",
+            "norm": "ءايتنا",
+            "match": "none"
+          },
+          {
+            "word_id": 72862,
+            "word_order_in_verse": 5,
+            "word_raw": "قَالَ",
+            "plain_text_raw": "قَالَ",
+            "root_token_raw": "/قول/",
+            "norm": "قال",
+            "match": "none"
+          },
+          {
+            "word_id": 72863,
+            "word_order_in_verse": 6,
+            "word_raw": "أَسَاطِيرُ",
+            "plain_text_raw": "أَسَٰطِيرُ",
+            "root_token_raw": "/سطر/",
+            "norm": "اسطير",
+            "match": "none"
+          },
+          {
+            "word_id": 72864,
+            "word_order_in_verse": 7,
+            "word_raw": "الْأَوَّلِينَ",
+            "plain_text_raw": "ٱلْأَوَّلِينَ",
+            "root_token_raw": "/أول/",
+            "norm": "الاولين",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1427,6 +2879,78 @@
         "current_ayah_focus": "বেশি বেশি শপথকারী, লাঞ্ছিত, পরনিন্দুক, চোগলখোর, কৃপণ, সীমালঙ্ঘনকারী, কঠোর স্বভাবের ও জারজ ব্যক্তির নাক বা মুখে দাগ দেওয়ার হুঁশিয়ারি।",
         "next_ayah_link": "এই অহংকারী কাফিরদের সম্পদের অহংকারের বিপরীতে প্রাচীনকালে বাগান মালিকদের ধন-সম্পদ ধ্বংসের বাস্তব ইতিহাস তুলে ধরা হয়েছে।",
         "source": "তাফসীরে কুরতুবী ও তাফসীরে কাবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72858,
+          "word_order_in_verse": 1,
+          "word_raw": "إِذَا",
+          "plain_text_raw": "إِذَا",
+          "root_token_raw": "/إذا/",
+          "norm": "اذا",
+          "match": "none"
+        },
+        {
+          "word_id": 72859,
+          "word_order_in_verse": 2,
+          "word_raw": "تُتْلَى",
+          "plain_text_raw": "تُتْلَىٰ",
+          "root_token_raw": "/تلو/",
+          "norm": "تتلي",
+          "match": "none"
+        },
+        {
+          "word_id": 72860,
+          "word_order_in_verse": 3,
+          "word_raw": "عَلَيْهِ",
+          "plain_text_raw": "عَلَيْهِ",
+          "root_token_raw": "/على/",
+          "norm": "عليه",
+          "match": "none"
+        },
+        {
+          "word_id": 72861,
+          "word_order_in_verse": 4,
+          "word_raw": "آيَاتُنَا",
+          "plain_text_raw": "ءَايَٰتُنَا",
+          "root_token_raw": "/أيي/",
+          "norm": "ءايتنا",
+          "match": "none"
+        },
+        {
+          "word_id": 72862,
+          "word_order_in_verse": 5,
+          "word_raw": "قَالَ",
+          "plain_text_raw": "قَالَ",
+          "root_token_raw": "/قول/",
+          "norm": "قال",
+          "match": "none"
+        },
+        {
+          "word_id": 72863,
+          "word_order_in_verse": 6,
+          "word_raw": "أَسَاطِيرُ",
+          "plain_text_raw": "أَسَٰطِيرُ",
+          "root_token_raw": "/سطر/",
+          "norm": "اسطير",
+          "match": "none"
+        },
+        {
+          "word_id": 72864,
+          "word_order_in_verse": 7,
+          "word_raw": "الْأَوَّلِينَ",
+          "plain_text_raw": "ٱلْأَوَّلِينَ",
+          "root_token_raw": "/أول/",
+          "norm": "الاولين",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 7,
+        "site_total": 0,
+        "bahouth_total": 7
       }
     },
     {
@@ -1454,8 +2978,46 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১৬:\n- **শানে নুযূল ও বদরের ঐতিহাসিক বাস্তবায়ন:** ইবনে আব্বাস (রা.) বলেন: 'সানাছিমুহু আলাল খুরতূম' (আমি অচিরেই তার নাকের ওপর দাগ এঁকে দেব)। বদরের যুদ্ধে তরবারির আঘাতে ওলীদের নাক কেটে দেওয়া হয়েছিল, যার ফলে আমৃত্যু তার নাকের ওপর একটি কুৎসিত দাগ বিদ্যমান ছিল। (তাফসীরে কুরতুবী ১৮/২৩৩)।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 564,
+        "word_count": 3,
+        "letter_count": 15,
+        "verse_key": "68-16",
+        "text_raw": "سَنَسِمُهُ عَلَى الْخُرْطُومِ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-16",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 72865,
+            "word_order_in_verse": 1,
+            "word_raw": "سَنَسِمُهُ",
+            "plain_text_raw": "سَنَسِمُهُۥ",
+            "root_token_raw": "/وسم/",
+            "norm": "سنسمهۥ",
+            "match": "none"
+          },
+          {
+            "word_id": 72866,
+            "word_order_in_verse": 2,
+            "word_raw": "عَلَى",
+            "plain_text_raw": "عَلَى",
+            "root_token_raw": "/على/",
+            "norm": "علي",
+            "match": "none"
+          },
+          {
+            "word_id": 72867,
+            "word_order_in_verse": 3,
+            "word_raw": "الْخُرْطُومِ",
+            "plain_text_raw": "ٱلْخُرْطُومِ",
+            "root_token_raw": "/خرطم/",
+            "norm": "الخرطوم",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": null,
       "tahqeeq": [
@@ -1491,6 +3053,42 @@
         "current_ayah_focus": "বেশি বেশি শপথকারী, লাঞ্ছিত, পরনিন্দুক, চোগলখোর, কৃপণ, সীমালঙ্ঘনকারী, কঠোর স্বভাবের ও জারজ ব্যক্তির নাক বা মুখে দাগ দেওয়ার হুঁশিয়ারি।",
         "next_ayah_link": "এই অহংকারী কাফিরদের সম্পদের অহংকারের বিপরীতে প্রাচীনকালে বাগান মালিকদের ধন-সম্পদ ধ্বংসের বাস্তব ইতিহাস তুলে ধরা হয়েছে।",
         "source": "তাফসীরে কুরতুবী ও তাফসীরে কাবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72865,
+          "word_order_in_verse": 1,
+          "word_raw": "سَنَسِمُهُ",
+          "plain_text_raw": "سَنَسِمُهُۥ",
+          "root_token_raw": "/وسم/",
+          "norm": "سنسمهۥ",
+          "match": "none"
+        },
+        {
+          "word_id": 72866,
+          "word_order_in_verse": 2,
+          "word_raw": "عَلَى",
+          "plain_text_raw": "عَلَى",
+          "root_token_raw": "/على/",
+          "norm": "علي",
+          "match": "none"
+        },
+        {
+          "word_id": 72867,
+          "word_order_in_verse": 3,
+          "word_raw": "الْخُرْطُومِ",
+          "plain_text_raw": "ٱلْخُرْطُومِ",
+          "root_token_raw": "/خرطم/",
+          "norm": "الخرطوم",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -1573,8 +3171,109 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১৭:\n- **শানে নুযূল ও ঐতিহাসিক ঘটনা (১৭–৩৩ নং আয়াত):** ইয়েমেনের সান'আর ছয় মাইল অদূরে 'যারওয়ান' নামক অঞ্চলের এক ধার্মিক পিতার সন্তানদের ঘটনা। পিতা ফল কাটার দিন দরিদ্রদের প্রচুর দান করতেন। পিতার মৃত্যুর পর কৃপণ সন্তানরা শপথ করল যে এ বছর তারা ভোরে গোপনে ফল কাটবে যাতে কোনো মিসকীন টের না পায়।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 565,
+        "word_count": 10,
+        "letter_count": 50,
+        "verse_key": "68-17",
+        "text_raw": "إِنَّا بَلَوْنَاهُمْ كَمَا بَلَوْنَا أَصْحَابَ الْجَنَّةِ إِذْ أَقْسَمُوا لَيَصْرِمُنَّهَا مُصْبِحِينَ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-17",
+        "word_count": 10,
+        "words": [
+          {
+            "word_id": 72868,
+            "word_order_in_verse": 1,
+            "word_raw": "إِنَّا",
+            "plain_text_raw": "إِنَّا",
+            "root_token_raw": "/إنّ/",
+            "norm": "انا",
+            "match": "none"
+          },
+          {
+            "word_id": 72869,
+            "word_order_in_verse": 2,
+            "word_raw": "بَلَوْنَاهُمْ",
+            "plain_text_raw": "بَلَوْنَٰهُمْ",
+            "root_token_raw": "/بلو/",
+            "norm": "بلونهم",
+            "match": "none"
+          },
+          {
+            "word_id": 72870,
+            "word_order_in_verse": 3,
+            "word_raw": "كَمَا",
+            "plain_text_raw": "كَمَا",
+            "root_token_raw": "/ما/",
+            "norm": "كما",
+            "match": "none"
+          },
+          {
+            "word_id": 72871,
+            "word_order_in_verse": 4,
+            "word_raw": "بَلَوْنَا",
+            "plain_text_raw": "بَلَوْنَآ",
+            "root_token_raw": "/بلو/",
+            "norm": "بلونآ",
+            "match": "none"
+          },
+          {
+            "word_id": 72872,
+            "word_order_in_verse": 5,
+            "word_raw": "أَصْحَابَ",
+            "plain_text_raw": "أَصْحَٰبَ",
+            "root_token_raw": "/صحب/",
+            "norm": "اصحب",
+            "match": "none"
+          },
+          {
+            "word_id": 72873,
+            "word_order_in_verse": 6,
+            "word_raw": "الْجَنَّةِ",
+            "plain_text_raw": "ٱلْجَنَّةِ",
+            "root_token_raw": "/جنن/",
+            "norm": "الجنه",
+            "match": "none"
+          },
+          {
+            "word_id": 72874,
+            "word_order_in_verse": 7,
+            "word_raw": "إِذْ",
+            "plain_text_raw": "إِذْ",
+            "root_token_raw": "/إذ/",
+            "norm": "اذ",
+            "match": "none"
+          },
+          {
+            "word_id": 72875,
+            "word_order_in_verse": 8,
+            "word_raw": "أَقْسَمُوا",
+            "plain_text_raw": "أَقْسَمُوا۟",
+            "root_token_raw": "/قسم/",
+            "norm": "اقسموا۟",
+            "match": "none"
+          },
+          {
+            "word_id": 72876,
+            "word_order_in_verse": 9,
+            "word_raw": "لَيَصْرِمُنَّهَا",
+            "plain_text_raw": "لَيَصْرِمُنَّهَا",
+            "root_token_raw": "/صرم/",
+            "norm": "ليصرمنها",
+            "match": "none"
+          },
+          {
+            "word_id": 72877,
+            "word_order_in_verse": 10,
+            "word_raw": "مُصْبِحِينَ",
+            "plain_text_raw": "مُصْبِحِينَ",
+            "root_token_raw": "/صبح/",
+            "norm": "مصبحين",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1632,6 +3331,105 @@
         "current_ayah_focus": "দরিদ্রদের বঞ্চিত করার সংকল্পে ভোরে বাগানের ফল কাটার শপথ, রাতে আগুনে বাগান পুড়ে ছাই হওয়া, নিজেদের ভুল স্বীকার ও অনুশোচনা।",
         "next_ayah_link": "বাগান ধ্বংসের পার্থিব দৃষ্টান্ত দেওয়ার পর আখেরাতের আযাব যে এর চেয়েও বহুগুণ কঠিন তা প্রথম রুকুর শেষে স্পষ্ট করা হয়েছে।",
         "source": "তাফসীরে তাবারী ও তাফসীরে ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72868,
+          "word_order_in_verse": 1,
+          "word_raw": "إِنَّا",
+          "plain_text_raw": "إِنَّا",
+          "root_token_raw": "/إنّ/",
+          "norm": "انا",
+          "match": "none"
+        },
+        {
+          "word_id": 72869,
+          "word_order_in_verse": 2,
+          "word_raw": "بَلَوْنَاهُمْ",
+          "plain_text_raw": "بَلَوْنَٰهُمْ",
+          "root_token_raw": "/بلو/",
+          "norm": "بلونهم",
+          "match": "none"
+        },
+        {
+          "word_id": 72870,
+          "word_order_in_verse": 3,
+          "word_raw": "كَمَا",
+          "plain_text_raw": "كَمَا",
+          "root_token_raw": "/ما/",
+          "norm": "كما",
+          "match": "none"
+        },
+        {
+          "word_id": 72871,
+          "word_order_in_verse": 4,
+          "word_raw": "بَلَوْنَا",
+          "plain_text_raw": "بَلَوْنَآ",
+          "root_token_raw": "/بلو/",
+          "norm": "بلونآ",
+          "match": "none"
+        },
+        {
+          "word_id": 72872,
+          "word_order_in_verse": 5,
+          "word_raw": "أَصْحَابَ",
+          "plain_text_raw": "أَصْحَٰبَ",
+          "root_token_raw": "/صحب/",
+          "norm": "اصحب",
+          "match": "none"
+        },
+        {
+          "word_id": 72873,
+          "word_order_in_verse": 6,
+          "word_raw": "الْجَنَّةِ",
+          "plain_text_raw": "ٱلْجَنَّةِ",
+          "root_token_raw": "/جنن/",
+          "norm": "الجنه",
+          "match": "none"
+        },
+        {
+          "word_id": 72874,
+          "word_order_in_verse": 7,
+          "word_raw": "إِذْ",
+          "plain_text_raw": "إِذْ",
+          "root_token_raw": "/إذ/",
+          "norm": "اذ",
+          "match": "none"
+        },
+        {
+          "word_id": 72875,
+          "word_order_in_verse": 8,
+          "word_raw": "أَقْسَمُوا",
+          "plain_text_raw": "أَقْسَمُوا۟",
+          "root_token_raw": "/قسم/",
+          "norm": "اقسموا۟",
+          "match": "none"
+        },
+        {
+          "word_id": 72876,
+          "word_order_in_verse": 9,
+          "word_raw": "لَيَصْرِمُنَّهَا",
+          "plain_text_raw": "لَيَصْرِمُنَّهَا",
+          "root_token_raw": "/صرم/",
+          "norm": "ليصرمنها",
+          "match": "none"
+        },
+        {
+          "word_id": 72877,
+          "word_order_in_verse": 10,
+          "word_raw": "مُصْبِحِينَ",
+          "plain_text_raw": "مُصْبِحِينَ",
+          "root_token_raw": "/صبح/",
+          "norm": "مصبحين",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 10,
+        "site_total": 0,
+        "bahouth_total": 10
       }
     },
     {
@@ -1659,8 +3457,37 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১৮:\n- **শানে নুযূল:** বাগান মালিকরা 'ইনশাআল্লাহ' বলেনি এবং নিজেদের ক্ষমতার ওপর অহংকার করেছিল।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 565,
+        "word_count": 2,
+        "letter_count": 10,
+        "verse_key": "68-18",
+        "text_raw": "وَلَا يَسْتَثْنُونَ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-18",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 72878,
+            "word_order_in_verse": 1,
+            "word_raw": "وَلَا",
+            "plain_text_raw": "وَلَا",
+            "root_token_raw": "/لا/",
+            "norm": "ولا",
+            "match": "none"
+          },
+          {
+            "word_id": 72879,
+            "word_order_in_verse": 2,
+            "word_raw": "يَسْتَثْنُونَ",
+            "plain_text_raw": "يَسْتَثْنُونَ",
+            "root_token_raw": "/ثني/",
+            "norm": "يستثنون",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": null,
       "munasabat": {
@@ -1670,6 +3497,33 @@
         "current_ayah_focus": "দরিদ্রদের বঞ্চিত করার সংকল্পে ভোরে বাগানের ফল কাটার শপথ, রাতে আগুনে বাগান পুড়ে ছাই হওয়া, নিজেদের ভুল স্বীকার ও অনুশোচনা।",
         "next_ayah_link": "বাগান ধ্বংসের পার্থিব দৃষ্টান্ত দেওয়ার পর আখেরাতের আযাব যে এর চেয়েও বহুগুণ কঠিন তা প্রথম রুকুর শেষে স্পষ্ট করা হয়েছে।",
         "source": "তাফসীরে তাবারী ও তাফসীরে ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72878,
+          "word_order_in_verse": 1,
+          "word_raw": "وَلَا",
+          "plain_text_raw": "وَلَا",
+          "root_token_raw": "/لا/",
+          "norm": "ولا",
+          "match": "none"
+        },
+        {
+          "word_id": 72879,
+          "word_order_in_verse": 2,
+          "word_raw": "يَسْتَثْنُونَ",
+          "plain_text_raw": "يَسْتَثْنُونَ",
+          "root_token_raw": "/ثني/",
+          "norm": "يستثنون",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 2,
+        "site_total": 0,
+        "bahouth_total": 2
       }
     },
     {
@@ -1740,8 +3594,82 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১৯:\n- **শানে নুযূল:** রাতে তারা যখন গভীর ঘুমে অচেতন ছিল, তখন আল্লাহর পক্ষ থেকে আকাশ থেকে আগুন এসে তাদের সবুজ-শ্যামল বাগানটি পুড়িয়ে ছাই করে দিল।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 565,
+        "word_count": 7,
+        "letter_count": 27,
+        "verse_key": "68-19",
+        "text_raw": "فَطَافَ عَلَيْهَا طَائِفٌ مِنْ رَبِّكَ وَهُمْ نَائِمُونَ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-19",
+        "word_count": 7,
+        "words": [
+          {
+            "word_id": 72880,
+            "word_order_in_verse": 1,
+            "word_raw": "فَطَافَ",
+            "plain_text_raw": "فَطَافَ",
+            "root_token_raw": "/طوف/",
+            "norm": "فطاف",
+            "match": "none"
+          },
+          {
+            "word_id": 72881,
+            "word_order_in_verse": 2,
+            "word_raw": "عَلَيْهَا",
+            "plain_text_raw": "عَلَيْهَا",
+            "root_token_raw": "/على/",
+            "norm": "عليها",
+            "match": "none"
+          },
+          {
+            "word_id": 72882,
+            "word_order_in_verse": 3,
+            "word_raw": "طَائِفٌ",
+            "plain_text_raw": "طَآئِفࣱ",
+            "root_token_raw": "/طوف/",
+            "norm": "طآئفࣱ",
+            "match": "none"
+          },
+          {
+            "word_id": 72883,
+            "word_order_in_verse": 4,
+            "word_raw": "مِنْ",
+            "plain_text_raw": "مِّن",
+            "root_token_raw": "/مِن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 72884,
+            "word_order_in_verse": 5,
+            "word_raw": "رَبِّكَ",
+            "plain_text_raw": "رَّبِّكَ",
+            "root_token_raw": "/ربب/",
+            "norm": "ربك",
+            "match": "none"
+          },
+          {
+            "word_id": 72885,
+            "word_order_in_verse": 6,
+            "word_raw": "وَهُمْ",
+            "plain_text_raw": "وَهُمْ",
+            "root_token_raw": "/هم/",
+            "norm": "وهم",
+            "match": "none"
+          },
+          {
+            "word_id": 72886,
+            "word_order_in_verse": 7,
+            "word_raw": "نَائِمُونَ",
+            "plain_text_raw": "نَآئِمُونَ",
+            "root_token_raw": "/نوم/",
+            "norm": "نآئمون",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1773,6 +3701,78 @@
         "current_ayah_focus": "দরিদ্রদের বঞ্চিত করার সংকল্পে ভোরে বাগানের ফল কাটার শপথ, রাতে আগুনে বাগান পুড়ে ছাই হওয়া, নিজেদের ভুল স্বীকার ও অনুশোচনা।",
         "next_ayah_link": "বাগান ধ্বংসের পার্থিব দৃষ্টান্ত দেওয়ার পর আখেরাতের আযাব যে এর চেয়েও বহুগুণ কঠিন তা প্রথম রুকুর শেষে স্পষ্ট করা হয়েছে।",
         "source": "তাফসীরে তাবারী ও তাফসীরে ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72880,
+          "word_order_in_verse": 1,
+          "word_raw": "فَطَافَ",
+          "plain_text_raw": "فَطَافَ",
+          "root_token_raw": "/طوف/",
+          "norm": "فطاف",
+          "match": "none"
+        },
+        {
+          "word_id": 72881,
+          "word_order_in_verse": 2,
+          "word_raw": "عَلَيْهَا",
+          "plain_text_raw": "عَلَيْهَا",
+          "root_token_raw": "/على/",
+          "norm": "عليها",
+          "match": "none"
+        },
+        {
+          "word_id": 72882,
+          "word_order_in_verse": 3,
+          "word_raw": "طَائِفٌ",
+          "plain_text_raw": "طَآئِفࣱ",
+          "root_token_raw": "/طوف/",
+          "norm": "طآئفࣱ",
+          "match": "none"
+        },
+        {
+          "word_id": 72883,
+          "word_order_in_verse": 4,
+          "word_raw": "مِنْ",
+          "plain_text_raw": "مِّن",
+          "root_token_raw": "/مِن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 72884,
+          "word_order_in_verse": 5,
+          "word_raw": "رَبِّكَ",
+          "plain_text_raw": "رَّبِّكَ",
+          "root_token_raw": "/ربب/",
+          "norm": "ربك",
+          "match": "none"
+        },
+        {
+          "word_id": 72885,
+          "word_order_in_verse": 6,
+          "word_raw": "وَهُمْ",
+          "plain_text_raw": "وَهُمْ",
+          "root_token_raw": "/هم/",
+          "norm": "وهم",
+          "match": "none"
+        },
+        {
+          "word_id": 72886,
+          "word_order_in_verse": 7,
+          "word_raw": "نَائِمُونَ",
+          "plain_text_raw": "نَآئِمُونَ",
+          "root_token_raw": "/نوم/",
+          "norm": "نآئمون",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 7,
+        "site_total": 0,
+        "bahouth_total": 7
       }
     },
     {
@@ -1813,8 +3813,37 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২০:\n- **শানে নুযূল:** সকাল হতে বাগানটি কালো অন্ধকার রাত্রির মতো কিংবা ভস্মীভূত ফসলের মতো কয়লায় পরিণত হলো।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 565,
+        "word_count": 2,
+        "letter_count": 13,
+        "verse_key": "68-20",
+        "text_raw": "فَأَصْبَحَتْ كَالصَّرِيمِ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-20",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 72887,
+            "word_order_in_verse": 1,
+            "word_raw": "فَأَصْبَحَتْ",
+            "plain_text_raw": "فَأَصْبَحَتْ",
+            "root_token_raw": "/صبح/",
+            "norm": "فاصبحت",
+            "match": "none"
+          },
+          {
+            "word_id": 72888,
+            "word_order_in_verse": 2,
+            "word_raw": "كَالصَّرِيمِ",
+            "plain_text_raw": "كَٱلصَّرِيمِ",
+            "root_token_raw": "/صرم/",
+            "norm": "كالصريم",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1832,6 +3861,33 @@
         "current_ayah_focus": "দরিদ্রদের বঞ্চিত করার সংকল্পে ভোরে বাগানের ফল কাটার শপথ, রাতে আগুনে বাগান পুড়ে ছাই হওয়া, নিজেদের ভুল স্বীকার ও অনুশোচনা।",
         "next_ayah_link": "বাগান ধ্বংসের পার্থিব দৃষ্টান্ত দেওয়ার পর আখেরাতের আযাব যে এর চেয়েও বহুগুণ কঠিন তা প্রথম রুকুর শেষে স্পষ্ট করা হয়েছে।",
         "source": "তাফসীরে তাবারী ও তাফসীরে ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72887,
+          "word_order_in_verse": 1,
+          "word_raw": "فَأَصْبَحَتْ",
+          "plain_text_raw": "فَأَصْبَحَتْ",
+          "root_token_raw": "/صبح/",
+          "norm": "فاصبحت",
+          "match": "none"
+        },
+        {
+          "word_id": 72888,
+          "word_order_in_verse": 2,
+          "word_raw": "كَالصَّرِيمِ",
+          "plain_text_raw": "كَٱلصَّرِيمِ",
+          "root_token_raw": "/صرم/",
+          "norm": "كالصريم",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 2,
+        "site_total": 0,
+        "bahouth_total": 2
       }
     },
     {
@@ -1859,8 +3915,37 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২১:\n- **শানে নুযূল:** তারা কিছুই না জেনে ভোরে একে অপরকে ডাকল।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 565,
+        "word_count": 2,
+        "letter_count": 13,
+        "verse_key": "68-21",
+        "text_raw": "فَتَنَادَوْا مُصْبِحِينَ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-21",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 72889,
+            "word_order_in_verse": 1,
+            "word_raw": "فَتَنَادَوْا",
+            "plain_text_raw": "فَتَنَادَوْا۟",
+            "root_token_raw": "/ندي/",
+            "norm": "فتنادوا۟",
+            "match": "none"
+          },
+          {
+            "word_id": 72890,
+            "word_order_in_verse": 2,
+            "word_raw": "مُصْبِحِينَ",
+            "plain_text_raw": "مُصْبِحِينَ",
+            "root_token_raw": "/صبح/",
+            "norm": "مصبحين",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": null,
       "munasabat": {
@@ -1870,6 +3955,33 @@
         "current_ayah_focus": "দরিদ্রদের বঞ্চিত করার সংকল্পে ভোরে বাগানের ফল কাটার শপথ, রাতে আগুনে বাগান পুড়ে ছাই হওয়া, নিজেদের ভুল স্বীকার ও অনুশোচনা।",
         "next_ayah_link": "বাগান ধ্বংসের পার্থিব দৃষ্টান্ত দেওয়ার পর আখেরাতের আযাব যে এর চেয়েও বহুগুণ কঠিন তা প্রথম রুকুর শেষে স্পষ্ট করা হয়েছে।",
         "source": "তাফসীরে তাবারী ও তাফসীরে ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72889,
+          "word_order_in_verse": 1,
+          "word_raw": "فَتَنَادَوْا",
+          "plain_text_raw": "فَتَنَادَوْا۟",
+          "root_token_raw": "/ندي/",
+          "norm": "فتنادوا۟",
+          "match": "none"
+        },
+        {
+          "word_id": 72890,
+          "word_order_in_verse": 2,
+          "word_raw": "مُصْبِحِينَ",
+          "plain_text_raw": "مُصْبِحِينَ",
+          "root_token_raw": "/صبح/",
+          "norm": "مصبحين",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 2,
+        "site_total": 0,
+        "bahouth_total": 2
       }
     },
     {
@@ -1958,8 +4070,82 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২২:\n- **শানে নুযূল:** সকাল সকাল ক্ষেতে যাওয়ার তাগিদ দিয়ে রওয়ানা হলো।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 565,
+        "word_count": 7,
+        "letter_count": 27,
+        "verse_key": "68-22",
+        "text_raw": "أَنْ اغْدُوا عَلَى حَرْثِكُمْ إِنْ كُنْتُمْ صَارِمِينَ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-22",
+        "word_count": 7,
+        "words": [
+          {
+            "word_id": 72891,
+            "word_order_in_verse": 1,
+            "word_raw": "أَنِ",
+            "plain_text_raw": "أَنِ",
+            "root_token_raw": "/أن/",
+            "norm": "ان",
+            "match": "none"
+          },
+          {
+            "word_id": 72892,
+            "word_order_in_verse": 2,
+            "word_raw": "اغْدُوا",
+            "plain_text_raw": "ٱغْدُوا۟",
+            "root_token_raw": "/غدو/",
+            "norm": "اغدوا۟",
+            "match": "none"
+          },
+          {
+            "word_id": 72893,
+            "word_order_in_verse": 3,
+            "word_raw": "عَلَى",
+            "plain_text_raw": "عَلَىٰ",
+            "root_token_raw": "/على/",
+            "norm": "علي",
+            "match": "none"
+          },
+          {
+            "word_id": 72894,
+            "word_order_in_verse": 4,
+            "word_raw": "حَرْثِكُمْ",
+            "plain_text_raw": "حَرْثِكُمْ",
+            "root_token_raw": "/حرث/",
+            "norm": "حرثكم",
+            "match": "none"
+          },
+          {
+            "word_id": 72895,
+            "word_order_in_verse": 5,
+            "word_raw": "إِنْ",
+            "plain_text_raw": "إِن",
+            "root_token_raw": "/إن/",
+            "norm": "ان",
+            "match": "none"
+          },
+          {
+            "word_id": 72896,
+            "word_order_in_verse": 6,
+            "word_raw": "كُنْتُمْ",
+            "plain_text_raw": "كُنتُمْ",
+            "root_token_raw": "/كون/",
+            "norm": "كنتم",
+            "match": "none"
+          },
+          {
+            "word_id": 72897,
+            "word_order_in_verse": 7,
+            "word_raw": "صَارِمِينَ",
+            "plain_text_raw": "صَٰرِمِينَ",
+            "root_token_raw": "/صرم/",
+            "norm": "صرمين",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1991,6 +4177,78 @@
         "current_ayah_focus": "দরিদ্রদের বঞ্চিত করার সংকল্পে ভোরে বাগানের ফল কাটার শপথ, রাতে আগুনে বাগান পুড়ে ছাই হওয়া, নিজেদের ভুল স্বীকার ও অনুশোচনা।",
         "next_ayah_link": "বাগান ধ্বংসের পার্থিব দৃষ্টান্ত দেওয়ার পর আখেরাতের আযাব যে এর চেয়েও বহুগুণ কঠিন তা প্রথম রুকুর শেষে স্পষ্ট করা হয়েছে।",
         "source": "তাফসীরে তাবারী ও তাফসীরে ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72891,
+          "word_order_in_verse": 1,
+          "word_raw": "أَنِ",
+          "plain_text_raw": "أَنِ",
+          "root_token_raw": "/أن/",
+          "norm": "ان",
+          "match": "none"
+        },
+        {
+          "word_id": 72892,
+          "word_order_in_verse": 2,
+          "word_raw": "اغْدُوا",
+          "plain_text_raw": "ٱغْدُوا۟",
+          "root_token_raw": "/غدو/",
+          "norm": "اغدوا۟",
+          "match": "none"
+        },
+        {
+          "word_id": 72893,
+          "word_order_in_verse": 3,
+          "word_raw": "عَلَى",
+          "plain_text_raw": "عَلَىٰ",
+          "root_token_raw": "/على/",
+          "norm": "علي",
+          "match": "none"
+        },
+        {
+          "word_id": 72894,
+          "word_order_in_verse": 4,
+          "word_raw": "حَرْثِكُمْ",
+          "plain_text_raw": "حَرْثِكُمْ",
+          "root_token_raw": "/حرث/",
+          "norm": "حرثكم",
+          "match": "none"
+        },
+        {
+          "word_id": 72895,
+          "word_order_in_verse": 5,
+          "word_raw": "إِنْ",
+          "plain_text_raw": "إِن",
+          "root_token_raw": "/إن/",
+          "norm": "ان",
+          "match": "none"
+        },
+        {
+          "word_id": 72896,
+          "word_order_in_verse": 6,
+          "word_raw": "كُنْتُمْ",
+          "plain_text_raw": "كُنتُمْ",
+          "root_token_raw": "/كون/",
+          "norm": "كنتم",
+          "match": "none"
+        },
+        {
+          "word_id": 72897,
+          "word_order_in_verse": 7,
+          "word_raw": "صَارِمِينَ",
+          "plain_text_raw": "صَٰرِمِينَ",
+          "root_token_raw": "/صرم/",
+          "norm": "صرمين",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 7,
+        "site_total": 0,
+        "bahouth_total": 7
       }
     },
     {
@@ -2049,8 +4307,46 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৩:\n- **শানে নুযূল:** যাতে কোনো মিসকীন তাদের পায়ের শব্দ বা কথা না শোনে, সেজন্য তারা ফিসফিস করে কথা বলতে বলতে চলল।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 565,
+        "word_count": 3,
+        "letter_count": 19,
+        "verse_key": "68-23",
+        "text_raw": "فَانْطَلَقُوا وَهُمْ يَتَخَافَتُونَ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-23",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 72898,
+            "word_order_in_verse": 1,
+            "word_raw": "فَانْطَلَقُوا",
+            "plain_text_raw": "فَٱنطَلَقُوا۟",
+            "root_token_raw": "/طلق/",
+            "norm": "فانطلقوا۟",
+            "match": "none"
+          },
+          {
+            "word_id": 72899,
+            "word_order_in_verse": 2,
+            "word_raw": "وَهُمْ",
+            "plain_text_raw": "وَهُمْ",
+            "root_token_raw": "/هم/",
+            "norm": "وهم",
+            "match": "none"
+          },
+          {
+            "word_id": 72900,
+            "word_order_in_verse": 3,
+            "word_raw": "يَتَخَافَتُونَ",
+            "plain_text_raw": "يَتَخَٰفَتُونَ",
+            "root_token_raw": "/خفت/",
+            "norm": "يتخفتون",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2075,6 +4371,42 @@
         "current_ayah_focus": "দরিদ্রদের বঞ্চিত করার সংকল্পে ভোরে বাগানের ফল কাটার শপথ, রাতে আগুনে বাগান পুড়ে ছাই হওয়া, নিজেদের ভুল স্বীকার ও অনুশোচনা।",
         "next_ayah_link": "বাগান ধ্বংসের পার্থিব দৃষ্টান্ত দেওয়ার পর আখেরাতের আযাব যে এর চেয়েও বহুগুণ কঠিন তা প্রথম রুকুর শেষে স্পষ্ট করা হয়েছে।",
         "source": "তাফসীরে তাবারী ও তাফসীরে ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72898,
+          "word_order_in_verse": 1,
+          "word_raw": "فَانْطَلَقُوا",
+          "plain_text_raw": "فَٱنطَلَقُوا۟",
+          "root_token_raw": "/طلق/",
+          "norm": "فانطلقوا۟",
+          "match": "none"
+        },
+        {
+          "word_id": 72899,
+          "word_order_in_verse": 2,
+          "word_raw": "وَهُمْ",
+          "plain_text_raw": "وَهُمْ",
+          "root_token_raw": "/هم/",
+          "norm": "وهم",
+          "match": "none"
+        },
+        {
+          "word_id": 72900,
+          "word_order_in_verse": 3,
+          "word_raw": "يَتَخَافَتُونَ",
+          "plain_text_raw": "يَتَخَٰفَتُونَ",
+          "root_token_raw": "/خفت/",
+          "norm": "يتخفتون",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -2133,8 +4465,73 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৪:\n- **শানে নুযূল:** তাদের প্রধান সংকল্প ছিল আজ কোনো গরিব মানুষকে বাগানের ধারেকাছে ঘেঁষতে দেওয়া হবে না।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 565,
+        "word_count": 6,
+        "letter_count": 26,
+        "verse_key": "68-24",
+        "text_raw": "أَنْ لَا يَدْخُلَنَّهَا الْيَوْمَ عَلَيْكُمْ مِسْكِينٌ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-24",
+        "word_count": 6,
+        "words": [
+          {
+            "word_id": 72901,
+            "word_order_in_verse": 1,
+            "word_raw": "أَنْ",
+            "plain_text_raw": "أَن",
+            "root_token_raw": "/أن/",
+            "norm": "ان",
+            "match": "none"
+          },
+          {
+            "word_id": 72902,
+            "word_order_in_verse": 2,
+            "word_raw": "لَا",
+            "plain_text_raw": "لَّا",
+            "root_token_raw": "/لا/",
+            "norm": "لا",
+            "match": "none"
+          },
+          {
+            "word_id": 72903,
+            "word_order_in_verse": 3,
+            "word_raw": "يَدْخُلَنَّهَا",
+            "plain_text_raw": "يَدْخُلَنَّهَا",
+            "root_token_raw": "/دخل/",
+            "norm": "يدخلنها",
+            "match": "none"
+          },
+          {
+            "word_id": 72904,
+            "word_order_in_verse": 4,
+            "word_raw": "الْيَوْمَ",
+            "plain_text_raw": "ٱلْيَوْمَ",
+            "root_token_raw": "/يوم/",
+            "norm": "اليوم",
+            "match": "none"
+          },
+          {
+            "word_id": 72905,
+            "word_order_in_verse": 5,
+            "word_raw": "عَلَيْكُمْ",
+            "plain_text_raw": "عَلَيْكُم",
+            "root_token_raw": "/على/",
+            "norm": "عليكم",
+            "match": "none"
+          },
+          {
+            "word_id": 72906,
+            "word_order_in_verse": 6,
+            "word_raw": "مِسْكِينٌ",
+            "plain_text_raw": "مِّسْكِينࣱ",
+            "root_token_raw": "/سكن/",
+            "norm": "مسكينࣱ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2159,6 +4556,69 @@
         "current_ayah_focus": "দরিদ্রদের বঞ্চিত করার সংকল্পে ভোরে বাগানের ফল কাটার শপথ, রাতে আগুনে বাগান পুড়ে ছাই হওয়া, নিজেদের ভুল স্বীকার ও অনুশোচনা।",
         "next_ayah_link": "বাগান ধ্বংসের পার্থিব দৃষ্টান্ত দেওয়ার পর আখেরাতের আযাব যে এর চেয়েও বহুগুণ কঠিন তা প্রথম রুকুর শেষে স্পষ্ট করা হয়েছে।",
         "source": "তাফসীরে তাবারী ও তাফসীরে ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72901,
+          "word_order_in_verse": 1,
+          "word_raw": "أَنْ",
+          "plain_text_raw": "أَن",
+          "root_token_raw": "/أن/",
+          "norm": "ان",
+          "match": "none"
+        },
+        {
+          "word_id": 72902,
+          "word_order_in_verse": 2,
+          "word_raw": "لَا",
+          "plain_text_raw": "لَّا",
+          "root_token_raw": "/لا/",
+          "norm": "لا",
+          "match": "none"
+        },
+        {
+          "word_id": 72903,
+          "word_order_in_verse": 3,
+          "word_raw": "يَدْخُلَنَّهَا",
+          "plain_text_raw": "يَدْخُلَنَّهَا",
+          "root_token_raw": "/دخل/",
+          "norm": "يدخلنها",
+          "match": "none"
+        },
+        {
+          "word_id": 72904,
+          "word_order_in_verse": 4,
+          "word_raw": "الْيَوْمَ",
+          "plain_text_raw": "ٱلْيَوْمَ",
+          "root_token_raw": "/يوم/",
+          "norm": "اليوم",
+          "match": "none"
+        },
+        {
+          "word_id": 72905,
+          "word_order_in_verse": 5,
+          "word_raw": "عَلَيْكُمْ",
+          "plain_text_raw": "عَلَيْكُم",
+          "root_token_raw": "/على/",
+          "norm": "عليكم",
+          "match": "none"
+        },
+        {
+          "word_id": 72906,
+          "word_order_in_verse": 6,
+          "word_raw": "مِسْكِينٌ",
+          "plain_text_raw": "مِّسْكِينࣱ",
+          "root_token_raw": "/سكن/",
+          "norm": "مسكينࣱ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 6,
+        "site_total": 0,
+        "bahouth_total": 6
       }
     },
     {
@@ -2186,8 +4646,55 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৫:\n- **শানে নুযূল:** কৃপণতা ও অহংকারের চূড়ান্ত প্রস্তুতি নিয়ে তারা উপস্থিত হলো।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 565,
+        "word_count": 4,
+        "letter_count": 17,
+        "verse_key": "68-25",
+        "text_raw": "وَغَدَوْا عَلَى حَرْدٍ قَادِرِينَ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-25",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 72907,
+            "word_order_in_verse": 1,
+            "word_raw": "وَغَدَوْا",
+            "plain_text_raw": "وَغَدَوْا۟",
+            "root_token_raw": "/غدو/",
+            "norm": "وغدوا۟",
+            "match": "none"
+          },
+          {
+            "word_id": 72908,
+            "word_order_in_verse": 2,
+            "word_raw": "عَلَى",
+            "plain_text_raw": "عَلَىٰ",
+            "root_token_raw": "/على/",
+            "norm": "علي",
+            "match": "none"
+          },
+          {
+            "word_id": 72909,
+            "word_order_in_verse": 3,
+            "word_raw": "حَرْدٍ",
+            "plain_text_raw": "حَرْدࣲ",
+            "root_token_raw": "/حرد/",
+            "norm": "حردࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 72910,
+            "word_order_in_verse": 4,
+            "word_raw": "قَادِرِينَ",
+            "plain_text_raw": "قَٰدِرِينَ",
+            "root_token_raw": "/قدر/",
+            "norm": "قدرين",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": null,
       "tahqeeq": [
@@ -2223,6 +4730,51 @@
         "current_ayah_focus": "দরিদ্রদের বঞ্চিত করার সংকল্পে ভোরে বাগানের ফল কাটার শপথ, রাতে আগুনে বাগান পুড়ে ছাই হওয়া, নিজেদের ভুল স্বীকার ও অনুশোচনা।",
         "next_ayah_link": "বাগান ধ্বংসের পার্থিব দৃষ্টান্ত দেওয়ার পর আখেরাতের আযাব যে এর চেয়েও বহুগুণ কঠিন তা প্রথম রুকুর শেষে স্পষ্ট করা হয়েছে।",
         "source": "তাফসীরে তাবারী ও তাফসীরে ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72907,
+          "word_order_in_verse": 1,
+          "word_raw": "وَغَدَوْا",
+          "plain_text_raw": "وَغَدَوْا۟",
+          "root_token_raw": "/غدو/",
+          "norm": "وغدوا۟",
+          "match": "none"
+        },
+        {
+          "word_id": 72908,
+          "word_order_in_verse": 2,
+          "word_raw": "عَلَى",
+          "plain_text_raw": "عَلَىٰ",
+          "root_token_raw": "/على/",
+          "norm": "علي",
+          "match": "none"
+        },
+        {
+          "word_id": 72909,
+          "word_order_in_verse": 3,
+          "word_raw": "حَرْدٍ",
+          "plain_text_raw": "حَرْدࣲ",
+          "root_token_raw": "/حرد/",
+          "norm": "حردࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 72910,
+          "word_order_in_verse": 4,
+          "word_raw": "قَادِرِينَ",
+          "plain_text_raw": "قَٰدِرِينَ",
+          "root_token_raw": "/قدر/",
+          "norm": "قدرين",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -2263,8 +4815,64 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৬:\n- **শানে নুযূল:** পোড়া কালো ছাই দেখে তারা ভাবল আমরা হয়তো পথ ভুল করে অন্য কারো উজাড় জমিনে এসে পড়েছি!",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 565,
+        "word_count": 5,
+        "letter_count": 23,
+        "verse_key": "68-26",
+        "text_raw": "فَلَمَّا رَأَوْهَا قَالُوا إِنَّا لَضَالُّونَ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-26",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 72911,
+            "word_order_in_verse": 1,
+            "word_raw": "فَلَمَّا",
+            "plain_text_raw": "فَلَمَّا",
+            "root_token_raw": "/لما/",
+            "norm": "فلما",
+            "match": "none"
+          },
+          {
+            "word_id": 72912,
+            "word_order_in_verse": 2,
+            "word_raw": "رَأَوْهَا",
+            "plain_text_raw": "رَأَوْهَا",
+            "root_token_raw": "/رأي/",
+            "norm": "راوها",
+            "match": "none"
+          },
+          {
+            "word_id": 72913,
+            "word_order_in_verse": 3,
+            "word_raw": "قَالُوا",
+            "plain_text_raw": "قَالُوٓا۟",
+            "root_token_raw": "/قول/",
+            "norm": "قالوٓا۟",
+            "match": "none"
+          },
+          {
+            "word_id": 72914,
+            "word_order_in_verse": 4,
+            "word_raw": "إِنَّا",
+            "plain_text_raw": "إِنَّا",
+            "root_token_raw": "/إنّ/",
+            "norm": "انا",
+            "match": "none"
+          },
+          {
+            "word_id": 72915,
+            "word_order_in_verse": 5,
+            "word_raw": "لَضَالُّونَ",
+            "plain_text_raw": "لَضَآلُّونَ",
+            "root_token_raw": "/ضلل/",
+            "norm": "لضآلون",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2282,6 +4890,60 @@
         "current_ayah_focus": "দরিদ্রদের বঞ্চিত করার সংকল্পে ভোরে বাগানের ফল কাটার শপথ, রাতে আগুনে বাগান পুড়ে ছাই হওয়া, নিজেদের ভুল স্বীকার ও অনুশোচনা।",
         "next_ayah_link": "বাগান ধ্বংসের পার্থিব দৃষ্টান্ত দেওয়ার পর আখেরাতের আযাব যে এর চেয়েও বহুগুণ কঠিন তা প্রথম রুকুর শেষে স্পষ্ট করা হয়েছে।",
         "source": "তাফসীরে তাবারী ও তাফসীরে ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72911,
+          "word_order_in_verse": 1,
+          "word_raw": "فَلَمَّا",
+          "plain_text_raw": "فَلَمَّا",
+          "root_token_raw": "/لما/",
+          "norm": "فلما",
+          "match": "none"
+        },
+        {
+          "word_id": 72912,
+          "word_order_in_verse": 2,
+          "word_raw": "رَأَوْهَا",
+          "plain_text_raw": "رَأَوْهَا",
+          "root_token_raw": "/رأي/",
+          "norm": "راوها",
+          "match": "none"
+        },
+        {
+          "word_id": 72913,
+          "word_order_in_verse": 3,
+          "word_raw": "قَالُوا",
+          "plain_text_raw": "قَالُوٓا۟",
+          "root_token_raw": "/قول/",
+          "norm": "قالوٓا۟",
+          "match": "none"
+        },
+        {
+          "word_id": 72914,
+          "word_order_in_verse": 4,
+          "word_raw": "إِنَّا",
+          "plain_text_raw": "إِنَّا",
+          "root_token_raw": "/إنّ/",
+          "norm": "انا",
+          "match": "none"
+        },
+        {
+          "word_id": 72915,
+          "word_order_in_verse": 5,
+          "word_raw": "لَضَالُّونَ",
+          "plain_text_raw": "لَضَآلُّونَ",
+          "root_token_raw": "/ضلل/",
+          "norm": "لضآلون",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 0,
+        "bahouth_total": 5
       }
     },
     {
@@ -2322,8 +4984,46 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৭:\n- **শানে নুযূল:** এরপর তারা বুঝতে পারল যে এটি তাদেরই বাগান এবং তাদের পাপের কারণেই তারা চিরতরে সর্বস্বান্ত হয়েছে।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 565,
+        "word_count": 3,
+        "letter_count": 12,
+        "verse_key": "68-27",
+        "text_raw": "بَلْ نَحْنُ مَحْرُومُونَ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-27",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 72916,
+            "word_order_in_verse": 1,
+            "word_raw": "بَلْ",
+            "plain_text_raw": "بَلْ",
+            "root_token_raw": "/بل/",
+            "norm": "بل",
+            "match": "none"
+          },
+          {
+            "word_id": 72917,
+            "word_order_in_verse": 2,
+            "word_raw": "نَحْنُ",
+            "plain_text_raw": "نَحْنُ",
+            "root_token_raw": "/نحن/",
+            "norm": "نحن",
+            "match": "none"
+          },
+          {
+            "word_id": 72918,
+            "word_order_in_verse": 3,
+            "word_raw": "مَحْرُومُونَ",
+            "plain_text_raw": "مَحْرُومُونَ",
+            "root_token_raw": "/حرم/",
+            "norm": "محرومون",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2341,6 +5041,42 @@
         "current_ayah_focus": "দরিদ্রদের বঞ্চিত করার সংকল্পে ভোরে বাগানের ফল কাটার শপথ, রাতে আগুনে বাগান পুড়ে ছাই হওয়া, নিজেদের ভুল স্বীকার ও অনুশোচনা।",
         "next_ayah_link": "বাগান ধ্বংসের পার্থিব দৃষ্টান্ত দেওয়ার পর আখেরাতের আযাব যে এর চেয়েও বহুগুণ কঠিন তা প্রথম রুকুর শেষে স্পষ্ট করা হয়েছে।",
         "source": "তাফসীরে তাবারী ও তাফসীরে ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72916,
+          "word_order_in_verse": 1,
+          "word_raw": "بَلْ",
+          "plain_text_raw": "بَلْ",
+          "root_token_raw": "/بل/",
+          "norm": "بل",
+          "match": "none"
+        },
+        {
+          "word_id": 72917,
+          "word_order_in_verse": 2,
+          "word_raw": "نَحْنُ",
+          "plain_text_raw": "نَحْنُ",
+          "root_token_raw": "/نحن/",
+          "norm": "نحن",
+          "match": "none"
+        },
+        {
+          "word_id": 72918,
+          "word_order_in_verse": 3,
+          "word_raw": "مَحْرُومُونَ",
+          "plain_text_raw": "مَحْرُومُونَ",
+          "root_token_raw": "/حرم/",
+          "norm": "محرومون",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -2441,8 +5177,82 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৮:\n- **শানে নুযূল:** তাদের মধ্য থেকে সবচেয়ে নেককার ও মধ্যম ভাইটি তাদের অতীত নসীহত স্মরণ করিয়ে দিল।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 565,
+        "word_count": 7,
+        "letter_count": 28,
+        "verse_key": "68-28",
+        "text_raw": "قَالَ أَوْسَطُهُمْ أَلَمْ أَقُلْ لَكُمْ لَوْلَا تُسَبِّحُونَ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-28",
+        "word_count": 7,
+        "words": [
+          {
+            "word_id": 72919,
+            "word_order_in_verse": 1,
+            "word_raw": "قَالَ",
+            "plain_text_raw": "قَالَ",
+            "root_token_raw": "/قول/",
+            "norm": "قال",
+            "match": "none"
+          },
+          {
+            "word_id": 72920,
+            "word_order_in_verse": 2,
+            "word_raw": "أَوْسَطُهُمْ",
+            "plain_text_raw": "أَوْسَطُهُمْ",
+            "root_token_raw": "/وسط/",
+            "norm": "اوسطهم",
+            "match": "none"
+          },
+          {
+            "word_id": 72921,
+            "word_order_in_verse": 3,
+            "word_raw": "أَلَمْ",
+            "plain_text_raw": "أَلَمْ",
+            "root_token_raw": "/لم/",
+            "norm": "الم",
+            "match": "none"
+          },
+          {
+            "word_id": 72922,
+            "word_order_in_verse": 4,
+            "word_raw": "أَقُلْ",
+            "plain_text_raw": "أَقُل",
+            "root_token_raw": "/قول/",
+            "norm": "اقل",
+            "match": "none"
+          },
+          {
+            "word_id": 72923,
+            "word_order_in_verse": 5,
+            "word_raw": "لَكُمْ",
+            "plain_text_raw": "لَّكُمْ",
+            "root_token_raw": "/ل/",
+            "norm": "لكم",
+            "match": "none"
+          },
+          {
+            "word_id": 72924,
+            "word_order_in_verse": 6,
+            "word_raw": "لَوْلَا",
+            "plain_text_raw": "لَوْلَا",
+            "root_token_raw": "/لولا/",
+            "norm": "لولا",
+            "match": "none"
+          },
+          {
+            "word_id": 72925,
+            "word_order_in_verse": 7,
+            "word_raw": "تُسَبِّحُونَ",
+            "plain_text_raw": "تُسَبِّحُونَ",
+            "root_token_raw": "/سبح/",
+            "norm": "تسبحون",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2500,6 +5310,78 @@
         "current_ayah_focus": "দরিদ্রদের বঞ্চিত করার সংকল্পে ভোরে বাগানের ফল কাটার শপথ, রাতে আগুনে বাগান পুড়ে ছাই হওয়া, নিজেদের ভুল স্বীকার ও অনুশোচনা।",
         "next_ayah_link": "বাগান ধ্বংসের পার্থিব দৃষ্টান্ত দেওয়ার পর আখেরাতের আযাব যে এর চেয়েও বহুগুণ কঠিন তা প্রথম রুকুর শেষে স্পষ্ট করা হয়েছে।",
         "source": "তাফসীরে তাবারী ও তাফসীরে ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72919,
+          "word_order_in_verse": 1,
+          "word_raw": "قَالَ",
+          "plain_text_raw": "قَالَ",
+          "root_token_raw": "/قول/",
+          "norm": "قال",
+          "match": "none"
+        },
+        {
+          "word_id": 72920,
+          "word_order_in_verse": 2,
+          "word_raw": "أَوْسَطُهُمْ",
+          "plain_text_raw": "أَوْسَطُهُمْ",
+          "root_token_raw": "/وسط/",
+          "norm": "اوسطهم",
+          "match": "none"
+        },
+        {
+          "word_id": 72921,
+          "word_order_in_verse": 3,
+          "word_raw": "أَلَمْ",
+          "plain_text_raw": "أَلَمْ",
+          "root_token_raw": "/لم/",
+          "norm": "الم",
+          "match": "none"
+        },
+        {
+          "word_id": 72922,
+          "word_order_in_verse": 4,
+          "word_raw": "أَقُلْ",
+          "plain_text_raw": "أَقُل",
+          "root_token_raw": "/قول/",
+          "norm": "اقل",
+          "match": "none"
+        },
+        {
+          "word_id": 72923,
+          "word_order_in_verse": 5,
+          "word_raw": "لَكُمْ",
+          "plain_text_raw": "لَّكُمْ",
+          "root_token_raw": "/ل/",
+          "norm": "لكم",
+          "match": "none"
+        },
+        {
+          "word_id": 72924,
+          "word_order_in_verse": 6,
+          "word_raw": "لَوْلَا",
+          "plain_text_raw": "لَوْلَا",
+          "root_token_raw": "/لولا/",
+          "norm": "لولا",
+          "match": "none"
+        },
+        {
+          "word_id": 72925,
+          "word_order_in_verse": 7,
+          "word_raw": "تُسَبِّحُونَ",
+          "plain_text_raw": "تُسَبِّحُونَ",
+          "root_token_raw": "/سبح/",
+          "norm": "تسبحون",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 7,
+        "site_total": 0,
+        "bahouth_total": 7
       }
     },
     {
@@ -2527,8 +5409,73 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৯:\n- **শানে নুযূল:** তখন তারা আল্লাহর পবিত্রতা ঘোষণা করে নিজেদের যালেম হওয়ার স্বীকৃতি দিল।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 565,
+        "word_count": 6,
+        "letter_count": 26,
+        "verse_key": "68-29",
+        "text_raw": "قَالُوا سُبْحَانَ رَبِّنَا إِنَّا كُنَّا ظَالِمِينَ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-29",
+        "word_count": 6,
+        "words": [
+          {
+            "word_id": 72926,
+            "word_order_in_verse": 1,
+            "word_raw": "قَالُوا",
+            "plain_text_raw": "قَالُوا۟",
+            "root_token_raw": "/قول/",
+            "norm": "قالوا۟",
+            "match": "none"
+          },
+          {
+            "word_id": 72927,
+            "word_order_in_verse": 2,
+            "word_raw": "سُبْحَانَ",
+            "plain_text_raw": "سُبْحَٰنَ",
+            "root_token_raw": "/سبح/",
+            "norm": "سبحن",
+            "match": "none"
+          },
+          {
+            "word_id": 72928,
+            "word_order_in_verse": 3,
+            "word_raw": "رَبِّنَا",
+            "plain_text_raw": "رَبِّنَآ",
+            "root_token_raw": "/ربب/",
+            "norm": "ربنآ",
+            "match": "none"
+          },
+          {
+            "word_id": 72929,
+            "word_order_in_verse": 4,
+            "word_raw": "إِنَّا",
+            "plain_text_raw": "إِنَّا",
+            "root_token_raw": "/إنّ/",
+            "norm": "انا",
+            "match": "none"
+          },
+          {
+            "word_id": 72930,
+            "word_order_in_verse": 5,
+            "word_raw": "كُنَّا",
+            "plain_text_raw": "كُنَّا",
+            "root_token_raw": "/كون/",
+            "norm": "كنا",
+            "match": "none"
+          },
+          {
+            "word_id": 72931,
+            "word_order_in_verse": 6,
+            "word_raw": "ظَالِمِينَ",
+            "plain_text_raw": "ظَٰلِمِينَ",
+            "root_token_raw": "/ظلم/",
+            "norm": "ظلمين",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": null,
       "munasabat": {
@@ -2538,6 +5485,69 @@
         "current_ayah_focus": "দরিদ্রদের বঞ্চিত করার সংকল্পে ভোরে বাগানের ফল কাটার শপথ, রাতে আগুনে বাগান পুড়ে ছাই হওয়া, নিজেদের ভুল স্বীকার ও অনুশোচনা।",
         "next_ayah_link": "বাগান ধ্বংসের পার্থিব দৃষ্টান্ত দেওয়ার পর আখেরাতের আযাব যে এর চেয়েও বহুগুণ কঠিন তা প্রথম রুকুর শেষে স্পষ্ট করা হয়েছে।",
         "source": "তাফসীরে তাবারী ও তাফসীরে ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72926,
+          "word_order_in_verse": 1,
+          "word_raw": "قَالُوا",
+          "plain_text_raw": "قَالُوا۟",
+          "root_token_raw": "/قول/",
+          "norm": "قالوا۟",
+          "match": "none"
+        },
+        {
+          "word_id": 72927,
+          "word_order_in_verse": 2,
+          "word_raw": "سُبْحَانَ",
+          "plain_text_raw": "سُبْحَٰنَ",
+          "root_token_raw": "/سبح/",
+          "norm": "سبحن",
+          "match": "none"
+        },
+        {
+          "word_id": 72928,
+          "word_order_in_verse": 3,
+          "word_raw": "رَبِّنَا",
+          "plain_text_raw": "رَبِّنَآ",
+          "root_token_raw": "/ربب/",
+          "norm": "ربنآ",
+          "match": "none"
+        },
+        {
+          "word_id": 72929,
+          "word_order_in_verse": 4,
+          "word_raw": "إِنَّا",
+          "plain_text_raw": "إِنَّا",
+          "root_token_raw": "/إنّ/",
+          "norm": "انا",
+          "match": "none"
+        },
+        {
+          "word_id": 72930,
+          "word_order_in_verse": 5,
+          "word_raw": "كُنَّا",
+          "plain_text_raw": "كُنَّا",
+          "root_token_raw": "/كون/",
+          "norm": "كنا",
+          "match": "none"
+        },
+        {
+          "word_id": 72931,
+          "word_order_in_verse": 6,
+          "word_raw": "ظَالِمِينَ",
+          "plain_text_raw": "ظَٰلِمِينَ",
+          "root_token_raw": "/ظلم/",
+          "norm": "ظلمين",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 6,
+        "site_total": 0,
+        "bahouth_total": 6
       }
     },
     {
@@ -2608,8 +5618,64 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৩০:\n- **শানে নুযূল:** বিপদ দেখে তারা পরস্পরে দোষারোপের খেলায় মেতে উঠল।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 565,
+        "word_count": 5,
+        "letter_count": 24,
+        "verse_key": "68-30",
+        "text_raw": "فَأَقْبَلَ بَعْضُهُمْ عَلَى بَعْضٍ يَتَلَاوَمُونَ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-30",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 72932,
+            "word_order_in_verse": 1,
+            "word_raw": "فَأَقْبَلَ",
+            "plain_text_raw": "فَأَقْبَلَ",
+            "root_token_raw": "/قبل/",
+            "norm": "فاقبل",
+            "match": "none"
+          },
+          {
+            "word_id": 72933,
+            "word_order_in_verse": 2,
+            "word_raw": "بَعْضُهُمْ",
+            "plain_text_raw": "بَعْضُهُمْ",
+            "root_token_raw": "/بعض/",
+            "norm": "بعضهم",
+            "match": "none"
+          },
+          {
+            "word_id": 72934,
+            "word_order_in_verse": 3,
+            "word_raw": "عَلَى",
+            "plain_text_raw": "عَلَىٰ",
+            "root_token_raw": "/على/",
+            "norm": "علي",
+            "match": "none"
+          },
+          {
+            "word_id": 72935,
+            "word_order_in_verse": 4,
+            "word_raw": "بَعْضٍ",
+            "plain_text_raw": "بَعْضࣲ",
+            "root_token_raw": "/بعض/",
+            "norm": "بعضࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 72936,
+            "word_order_in_verse": 5,
+            "word_raw": "يَتَلَاوَمُونَ",
+            "plain_text_raw": "يَتَلَٰوَمُونَ",
+            "root_token_raw": "/لوم/",
+            "norm": "يتلومون",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2641,6 +5707,60 @@
         "current_ayah_focus": "দরিদ্রদের বঞ্চিত করার সংকল্পে ভোরে বাগানের ফল কাটার শপথ, রাতে আগুনে বাগান পুড়ে ছাই হওয়া, নিজেদের ভুল স্বীকার ও অনুশোচনা।",
         "next_ayah_link": "বাগান ধ্বংসের পার্থিব দৃষ্টান্ত দেওয়ার পর আখেরাতের আযাব যে এর চেয়েও বহুগুণ কঠিন তা প্রথম রুকুর শেষে স্পষ্ট করা হয়েছে।",
         "source": "তাফসীরে তাবারী ও তাফসীরে ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72932,
+          "word_order_in_verse": 1,
+          "word_raw": "فَأَقْبَلَ",
+          "plain_text_raw": "فَأَقْبَلَ",
+          "root_token_raw": "/قبل/",
+          "norm": "فاقبل",
+          "match": "none"
+        },
+        {
+          "word_id": 72933,
+          "word_order_in_verse": 2,
+          "word_raw": "بَعْضُهُمْ",
+          "plain_text_raw": "بَعْضُهُمْ",
+          "root_token_raw": "/بعض/",
+          "norm": "بعضهم",
+          "match": "none"
+        },
+        {
+          "word_id": 72934,
+          "word_order_in_verse": 3,
+          "word_raw": "عَلَى",
+          "plain_text_raw": "عَلَىٰ",
+          "root_token_raw": "/على/",
+          "norm": "علي",
+          "match": "none"
+        },
+        {
+          "word_id": 72935,
+          "word_order_in_verse": 4,
+          "word_raw": "بَعْضٍ",
+          "plain_text_raw": "بَعْضࣲ",
+          "root_token_raw": "/بعض/",
+          "norm": "بعضࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 72936,
+          "word_order_in_verse": 5,
+          "word_raw": "يَتَلَاوَمُونَ",
+          "plain_text_raw": "يَتَلَٰوَمُونَ",
+          "root_token_raw": "/لوم/",
+          "norm": "يتلومون",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 0,
+        "bahouth_total": 5
       }
     },
     {
@@ -2668,8 +5788,64 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৩১:\n- **শানে নুযূল:** তারা নিজেদের চরম সীমালঙ্ঘনকারী হিসেবে স্বীকার করে নিল।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 565,
+        "word_count": 5,
+        "letter_count": 23,
+        "verse_key": "68-31",
+        "text_raw": "قَالُوا يَاوَيْلَنَا إِنَّا كُنَّا طَاغِينَ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-31",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 72937,
+            "word_order_in_verse": 1,
+            "word_raw": "قَالُوا",
+            "plain_text_raw": "قَالُوا۟",
+            "root_token_raw": "/قول/",
+            "norm": "قالوا۟",
+            "match": "none"
+          },
+          {
+            "word_id": 72938,
+            "word_order_in_verse": 2,
+            "word_raw": "يَاوَيْلَنَا",
+            "plain_text_raw": "يَٰوَيْلَنَآ",
+            "root_token_raw": "/يا/ويل/",
+            "norm": "يويلنآ",
+            "match": "none"
+          },
+          {
+            "word_id": 72939,
+            "word_order_in_verse": 3,
+            "word_raw": "إِنَّا",
+            "plain_text_raw": "إِنَّا",
+            "root_token_raw": "/إنّ/",
+            "norm": "انا",
+            "match": "none"
+          },
+          {
+            "word_id": 72940,
+            "word_order_in_verse": 4,
+            "word_raw": "كُنَّا",
+            "plain_text_raw": "كُنَّا",
+            "root_token_raw": "/كون/",
+            "norm": "كنا",
+            "match": "none"
+          },
+          {
+            "word_id": 72941,
+            "word_order_in_verse": 5,
+            "word_raw": "طَاغِينَ",
+            "plain_text_raw": "طَٰغِينَ",
+            "root_token_raw": "/طغو/",
+            "norm": "طغين",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": null,
       "munasabat": {
@@ -2679,6 +5855,60 @@
         "current_ayah_focus": "দরিদ্রদের বঞ্চিত করার সংকল্পে ভোরে বাগানের ফল কাটার শপথ, রাতে আগুনে বাগান পুড়ে ছাই হওয়া, নিজেদের ভুল স্বীকার ও অনুশোচনা।",
         "next_ayah_link": "বাগান ধ্বংসের পার্থিব দৃষ্টান্ত দেওয়ার পর আখেরাতের আযাব যে এর চেয়েও বহুগুণ কঠিন তা প্রথম রুকুর শেষে স্পষ্ট করা হয়েছে।",
         "source": "তাফসীরে তাবারী ও তাফসীরে ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72937,
+          "word_order_in_verse": 1,
+          "word_raw": "قَالُوا",
+          "plain_text_raw": "قَالُوا۟",
+          "root_token_raw": "/قول/",
+          "norm": "قالوا۟",
+          "match": "none"
+        },
+        {
+          "word_id": 72938,
+          "word_order_in_verse": 2,
+          "word_raw": "يَاوَيْلَنَا",
+          "plain_text_raw": "يَٰوَيْلَنَآ",
+          "root_token_raw": "/يا/ويل/",
+          "norm": "يويلنآ",
+          "match": "none"
+        },
+        {
+          "word_id": 72939,
+          "word_order_in_verse": 3,
+          "word_raw": "إِنَّا",
+          "plain_text_raw": "إِنَّا",
+          "root_token_raw": "/إنّ/",
+          "norm": "انا",
+          "match": "none"
+        },
+        {
+          "word_id": 72940,
+          "word_order_in_verse": 4,
+          "word_raw": "كُنَّا",
+          "plain_text_raw": "كُنَّا",
+          "root_token_raw": "/كون/",
+          "norm": "كنا",
+          "match": "none"
+        },
+        {
+          "word_id": 72941,
+          "word_order_in_verse": 5,
+          "word_raw": "طَاغِينَ",
+          "plain_text_raw": "طَٰغِينَ",
+          "root_token_raw": "/طغو/",
+          "norm": "طغين",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 0,
+        "bahouth_total": 5
       }
     },
     {
@@ -2761,8 +5991,109 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৩২:\n- **শানে নুযূল:** তারা আল্লাহর দিকে ফিরে এলো এবং উত্তম বিকল্পের জন্য তাওবা করল। সালাফগণ বলেন, পরবর্তীতে আল্লাহ তাদের চমৎকার এক আঙ্গুরের বাগান দান করেছিলেন। (তাফসীরে ইবনে কাসীর ৮/১৯৯)।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 565,
+        "word_count": 10,
+        "letter_count": 39,
+        "verse_key": "68-32",
+        "text_raw": "عَسَى رَبُّنَا أَنْ يُبْدِلَنَا خَيْرًا مِنْهَا إِنَّا إِلَى رَبِّنَا رَاغِبُونَ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-32",
+        "word_count": 10,
+        "words": [
+          {
+            "word_id": 72942,
+            "word_order_in_verse": 1,
+            "word_raw": "عَسَى",
+            "plain_text_raw": "عَسَىٰ",
+            "root_token_raw": "/عسي/",
+            "norm": "عسي",
+            "match": "none"
+          },
+          {
+            "word_id": 72943,
+            "word_order_in_verse": 2,
+            "word_raw": "رَبُّنَا",
+            "plain_text_raw": "رَبُّنَآ",
+            "root_token_raw": "/ربب/",
+            "norm": "ربنآ",
+            "match": "none"
+          },
+          {
+            "word_id": 72944,
+            "word_order_in_verse": 3,
+            "word_raw": "أَنْ",
+            "plain_text_raw": "أَن",
+            "root_token_raw": "/أن/",
+            "norm": "ان",
+            "match": "none"
+          },
+          {
+            "word_id": 72945,
+            "word_order_in_verse": 4,
+            "word_raw": "يُبْدِلَنَا",
+            "plain_text_raw": "يُبْدِلَنَا",
+            "root_token_raw": "/بدل/",
+            "norm": "يبدلنا",
+            "match": "none"
+          },
+          {
+            "word_id": 72946,
+            "word_order_in_verse": 5,
+            "word_raw": "خَيْرًا",
+            "plain_text_raw": "خَيْرࣰا",
+            "root_token_raw": "/خير/",
+            "norm": "خيرࣰا",
+            "match": "none"
+          },
+          {
+            "word_id": 72947,
+            "word_order_in_verse": 6,
+            "word_raw": "مِنْهَا",
+            "plain_text_raw": "مِّنْهَآ",
+            "root_token_raw": "/مِن/",
+            "norm": "منهآ",
+            "match": "none"
+          },
+          {
+            "word_id": 72948,
+            "word_order_in_verse": 7,
+            "word_raw": "إِنَّا",
+            "plain_text_raw": "إِنَّآ",
+            "root_token_raw": "/إنّ/",
+            "norm": "انآ",
+            "match": "none"
+          },
+          {
+            "word_id": 72949,
+            "word_order_in_verse": 8,
+            "word_raw": "إِلَى",
+            "plain_text_raw": "إِلَىٰ",
+            "root_token_raw": "/إلى/",
+            "norm": "الي",
+            "match": "none"
+          },
+          {
+            "word_id": 72950,
+            "word_order_in_verse": 9,
+            "word_raw": "رَبِّنَا",
+            "plain_text_raw": "رَبِّنَا",
+            "root_token_raw": "/ربب/",
+            "norm": "ربنا",
+            "match": "none"
+          },
+          {
+            "word_id": 72951,
+            "word_order_in_verse": 10,
+            "word_raw": "رَاغِبُونَ",
+            "plain_text_raw": "رَٰغِبُونَ",
+            "root_token_raw": "/رغب/",
+            "norm": "رغبون",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2827,6 +6158,105 @@
         "current_ayah_focus": "দরিদ্রদের বঞ্চিত করার সংকল্পে ভোরে বাগানের ফল কাটার শপথ, রাতে আগুনে বাগান পুড়ে ছাই হওয়া, নিজেদের ভুল স্বীকার ও অনুশোচনা।",
         "next_ayah_link": "বাগান ধ্বংসের পার্থিব দৃষ্টান্ত দেওয়ার পর আখেরাতের আযাব যে এর চেয়েও বহুগুণ কঠিন তা প্রথম রুকুর শেষে স্পষ্ট করা হয়েছে।",
         "source": "তাফসীরে তাবারী ও তাফসীরে ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72942,
+          "word_order_in_verse": 1,
+          "word_raw": "عَسَى",
+          "plain_text_raw": "عَسَىٰ",
+          "root_token_raw": "/عسي/",
+          "norm": "عسي",
+          "match": "none"
+        },
+        {
+          "word_id": 72943,
+          "word_order_in_verse": 2,
+          "word_raw": "رَبُّنَا",
+          "plain_text_raw": "رَبُّنَآ",
+          "root_token_raw": "/ربب/",
+          "norm": "ربنآ",
+          "match": "none"
+        },
+        {
+          "word_id": 72944,
+          "word_order_in_verse": 3,
+          "word_raw": "أَنْ",
+          "plain_text_raw": "أَن",
+          "root_token_raw": "/أن/",
+          "norm": "ان",
+          "match": "none"
+        },
+        {
+          "word_id": 72945,
+          "word_order_in_verse": 4,
+          "word_raw": "يُبْدِلَنَا",
+          "plain_text_raw": "يُبْدِلَنَا",
+          "root_token_raw": "/بدل/",
+          "norm": "يبدلنا",
+          "match": "none"
+        },
+        {
+          "word_id": 72946,
+          "word_order_in_verse": 5,
+          "word_raw": "خَيْرًا",
+          "plain_text_raw": "خَيْرࣰا",
+          "root_token_raw": "/خير/",
+          "norm": "خيرࣰا",
+          "match": "none"
+        },
+        {
+          "word_id": 72947,
+          "word_order_in_verse": 6,
+          "word_raw": "مِنْهَا",
+          "plain_text_raw": "مِّنْهَآ",
+          "root_token_raw": "/مِن/",
+          "norm": "منهآ",
+          "match": "none"
+        },
+        {
+          "word_id": 72948,
+          "word_order_in_verse": 7,
+          "word_raw": "إِنَّا",
+          "plain_text_raw": "إِنَّآ",
+          "root_token_raw": "/إنّ/",
+          "norm": "انآ",
+          "match": "none"
+        },
+        {
+          "word_id": 72949,
+          "word_order_in_verse": 8,
+          "word_raw": "إِلَى",
+          "plain_text_raw": "إِلَىٰ",
+          "root_token_raw": "/إلى/",
+          "norm": "الي",
+          "match": "none"
+        },
+        {
+          "word_id": 72950,
+          "word_order_in_verse": 9,
+          "word_raw": "رَبِّنَا",
+          "plain_text_raw": "رَبِّنَا",
+          "root_token_raw": "/ربب/",
+          "norm": "ربنا",
+          "match": "none"
+        },
+        {
+          "word_id": 72951,
+          "word_order_in_verse": 10,
+          "word_raw": "رَاغِبُونَ",
+          "plain_text_raw": "رَٰغِبُونَ",
+          "root_token_raw": "/رغب/",
+          "norm": "رغبون",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 10,
+        "site_total": 0,
+        "bahouth_total": 10
       }
     },
     {
@@ -2897,8 +6327,91 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৩৩:\n- **শানে নুযূল:** পার্থিব আযাবের এই ঐতিহাসিক দৃষ্টান্ত দিয়ে সমগ্র মানবজাতিকে সতর্ক করা হয়েছে যে আখেরাতের আযাব এর চেয়েও বহুগুণ বড়।\n\n---",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 565,
+        "word_count": 8,
+        "letter_count": 39,
+        "verse_key": "68-33",
+        "text_raw": "كَذَلِكَ الْعَذَابُ وَلَعَذَابُ الْآخِرَةِ أَكْبَرُ لَوْ كَانُوا يَعْلَمُونَ"
+      },
+      "bahouth_words": {
+        "verse_key": "68-33",
+        "word_count": 8,
+        "words": [
+          {
+            "word_id": 72952,
+            "word_order_in_verse": 1,
+            "word_raw": "كَذَلِكَ",
+            "plain_text_raw": "كَذَٰلِكَ",
+            "root_token_raw": "/ذا/",
+            "norm": "كذلك",
+            "match": "none"
+          },
+          {
+            "word_id": 72953,
+            "word_order_in_verse": 2,
+            "word_raw": "الْعَذَابُ",
+            "plain_text_raw": "ٱلْعَذَابُۖ",
+            "root_token_raw": "/عذب/",
+            "norm": "العذابۖ",
+            "match": "none"
+          },
+          {
+            "word_id": 72954,
+            "word_order_in_verse": 3,
+            "word_raw": "وَلَعَذَابُ",
+            "plain_text_raw": "وَلَعَذَابُ",
+            "root_token_raw": "/عذب/",
+            "norm": "ولعذاب",
+            "match": "none"
+          },
+          {
+            "word_id": 72955,
+            "word_order_in_verse": 4,
+            "word_raw": "الْآخِرَةِ",
+            "plain_text_raw": "ٱلْـَٔاخِرَةِ",
+            "root_token_raw": "/أخر/",
+            "norm": "الٔاخره",
+            "match": "none"
+          },
+          {
+            "word_id": 72956,
+            "word_order_in_verse": 5,
+            "word_raw": "أَكْبَرُ",
+            "plain_text_raw": "أَكْبَرُۚ",
+            "root_token_raw": "/كبر/",
+            "norm": "اكبرۚ",
+            "match": "none"
+          },
+          {
+            "word_id": 72957,
+            "word_order_in_verse": 6,
+            "word_raw": "لَوْ",
+            "plain_text_raw": "لَوْ",
+            "root_token_raw": "/لو/",
+            "norm": "لو",
+            "match": "none"
+          },
+          {
+            "word_id": 72958,
+            "word_order_in_verse": 7,
+            "word_raw": "كَانُوا",
+            "plain_text_raw": "كَانُوا۟",
+            "root_token_raw": "/كون/",
+            "norm": "كانوا۟",
+            "match": "none"
+          },
+          {
+            "word_id": 72959,
+            "word_order_in_verse": 8,
+            "word_raw": "يَعْلَمُونَ",
+            "plain_text_raw": "يَعْلَمُونَ",
+            "root_token_raw": "/علم/",
+            "norm": "يعلمون",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2923,6 +6436,87 @@
         "current_ayah_focus": "এভাবেই পার্থিব আযাব নেমে আসে, আর পরকালের আযাব তো এর চেয়েও অনেক বড়; যদি তারা জানত!",
         "next_ayah_link": "পাপীদের আযাবের পর দ্বিতীয় রুকুর শুরুতে মুত্তাকীদের জান্নাত ও মহা সম্মানের বিবরণ এসেছে।",
         "source": "তাফসীরে কাবীর ও নাযমুদ দুরার"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 72952,
+          "word_order_in_verse": 1,
+          "word_raw": "كَذَلِكَ",
+          "plain_text_raw": "كَذَٰلِكَ",
+          "root_token_raw": "/ذا/",
+          "norm": "كذلك",
+          "match": "none"
+        },
+        {
+          "word_id": 72953,
+          "word_order_in_verse": 2,
+          "word_raw": "الْعَذَابُ",
+          "plain_text_raw": "ٱلْعَذَابُۖ",
+          "root_token_raw": "/عذب/",
+          "norm": "العذابۖ",
+          "match": "none"
+        },
+        {
+          "word_id": 72954,
+          "word_order_in_verse": 3,
+          "word_raw": "وَلَعَذَابُ",
+          "plain_text_raw": "وَلَعَذَابُ",
+          "root_token_raw": "/عذب/",
+          "norm": "ولعذاب",
+          "match": "none"
+        },
+        {
+          "word_id": 72955,
+          "word_order_in_verse": 4,
+          "word_raw": "الْآخِرَةِ",
+          "plain_text_raw": "ٱلْـَٔاخِرَةِ",
+          "root_token_raw": "/أخر/",
+          "norm": "الٔاخره",
+          "match": "none"
+        },
+        {
+          "word_id": 72956,
+          "word_order_in_verse": 5,
+          "word_raw": "أَكْبَرُ",
+          "plain_text_raw": "أَكْبَرُۚ",
+          "root_token_raw": "/كبر/",
+          "norm": "اكبرۚ",
+          "match": "none"
+        },
+        {
+          "word_id": 72957,
+          "word_order_in_verse": 6,
+          "word_raw": "لَوْ",
+          "plain_text_raw": "لَوْ",
+          "root_token_raw": "/لو/",
+          "norm": "لو",
+          "match": "none"
+        },
+        {
+          "word_id": 72958,
+          "word_order_in_verse": 7,
+          "word_raw": "كَانُوا",
+          "plain_text_raw": "كَانُوا۟",
+          "root_token_raw": "/كون/",
+          "norm": "كانوا۟",
+          "match": "none"
+        },
+        {
+          "word_id": 72959,
+          "word_order_in_verse": 8,
+          "word_raw": "يَعْلَمُونَ",
+          "plain_text_raw": "يَعْلَمُونَ",
+          "root_token_raw": "/علم/",
+          "norm": "يعلمون",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 8,
+        "site_total": 0,
+        "bahouth_total": 8
       }
     }
   ],
@@ -3800,21 +7394,21 @@
     "tafsir_comparative": {
       "sec_id": 5,
       "title": "তাফসীর-স্তর: **কে কী বলেছেন** (বর্ণনা ও তুলনা, রায় নয়)",
-      "content": "#### আয়াত ১ — কলম ও ওহী লিখনের শপথ\n**মূল জালালাইন:**\n«ن» وَاللَّهُ أَعْلَمُ بِمُرَادِهِ بِهِ «وَالْقَلَمِ» الَّذِي كَتَبَ اللَّهُ بِهِ فِي اللَّوْحِ الْمَحْفُوظِ أَوِ الَّذِي يَكْتُبُ بِهِ النَّاسُ «وَمَا يَسْطُرُونَ» يَكْتُبُونَ أَهْلُ الْخَطِّ مَعْطُوفٌ عَلَى الْقَلَمِ.\n*(জালালাইন: নূন—এর দ্বারা আল্লাহর উদ্দেশ্য তিনিই সর্বাধিক অবগত; শপথ কলমের—যা দিয়ে আল্লাহ লাওহে মাহফূযে তাকদীর লিখেছেন কিংবা যা দিয়ে মানুষেরা লেখে; এবং যা তারা লিপিবদ্ধ করে—লেখকরা যা কিছু লেখে, এটি কলমের ওপর মা'তূফ।)*\n\n**তুলনামূলক তাফসীর:**\nইমাম কুরতুবী ও ইবনে কাসীর বলেন, আল্লাহ তাআলা কলমের শপথ করে মানব সমাজে শিক্ষা, জ্ঞান ও ওহী সংরক্ষণের স্থায়ী মর্যাদাকে মহিমান্বিত করেছেন। প্রথম সৃষ্টি কলম দিয়ে সমগ্র মহাবিশ্বের ভাগ্য লিপিবদ্ধ করা হয়েছিল।\n\n#### আয়াত ২ — উন্মাদনার অপবাদ খণ্ডন\n**মূল জালালাইন:**\n«مَا أَنْتَ بِنِعْمَةِ رَبِّكَ» بِإِنْعَامِهِ عَلَيْكَ بِالنُّبُوَّةِ «بِمَجْنُونٍ» جَوَابُ الْقَسَمِ نَفَى عَنْهُ مَا قَالَهُ الْمُشْرِكُونَ.\n*(জালালাইন: আপনার প্রতিপালকের অনুগ্রহে—আপনার ওপর নবুওয়াত দানের অনুগ্রহের মাধ্যমে—আপনি উন্মাদ বা পাগল নন; এটি শপথের জবাব, কাফিররা যে উন্মাদনার অপবাদ দিয়েছিল তা দৃঢ়ভাবে খণ্ডন করা হয়েছে।)*\n\n**তুলনামূলক তাফসীর:**\nকাফিররা রাসূলুল্লাহ (ﷺ)-এর নির্মল চরিত্র ও গভীর সত্যের আহ্বান শুনে হতবুদ্ধি হয়ে তাঁকে পাগল বলত। স্বয়ং আল্লাহ কলমের শপথ করে জানিয়ে দিলেন যে তাঁর মতো সুস্থ ও নিখুঁত জ্ঞানের অধিকারী আর কেউ নেই।\n\n#### আয়াত ৩ — নিরবচ্ছিন্ন অফুরন্ত প্রতিদান\n**মূল জালালাইন:**\n«وَإِنَّ لَكَ لَأَجْرًا غَيْرَ مَمْنُونٍ» غَيْرَ مَقْطُوعٍ وَلَا مَمْنُونٍ بِهِ عَلَيْكَ عَلَى احْتِمَالِكَ تَكْذِيبَهُمْ وَأَذَاهُمْ.\n*(জালালাইন: আর নিশ্চয় কাফিরদের মিথ্যা প্রতিপন্নকরণ ও তাদের নির্যাতন সহ্য করার বিনিময়ে আপনার জন্য রয়েছে এমন প্রতিদান যা কখনো ছিন্ন হবে না এবং যার ওপর কখনো খোঁটা দেওয়া হবে না।)*\n\n**তুলনামূলক তাফসীর:**\nইমাম তাবারী বলেন, দাওয়াতের পথে কাফিরদের উপহাস ও কষ্ট সহ্য করার প্রতিদান দুনিয়ার কোনো প্রশংসার মুখাপেক্ষী নয়, স্বয়ং আল্লাহর কাছে তাঁর জন্য অফুরন্ত স্থায়ী সওয়াব সংরক্ষিত।\n\n#### আয়াত ৪ — সুমহান চরিত্রের ঐতিহাসিক ঐশী সনদ\n**মূল জালালাইন:**\n«وَإِنَّكَ لَعَلَى خُلُقٍ عَظِيمٍ» أَيْ دِينٍ عَظِيمٍ وَهُوَ الإِسْلَامُ أَوْ كَانَ خُلُقُهُ القُرْآنَ كَمَا قَالَتْ عَائِشَةُ.\n*(জালালাইন: আর নিশ্চয় আপনি এক সুমহান চরিত্রের ওপর অধিষ্ঠিত—এক সুমহান দ্বীনের ওপর যা হলো ইসলাম; অথবা উম্মুল মুমিনীন আয়েশা (রা.) যেমন বলেছেন: তাঁর চরিত্র ছিল স্বয়ং আল-কুরআন।)*\n\n**তুলনামূলক তাফসীর:**\nসহীহ মুসলিমে হযরত আয়েশা (রা.)-এর সেই বিখ্যাত উক্তি উদ্ধৃত হয়েছে: 'তুমি কি কুরআন পড়ো না? তাঁর চরিত্র তো ছিল জীবন্ত কুরআন!' কুরআনে যত মহৎ গুণের আদেশ দেওয়া হয়েছে নবীজী (ﷺ) ছিলেন তার সর্বোচ্চ বাস্তব রূপ, আর যা নিষেধ করা হয়েছে তিনি ছিলেন তা থেকে সবচেয়ে দূরে।\n\n#### আয়াত ৫ — দৃষ্টির সামনে সত্য প্রকাশের আশ্বাস\n**মূল জালালাইন:**\n«فَسَتُبْصِرُ وَيُبْصِرُونَ» سَتَرَى وَيَرَوْنَ فِي يَوْمِ القِيَامَةِ.\n*(জালালাইন: অতএব অচিরেই আপনি দেখতে পাবেন এবং তারাও দেখতে পাবে—কিয়ামতের দিন আপনিও প্রত্যক্ষ করবেন এবং কাফিররাও প্রত্যক্ষ করবে।)*\n\n**তুলনামূলক তাফসীর:**\nদুনিয়াতে কাফিররা অহংকার করে উপহাস করলেও আখেরাতে যখন সত্যের আদালত বসবে, তখন উন্মাদনা কার ছিল তা চোখের সামনে স্পষ্ট হয়ে যাবে।\n\n#### আয়াত ৬ — প্রকৃত উন্মাদ কে তা উন্মোচন\n**মূল জালালাইন:**\n«بِأَيِّكُمُ الْمَفْتُونُ» أَيُّكُمُ المَجْنُونُ أَمِنْ حِزْبِكَ أَمْ مِنْ حِزْبِهِمْ وَالبَاءُ زَائِدَةٌ.\n*(জালালাইন: তোমাদের মধ্যে কে প্রকৃত উন্মাদ ও বিকারগ্রস্ত—আপনার অনুসারী দল নাকি কাফিরদের দল; এখানে বা-অব্যয়টি অলংকারিক তাকীদের জন্য এসেছে।)*\n\n**তুলনামূলক তাফসীর:**\nইবনে আব্বাস (রা.) বলেন, প্রকৃত উন্মাদ তো তারা যারা স্রষ্টাকে অস্বীকার করে এবং কাঠ ও পাথরের মূর্তির সামনে মাথা নত করে; সুস্থ মানুষ কখনো এমন করতে পারে না।\n\n#### আয়াত ৭ — সুপথ ও ভ্রষ্টতার পূর্ণ জ্ঞান আল্লাহর\n**মূল জালালাইন:**\n«إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَنْ ضَلَّ عَنْ سَبِيلِهِ وَهُوَ أَعْلَمُ بِالْمُهْتَدِينَ» فَيُجَازِي كُلًّا مِنْهُمْ.\n*(জালালাইন: নিশ্চয় আপনার প্রতিপালক সম্যক জানেন কে তাঁর পথ থেকে বিচ্যুত হয়েছে এবং তিনি সুপথপ্রাপ্তদের সম্পর্কেও সর্বাধিক পরিজ্ঞাত; ফলে তিনি উভয় দলকে তাদের কাজের উপযুক্ত প্রতিফল দেবেন।)*\n\n**তুলনামূলক তাফসীর:**\nমানুষের কোনো অপবাদ বা মিথ্যা লেবেলিং দিয়ে আল্লাহর কাছে কারো মর্যাদা নষ্ট হয় না; কে সুপথপ্রাপ্ত তা একমাত্র আল্লাহই সম্যক জানেন।\n\n#### আয়াত ৮ — মিথ্যাবাদীদের আনুগত্যে নিষেধাজ্ঞা\n**মূল জালালাইন:**\n«فَلَا تُطِعِ الْمُكَذِّبِينَ» فَاثْبُتْ عَلَى مَا أَنْتَ عَلَيْهِ وَلَا تُرَاعِهِمْ.\n*(জালালাইন: অতএব আপনি মিথ্যা প্রতিপন্নকারীদের আনুগত্য করবেন না—আপনি যে সত্যের ওপর আছেন তার ওপর সুদৃঢ় থাকুন এবং তাদের কোনো পরোয়া করবেন না।)*\n\n**তুলনামূলক তাফসীর:**\nআহবানে আপসের কোনো সুযোগ নেই; কাফিররা নবীর দাওয়াতকে নরম করতে চেয়েছিল, কিন্তু আল্লাহ অবিচল থাকার নির্দেশ দিয়েছেন।\n\n#### আয়াত ৯ — তোষামোদের কূটকৌশল\n**মূল জালালাইন:**\n«وَدُّوا لَوْ تُدْهِنُ» تُصَانِعُهُمْ وَتُلَيِّنُ فِي دِينِكَ «فَيُدْهِنُونَ» فَيُلَيِّنُونَ لَكَ.\n*(জালালাইন: তারা কামনা করে আপনি যদি কিছুটা তোষামোদ করতেন ও আপনার দ্বীনের ব্যাপারে শিথিলতা প্রদর্শন করতেন, তবে তারাও আপনার প্রতি নমনীয় ও তোষামোদকারী হতো।)*\n\n**তুলনামূলক তাফসীর:**\nমুশরিকরা প্রস্তাব দিয়েছিল: এক বছর আপনি আমাদের দেবতাদের পূজা করবেন, আর এক বছর আমরা আপনার আল্লাহর পূজা করব। আল্লাহ দ্ব্যর্থহীনভাবে এই আপসকামিতা প্রত্যাখ্যান করলেন।\n\n#### আয়াত ১০ — মিথ্যা শপথকারী ও লাঞ্ছিতদের সঙ্গ বর্জন\n**মূল জালালাইন:**\n«وَلَا تُطِعْ كُلَّ حَلَّافٍ» كَثِيرِ الحَلِفِ فِي البَاطِلِ «مَهِينٍ» حَقِيرٍ خَسِيسٍ لِقِلَّةِ عَقْلِهِ وَتَمَادِيهِ فِي الشَّرِّ.\n*(জালালাইন: আর আপনি এমন প্রত্যেক ব্যক্তির আনুগত্য করবেন না যে কথায় কথায় মিথ্যা শপথ করে; যে চরম লাঞ্ছিত ও অপদার্থ—স্বীয় দুর্বল বিবেক ও মন্দের ওপর অবিচল থাকার কারণে হীনমন্য।)*\n\n**তুলনামূলক তাফসীর:**\nমুফাসসিরগণ বলেন, এ আয়াতগুলো ওলীদ ইবনে মুগীরাহ মাখযূমীকে লক্ষ্য করে নাযিল হয়েছিল, যে সম্পদের অহংকারে নবীর বিরুদ্ধে কুৎসা রটাত।\n\n#### আয়াত ১১ — পরনিন্দুক ও চোগলখোরের চরম অবক্ষয়\n**মূল জালালাইন:**\n«هَمَّازٍ» عَيَّابٍ طَعَّانٍ فِي أَعْرَاضِ النَّاسِ «مَشَّاءٍ بِنَمِيمٍ» سَاعٍ بَيْنَ النَّاسِ بِالإِفْسَادِ وَنَقْلِ الحَدِيثِ.\n*(জালালাইন: যে চরম পরনিন্দুক—মানুষের পেছনে তাদের ইজ্জত ও সম্মান নিয়ে কুৎসা রটনা করে; এবং যে মানুষের মাঝে বিবাদ সৃষ্টির উদ্দেশ্যে একের কথা অন্যের কাছে লাগিয়ে বেড়ায় (চোগলখোর)।)*\n\n**তুলনামূলক তাফসীর:**\nসহীহ বুখারী ও মুসলিমে এসেছে, রাসূলুল্লাহ (ﷺ) দুটি কবরের পাশ দিয়ে যাওয়ার সময় বললেন: এদের একজন চোগলখোরি করে মানুষের মাঝে সম্পর্ক নষ্ট করে বেড়াত। চোগলখোর জান্নাতে প্রবেশ করবে না।\n\n#### আয়াত ১২ — কল্যাণের বাধাদানকারী ও পাপিষ্ঠ\n**মূল জালালাইন:**\n«مَنَّاعٍ لِلْخَيْرِ» بَخِيلٍ بِالمَالِ عَنِ الحُقُوقِ الشَّرْعِيَّةِ مَانِعٍ لِأَهْلِهِ عَنِ الإِسْلَامِ «مُعْتَدٍ» مُتَجَاوِزٍ لِلْحَدِّ «أَثِيمٍ» كَثِيرِ الآثَامِ.\n*(জালালাইন: যে কল্যাণের কাজে প্রবল বাধাদানকারী—শারঈ হক থেকে সম্পদ ধরে রাখে এবং নিজের আত্মীয়দের ইসলাম গ্রহণে বাধা দেয়; সীমালঙ্ঘনকারী—সকল সীমা অতিক্রমকারী; পাপিষ্ঠ—অসংখ্য পাপে লিপ্ত।)*\n\n**তুলনামূলক তাফসীর:**\nওলীদ ইবনে মুগীরাহ তার আত্মীয়-স্বজনদের হুমকি দিত যে কেউ ইসলাম গ্রহণ করলে তাকে কোনো আর্থিক সাহায্য বা উত্তরাধিকার দেওয়া হবে না।\n\n#### আয়াত ১৩ — কঠোর স্বভাব ও জারজ সন্তানের বৈশিষ্ট্য\n**মূল জালালাইন:**\n«عُتُلٍّ» غَلِيظٍ جَافٍ قَسِيِّ القَلْبِ «بَعْدَ ذَلِكَ زَنِيمٍ» دَعِيٍّ فِي قُرَيْشٍ مَلْصَقٍ بِهِمْ لَيْسَ مِنْهُمْ.\n*(জালালাইন: যে অত্যন্ত কর্কশ ও কঠোর স্বভাবের—পাথর হৃদয়ের মানুষ; তদুপরি যার বংশপরিচয় কলঙ্কিত (যানিম)—কুরাইশদের মাঝে জুড়ে বসা জারজ ব্যক্তি, যার প্রকৃত পিতা অজ্ঞাত ছিল।)*\n\n**তুলনামূলক তাফসীর:**\nইবনে আব্বাস (রা.) বলেন: এ আয়াত নাযিল হওয়ার পর ওলীদ তার মাকে গিয়ে তরবারি উঁচিয়ে চাপ দিল যে কুরআনে আমাকে 'যানিম' (জারজ) বলা হয়েছে, আমার প্রকৃত পিতার পরিচয় বলো! তার মা স্বীকার করল যে তার স্বামী মুগীরাহ সন্তানহীন ছিল, ফলে বংশ রক্ষার জন্য সে অন্য এক রাখালের মাধ্যমে এই সন্তান নিয়েছিল। কুরআনের ওহী তার বংশের গোপন কলঙ্কও উন্মোচন করে দেয়।\n\n#### আয়াত ১৪ — সম্পদের অহংকার\n**মূল জালালাইন:**\n«أَنْ كَانَ ذَا مَالٍ وَبَنِينَ» أَيْ لِأَجْلِ أَنَّهُ كَانَ صَاحِبَ مَالٍ وَأَوْلَادٍ كَفَرَ وَاسْتَكْبَرَ.\n*(জালালাইন: কেবল এজন্য যে সে ধন-সম্পদ ও সন্তান-সন্ততির মালিক হয়েছিল, সে কুফরি করেছিল এবং অহংকার প্রদর্শন করেছিল।)*\n\n**তুলনামূলক তাফসীর:**\nসম্পদ ও সন্তান আল্লাহর নেয়ামত হওয়ার কথা ছিল শোকর আদায়ের জন্য; কিন্তু দুর্ভাগা অহংকারীরা একে সত্য অস্বীকারের বাহানা বানায়।\n\n#### আয়াত ১৫ — প্রাচীন রূপকথার অপবাদ\n**মূল জালালাইন:**\n«إِذَا تُتْلَى عَلَيْهِ آيَاتُنَا قَالَ أَسَاطِيرُ الْأَوَّلِينَ» أَكَاذِيبُهُمْ وَخُرَافَاتُهُمْ جَزَاءً لِنِعْمَةِ المَالِ وَالبَنِينَ.\n*(জালালাইন: যখন তার কাছে আমার সুস্পষ্ট আয়াতসমূহ তিলাওয়াত করা হয়, তখন সে বলে: এগুলো তো অতীতকালের রূপকথা ও বানোয়াট গল্প!—সম্পদ ও সন্তানের নেয়ামতের শোকরের বদলে সে এই কুফরি করেছিল।)*\n\n**তুলনামূলক তাফসীর:**\nসত্যের কোনো দলীলভিত্তিক জবাব দিতে না পেরে কাফিররা সব যুগেই ওহীর বাণীকে রূপকথা বা সেকেলে দর্শন বলে উপহাস করার অপচেষ্টা করে।\n\n#### আয়াত ১৬ — নাকের ওপর অপমানের চিরস্থায়ী দাগ\n**মূল জালালাইন:**\n«سَنَسِمُهُ عَلَى الْخُرْطُومِ» سَنَجْعَلُ لَهُ عَلَامَةً عَلَى أَنْفِهِ لَا تُفَارِقُهُ تَلْزَمُهُ شَيْنًا وَذُلًّا وَقَدْ قُطِعَ أَنْفُهُ يَوْمَ بَدْرٍ بِالسَّيْفِ.\n*(জালালাইন: অচিরেই আমি তার নাকের ওপর অপমানের দাগ এঁকে দেব—তার নাকের ওপর এমন এক স্থায়ী চিহ্ন এঁকে দেব যা চিরতরে তাকে লাঞ্ছিত ও হেয় করবে; আর বদরের যুদ্ধে তরবারির আঘাতে তার নাক কেটে এই ভবিষ্যদ্বাণী পূর্ণ হয়েছিল।)*\n\n**তুলনামূলক তাফসীর:**\nআরবিতে নাক হলো সম্মান ও অহংকারের প্রতীক। আল্লাহ তার অহংকারের জায়গা নাককেই কেটে এবং জাহান্নামে দাগ দিয়ে চিরতরে অপমানিত করার ঘোষণা দিয়েছেন।\n\n#### আয়াত ১৭ — বাগান মালিকদের পরীক্ষার ঐতিহাসিক প্রেক্ষাপট\n**মূল জালালাইন:**\n«إِنَّا بَلَوْنَاهُمْ» اخْتَبَرْنَا أَهْلَ مَكَّةَ بِالقَحْطِ وَالجُوعِ «كَمَا بَلَوْنَا أَصْحَابَ الْجَنَّةِ» البُسْتَانِ بِاليَمَنِ «إِذْ أَقْسَمُوا لَيَصْرِمُنَّهَا» لَيَجُذُّنَّ ثِمَارَهَا «مُصْبِحِينَ» فِي الصَّبَاحِ سِرًّا عَنِ المَسَاكِينِ.\n*(জালালাইন: নিশ্চয় আমি মক্কাবাসীদের দুর্ভিক্ষ ও ক্ষুধা দিয়ে পরীক্ষা করেছি যেমন আমি পরীক্ষা করেছিলাম ইয়েমেনের সেই বাগান মালিকদের—যখন তারা শপথ করেছিল যে তারা ভোরে গোপনে ফল কেটে নিয়ে যাবে যাতে মিসকীনরা কিছু না পায়।)*\n\n**তুলনামূলক তাফসীর:**\nমুফাসসিরগণ বলেন, সান'আর অদূরে যারওয়ান নামক স্থানে এক নেককার ব্যক্তির বাগান ছিল। তিনি ফল তোলার সময় এক-তৃতীয়াংশ পরিবারের জন্য রাখতেন, এক-তৃতীয়াংশ বাগানের উন্নয়নে খরচ করতেন এবং এক-তৃতীয়াংশ সম্পূর্ণ দরিদ্র-মিসকীনদের বিলিয়ে দিতেন। তাঁর মৃত্যুর পর কৃপণ সন্তানরা বলল: আমরা ধনী হতে চাই, এ বছর গরিবদের এক দানাও দেব না।\n\n#### আয়াত ১৮ — ইনশাআল্লাহ না বলার পরিণতি\n**মূল জালালাইন:**\n«وَلَا يَسْتَثْنُونَ» لَمْ يَقُولُوا إِنْ شَاءَ اللَّهُ تَعَالَى فَأُخِذُوا بِذَلِكَ.\n*(জালালাইন: অথচ তারা 'ইনশাআল্লাহ' বলেনি—আল্লাহর ইচ্ছার ওপর নির্ভর করেনি; ফলে আল্লাহ তাদের এই অহংকারের জন্য পাকড়াও করলেন।)*\n\n**তুলনামূলক তাফসীর:**\nভবিষ্যতের যেকোনো সংকল্পে 'ইনশাআল্লাহ' বলা ঈমানের অন্যতম শিষ্টাচার। ইনশাআল্লাহ না বলা বান্দার আত্মম্ভরিতা ও আল্লাহর ক্ষমতার প্রতি অবজ্ঞার প্রকাশ।\n\n#### আয়াত ১৯ — রাত্রিকালীন ঐশী অগ্নিকাণ্ড\n**মূল জালালাইন:**\n«فَطَافَ عَلَيْهَا طَائِفٌ مِنْ رَبِّكَ» نَارٌ أَرْسَلَهَا اللَّهُ «وَهُمْ نَائِمُونَ» لَيْلًا فَأَحْرَقَتْهَا.\n*(জালালাইন: অতঃপর রাতে যখন তারা ঘুমে অচেতন ছিল, তখন আপনার প্রতিপালকের পক্ষ থেকে প্রেরিত এক সর্বগ্রাসী আগুন তার ওপর দিয়ে চক্কর দিল এবং সমগ্র বাগানটিকে পুড়িয়ে ভস্মীভূত করে দিল।)*\n\n**তুলনামূলক তাফসীর:**\nমানুষ যখন কোনো অন্যায়ের গভীর ষড়যন্ত্রে মত্ত থাকে, আল্লাহর কুদরত তখন নিঃশব্দে এক নিমেষে তাদের সমগ্র চক্রান্তকে ধূলিসাৎ করে দিতে পারে।\n\n#### আয়াত ২০ — ভস্মীভূত কালো অঙ্গার\n**মূল জালালাইন:**\n«فَأَصْبَحَتْ كَالصَّرِيمِ» كَاللَّيْلِ الأَسْوَدِ فِي سَوَادِهَا بِالاحْتِرَاقِ أَوْ كَالزَّرْعِ المَصْرُومِ الَّذِي لَمْ يَبْقَ مِنْهُ شَيْءٌ.\n*(জালালাইন: ফলে সকালবেলায় তা ভস্মীভূত হয়ে কালো অন্ধকারের মতো রূপ নিল—পুড়ে কয়লার মতো কালো হয়ে গেল অথবা এমন কর্তিত শস্যক্ষেত্রের মতো হলো যার কোনো কিছুই আর অবশিষ্ট নেই।)*\n\n**তুলনামূলক তাফসীর:**\nযে বাগান সবুজ পত্রপল্লব ও ফলে ভরপুর ছিল, আল্লাহর গজবে তা কালো ছাইয়ের স্তূপে পরিণত হলো।\n\n#### আয়াত ২১ — প্রভাতবেলায় ডাকাডাকি\n**মূল জালালাইন:**\n«فَتَنَادَوْا مُصْبِحِينَ» نَادَى بَعْضُهُمْ بَعْضًا عِنْدَ الصَّبَاحِ.\n*(জালালাইন: অতঃপর সকাল হতেই তারা অতি উৎসাহে একে অপরকে ডেকে ডাকল।)*\n\n**তুলনামূলক তাফসীর:**\nতারা তখনও জানত না যে তাদের বাগান নিশ্চিহ্ন হয়ে গেছে, তারা নিজেদের চক্রান্ত সফল মনে করে উল্লসিত ছিল।\n\n#### আয়াত ২২ — সকাল সকাল ক্ষেতে যাওয়ার তাগিদ\n**মূল জালালাইন:**\n«أَنِ اغْدُوا عَلَى حَرْثِكُمْ» إِلَى ثِمَارِكُمْ وَزَرْعِكُمْ «إِنْ كُنْتُمْ صَارِمِينَ» قَاصِدِينَ القَطْعَ.\n*(জালালাইন: যে তোমরা সকাল সকাল তোমাদের ফল ও ফসলের ক্ষেতে চলো, যদি তোমরা ফল কেটে নিতে চাও।)*\n\n**তুলনামূলক তাফসীর:**\nপাপীরা যখন অন্যায়ের উদ্দেশ্যে দ্রুত পদক্ষেপে এগিয়ে যায়, তখন তাদের অন্ধ আত্মবিশ্বাস চরম রূপ ধারণ করে।\n\n#### আয়াত ২৩ — ফিসফিস করে গোপন যাত্রা\n**মূল জালালাইন:**\n«فَانْطَلَقُوا وَهُمْ يَتَخَافَتُونَ» يُسِرُّونَ القَوْلَ فِيمَا بَيْنَهُمْ حَتَّى لَا يَسْمَعَهُمْ أَحَدٌ.\n*(জালালাইন: অতঃপর তারা রওয়ানা হলো এবং পরস্পরে ফিসফিস করে নিচু গলায় কথা বলতে লাগল যেন কেউ শুনতে না পায়।)*\n\n**তুলনামূলক তাফসীর:**\nঅন্যায়কারী সর্বদা গোপনে ও অন্ধকারে কাজ হাসিল করতে চায়; কিন্তু যে সত্তা অন্তরের নিভৃততম ভাবাবেগ জানেন, তাঁর কাছে কোনো কিছুই গোপন থাকে না।\n\n#### আয়াত ২৪ — মিসকীনদের প্রবেশের পথ বন্ধ করার চক্রান্ত\n**মূল জালালাইন:**\n«أَنْ لَا يَدْخُلَنَّهَا الْيَوْمَ عَلَيْكُمْ مِسْكِينٌ» يَمْنَعُونَهُ مِنْ دُخُولِ البُسْتَانِ لِئَلَّا يَسْأَلَهُمْ شَيْئًا.\n*(জালালাইন: যে আজ যেন কোনো অভাবী মিসকীন তোমাদের কাছে বাগানে প্রবেশ করতে না পারে—তারা গরিবদের প্রবেশ ঠেকাতে চাইল যাতে তারা ফল না চাইতে পারে।)*\n\n**তুলনামূলক তাফসীর:**\nদরিদ্রের ন্যায্য হক হরণ করাই ছিল তাদের সবচেয়ে মারাত্মক অপরাধ। কৃপণতা কেবল সম্পদ ধ্বংস করে না, ব্যক্তির আত্মাকেও অন্ধ করে দেয়।\n\n#### আয়াত ২৫ — কৃপণ সংকল্পে অবিচলতা\n**মূল জালালাইন:**\n«وَغَدَوْا عَلَى حَرْدٍ» قَصْدٍ سَيِّئٍ وَبُخْلٍ وَغَضَبٍ عَلَى الفُقَرَاءِ «قَادِرِينَ» عَلَى صَرْمِهَا فِي ظَنِّهِمْ.\n*(জালালাইন: এবং তারা দরিদ্রদের প্রতি ক্ষোভ, চরম কৃপণতা ও মন্দ সংকল্প নিয়ে বের হলো—নিজেদের ধারণায় ফল কাটার পূর্ণ সক্ষমতা নিয়ে।)*\n\n**তুলনামূলক তাফসীর:**\nতারা ভাবছিল সবকিছু তাদের নিয়ন্ত্রণে; অথচ এক সেকেন্ড পরের পরিস্থিতিও তাদের ধারণার বাইরে ছিল।\n\n#### আয়াত ২৬ — পোড়া বাগান দেখে বিভ্রান্তি\n**মূল জালালাইন:**\n«فَلَمَّا رَأَوْهَا» سَوْدَاءَ مُحْتَرِقَةً لَا ثَمَرَ فِيهَا «قَالُوا إِنَّا لَضَالُّونَ» الطَّرِيقَ إِلَى بُسْتَانِنَا وَلَيْسَ هَذَا بُسْتَانَنَا.\n*(জালালাইন: অতঃপর যখন তারা বাগানটিকে কালো ভস্মীভূত ও ফলহীন অবস্থায় দেখল, তখন তারা হতভম্ব হয়ে বলল: আমরা নিশ্চয় আমাদের বাগানের পথ ভুল করে অন্য কোথাও এসে পড়েছি, এটি আমাদের বাগান হতে পারে না!)*\n\n**তুলনামূলক তাফসীর:**\nচোখের সামনে ধ্বংস প্রত্যক্ষ করার পরও মন প্রথমে তা মেনে নিতে চায় না; বিস্ময় ও বিভ্রম তাদেরকে আচ্ছন্ন করেছিল।\n\n#### আয়াত ২৭ — সর্বস্বান্ত হওয়ার চূড়ান্ত উপলব্ধি\n**মূল জালালাইন:**\n«بَلْ نَحْنُ مَحْرُومُونَ» حُرِمْنَا ثِمَارَهَا بِشُؤْمِ نِيَّتِنَا وَبُخْلِنَا فَعَرَفُوا أَنَّهَا هِيَ.\n*(জালালাইন: বরং না, এটিই আমাদের বাগান এবং আমরা আমাদের মন্দ নিয়ত ও কৃপণতার অশুভ প্রতিফলস্বরূপ এর সমুদয় ফল থেকে সম্পূর্ণ বঞ্চিত ও সর্বস্বান্ত হয়ে গেছি!)*\n\n**তুলনামূলক তাফসীর:**\nবাস্তবতা যখন স্পষ্ট হলো, তখন তাদের সকল অহংকার চূর্ণবিচূর্ণ হয়ে চোখের সামনে চরম শূন্যতা নেমে এলো।\n\n#### আয়াত ২৮ — বিজ্ঞ ব্যক্তির স্মরণ করিয়ে দেওয়া\n**মূল জালালাইন:**\n«قَالَ أَوْسَطُهُمْ» أَعْدَلُهُمْ وَأَفْضَلُهُمْ «أَلَمْ أَقُلْ لَكُمْ لَوْلَا تُسَبِّحُونَ» هَلَّا تَسْتَثْنُونَ بِقَوْلِكُمْ إِنْ شَاءَ اللَّهُ أَوْ تَتُوبُونَ إِلَى اللَّهِ.\n*(জালালাইন: তাদের মধ্যে সবচেয়ে বিজ্ঞ ও ন্যায়পরায়ণ ব্যক্তিটি বলল: আমি কি তোমাদের সতর্ক করে বলিনি—কেন তোমরা আল্লাহর তাসবীহ পাঠ করছিলে না—কেন তোমরা 'ইনশাআল্লাহ' বলে আল্লাহর ইচ্ছার শরণাপন্ন হলে না কিংবা তাঁর কাছে ক্ষমা চাইলে না?)*\n\n**তুলনামূলক তাফসীর:**\nপ্রতিটি দলে এমন অন্তত একজন বিবেকবান মানুষ থাকে যে পাপের শুরুতে বাধা দেয়; কিন্তু সংখ্যাধিক্যের মোহে অন্যরা তার কথা শোনে না, পরিণামে বিপদ এলে সবাইকে একসাথে গ্রাস করে।\n\n#### আয়াত ২৯ — নিজেদের অপরাধের অকপট স্বীকার\n**মূল জালালাইন:**\n«قَالُوا سُبْحَانَ رَبِّنَا إِنَّا كُنَّا ظَالِمِينَ» فِي قَصْدِنَا مَنْعَ الفُقَرَاءِ فَتَابُوا حِينَ لَا تَنْفَعُهُمُ التَّوْبَةُ مِنْ حَيْثُ الدُّنْيَا.\n*(জালালাইন: তখন তারা বলল: পবিত্র ও মহিমান্বিত আমাদের প্রতিপালক! নিশ্চয় আমরাই যালেম ও সীমালঙ্ঘনকারী ছিলাম—দরিদ্রদের হক বন্ধ করার সংকল্পে; অতঃপর তারা তাওবা করল, যদিও পার্থিব ফসলের ক্ষেত্রে তখন আর তাওবা কোনো উপকারে আসেনি।)*\n\n**তুলনামূলক তাফসীর:**\nক্ষতি ঘটে যাওয়ার পর আল্লাহর পবিত্রতা ঘোষণা ও আত্মস্বীকৃতি পাপের কাফফারা হতে পারে আখেরাতের জন্য, কিন্তু দুনিয়াবী ক্ষতি যা হওয়ার তা হয়েই যায়।\n\n#### আয়াত ৩০ — পরস্পরের দোষারোপ ও অনুশোচনা\n**মূল জালালাইন:**\n«فَأَقْبَلَ بَعْضُهُمْ عَلَى بَعْضٍ يَتَلَاوَمُونَ» يَلُومُ كُلٌّ مِنْهُمْ الآخَرَ عَلَى قَصْدِ مَنْعِ المَسَاكِينِ.\n*(জালালাইন: অতঃপর তারা পরস্পরের মুখোমুখি হয়ে একে অপরকে দোষারোপ করতে লাগল—প্রত্যেকে অন্যকে মিসকীনদের হক বন্ধ করার কুমন্ত্রণা দেওয়ার জন্য দায়ী করতে লাগল।)*\n\n**তুলনামূলক তাফসীর:**\nপাপের পরিকল্পনা করার সময় যারা ঘনিষ্ঠ বন্ধু থাকে, বিপর্যয় নেমে এলে তারাই একে অপরের চরম শত্রু হয়ে দোষারোপের খেলায় লিপ্ত হয়।\n\n#### আয়াত ৩১ — সীমালঙ্ঘনের মর্মান্তিক স্বীকারোক্তি\n**মূল জালালাইন:**\n«قَالُوا يَا وَيْلَنَا إِنَّا كُنَّا طَاغِينَ» بِمَنْعِنَا حَقَّ المَسَاكِينِ وَعَدَمِ الاسْتِثْنَاءِ.\n*(জালালাইন: তারা বলল: হায় আমাদের ধ্বংস ও দুর্ভাগ্য! নিশ্চয় আমরা সীমাহীন অবাধ্য ও সীমালঙ্ঘনকারী ছিলাম—দরিদ্রদের হক বন্ধ করে এবং ইনশাআল্লাহ না বলে।)*\n\n**তুলনামূলক তাফসীর:**\nঅহংকারের পর্দা যখন সরে যায়, তখন মানুষের নিজের মুখের স্বীকারোক্তিই তার বিরুদ্ধে সবচেয়ে বড় সাক্ষী হয়ে দাঁড়ায়।\n\n#### আয়াত ৩২ — আল্লাহর কাছে তাওবা ও উত্তম বাগানের আশা\n**মূল জালালাইন:**\n«عَسَى رَبُّنَا أَنْ يُبْدِلَنَا» بِالتَّخْفِيفِ وَالتَّشْدِيدِ «خَيْرًا مِنْهَا إِنَّا إِلَى رَبِّنَا رَاغِبُونَ» طَالِبُونَ العَفْوَ وَالخَيْرَ، وَقَدْ أَبْدَلَهُمُ اللَّهُ بِهَا خَيْرًا مِنْهَا لَمَّا صَدَقُوا فِي تَوْبَتِهِمْ.\n*(জালালাইন: হয়তো আমাদের প্রতিপালক এর বদলে আমাদের এর চেয়েও উত্তম বাগান দান করবেন; আমরা তো ক্ষমা ও কল্যাণের আশায় একমাত্র আমাদের প্রতিপালকের দিকেই বিনীতভাবে প্রত্যাশী; আর মুফাসসিরগণ বলেন: যখন তারা খাঁটি নিয়তে তাওবা করেছিল, তখন আল্লাহ তাদের এর চেয়েও চমৎকার ফলবান বাগান দান করেছিলেন।)*\n\n**তুলনামূলক তাফসীর:**\nআল্লাহর রহমত থেকে নিরাশ হওয়া যাবে না। পার্থিব জীবনে চরম বিপর্যয়ের পরও যদি মানুষ আন্তরিক তাওবা করে আল্লাহর দিকে ফিরে আসে, তবে আল্লাহ ধ্বংসপ্রাপ্ত জিনিসের চেয়েও বহুগুণ উত্তম নিয়ামত দিয়ে বান্দার জীবন ভরিয়ে দিতে পারেন।\n\n#### আয়াত ৩৩ — পার্থিব আযাব ও আখেরাতের মহাবিপদ\n**মূল জালালাইন:**\n«كَذَلِكَ الْعَذَابُ» أَيْ مِثْلُ ذَلِكَ العَذَابِ الدُّنْيَوِيِّ نُعَذِّبُ مَنْ عَصَانَا كَأَهْلِ مَكَّةَ «وَلَعَذَابُ الْآخِرَةِ أَكْبَرُ» أَعْظَمُ مِنْ عَذَابِ الدُّنْيَا «لَوْ كَانُوا يَعْلَمُونَ» لَمَا عَصَوْا.\n*(জালালাইন: এভাবেই পার্থিব আযাব নেমে আসে—যেমন বাগান ধ্বংস হয়েছিল, তদ্রূপ অবাধ্য মক্কাবাসীদের মতো যে অবাধ্য হয় তাকেই আমি পার্থিব আযাবে পাকড়াও করি; আর আখেরাতের আযাব তো দুনিয়ার আযাবের চেয়েও অনেক বড় ও ভয়াবহ; যদি তারা এ বিষয়ে সম্যক জানত তবে কখনোই অবাধ্য হতো না!)*\n\n**তুলনামূলক তাফসীর:**\nবাগান মালিকদের এই ইতিহাস সমগ্র মানবজাতির জন্য এক জীবন্ত সতর্কবার্তা। কোনো সমাজ যদি আল্লাহর বিধান ও দরিদ্রের হক নষ্ট করে, তবে তাদের ওপর যেকোনো মুহূর্তে জাতীয় বিপর্যয় নেমে আসতে পারে।\n\n---"
+      "content": "#### আয়াত ১ — কলম ও ওহী লিখনের শপথ\n**মূল জালালাইন:**\n«ن» وَاللَّهُ أَعْلَمُ بِمُرَادِهِ بِهِ «وَالْقَلَمِ» الَّذِي كَتَبَ اللَّهُ بِهِ فِي اللَّوْحِ الْمَحْفُوظِ أَوِ الَّذِي يَكْتُبُ بِهِ النَّاسُ «وَمَا يَسْطُرُونَ» يَكْتُبُونَ أَهْلُ الْخَطِّ مَعْطُوفٌ عَلَى الْقَلَمِ.\n*(জালালাইন: নূন—এর দ্বারা আল্লাহর উদ্দেশ্য তিনিই সর্বাধিক অবগত; শপথ কলমের—যা দিয়ে আল্লাহ লাওহে মাহফূযে তাকদীর লিখেছেন কিংবা যা দিয়ে মানুষেরা লেখে; এবং যা তারা লিপিবদ্ধ করে—লেখকরা যা কিছু লেখে, এটি কলমের ওপর মা'তূফ।)*\n\n**তুলনামূলক তাফসীর:**\nইমাম কুরতুবী ও ইবনে কাসীর বলেন, আল্লাহ তাআলা কলমের শপথ করে মানব সমাজে শিক্ষা, জ্ঞান ও ওহী সংরক্ষণের স্থায়ী মর্যাদাকে মহিমান্বিত করেছেন। প্রথম সৃষ্টি কলম দিয়ে সমগ্র মহাবিশ্বের ভাগ্য লিপিবদ্ধ করা হয়েছিল।\n\n#### আয়াত ২ — উন্মাদনার অপবাদ খণ্ডন\n**মূল জালালাইন:**\n«مَا أَنْتَ بِنِعْمَةِ رَبِّكَ» بِإِنْعَامِهِ عَلَيْكَ بِالنُّبُوَّةِ «بِمَجْنُونٍ» جَوَابُ الْقَسَمِ نَفَى عَنْهُ مَا قَالَهُ الْمُشْرِكُونَ.\n*(জালালাইন: আপনার প্রতিপালকের অনুগ্রহে—আপনার ওপর নবুওয়াত দানের অনুগ্রহের মাধ্যমে—আপনি উন্মাদ বা পাগল নন; এটি শপথের জবাব, কাফিররা যে উন্মাদনার অপবাদ দিয়েছিল তা দৃঢ়ভাবে খণ্ডন করা হয়েছে।)*\n\n**তুলনামূলক তাফসীর:**\nকাফিররা রাসূলুল্লাহ (ﷺ)-এর নির্মল চরিত্র ও গভীর সত্যের আহ্বান শুনে হতবুদ্ধি হয়ে তাঁকে পাগল বলত। স্বয়ং আল্লাহ কলমের শপথ করে জানিয়ে দিলেন যে তাঁর মতো সুস্থ ও নিখুঁত জ্ঞানের অধিকারী আর কেউ নেই।\n\n#### আয়াত ৩ — নিরবচ্ছিন্ন অফুরন্ত প্রতিদান\n**মূল জালালাইন:**\n«وَإِنَّ لَكَ لَأَجْرًا غَيْرَ مَمْنُونٍ» غَيْرَ مَقْطُوعٍ وَلَا مَمْنُونٍ بِهِ عَلَيْكَ عَلَى احْتِمَالِكَ تَكْذِيبَهُمْ وَأَذَاهُمْ.\n*(জালালাইন: আর নিশ্চয় কাফিরদের মিথ্যা প্রতিপন্নকরণ ও তাদের নির্যাতন সহ্য করার বিনিময়ে আপনার জন্য রয়েছে এমন প্রতিদান যা কখনো ছিন্ন হবে না এবং যার ওপর কখনো খোঁটা দেওয়া হবে না।)*\n\n**তুলনামূলক তাফসীর:**\nইমাম তাবারী বলেন, দাওয়াতের পথে কাফিরদের উপহাস ও কষ্ট সহ্য করার প্রতিদান দুনিয়ার কোনো প্রশংসার মুখাপেক্ষী নয়, স্বয়ং আল্লাহর কাছে তাঁর জন্য অফুরন্ত স্থায়ী সওয়াব সংরক্ষিত।\n\n#### আয়াত ৪ — সুমহান চরিত্রের ঐতিহাসিক ঐশী সনদ\n**মূল জালালাইন:**\n«وَإِنَّكَ لَعَلَى خُلُقٍ عَظِيمٍ» أَيْ دِينٍ عَظِيمٍ وَهُوَ الإِسْلَامُ أَوْ كَانَ خُلُقُهُ القُرْآنَ كَمَا قَالَتْ عَائِشَةُ.\n*(জালালাইন: আর নিশ্চয় আপনি এক সুমহান চরিত্রের ওপর অধিষ্ঠিত—এক সুমহান দ্বীনের ওপর যা হলো ইসলাম; অথবা উম্মুল মুমিনীন আয়েশা (রা.) যেমন বলেছেন: তাঁর চরিত্র ছিল স্বয়ং আল-কুরআন।)*\n\n**তুলনামূলক তাফসীর:**\nসহীহ মুসলিমে হযরত আয়েশা (রা.)-এর সেই বিখ্যাত উক্তি উদ্ধৃত হয়েছে: 'তুমি কি কুরআন পড়ো না? তাঁর চরিত্র তো ছিল জীবন্ত কুরআন!' কুরআনে যত মহৎ গুণের আদেশ দেওয়া হয়েছে নবীজী (ﷺ) ছিলেন তার সর্বোচ্চ বাস্তব রূপ, আর যা নিষেধ করা হয়েছে তিনি ছিলেন তা থেকে সবচেয়ে দূরে।\n\n#### আয়াত ৫ — দৃষ্টির সামনে সত্য প্রকাশের আশ্বাস\n**মূল জালালাইন:**\n«فَسَتُبْصِرُ وَيُبْصِرُونَ» سَتَرَى وَيَرَوْنَ فِي يَوْمِ القِيَامَةِ.\n*(জালালাইন: অতএব অচিরেই আপনি দেখতে পাবেন এবং তারাও দেখতে পাবে—কিয়ামতের দিন আপনিও প্রত্যক্ষ করবেন এবং কাফিররাও প্রত্যক্ষ করবে।)*\n\n**তুলনামূলক তাফসীর:**\nদুনিয়াতে কাফিররা অহংকার করে উপহাস করলেও আখেরাতে যখন সত্যের আদালত বসবে, তখন উন্মাদনা কার ছিল তা চোখের সামনে স্পষ্ট হয়ে যাবে।\n\n#### আয়াত ৬ — প্রকৃত উন্মাদ কে তা উন্মোচন\n**মূল জালালাইন:**\n«بِأَيِّكُمُ الْمَفْتُونُ»[src:bah-v] أَيُّكُمُ المَجْنُونُ أَمِنْ حِزْبِكَ أَمْ مِنْ حِزْبِهِمْ وَالبَاءُ زَائِدَةٌ.\n*(জালালাইন: তোমাদের মধ্যে কে প্রকৃত উন্মাদ ও বিকারগ্রস্ত—আপনার অনুসারী দল নাকি কাফিরদের দল; এখানে বা-অব্যয়টি অলংকারিক তাকীদের জন্য এসেছে।)*\n\n**তুলনামূলক তাফসীর:**\nইবনে আব্বাস (রা.) বলেন, প্রকৃত উন্মাদ তো তারা যারা স্রষ্টাকে অস্বীকার করে এবং কাঠ ও পাথরের মূর্তির সামনে মাথা নত করে; সুস্থ মানুষ কখনো এমন করতে পারে না।\n\n#### আয়াত ৭ — সুপথ ও ভ্রষ্টতার পূর্ণ জ্ঞান আল্লাহর\n**মূল জালালাইন:**\n«إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَنْ ضَلَّ عَنْ سَبِيلِهِ وَهُوَ أَعْلَمُ بِالْمُهْتَدِينَ» فَيُجَازِي كُلًّا مِنْهُمْ.\n*(জালালাইন: নিশ্চয় আপনার প্রতিপালক সম্যক জানেন কে তাঁর পথ থেকে বিচ্যুত হয়েছে এবং তিনি সুপথপ্রাপ্তদের সম্পর্কেও সর্বাধিক পরিজ্ঞাত; ফলে তিনি উভয় দলকে তাদের কাজের উপযুক্ত প্রতিফল দেবেন।)*\n\n**তুলনামূলক তাফসীর:**\nমানুষের কোনো অপবাদ বা মিথ্যা লেবেলিং দিয়ে আল্লাহর কাছে কারো মর্যাদা নষ্ট হয় না; কে সুপথপ্রাপ্ত তা একমাত্র আল্লাহই সম্যক জানেন।\n\n#### আয়াত ৮ — মিথ্যাবাদীদের আনুগত্যে নিষেধাজ্ঞা\n**মূল জালালাইন:**\n«فَلَا تُطِعِ الْمُكَذِّبِينَ» فَاثْبُتْ عَلَى مَا أَنْتَ عَلَيْهِ وَلَا تُرَاعِهِمْ.\n*(জালালাইন: অতএব আপনি মিথ্যা প্রতিপন্নকারীদের আনুগত্য করবেন না—আপনি যে সত্যের ওপর আছেন তার ওপর সুদৃঢ় থাকুন এবং তাদের কোনো পরোয়া করবেন না।)*\n\n**তুলনামূলক তাফসীর:**\nআহবানে আপসের কোনো সুযোগ নেই; কাফিররা নবীর দাওয়াতকে নরম করতে চেয়েছিল, কিন্তু আল্লাহ অবিচল থাকার নির্দেশ দিয়েছেন।\n\n#### আয়াত ৯ — তোষামোদের কূটকৌশল\n**মূল জালালাইন:**\n«وَدُّوا لَوْ تُدْهِنُ» تُصَانِعُهُمْ وَتُلَيِّنُ فِي دِينِكَ «فَيُدْهِنُونَ» فَيُلَيِّنُونَ لَكَ.\n*(জালালাইন: তারা কামনা করে আপনি যদি কিছুটা তোষামোদ করতেন ও আপনার দ্বীনের ব্যাপারে শিথিলতা প্রদর্শন করতেন, তবে তারাও আপনার প্রতি নমনীয় ও তোষামোদকারী হতো।)*\n\n**তুলনামূলক তাফসীর:**\nমুশরিকরা প্রস্তাব দিয়েছিল: এক বছর আপনি আমাদের দেবতাদের পূজা করবেন, আর এক বছর আমরা আপনার আল্লাহর পূজা করব। আল্লাহ দ্ব্যর্থহীনভাবে এই আপসকামিতা প্রত্যাখ্যান করলেন।\n\n#### আয়াত ১০ — মিথ্যা শপথকারী ও লাঞ্ছিতদের সঙ্গ বর্জন\n**মূল জালালাইন:**\n«وَلَا تُطِعْ كُلَّ حَلَّافٍ» كَثِيرِ الحَلِفِ فِي البَاطِلِ «مَهِينٍ» حَقِيرٍ خَسِيسٍ لِقِلَّةِ عَقْلِهِ وَتَمَادِيهِ فِي الشَّرِّ.\n*(জালালাইন: আর আপনি এমন প্রত্যেক ব্যক্তির আনুগত্য করবেন না যে কথায় কথায় মিথ্যা শপথ করে; যে চরম লাঞ্ছিত ও অপদার্থ—স্বীয় দুর্বল বিবেক ও মন্দের ওপর অবিচল থাকার কারণে হীনমন্য।)*\n\n**তুলনামূলক তাফসীর:**\nমুফাসসিরগণ বলেন, এ আয়াতগুলো ওলীদ ইবনে মুগীরাহ মাখযূমীকে লক্ষ্য করে নাযিল হয়েছিল, যে সম্পদের অহংকারে নবীর বিরুদ্ধে কুৎসা রটাত।\n\n#### আয়াত ১১ — পরনিন্দুক ও চোগলখোরের চরম অবক্ষয়\n**মূল জালালাইন:**\n«هَمَّازٍ» عَيَّابٍ طَعَّانٍ فِي أَعْرَاضِ النَّاسِ «مَشَّاءٍ بِنَمِيمٍ» سَاعٍ بَيْنَ النَّاسِ بِالإِفْسَادِ وَنَقْلِ الحَدِيثِ.\n*(জালালাইন: যে চরম পরনিন্দুক—মানুষের পেছনে তাদের ইজ্জত ও সম্মান নিয়ে কুৎসা রটনা করে; এবং যে মানুষের মাঝে বিবাদ সৃষ্টির উদ্দেশ্যে একের কথা অন্যের কাছে লাগিয়ে বেড়ায় (চোগলখোর)।)*\n\n**তুলনামূলক তাফসীর:**\nসহীহ বুখারী ও মুসলিমে এসেছে, রাসূলুল্লাহ (ﷺ) দুটি কবরের পাশ দিয়ে যাওয়ার সময় বললেন: এদের একজন চোগলখোরি করে মানুষের মাঝে সম্পর্ক নষ্ট করে বেড়াত। চোগলখোর জান্নাতে প্রবেশ করবে না।\n\n#### আয়াত ১২ — কল্যাণের বাধাদানকারী ও পাপিষ্ঠ\n**মূল জালালাইন:**\n«مَنَّاعٍ لِلْخَيْرِ» بَخِيلٍ بِالمَالِ عَنِ الحُقُوقِ الشَّرْعِيَّةِ مَانِعٍ لِأَهْلِهِ عَنِ الإِسْلَامِ «مُعْتَدٍ» مُتَجَاوِزٍ لِلْحَدِّ «أَثِيمٍ» كَثِيرِ الآثَامِ.\n*(জালালাইন: যে কল্যাণের কাজে প্রবল বাধাদানকারী—শারঈ হক থেকে সম্পদ ধরে রাখে এবং নিজের আত্মীয়দের ইসলাম গ্রহণে বাধা দেয়; সীমালঙ্ঘনকারী—সকল সীমা অতিক্রমকারী; পাপিষ্ঠ—অসংখ্য পাপে লিপ্ত।)*\n\n**তুলনামূলক তাফসীর:**\nওলীদ ইবনে মুগীরাহ তার আত্মীয়-স্বজনদের হুমকি দিত যে কেউ ইসলাম গ্রহণ করলে তাকে কোনো আর্থিক সাহায্য বা উত্তরাধিকার দেওয়া হবে না।\n\n#### আয়াত ১৩ — কঠোর স্বভাব ও জারজ সন্তানের বৈশিষ্ট্য\n**মূল জালালাইন:**\n«عُتُلٍّ» غَلِيظٍ جَافٍ قَسِيِّ القَلْبِ «بَعْدَ ذَلِكَ زَنِيمٍ» دَعِيٍّ فِي قُرَيْشٍ مَلْصَقٍ بِهِمْ لَيْسَ مِنْهُمْ.\n*(জালালাইন: যে অত্যন্ত কর্কশ ও কঠোর স্বভাবের—পাথর হৃদয়ের মানুষ; তদুপরি যার বংশপরিচয় কলঙ্কিত (যানিম)—কুরাইশদের মাঝে জুড়ে বসা জারজ ব্যক্তি, যার প্রকৃত পিতা অজ্ঞাত ছিল।)*\n\n**তুলনামূলক তাফসীর:**\nইবনে আব্বাস (রা.) বলেন: এ আয়াত নাযিল হওয়ার পর ওলীদ তার মাকে গিয়ে তরবারি উঁচিয়ে চাপ দিল যে কুরআনে আমাকে 'যানিম' (জারজ) বলা হয়েছে, আমার প্রকৃত পিতার পরিচয় বলো! তার মা স্বীকার করল যে তার স্বামী মুগীরাহ সন্তানহীন ছিল, ফলে বংশ রক্ষার জন্য সে অন্য এক রাখালের মাধ্যমে এই সন্তান নিয়েছিল। কুরআনের ওহী তার বংশের গোপন কলঙ্কও উন্মোচন করে দেয়।\n\n#### আয়াত ১৪ — সম্পদের অহংকার\n**মূল জালালাইন:**\n«أَنْ كَانَ ذَا مَالٍ وَبَنِينَ» أَيْ لِأَجْلِ أَنَّهُ كَانَ صَاحِبَ مَالٍ وَأَوْلَادٍ كَفَرَ وَاسْتَكْبَرَ.\n*(জালালাইন: কেবল এজন্য যে সে ধন-সম্পদ ও সন্তান-সন্ততির মালিক হয়েছিল, সে কুফরি করেছিল এবং অহংকার প্রদর্শন করেছিল।)*\n\n**তুলনামূলক তাফসীর:**\nসম্পদ ও সন্তান আল্লাহর নেয়ামত হওয়ার কথা ছিল শোকর আদায়ের জন্য; কিন্তু দুর্ভাগা অহংকারীরা একে সত্য অস্বীকারের বাহানা বানায়।\n\n#### আয়াত ১৫ — প্রাচীন রূপকথার অপবাদ\n**মূল জালালাইন:**\n«إِذَا تُتْلَى عَلَيْهِ آيَاتُنَا قَالَ أَسَاطِيرُ الْأَوَّلِينَ» أَكَاذِيبُهُمْ وَخُرَافَاتُهُمْ جَزَاءً لِنِعْمَةِ المَالِ وَالبَنِينَ.\n*(জালালাইন: যখন তার কাছে আমার সুস্পষ্ট আয়াতসমূহ তিলাওয়াত করা হয়, তখন সে বলে: এগুলো তো অতীতকালের রূপকথা ও বানোয়াট গল্প!—সম্পদ ও সন্তানের নেয়ামতের শোকরের বদলে সে এই কুফরি করেছিল।)*\n\n**তুলনামূলক তাফসীর:**\nসত্যের কোনো দলীলভিত্তিক জবাব দিতে না পেরে কাফিররা সব যুগেই ওহীর বাণীকে রূপকথা বা সেকেলে দর্শন বলে উপহাস করার অপচেষ্টা করে।\n\n#### আয়াত ১৬ — নাকের ওপর অপমানের চিরস্থায়ী দাগ\n**মূল জালালাইন:**\n«سَنَسِمُهُ عَلَى الْخُرْطُومِ» سَنَجْعَلُ لَهُ عَلَامَةً عَلَى أَنْفِهِ لَا تُفَارِقُهُ تَلْزَمُهُ شَيْنًا وَذُلًّا وَقَدْ قُطِعَ أَنْفُهُ يَوْمَ بَدْرٍ بِالسَّيْفِ.\n*(জালালাইন: অচিরেই আমি তার নাকের ওপর অপমানের দাগ এঁকে দেব—তার নাকের ওপর এমন এক স্থায়ী চিহ্ন এঁকে দেব যা চিরতরে তাকে লাঞ্ছিত ও হেয় করবে; আর বদরের যুদ্ধে তরবারির আঘাতে তার নাক কেটে এই ভবিষ্যদ্বাণী পূর্ণ হয়েছিল।)*\n\n**তুলনামূলক তাফসীর:**\nআরবিতে নাক হলো সম্মান ও অহংকারের প্রতীক। আল্লাহ তার অহংকারের জায়গা নাককেই কেটে এবং জাহান্নামে দাগ দিয়ে চিরতরে অপমানিত করার ঘোষণা দিয়েছেন।\n\n#### আয়াত ১৭ — বাগান মালিকদের পরীক্ষার ঐতিহাসিক প্রেক্ষাপট\n**মূল জালালাইন:**\n«إِنَّا بَلَوْنَاهُمْ» اخْتَبَرْنَا أَهْلَ مَكَّةَ بِالقَحْطِ وَالجُوعِ «كَمَا بَلَوْنَا أَصْحَابَ الْجَنَّةِ» البُسْتَانِ بِاليَمَنِ «إِذْ أَقْسَمُوا لَيَصْرِمُنَّهَا» لَيَجُذُّنَّ ثِمَارَهَا «مُصْبِحِينَ» فِي الصَّبَاحِ سِرًّا عَنِ المَسَاكِينِ.\n*(জালালাইন: নিশ্চয় আমি মক্কাবাসীদের দুর্ভিক্ষ ও ক্ষুধা দিয়ে পরীক্ষা করেছি যেমন আমি পরীক্ষা করেছিলাম ইয়েমেনের সেই বাগান মালিকদের—যখন তারা শপথ করেছিল যে তারা ভোরে গোপনে ফল কেটে নিয়ে যাবে যাতে মিসকীনরা কিছু না পায়।)*\n\n**তুলনামূলক তাফসীর:**\nমুফাসসিরগণ বলেন, সান'আর অদূরে যারওয়ান নামক স্থানে এক নেককার ব্যক্তির বাগান ছিল। তিনি ফল তোলার সময় এক-তৃতীয়াংশ পরিবারের জন্য রাখতেন, এক-তৃতীয়াংশ বাগানের উন্নয়নে খরচ করতেন এবং এক-তৃতীয়াংশ সম্পূর্ণ দরিদ্র-মিসকীনদের বিলিয়ে দিতেন। তাঁর মৃত্যুর পর কৃপণ সন্তানরা বলল: আমরা ধনী হতে চাই, এ বছর গরিবদের এক দানাও দেব না।\n\n#### আয়াত ১৮ — ইনশাআল্লাহ না বলার পরিণতি\n**মূল জালালাইন:**\n«وَلَا يَسْتَثْنُونَ» لَمْ يَقُولُوا إِنْ شَاءَ اللَّهُ تَعَالَى فَأُخِذُوا بِذَلِكَ.\n*(জালালাইন: অথচ তারা 'ইনশাআল্লাহ' বলেনি—আল্লাহর ইচ্ছার ওপর নির্ভর করেনি; ফলে আল্লাহ তাদের এই অহংকারের জন্য পাকড়াও করলেন।)*\n\n**তুলনামূলক তাফসীর:**\nভবিষ্যতের যেকোনো সংকল্পে 'ইনশাআল্লাহ' বলা ঈমানের অন্যতম শিষ্টাচার। ইনশাআল্লাহ না বলা বান্দার আত্মম্ভরিতা ও আল্লাহর ক্ষমতার প্রতি অবজ্ঞার প্রকাশ।\n\n#### আয়াত ১৯ — রাত্রিকালীন ঐশী অগ্নিকাণ্ড\n**মূল জালালাইন:**\n«فَطَافَ عَلَيْهَا طَائِفٌ مِنْ رَبِّكَ» نَارٌ أَرْسَلَهَا اللَّهُ «وَهُمْ نَائِمُونَ» لَيْلًا فَأَحْرَقَتْهَا.\n*(জালালাইন: অতঃপর রাতে যখন তারা ঘুমে অচেতন ছিল, তখন আপনার প্রতিপালকের পক্ষ থেকে প্রেরিত এক সর্বগ্রাসী আগুন তার ওপর দিয়ে চক্কর দিল এবং সমগ্র বাগানটিকে পুড়িয়ে ভস্মীভূত করে দিল।)*\n\n**তুলনামূলক তাফসীর:**\nমানুষ যখন কোনো অন্যায়ের গভীর ষড়যন্ত্রে মত্ত থাকে, আল্লাহর কুদরত তখন নিঃশব্দে এক নিমেষে তাদের সমগ্র চক্রান্তকে ধূলিসাৎ করে দিতে পারে।\n\n#### আয়াত ২০ — ভস্মীভূত কালো অঙ্গার\n**মূল জালালাইন:**\n«فَأَصْبَحَتْ كَالصَّرِيمِ» كَاللَّيْلِ الأَسْوَدِ فِي سَوَادِهَا بِالاحْتِرَاقِ أَوْ كَالزَّرْعِ المَصْرُومِ الَّذِي لَمْ يَبْقَ مِنْهُ شَيْءٌ.\n*(জালালাইন: ফলে সকালবেলায় তা ভস্মীভূত হয়ে কালো অন্ধকারের মতো রূপ নিল—পুড়ে কয়লার মতো কালো হয়ে গেল অথবা এমন কর্তিত শস্যক্ষেত্রের মতো হলো যার কোনো কিছুই আর অবশিষ্ট নেই।)*\n\n**তুলনামূলক তাফসীর:**\nযে বাগান সবুজ পত্রপল্লব ও ফলে ভরপুর ছিল, আল্লাহর গজবে তা কালো ছাইয়ের স্তূপে পরিণত হলো।\n\n#### আয়াত ২১ — প্রভাতবেলায় ডাকাডাকি\n**মূল জালালাইন:**\n«فَتَنَادَوْا مُصْبِحِينَ» نَادَى بَعْضُهُمْ بَعْضًا عِنْدَ الصَّبَاحِ.\n*(জালালাইন: অতঃপর সকাল হতেই তারা অতি উৎসাহে একে অপরকে ডেকে ডাকল।)*\n\n**তুলনামূলক তাফসীর:**\nতারা তখনও জানত না যে তাদের বাগান নিশ্চিহ্ন হয়ে গেছে, তারা নিজেদের চক্রান্ত সফল মনে করে উল্লসিত ছিল।\n\n#### আয়াত ২২ — সকাল সকাল ক্ষেতে যাওয়ার তাগিদ\n**মূল জালালাইন:**\n«أَنِ اغْدُوا عَلَى حَرْثِكُمْ» إِلَى ثِمَارِكُمْ وَزَرْعِكُمْ «إِنْ كُنْتُمْ صَارِمِينَ» قَاصِدِينَ القَطْعَ.\n*(জালালাইন: যে তোমরা সকাল সকাল তোমাদের ফল ও ফসলের ক্ষেতে চলো, যদি তোমরা ফল কেটে নিতে চাও।)*\n\n**তুলনামূলক তাফসীর:**\nপাপীরা যখন অন্যায়ের উদ্দেশ্যে দ্রুত পদক্ষেপে এগিয়ে যায়, তখন তাদের অন্ধ আত্মবিশ্বাস চরম রূপ ধারণ করে।\n\n#### আয়াত ২৩ — ফিসফিস করে গোপন যাত্রা\n**মূল জালালাইন:**\n«فَانْطَلَقُوا وَهُمْ يَتَخَافَتُونَ» يُسِرُّونَ القَوْلَ فِيمَا بَيْنَهُمْ حَتَّى لَا يَسْمَعَهُمْ أَحَدٌ.\n*(জালালাইন: অতঃপর তারা রওয়ানা হলো এবং পরস্পরে ফিসফিস করে নিচু গলায় কথা বলতে লাগল যেন কেউ শুনতে না পায়।)*\n\n**তুলনামূলক তাফসীর:**\nঅন্যায়কারী সর্বদা গোপনে ও অন্ধকারে কাজ হাসিল করতে চায়; কিন্তু যে সত্তা অন্তরের নিভৃততম ভাবাবেগ জানেন, তাঁর কাছে কোনো কিছুই গোপন থাকে না।\n\n#### আয়াত ২৪ — মিসকীনদের প্রবেশের পথ বন্ধ করার চক্রান্ত\n**মূল জালালাইন:**\n«أَنْ لَا يَدْخُلَنَّهَا الْيَوْمَ عَلَيْكُمْ مِسْكِينٌ» يَمْنَعُونَهُ مِنْ دُخُولِ البُسْتَانِ لِئَلَّا يَسْأَلَهُمْ شَيْئًا.\n*(জালালাইন: যে আজ যেন কোনো অভাবী মিসকীন তোমাদের কাছে বাগানে প্রবেশ করতে না পারে—তারা গরিবদের প্রবেশ ঠেকাতে চাইল যাতে তারা ফল না চাইতে পারে।)*\n\n**তুলনামূলক তাফসীর:**\nদরিদ্রের ন্যায্য হক হরণ করাই ছিল তাদের সবচেয়ে মারাত্মক অপরাধ। কৃপণতা কেবল সম্পদ ধ্বংস করে না, ব্যক্তির আত্মাকেও অন্ধ করে দেয়।\n\n#### আয়াত ২৫ — কৃপণ সংকল্পে অবিচলতা\n**মূল জালালাইন:**\n«وَغَدَوْا عَلَى حَرْدٍ» قَصْدٍ سَيِّئٍ وَبُخْلٍ وَغَضَبٍ عَلَى الفُقَرَاءِ «قَادِرِينَ» عَلَى صَرْمِهَا فِي ظَنِّهِمْ.\n*(জালালাইন: এবং তারা দরিদ্রদের প্রতি ক্ষোভ, চরম কৃপণতা ও মন্দ সংকল্প নিয়ে বের হলো—নিজেদের ধারণায় ফল কাটার পূর্ণ সক্ষমতা নিয়ে।)*\n\n**তুলনামূলক তাফসীর:**\nতারা ভাবছিল সবকিছু তাদের নিয়ন্ত্রণে; অথচ এক সেকেন্ড পরের পরিস্থিতিও তাদের ধারণার বাইরে ছিল।\n\n#### আয়াত ২৬ — পোড়া বাগান দেখে বিভ্রান্তি\n**মূল জালালাইন:**\n«فَلَمَّا رَأَوْهَا» سَوْدَاءَ مُحْتَرِقَةً لَا ثَمَرَ فِيهَا «قَالُوا إِنَّا لَضَالُّونَ» الطَّرِيقَ إِلَى بُسْتَانِنَا وَلَيْسَ هَذَا بُسْتَانَنَا.\n*(জালালাইন: অতঃপর যখন তারা বাগানটিকে কালো ভস্মীভূত ও ফলহীন অবস্থায় দেখল, তখন তারা হতভম্ব হয়ে বলল: আমরা নিশ্চয় আমাদের বাগানের পথ ভুল করে অন্য কোথাও এসে পড়েছি, এটি আমাদের বাগান হতে পারে না!)*\n\n**তুলনামূলক তাফসীর:**\nচোখের সামনে ধ্বংস প্রত্যক্ষ করার পরও মন প্রথমে তা মেনে নিতে চায় না; বিস্ময় ও বিভ্রম তাদেরকে আচ্ছন্ন করেছিল।\n\n#### আয়াত ২৭ — সর্বস্বান্ত হওয়ার চূড়ান্ত উপলব্ধি\n**মূল জালালাইন:**\n«بَلْ نَحْنُ مَحْرُومُونَ» حُرِمْنَا ثِمَارَهَا بِشُؤْمِ نِيَّتِنَا وَبُخْلِنَا فَعَرَفُوا أَنَّهَا هِيَ.\n*(জালালাইন: বরং না, এটিই আমাদের বাগান এবং আমরা আমাদের মন্দ নিয়ত ও কৃপণতার অশুভ প্রতিফলস্বরূপ এর সমুদয় ফল থেকে সম্পূর্ণ বঞ্চিত ও সর্বস্বান্ত হয়ে গেছি!)*\n\n**তুলনামূলক তাফসীর:**\nবাস্তবতা যখন স্পষ্ট হলো, তখন তাদের সকল অহংকার চূর্ণবিচূর্ণ হয়ে চোখের সামনে চরম শূন্যতা নেমে এলো।\n\n#### আয়াত ২৮ — বিজ্ঞ ব্যক্তির স্মরণ করিয়ে দেওয়া\n**মূল জালালাইন:**\n«قَالَ أَوْسَطُهُمْ» أَعْدَلُهُمْ وَأَفْضَلُهُمْ «أَلَمْ أَقُلْ لَكُمْ لَوْلَا تُسَبِّحُونَ» هَلَّا تَسْتَثْنُونَ بِقَوْلِكُمْ إِنْ شَاءَ اللَّهُ أَوْ تَتُوبُونَ إِلَى اللَّهِ.\n*(জালালাইন: তাদের মধ্যে সবচেয়ে বিজ্ঞ ও ন্যায়পরায়ণ ব্যক্তিটি বলল: আমি কি তোমাদের সতর্ক করে বলিনি—কেন তোমরা আল্লাহর তাসবীহ পাঠ করছিলে না—কেন তোমরা 'ইনশাআল্লাহ' বলে আল্লাহর ইচ্ছার শরণাপন্ন হলে না কিংবা তাঁর কাছে ক্ষমা চাইলে না?)*\n\n**তুলনামূলক তাফসীর:**\nপ্রতিটি দলে এমন অন্তত একজন বিবেকবান মানুষ থাকে যে পাপের শুরুতে বাধা দেয়; কিন্তু সংখ্যাধিক্যের মোহে অন্যরা তার কথা শোনে না, পরিণামে বিপদ এলে সবাইকে একসাথে গ্রাস করে।\n\n#### আয়াত ২৯ — নিজেদের অপরাধের অকপট স্বীকার\n**মূল জালালাইন:**\n«قَالُوا سُبْحَانَ رَبِّنَا إِنَّا كُنَّا ظَالِمِينَ» فِي قَصْدِنَا مَنْعَ الفُقَرَاءِ فَتَابُوا حِينَ لَا تَنْفَعُهُمُ التَّوْبَةُ مِنْ حَيْثُ الدُّنْيَا.\n*(জালালাইন: তখন তারা বলল: পবিত্র ও মহিমান্বিত আমাদের প্রতিপালক! নিশ্চয় আমরাই যালেম ও সীমালঙ্ঘনকারী ছিলাম—দরিদ্রদের হক বন্ধ করার সংকল্পে; অতঃপর তারা তাওবা করল, যদিও পার্থিব ফসলের ক্ষেত্রে তখন আর তাওবা কোনো উপকারে আসেনি।)*\n\n**তুলনামূলক তাফসীর:**\nক্ষতি ঘটে যাওয়ার পর আল্লাহর পবিত্রতা ঘোষণা ও আত্মস্বীকৃতি পাপের কাফফারা হতে পারে আখেরাতের জন্য, কিন্তু দুনিয়াবী ক্ষতি যা হওয়ার তা হয়েই যায়।\n\n#### আয়াত ৩০ — পরস্পরের দোষারোপ ও অনুশোচনা\n**মূল জালালাইন:**\n«فَأَقْبَلَ بَعْضُهُمْ عَلَى بَعْضٍ يَتَلَاوَمُونَ» يَلُومُ كُلٌّ مِنْهُمْ الآخَرَ عَلَى قَصْدِ مَنْعِ المَسَاكِينِ.\n*(জালালাইন: অতঃপর তারা পরস্পরের মুখোমুখি হয়ে একে অপরকে দোষারোপ করতে লাগল—প্রত্যেকে অন্যকে মিসকীনদের হক বন্ধ করার কুমন্ত্রণা দেওয়ার জন্য দায়ী করতে লাগল।)*\n\n**তুলনামূলক তাফসীর:**\nপাপের পরিকল্পনা করার সময় যারা ঘনিষ্ঠ বন্ধু থাকে, বিপর্যয় নেমে এলে তারাই একে অপরের চরম শত্রু হয়ে দোষারোপের খেলায় লিপ্ত হয়।\n\n#### আয়াত ৩১ — সীমালঙ্ঘনের মর্মান্তিক স্বীকারোক্তি\n**মূল জালালাইন:**\n«قَالُوا يَا وَيْلَنَا إِنَّا كُنَّا طَاغِينَ» بِمَنْعِنَا حَقَّ المَسَاكِينِ وَعَدَمِ الاسْتِثْنَاءِ.\n*(জালালাইন: তারা বলল: হায় আমাদের ধ্বংস ও দুর্ভাগ্য! নিশ্চয় আমরা সীমাহীন অবাধ্য ও সীমালঙ্ঘনকারী ছিলাম—দরিদ্রদের হক বন্ধ করে এবং ইনশাআল্লাহ না বলে।)*\n\n**তুলনামূলক তাফসীর:**\nঅহংকারের পর্দা যখন সরে যায়, তখন মানুষের নিজের মুখের স্বীকারোক্তিই তার বিরুদ্ধে সবচেয়ে বড় সাক্ষী হয়ে দাঁড়ায়।\n\n#### আয়াত ৩২ — আল্লাহর কাছে তাওবা ও উত্তম বাগানের আশা\n**মূল জালালাইন:**\n«عَسَى رَبُّنَا أَنْ يُبْدِلَنَا» بِالتَّخْفِيفِ وَالتَّشْدِيدِ «خَيْرًا مِنْهَا إِنَّا إِلَى رَبِّنَا رَاغِبُونَ» طَالِبُونَ العَفْوَ وَالخَيْرَ، وَقَدْ أَبْدَلَهُمُ اللَّهُ بِهَا خَيْرًا مِنْهَا لَمَّا صَدَقُوا فِي تَوْبَتِهِمْ.\n*(জালালাইন: হয়তো আমাদের প্রতিপালক এর বদলে আমাদের এর চেয়েও উত্তম বাগান দান করবেন; আমরা তো ক্ষমা ও কল্যাণের আশায় একমাত্র আমাদের প্রতিপালকের দিকেই বিনীতভাবে প্রত্যাশী; আর মুফাসসিরগণ বলেন: যখন তারা খাঁটি নিয়তে তাওবা করেছিল, তখন আল্লাহ তাদের এর চেয়েও চমৎকার ফলবান বাগান দান করেছিলেন।)*\n\n**তুলনামূলক তাফসীর:**\nআল্লাহর রহমত থেকে নিরাশ হওয়া যাবে না। পার্থিব জীবনে চরম বিপর্যয়ের পরও যদি মানুষ আন্তরিক তাওবা করে আল্লাহর দিকে ফিরে আসে, তবে আল্লাহ ধ্বংসপ্রাপ্ত জিনিসের চেয়েও বহুগুণ উত্তম নিয়ামত দিয়ে বান্দার জীবন ভরিয়ে দিতে পারেন।\n\n#### আয়াত ৩৩ — পার্থিব আযাব ও আখেরাতের মহাবিপদ\n**মূল জালালাইন:**\n«كَذَلِكَ الْعَذَابُ» أَيْ مِثْلُ ذَلِكَ العَذَابِ الدُّنْيَوِيِّ نُعَذِّبُ مَنْ عَصَانَا كَأَهْلِ مَكَّةَ «وَلَعَذَابُ الْآخِرَةِ أَكْبَرُ» أَعْظَمُ مِنْ عَذَابِ الدُّنْيَا «لَوْ كَانُوا يَعْلَمُونَ» لَمَا عَصَوْا.\n*(জালালাইন: এভাবেই পার্থিব আযাব নেমে আসে—যেমন বাগান ধ্বংস হয়েছিল, তদ্রূপ অবাধ্য মক্কাবাসীদের মতো যে অবাধ্য হয় তাকেই আমি পার্থিব আযাবে পাকড়াও করি; আর আখেরাতের আযাব তো দুনিয়ার আযাবের চেয়েও অনেক বড় ও ভয়াবহ; যদি তারা এ বিষয়ে সম্যক জানত তবে কখনোই অবাধ্য হতো না!)*\n\n**তুলনামূলক তাফসীর:**\nবাগান মালিকদের এই ইতিহাস সমগ্র মানবজাতির জন্য এক জীবন্ত সতর্কবার্তা। কোনো সমাজ যদি আল্লাহর বিধান ও দরিদ্রের হক নষ্ট করে, তবে তাদের ওপর যেকোনো মুহূর্তে জাতীয় বিপর্যয় নেমে আসতে পারে।\n\n---"
     },
     "hadith": {
       "sec_id": 6,
       "title": "শানে নুযূল ও সংশ্লিষ্ট ঘটনা এবং হাদীসের তাখরীজ",
-      "content": "### আয়াত ১:\n- **শানে নুযূল ও প্রথম সৃষ্টি কলম:** জামে তিরমিযী ও সুনানে আবূ দাঊদে হযরত উবাদা ইবনুস সামিত (রা.) থেকে বর্ণিত:\n  > عَنْ عُبَادَةَ بْنِ الصَّامِتِ رَضِيَ اللَّهُ عَنْهُ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: «إِنَّ أَوَّلَ مَا خَلَقَ اللَّهُ القَلَمَ، فَقَالَ لَهُ: اكْتُبْ، قَالَ: رَبِّ وَمَاذَا أَكْتُبُ؟ قَالَ: اكْتُبْ مَقَادِيرَ كُلِّ شَيْءٍ حَتَّى تَقُومَ السَّاعَةُ».\n  > *(রাসূলুল্লাহ ﷺ বলেছেন: নিশ্চয় আল্লাহ সর্বপ্রথম কলম সৃষ্টি করে তাকে বললেন: লেখো! কলম বলল: হে আমার রব! আমি কী লিখব? তিনি বললেন: কিয়ামত পর্যন্ত যা ঘটবে তার সমুদয় ভাগ্যলিপি লিখে রাখো।)*\n  > **উৎস ও মান:** জামে তিরমিযী (হাদীস ২১৫৫ ও ৩৩১৯—সহীহ), সুনানে আবূ দাঊদ (হাদীস ৪৭০০)।\n\n### আয়াত ২:\n- **শানে নুযূল ও প্রেক্ষাপট:** কুরাইশ মুশরিকরা রাসূলুল্লাহ (ﷺ)-এর সত্য প্রচার দেখে তাঁকে 'মাজনূন' (পাগল) বলে কুৎসা রটাত। বিশেষ করে ওলীদ ইবনে মুগীরাহ ও আবু জাহেল মানুষকে বলত যে মুহাম্মদ বিকারগ্রস্ত হয়ে পড়েছে। তখন আল্লাহ তাআলা কলমের শপথ করে প্রিয় নবীর মানসিক পবিত্রতা ও নির্দোষিতা ঘোষণা করেন। (তাফসীরে তাবারী ২৪/১৩৫)।\n\n### আয়াত ৩:\n- **শানে নুযূল:** স্বতন্ত্র শানে নুযূল নেই; কাফিরদের নির্যাতনের বিপরীতে নবীর জন্য আখেরাতের অফুরন্ত স্থায়ী প্রতিদানের সুসংবাদ।\n\n### আয়াত ৪:\n- **শানে নুযূল ও নববী আখলাকের ঐতিহাসিক সনদ:** সহীহ মুসলিমে উম্মুল মুমিনীন হযরত আয়েশা (রা.) থেকে বর্ণিত:\n  > عَنْ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا، قَالَتْ لَمَّا سُئِلَتْ عَنْ خُلُقِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: «أَلَسْتَ تَقْرَأُ القُرْآنَ؟ كَانَ خُلُقُهُ القُرْآنَ».\n  > *(হযরত আয়েশা (রা.)-কে যখন নবী করীম ﷺ-এর চরিত্র সম্পর্কে জিজ্ঞেস করা হলো, তিনি বললেন: 'তুমি কি কুরআন পড়ো না? তাঁর চরিত্র তো ছিল সাক্ষাৎ আল-কুরআন!' অর্থাৎ কুরআনে যত মহৎ গুণের আদেশ দেওয়া হয়েছে নবীজী ﷺ ছিলেন তার জীবন্ত প্রতীক।)*\n  > **উৎস ও মান:** সহীহ মুসলিম (হাদীস ৭৪৬); সুনানে আবূ দাঊদ (হাদীস ১৩৪২)।\n\n### আয়াত ৫:\n- **শানে নুযূল:** স্বতন্ত্র শানে নুযূল নেই; আখেরাতে সত্য প্রকাশিত হওয়ার ভবিষ্যদ্বাণী।\n\n### আয়াত ৬:\n- **শানে নুযূল:** স্বতন্ত্র শানে নুযূল নেই; কাফির ও মুমিনের মাঝে কে প্রকৃত উন্মাদ তা স্পষ্ট করার চ্যালেঞ্জ।\n\n### আয়াত ৭:\n- **শানে নুযূল:** স্বতন্ত্র শানে নুযূল নেই; সুপথ ও ভ্রষ্টতা সম্পর্কে আল্লাহর সম্যক জ্ঞানের ঘোষণা।\n\n### আয়াত ৮:\n- **শানে নুযূল:** কুরাইশ মুশরিকরা চেয়েছিল নবী যেন তাদের সাথে ধর্মীয় আপসরফায় আসেন, তার জবাবে এ নিষেধাজ্ঞা অবতীর্ণ হয়।\n\n### আয়াত ৯:\n- **শানে নুযূল ও আপসের কুপ্রস্তাব:** ইবনে আব্বাস (রা.) বলেন, কুরাইশ কাফিররা নবীজীকে প্রস্তাব দিয়েছিল: আপনি আমাদের মূর্তিদের দোষত্রুটি বলা বন্ধ করুন, তবে আমরাও আপনার আল্লাহর ইবাদত করব এবং আপনাকে সর্বোচ্চ ধন-সম্পদ দেব। তখন আল্লাহ এ আয়াত নাযিল করে তোষামোদের কূটকৌশল প্রত্যাখ্যান করেন। (তাফসীরে কুরতুবী ১৮/২২৯)।\n\n### আয়াত ১০:\n- **শানে নুযূল (১০–১৬ নং আয়াত):** ওলীদ ইবনে মুগীরাহ মাখযূমীর চরিত্র উন্মোচন প্রসঙ্গে এ আয়াতসমূহ অবতীর্ণ হয়। সে কথায় কথায় শপথ করত কিন্তু নিজের ওয়াদা রক্ষা করত না।\n\n### আয়াত ১১:\n- **শানে নুযূল ও চোগলখোরির ভয়াবহতা:** সহীহ বুখারী ও মুসলিমে হযরত আব্দুল্লাহ ইবনে আব্বাস (রা.) থেকে বর্ণিত:\n  > রাসূলুল্লাহ (ﷺ) দুটি কবরের পাশ দিয়ে যাওয়ার সময় বললেন: 'এদের শাস্তি দেওয়া হচ্ছে, আর তা কোনো কঠিন বিষয়ের জন্য নয়... এদের একজন চোগলখোরি করে মানুষের মাঝে বিবাদ লাগিয়ে বেড়াত।' (সহীহ বুখারী ২১৬, সহীহ মুসলিম ২৯২)।\n\n### আয়াত ১২:\n- **শানে নুযূল:** ওলীদ ইবনে মুগীরাহ তার আত্মীয়দের বলত: যে ব্যক্তি মুহাম্মাদের দ্বীন গ্রহণ করবে আমি তাকে কোনো পারিবারিক সাহায্য দেব না। সে ছিল কল্যাণের পথে প্রকাশ্য বাধাদানকারী।\n\n### আয়াত ১৩:\n- **শানে নুযূল ও 'যানিম' শব্দের অলৌকিকতা:** মুফাসসিরগণ বলেন, 'যানিম' হলো এমন ব্যক্তি যে সমাজে কোনো সম্মানিত পরিবারের সাথে নিজেকে জুড়ে দেয় কিন্তু প্রকৃতপক্ষে সে সেই বংশের নয় (জারজ সন্তান)। ওলীদ ইবনে মুগীরাহর মা তরবারির মুখে স্বীকার করেছিল যে মুগীরাহর সন্তান না হওয়ায় সে অন্যের দ্বারা এই সন্তান গর্ভে ধারণ করেছিল। কুরআনের মাধ্যমে তার এই গোপন জন্মবৃত্তান্ত উন্মোচিত হয়। (তাফসীরে তাবারী ২৪/১৪২, তাফসীরে ইবনে কাসীর ৮/১৯২)।\n\n### আয়াত ১৪:\n- **শানে নুযূল:** ওলীদের ছিল দশজন শক্তিশালী পুত্র এবং অফুরন্ত ধন-সম্পদ; কিন্তু সে সেই সম্পদকে আল্লাহর পথে ব্যয়ের বদলে সত্যের প্রতিরোধে ব্যবহার করত।\n\n### আয়াত ১৫:\n- **শানে নুযূল:** কাফিরদের সেই দাবি যেখানে তারা কুরআনের ওহীকে প্রাচীনকালের রূপকথা ও বানোয়াট গল্প বলত।\n\n### আয়াত ১৬:\n- **শানে নুযূল ও বদরের ঐতিহাসিক বাস্তবায়ন:** ইবনে আব্বাস (রা.) বলেন: 'সানাছিমুহু আলাল খুরতূম' (আমি অচিরেই তার নাকের ওপর দাগ এঁকে দেব)। বদরের যুদ্ধে তরবারির আঘাতে ওলীদের নাক কেটে দেওয়া হয়েছিল, যার ফলে আমৃত্যু তার নাকের ওপর একটি কুৎসিত দাগ বিদ্যমান ছিল। (তাফসীরে কুরতুবী ১৮/২৩৩)।\n\n### আয়াত ১৭:\n- **শানে নুযূল ও ঐতিহাসিক ঘটনা (১৭–৩৩ নং আয়াত):** ইয়েমেনের সান'আর ছয় মাইল অদূরে 'যারওয়ান' নামক অঞ্চলের এক ধার্মিক পিতার সন্তানদের ঘটনা। পিতা ফল কাটার দিন দরিদ্রদের প্রচুর দান করতেন। পিতার মৃত্যুর পর কৃপণ সন্তানরা শপথ করল যে এ বছর তারা ভোরে গোপনে ফল কাটবে যাতে কোনো মিসকীন টের না পায়।\n\n### আয়াত ১৮:\n- **শানে নুযূল:** বাগান মালিকরা 'ইনশাআল্লাহ' বলেনি এবং নিজেদের ক্ষমতার ওপর অহংকার করেছিল।\n\n### আয়াত ১৯:\n- **শানে নুযূল:** রাতে তারা যখন গভীর ঘুমে অচেতন ছিল, তখন আল্লাহর পক্ষ থেকে আকাশ থেকে আগুন এসে তাদের সবুজ-শ্যামল বাগানটি পুড়িয়ে ছাই করে দিল।\n\n### আয়াত ২০:\n- **শানে নুযূল:** সকাল হতে বাগানটি কালো অন্ধকার রাত্রির মতো কিংবা ভস্মীভূত ফসলের মতো কয়লায় পরিণত হলো।\n\n### আয়াত ২১:\n- **শানে নুযূল:** তারা কিছুই না জেনে ভোরে একে অপরকে ডাকল।\n\n### আয়াত ২২:\n- **শানে নুযূল:** সকাল সকাল ক্ষেতে যাওয়ার তাগিদ দিয়ে রওয়ানা হলো।\n\n### আয়াত ২৩:\n- **শানে নুযূল:** যাতে কোনো মিসকীন তাদের পায়ের শব্দ বা কথা না শোনে, সেজন্য তারা ফিসফিস করে কথা বলতে বলতে চলল।\n\n### আয়াত ২৪:\n- **শানে নুযূল:** তাদের প্রধান সংকল্প ছিল আজ কোনো গরিব মানুষকে বাগানের ধারেকাছে ঘেঁষতে দেওয়া হবে না।\n\n### আয়াত ২৫:\n- **শানে নুযূল:** কৃপণতা ও অহংকারের চূড়ান্ত প্রস্তুতি নিয়ে তারা উপস্থিত হলো।\n\n### আয়াত ২৬:\n- **শানে নুযূল:** পোড়া কালো ছাই দেখে তারা ভাবল আমরা হয়তো পথ ভুল করে অন্য কারো উজাড় জমিনে এসে পড়েছি!\n\n### আয়াত ২৭:\n- **শানে নুযূল:** এরপর তারা বুঝতে পারল যে এটি তাদেরই বাগান এবং তাদের পাপের কারণেই তারা চিরতরে সর্বস্বান্ত হয়েছে।\n\n### আয়াত ২৮:\n- **শানে নুযূল:** তাদের মধ্য থেকে সবচেয়ে নেককার ও মধ্যম ভাইটি তাদের অতীত নসীহত স্মরণ করিয়ে দিল।\n\n### আয়াত ২৯:\n- **শানে নুযূল:** তখন তারা আল্লাহর পবিত্রতা ঘোষণা করে নিজেদের যালেম হওয়ার স্বীকৃতি দিল।\n\n### আয়াত ৩০:\n- **শানে নুযূল:** বিপদ দেখে তারা পরস্পরে দোষারোপের খেলায় মেতে উঠল।\n\n### আয়াত ৩১:\n- **শানে নুযূল:** তারা নিজেদের চরম সীমালঙ্ঘনকারী হিসেবে স্বীকার করে নিল।\n\n### আয়াত ৩২:\n- **শানে নুযূল:** তারা আল্লাহর দিকে ফিরে এলো এবং উত্তম বিকল্পের জন্য তাওবা করল। সালাফগণ বলেন, পরবর্তীতে আল্লাহ তাদের চমৎকার এক আঙ্গুরের বাগান দান করেছিলেন। (তাফসীরে ইবনে কাসীর ৮/১৯৯)।\n\n### আয়াত ৩৩:\n- **শানে নুযূল:** পার্থিব আযাবের এই ঐতিহাসিক দৃষ্টান্ত দিয়ে সমগ্র মানবজাতিকে সতর্ক করা হয়েছে যে আখেরাতের আযাব এর চেয়েও বহুগুণ বড়।\n\n---"
+      "content": "### আয়াত ১:\n- **শানে নুযূল ও প্রথম সৃষ্টি কলম:** জামে তিরমিযী ও সুনানে আবূ দাঊদে হযরত উবাদা ইবনুস সামিত (রা.) থেকে বর্ণিত:\n  > عَنْ عُبَادَةَ بْنِ الصَّامِتِ رَضِيَ اللَّهُ عَنْهُ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: \"إِنَّ أَوَّلَ مَا خَلَقَ اللَّهُ القَلَمَ، فَقَالَ لَهُ: اكْتُبْ، قَالَ: رَبِّ وَمَاذَا أَكْتُبُ؟ قَالَ: اكْتُبْ مَقَادِيرَ كُلِّ شَيْءٍ حَتَّى تَقُومَ السَّاعَةُ\".\n  > *(রাসূলুল্লাহ ﷺ বলেছেন: নিশ্চয় আল্লাহ সর্বপ্রথম কলম সৃষ্টি করে তাকে বললেন: লেখো! কলম বলল: হে আমার রব! আমি কী লিখব? তিনি বললেন: কিয়ামত পর্যন্ত যা ঘটবে তার সমুদয় ভাগ্যলিপি লিখে রাখো।)*\n  > **উৎস ও মান:** জামে তিরমিযী (হাদীস ২১৫৫ ও ৩৩১৯—সহীহ), সুনানে আবূ দাঊদ (হাদীস ৪৭০০)।\n\n### আয়াত ২:\n- **শানে নুযূল ও প্রেক্ষাপট:** কুরাইশ মুশরিকরা রাসূলুল্লাহ (ﷺ)-এর সত্য প্রচার দেখে তাঁকে 'মাজনূন' (পাগল) বলে কুৎসা রটাত। বিশেষ করে ওলীদ ইবনে মুগীরাহ ও আবু জাহেল মানুষকে বলত যে মুহাম্মদ বিকারগ্রস্ত হয়ে পড়েছে। তখন আল্লাহ তাআলা কলমের শপথ করে প্রিয় নবীর মানসিক পবিত্রতা ও নির্দোষিতা ঘোষণা করেন। (তাফসীরে তাবারী ২৪/১৩৫)।\n\n### আয়াত ৩:\n- **শানে নুযূল:** স্বতন্ত্র শানে নুযূল নেই; কাফিরদের নির্যাতনের বিপরীতে নবীর জন্য আখেরাতের অফুরন্ত স্থায়ী প্রতিদানের সুসংবাদ।\n\n### আয়াত ৪:\n- **শানে নুযূল ও নববী আখলাকের ঐতিহাসিক সনদ:** সহীহ মুসলিমে উম্মুল মুমিনীন হযরত আয়েশা (রা.) থেকে বর্ণিত:\n  > عَنْ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا، قَالَتْ لَمَّا سُئِلَتْ عَنْ خُلُقِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: \"أَلَسْتَ تَقْرَأُ القُرْآنَ؟ كَانَ خُلُقُهُ القُرْآنَ\".\n  > *(হযরত আয়েশা (রা.)-কে যখন নবী করীম ﷺ-এর চরিত্র সম্পর্কে জিজ্ঞেস করা হলো, তিনি বললেন: 'তুমি কি কুরআন পড়ো না? তাঁর চরিত্র তো ছিল সাক্ষাৎ আল-কুরআন!' অর্থাৎ কুরআনে যত মহৎ গুণের আদেশ দেওয়া হয়েছে নবীজী ﷺ ছিলেন তার জীবন্ত প্রতীক।)*\n  > **উৎস ও মান:** সহীহ মুসলিম (হাদীস ৭৪৬); সুনানে আবূ দাঊদ (হাদীস ১৩৪২)।\n\n### আয়াত ৫:\n- **শানে নুযূল:** স্বতন্ত্র শানে নুযূল নেই; আখেরাতে সত্য প্রকাশিত হওয়ার ভবিষ্যদ্বাণী।\n\n### আয়াত ৬:\n- **শানে নুযূল:** স্বতন্ত্র শানে নুযূল নেই; কাফির ও মুমিনের মাঝে কে প্রকৃত উন্মাদ তা স্পষ্ট করার চ্যালেঞ্জ।\n\n### আয়াত ৭:\n- **শানে নুযূল:** স্বতন্ত্র শানে নুযূল নেই; সুপথ ও ভ্রষ্টতা সম্পর্কে আল্লাহর সম্যক জ্ঞানের ঘোষণা।\n\n### আয়াত ৮:\n- **শানে নুযূল:** কুরাইশ মুশরিকরা চেয়েছিল নবী যেন তাদের সাথে ধর্মীয় আপসরফায় আসেন, তার জবাবে এ নিষেধাজ্ঞা অবতীর্ণ হয়।\n\n### আয়াত ৯:\n- **শানে নুযূল ও আপসের কুপ্রস্তাব:** ইবনে আব্বাস (রা.) বলেন, কুরাইশ কাফিররা নবীজীকে প্রস্তাব দিয়েছিল: আপনি আমাদের মূর্তিদের দোষত্রুটি বলা বন্ধ করুন, তবে আমরাও আপনার আল্লাহর ইবাদত করব এবং আপনাকে সর্বোচ্চ ধন-সম্পদ দেব। তখন আল্লাহ এ আয়াত নাযিল করে তোষামোদের কূটকৌশল প্রত্যাখ্যান করেন। (তাফসীরে কুরতুবী ১৮/২২৯)।\n\n### আয়াত ১০:\n- **শানে নুযূল (১০–১৬ নং আয়াত):** ওলীদ ইবনে মুগীরাহ মাখযূমীর চরিত্র উন্মোচন প্রসঙ্গে এ আয়াতসমূহ অবতীর্ণ হয়। সে কথায় কথায় শপথ করত কিন্তু নিজের ওয়াদা রক্ষা করত না।\n\n### আয়াত ১১:\n- **শানে নুযূল ও চোগলখোরির ভয়াবহতা:** সহীহ বুখারী ও মুসলিমে হযরত আব্দুল্লাহ ইবনে আব্বাস (রা.) থেকে বর্ণিত:\n  > রাসূলুল্লাহ (ﷺ) দুটি কবরের পাশ দিয়ে যাওয়ার সময় বললেন: 'এদের শাস্তি দেওয়া হচ্ছে, আর তা কোনো কঠিন বিষয়ের জন্য নয়... এদের একজন চোগলখোরি করে মানুষের মাঝে বিবাদ লাগিয়ে বেড়াত।' (সহীহ বুখারী ২১৬, সহীহ মুসলিম ২৯২)।\n\n### আয়াত ১২:\n- **শানে নুযূল:** ওলীদ ইবনে মুগীরাহ তার আত্মীয়দের বলত: যে ব্যক্তি মুহাম্মাদের দ্বীন গ্রহণ করবে আমি তাকে কোনো পারিবারিক সাহায্য দেব না। সে ছিল কল্যাণের পথে প্রকাশ্য বাধাদানকারী।\n\n### আয়াত ১৩:\n- **শানে নুযূল ও 'যানিম' শব্দের অলৌকিকতা:** মুফাসসিরগণ বলেন, 'যানিম' হলো এমন ব্যক্তি যে সমাজে কোনো সম্মানিত পরিবারের সাথে নিজেকে জুড়ে দেয় কিন্তু প্রকৃতপক্ষে সে সেই বংশের নয় (জারজ সন্তান)। ওলীদ ইবনে মুগীরাহর মা তরবারির মুখে স্বীকার করেছিল যে মুগীরাহর সন্তান না হওয়ায় সে অন্যের দ্বারা এই সন্তান গর্ভে ধারণ করেছিল। কুরআনের মাধ্যমে তার এই গোপন জন্মবৃত্তান্ত উন্মোচিত হয়। (তাফসীরে তাবারী ২৪/১৪২, তাফসীরে ইবনে কাসীর ৮/১৯২)।\n\n### আয়াত ১৪:\n- **শানে নুযূল:** ওলীদের ছিল দশজন শক্তিশালী পুত্র এবং অফুরন্ত ধন-সম্পদ; কিন্তু সে সেই সম্পদকে আল্লাহর পথে ব্যয়ের বদলে সত্যের প্রতিরোধে ব্যবহার করত।\n\n### আয়াত ১৫:\n- **শানে নুযূল:** কাফিরদের সেই দাবি যেখানে তারা কুরআনের ওহীকে প্রাচীনকালের রূপকথা ও বানোয়াট গল্প বলত।\n\n### আয়াত ১৬:\n- **শানে নুযূল ও বদরের ঐতিহাসিক বাস্তবায়ন:** ইবনে আব্বাস (রা.) বলেন: 'সানাছিমুহু আলাল খুরতূম' (আমি অচিরেই তার নাকের ওপর দাগ এঁকে দেব)। বদরের যুদ্ধে তরবারির আঘাতে ওলীদের নাক কেটে দেওয়া হয়েছিল, যার ফলে আমৃত্যু তার নাকের ওপর একটি কুৎসিত দাগ বিদ্যমান ছিল। (তাফসীরে কুরতুবী ১৮/২৩৩)।\n\n### আয়াত ১৭:\n- **শানে নুযূল ও ঐতিহাসিক ঘটনা (১৭–৩৩ নং আয়াত):** ইয়েমেনের সান'আর ছয় মাইল অদূরে 'যারওয়ান' নামক অঞ্চলের এক ধার্মিক পিতার সন্তানদের ঘটনা। পিতা ফল কাটার দিন দরিদ্রদের প্রচুর দান করতেন। পিতার মৃত্যুর পর কৃপণ সন্তানরা শপথ করল যে এ বছর তারা ভোরে গোপনে ফল কাটবে যাতে কোনো মিসকীন টের না পায়।\n\n### আয়াত ১৮:\n- **শানে নুযূল:** বাগান মালিকরা 'ইনশাআল্লাহ' বলেনি এবং নিজেদের ক্ষমতার ওপর অহংকার করেছিল।\n\n### আয়াত ১৯:\n- **শানে নুযূল:** রাতে তারা যখন গভীর ঘুমে অচেতন ছিল, তখন আল্লাহর পক্ষ থেকে আকাশ থেকে আগুন এসে তাদের সবুজ-শ্যামল বাগানটি পুড়িয়ে ছাই করে দিল।\n\n### আয়াত ২০:\n- **শানে নুযূল:** সকাল হতে বাগানটি কালো অন্ধকার রাত্রির মতো কিংবা ভস্মীভূত ফসলের মতো কয়লায় পরিণত হলো।\n\n### আয়াত ২১:\n- **শানে নুযূল:** তারা কিছুই না জেনে ভোরে একে অপরকে ডাকল।\n\n### আয়াত ২২:\n- **শানে নুযূল:** সকাল সকাল ক্ষেতে যাওয়ার তাগিদ দিয়ে রওয়ানা হলো।\n\n### আয়াত ২৩:\n- **শানে নুযূল:** যাতে কোনো মিসকীন তাদের পায়ের শব্দ বা কথা না শোনে, সেজন্য তারা ফিসফিস করে কথা বলতে বলতে চলল।\n\n### আয়াত ২৪:\n- **শানে নুযূল:** তাদের প্রধান সংকল্প ছিল আজ কোনো গরিব মানুষকে বাগানের ধারেকাছে ঘেঁষতে দেওয়া হবে না।\n\n### আয়াত ২৫:\n- **শানে নুযূল:** কৃপণতা ও অহংকারের চূড়ান্ত প্রস্তুতি নিয়ে তারা উপস্থিত হলো।\n\n### আয়াত ২৬:\n- **শানে নুযূল:** পোড়া কালো ছাই দেখে তারা ভাবল আমরা হয়তো পথ ভুল করে অন্য কারো উজাড় জমিনে এসে পড়েছি!\n\n### আয়াত ২৭:\n- **শানে নুযূল:** এরপর তারা বুঝতে পারল যে এটি তাদেরই বাগান এবং তাদের পাপের কারণেই তারা চিরতরে সর্বস্বান্ত হয়েছে।\n\n### আয়াত ২৮:\n- **শানে নুযূল:** তাদের মধ্য থেকে সবচেয়ে নেককার ও মধ্যম ভাইটি তাদের অতীত নসীহত স্মরণ করিয়ে দিল।\n\n### আয়াত ২৯:\n- **শানে নুযূল:** তখন তারা আল্লাহর পবিত্রতা ঘোষণা করে নিজেদের যালেম হওয়ার স্বীকৃতি দিল।\n\n### আয়াত ৩০:\n- **শানে নুযূল:** বিপদ দেখে তারা পরস্পরে দোষারোপের খেলায় মেতে উঠল।\n\n### আয়াত ৩১:\n- **শানে নুযূল:** তারা নিজেদের চরম সীমালঙ্ঘনকারী হিসেবে স্বীকার করে নিল।\n\n### আয়াত ৩২:\n- **শানে নুযূল:** তারা আল্লাহর দিকে ফিরে এলো এবং উত্তম বিকল্পের জন্য তাওবা করল। সালাফগণ বলেন, পরবর্তীতে আল্লাহ তাদের চমৎকার এক আঙ্গুরের বাগান দান করেছিলেন। (তাফসীরে ইবনে কাসীর ৮/১৯৯)।\n\n### আয়াত ৩৩:\n- **শানে নুযূল:** পার্থিব আযাবের এই ঐতিহাসিক দৃষ্টান্ত দিয়ে সমগ্র মানবজাতিকে সতর্ক করা হয়েছে যে আখেরাতের আযাব এর চেয়েও বহুগুণ বড়।\n\n---"
     },
     "ikhtilaf": {
       "sec_id": 7,
-      "title": "মুখাতাব, ইখতিলাফ ও তারজীহ (মুখাতাব ও ফিকহী পর্যালোচনা)",
+      "title": "[src:tm-qurtubi-s68]মুখাতাব, ইখতিলাফ ও তারজীহ (মুখাতাব ও ফিকহী পর্যালোচনা)",
       "content": "### ০. রুকুর আয়াতভিত্তিক আহকাম ও তাশরীঈ স্ক্যান মানচিত্র (আয়াত ১–৯)\n- **আয়াত ১–৪:** কলম ও লেখার শপথ — রাসূলুল্লাহ ﷺ উন্মাদ নন এবং তিনি সর্বোচ্চ চরিত্রের ওপর অধিষ্ঠিত («وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ»).\n- **আয়াত ৫–১৬:** মিথ্যা শপথকারী, নিন্দুক ও চোগলখোরদের («هَمَّازٍ مَشَّاءٍ بِنَمِيمٍ») বর্জনের নির্দেশ।\n- **আয়াত ১৭–৩৩:** বাগানওয়ালাদের ঘটনা (আসহাবুল জান্নাহ) — সকালবেলা মিসকীনদের হক ফাঁকি দেওয়ার ষড়যন্ত্র করে ঘুমন্তাবস্থায় ফলন্ত বাগান পুড়ে ছাই হওয়ার ঐতিহাসিক শাস্তি।\n\n---\n\n### ইস্যু ১: দরিদ্রদের হক ফাঁকি দেওয়া এবং ইনসাফপূর্ণ ফসলের হক আদায় (আয়াত ১৭–২৪)\n১. **মাসআলার স্বরূপ ও প্রেক্ষাপট:**\nবাগান মালিকরা শপথ করেছিল যে সকালে ভোরে কোনো মিসকীন জানার আগেই তারা ফল কেটে নিয়ে যাবে যাতে দান করতে না হয়। গরীব-মিসকীনের হক ফাঁকি দেওয়ার শারঈ পরিণতি কী?\n\n২. **মাযহাবভিত্তিক অবস্থান ও দলীলাদির পর্যালোচনা:**\n- **চার মাযহাবের ইজমা:** ফসলের ওশর ও গরীবদের নির্ধারিত হক ফাঁকি দেওয়ার জন্য কোনো চালাকি বা হীলাহ করা মারাত্মক হারাম।\n- যে সম্পদে গরীবের হক আটকে রাখা হয়, আল্লাহর গায়েবী আযাবে তা বরবাদ ও ধ্বংস হয়ে যায়। ফসল কাটার দিনে অভাবীদের কিছু অংশ দান করা সুন্নাত/ওয়াজিব («وَآتُوا حَقَّهُ يَوْمَ حَصَادِهِ»)।\n\n৩. **আধুনিক ও সমকালীন জীবনের প্রয়োগ ও নজীর:**\nকর্পোরেট ট্যাক্স ফাঁকি, শ্রমিকদের ন্যায্য বোনাস আটকে রাখা এবং সিএসআর (CSR) ফান্ডে কারচুপির বিরুদ্ধে আইনগত প্রতিরোধ।\n\n৪. **ফতোয়া ও গবেষণা রেফারেন্স:**\n- আল-জাসসাস, *আহকামুল কুরআন*, ৩/৬৮৬\n- আল-কুরতুবী, *আল-জামি' লি-আহকামিল কুরআন*, ১৮/২৩৫"
     },
     "ahkam": {
       "sec_id": 8,
-      "title": "আহকাম ও চার মাযহাবের তুলনামূলক ফিকহ",
+      "title": "[src:tm-qurtubi-s68]আহকাম ও চার মাযহাবের তুলনামূলক ফিকহ",
       "intro": "",
       "cards": [
         {

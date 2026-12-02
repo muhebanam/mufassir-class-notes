@@ -2,7 +2,7 @@
   "surah_id": 81,
   "ruku_id": 1,
   "ruku_bn": "১",
-  "status": "digital_verified_prose",
+  "status": "digital_verified",
   "ayah_start": 1,
   "ayah_end": 29,
   "ayah_range_str": "1–29",
@@ -72,7 +72,7 @@
           "কিরাআতের পাঠভেদ ও নিয়ম (অবিকৃত মূল পাঠ)": "قرؤوا بتفخيم الراء."
         }
       ],
-      "irab": "### আয়াত ১: ﴿بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ إِذَا ٱلشَّمْسُ كُوِّرَتْ﴾\n- **ই'রাব ও ব্যাকরণ:** إِذَا: ظرف لما يستقبل من الزمان خافض لشرطه منصوب بجوابه مبني على السكون. الشَّمْسُ: نائب فاعل لفعل محذوف يفسره ما بعده تقديره كورت مرفوع بالضمة الظاهرة. كُوِّرَتْ: فعل ماض مبني للمجهول مبني على الفتح، والتاء للتأنيث، ونائب الفاعل ضمير مستتر تقديره هي والجملة مفسرة لا محل لها.",
+      "irab": "### আয়াত ১: \"بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ إِذَا ٱلشَّمْسُ كُوِّرَتْ﴾\n- **ই'রাব ও ব্যাকরণ:** إِذَا: ظرف لما يستقبل من الزمان خافض لشرطه منصوب بجوابه مبني على السكون. الشَّمْسُ: نائب فاعل لفعل محذوف يفسره ما بعده تقديره كورت مرفوع بالضمة الظاهرة. كُوِّرَتْ: فعل ماض مبني للمجهول مبني على الفتح، والتاء للتأنيث، ونائب الفاعل ضمير مستتر تقديره هي والجملة مفسرة لا محل لها.",
       "irab_covers": [
         1,
         18
@@ -82,8 +82,46 @@
         1,
         29
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 586,
+        "word_count": 3,
+        "letter_count": 12,
+        "verse_key": "81-1",
+        "text_raw": "إِذَا الشَّمْسُ كُوِّرَتْ"
+      },
+      "bahouth_words": {
+        "verse_key": "81-1",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75610,
+            "word_order_in_verse": 1,
+            "word_raw": "إِذَا",
+            "plain_text_raw": "إِذَا",
+            "root_token_raw": "/إذا/",
+            "norm": "اذا",
+            "match": "none"
+          },
+          {
+            "word_id": 75611,
+            "word_order_in_verse": 2,
+            "word_raw": "الشَّمْسُ",
+            "plain_text_raw": "ٱلشَّمْسُ",
+            "root_token_raw": "/شمس/",
+            "norm": "الشمس",
+            "match": "none"
+          },
+          {
+            "word_id": 75612,
+            "word_order_in_verse": 3,
+            "word_raw": "كُوِّرَتْ",
+            "plain_text_raw": "كُوِّرَتْ",
+            "root_token_raw": "/كور/",
+            "norm": "كورت",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -127,6 +165,42 @@
         "current_ayah_focus": "সূর্য নিষ্প্রভ হওয়া, নক্ষত্রের পতন, পর্বতমালা উড়ে যাওয়া, গর্ভবতী উটের অবহেলা, জীবন্ত কবরস্থ কন্যাশিশুর বিচার এবং আমলনামা উন্মোচনের পর কৃতকর্ম জানা (আয়াত 1)।",
         "next_ayah_link": "তারকারাজি, রাত ও সকালের শপথের মাধ্যমে ওহী ও নবুওয়াতের প্রামাণিকতা ঘোষণা।",
         "source": "তাফসীরে কাবীর ও তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75610,
+          "word_order_in_verse": 1,
+          "word_raw": "إِذَا",
+          "plain_text_raw": "إِذَا",
+          "root_token_raw": "/إذا/",
+          "norm": "اذا",
+          "match": "none"
+        },
+        {
+          "word_id": 75611,
+          "word_order_in_verse": 2,
+          "word_raw": "الشَّمْسُ",
+          "plain_text_raw": "ٱلشَّمْسُ",
+          "root_token_raw": "/شمس/",
+          "norm": "الشمس",
+          "match": "none"
+        },
+        {
+          "word_id": 75612,
+          "word_order_in_verse": 3,
+          "word_raw": "كُوِّرَتْ",
+          "plain_text_raw": "كُوِّرَتْ",
+          "root_token_raw": "/كور/",
+          "norm": "كورت",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -195,8 +269,46 @@
         1,
         29
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 586,
+        "word_count": 3,
+        "letter_count": 16,
+        "verse_key": "81-2",
+        "text_raw": "وَإِذَا النُّجُومُ انْكَدَرَتْ"
+      },
+      "bahouth_words": {
+        "verse_key": "81-2",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75613,
+            "word_order_in_verse": 1,
+            "word_raw": "وَإِذَا",
+            "plain_text_raw": "وَإِذَا",
+            "root_token_raw": "/إذا/",
+            "norm": "واذا",
+            "match": "none"
+          },
+          {
+            "word_id": 75614,
+            "word_order_in_verse": 2,
+            "word_raw": "النُّجُومُ",
+            "plain_text_raw": "ٱلنُّجُومُ",
+            "root_token_raw": "/نجم/",
+            "norm": "النجوم",
+            "match": "none"
+          },
+          {
+            "word_id": 75615,
+            "word_order_in_verse": 3,
+            "word_raw": "انْكَدَرَتْ",
+            "plain_text_raw": "ٱنكَدَرَتْ",
+            "root_token_raw": "/كدر/",
+            "norm": "انكدرت",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -214,6 +326,42 @@
         "current_ayah_focus": "সূর্য নিষ্প্রভ হওয়া, নক্ষত্রের পতন, পর্বতমালা উড়ে যাওয়া, গর্ভবতী উটের অবহেলা, জীবন্ত কবরস্থ কন্যাশিশুর বিচার এবং আমলনামা উন্মোচনের পর কৃতকর্ম জানা (আয়াত 2)।",
         "next_ayah_link": "তারকারাজি, রাত ও সকালের শপথের মাধ্যমে ওহী ও নবুওয়াতের প্রামাণিকতা ঘোষণা।",
         "source": "তাফসীরে কাবীর ও তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75613,
+          "word_order_in_verse": 1,
+          "word_raw": "وَإِذَا",
+          "plain_text_raw": "وَإِذَا",
+          "root_token_raw": "/إذا/",
+          "norm": "واذا",
+          "match": "none"
+        },
+        {
+          "word_id": 75614,
+          "word_order_in_verse": 2,
+          "word_raw": "النُّجُومُ",
+          "plain_text_raw": "ٱلنُّجُومُ",
+          "root_token_raw": "/نجم/",
+          "norm": "النجوم",
+          "match": "none"
+        },
+        {
+          "word_id": 75615,
+          "word_order_in_verse": 3,
+          "word_raw": "انْكَدَرَتْ",
+          "plain_text_raw": "ٱنكَدَرَتْ",
+          "root_token_raw": "/كدر/",
+          "norm": "انكدرت",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -287,8 +435,46 @@
         1,
         29
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 586,
+        "word_count": 3,
+        "letter_count": 14,
+        "verse_key": "81-3",
+        "text_raw": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
+      },
+      "bahouth_words": {
+        "verse_key": "81-3",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75616,
+            "word_order_in_verse": 1,
+            "word_raw": "وَإِذَا",
+            "plain_text_raw": "وَإِذَا",
+            "root_token_raw": "/إذا/",
+            "norm": "واذا",
+            "match": "none"
+          },
+          {
+            "word_id": 75617,
+            "word_order_in_verse": 2,
+            "word_raw": "الْجِبَالُ",
+            "plain_text_raw": "ٱلْجِبَالُ",
+            "root_token_raw": "/جبل/",
+            "norm": "الجبال",
+            "match": "none"
+          },
+          {
+            "word_id": 75618,
+            "word_order_in_verse": 3,
+            "word_raw": "سُيِّرَتْ",
+            "plain_text_raw": "سُيِّرَتْ",
+            "root_token_raw": "/سير/",
+            "norm": "سيرت",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -313,6 +499,42 @@
         "current_ayah_focus": "সূর্য নিষ্প্রভ হওয়া, নক্ষত্রের পতন, পর্বতমালা উড়ে যাওয়া, গর্ভবতী উটের অবহেলা, জীবন্ত কবরস্থ কন্যাশিশুর বিচার এবং আমলনামা উন্মোচনের পর কৃতকর্ম জানা (আয়াত 3)।",
         "next_ayah_link": "তারকারাজি, রাত ও সকালের শপথের মাধ্যমে ওহী ও নবুওয়াতের প্রামাণিকতা ঘোষণা।",
         "source": "তাফসীরে কাবীর ও তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75616,
+          "word_order_in_verse": 1,
+          "word_raw": "وَإِذَا",
+          "plain_text_raw": "وَإِذَا",
+          "root_token_raw": "/إذا/",
+          "norm": "واذا",
+          "match": "none"
+        },
+        {
+          "word_id": 75617,
+          "word_order_in_verse": 2,
+          "word_raw": "الْجِبَالُ",
+          "plain_text_raw": "ٱلْجِبَالُ",
+          "root_token_raw": "/جبل/",
+          "norm": "الجبال",
+          "match": "none"
+        },
+        {
+          "word_id": 75618,
+          "word_order_in_verse": 3,
+          "word_raw": "سُيِّرَتْ",
+          "plain_text_raw": "سُيِّرَتْ",
+          "root_token_raw": "/سير/",
+          "norm": "سيرت",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -374,8 +596,46 @@
         1,
         29
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 586,
+        "word_count": 3,
+        "letter_count": 14,
+        "verse_key": "81-4",
+        "text_raw": "وَإِذَا الْعِشَارُ عُطِّلَتْ"
+      },
+      "bahouth_words": {
+        "verse_key": "81-4",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75619,
+            "word_order_in_verse": 1,
+            "word_raw": "وَإِذَا",
+            "plain_text_raw": "وَإِذَا",
+            "root_token_raw": "/إذا/",
+            "norm": "واذا",
+            "match": "none"
+          },
+          {
+            "word_id": 75620,
+            "word_order_in_verse": 2,
+            "word_raw": "الْعِشَارُ",
+            "plain_text_raw": "ٱلْعِشَارُ",
+            "root_token_raw": "/عشر/",
+            "norm": "العشار",
+            "match": "none"
+          },
+          {
+            "word_id": 75621,
+            "word_order_in_verse": 3,
+            "word_raw": "عُطِّلَتْ",
+            "plain_text_raw": "عُطِّلَتْ",
+            "root_token_raw": "/عطل/",
+            "norm": "عطلت",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -393,6 +653,42 @@
         "current_ayah_focus": "সূর্য নিষ্প্রভ হওয়া, নক্ষত্রের পতন, পর্বতমালা উড়ে যাওয়া, গর্ভবতী উটের অবহেলা, জীবন্ত কবরস্থ কন্যাশিশুর বিচার এবং আমলনামা উন্মোচনের পর কৃতকর্ম জানা (আয়াত 4)।",
         "next_ayah_link": "তারকারাজি, রাত ও সকালের শপথের মাধ্যমে ওহী ও নবুওয়াতের প্রামাণিকতা ঘোষণা।",
         "source": "তাফসীরে কাবীর ও তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75619,
+          "word_order_in_verse": 1,
+          "word_raw": "وَإِذَا",
+          "plain_text_raw": "وَإِذَا",
+          "root_token_raw": "/إذا/",
+          "norm": "واذا",
+          "match": "none"
+        },
+        {
+          "word_id": 75620,
+          "word_order_in_verse": 2,
+          "word_raw": "الْعِشَارُ",
+          "plain_text_raw": "ٱلْعِشَارُ",
+          "root_token_raw": "/عشر/",
+          "norm": "العشار",
+          "match": "none"
+        },
+        {
+          "word_id": 75621,
+          "word_order_in_verse": 3,
+          "word_raw": "عُطِّلَتْ",
+          "plain_text_raw": "عُطِّلَتْ",
+          "root_token_raw": "/عطل/",
+          "norm": "عطلت",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -466,8 +762,46 @@
         1,
         29
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 586,
+        "word_count": 3,
+        "letter_count": 14,
+        "verse_key": "81-5",
+        "text_raw": "وَإِذَا الْوُحُوشُ حُشِرَتْ"
+      },
+      "bahouth_words": {
+        "verse_key": "81-5",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75622,
+            "word_order_in_verse": 1,
+            "word_raw": "وَإِذَا",
+            "plain_text_raw": "وَإِذَا",
+            "root_token_raw": "/إذا/",
+            "norm": "واذا",
+            "match": "none"
+          },
+          {
+            "word_id": 75623,
+            "word_order_in_verse": 2,
+            "word_raw": "الْوُحُوشُ",
+            "plain_text_raw": "ٱلْوُحُوشُ",
+            "root_token_raw": "/وحش/",
+            "norm": "الوحوش",
+            "match": "none"
+          },
+          {
+            "word_id": 75624,
+            "word_order_in_verse": 3,
+            "word_raw": "حُشِرَتْ",
+            "plain_text_raw": "حُشِرَتْ",
+            "root_token_raw": "/حشر/",
+            "norm": "حشرت",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -492,6 +826,42 @@
         "current_ayah_focus": "সূর্য নিষ্প্রভ হওয়া, নক্ষত্রের পতন, পর্বতমালা উড়ে যাওয়া, গর্ভবতী উটের অবহেলা, জীবন্ত কবরস্থ কন্যাশিশুর বিচার এবং আমলনামা উন্মোচনের পর কৃতকর্ম জানা (আয়াত 5)।",
         "next_ayah_link": "তারকারাজি, রাত ও সকালের শপথের মাধ্যমে ওহী ও নবুওয়াতের প্রামাণিকতা ঘোষণা।",
         "source": "তাফসীরে কাবীর ও তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75622,
+          "word_order_in_verse": 1,
+          "word_raw": "وَإِذَا",
+          "plain_text_raw": "وَإِذَا",
+          "root_token_raw": "/إذا/",
+          "norm": "واذا",
+          "match": "none"
+        },
+        {
+          "word_id": 75623,
+          "word_order_in_verse": 2,
+          "word_raw": "الْوُحُوشُ",
+          "plain_text_raw": "ٱلْوُحُوشُ",
+          "root_token_raw": "/وحش/",
+          "norm": "الوحوش",
+          "match": "none"
+        },
+        {
+          "word_id": 75624,
+          "word_order_in_verse": 3,
+          "word_raw": "حُشِرَتْ",
+          "plain_text_raw": "حُشِرَتْ",
+          "root_token_raw": "/حشر/",
+          "norm": "حشرت",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -571,8 +941,46 @@
         1,
         29
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 586,
+        "word_count": 3,
+        "letter_count": 14,
+        "verse_key": "81-6",
+        "text_raw": "وَإِذَا الْبِحَارُ سُجِّرَتْ"
+      },
+      "bahouth_words": {
+        "verse_key": "81-6",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75625,
+            "word_order_in_verse": 1,
+            "word_raw": "وَإِذَا",
+            "plain_text_raw": "وَإِذَا",
+            "root_token_raw": "/إذا/",
+            "norm": "واذا",
+            "match": "none"
+          },
+          {
+            "word_id": 75626,
+            "word_order_in_verse": 2,
+            "word_raw": "الْبِحَارُ",
+            "plain_text_raw": "ٱلْبِحَارُ",
+            "root_token_raw": "/بحر/",
+            "norm": "البحار",
+            "match": "none"
+          },
+          {
+            "word_id": 75627,
+            "word_order_in_verse": 3,
+            "word_raw": "سُجِّرَتْ",
+            "plain_text_raw": "سُجِّرَتْ",
+            "root_token_raw": "/سجر/",
+            "norm": "سجرت",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -597,6 +1005,42 @@
         "current_ayah_focus": "সূর্য নিষ্প্রভ হওয়া, নক্ষত্রের পতন, পর্বতমালা উড়ে যাওয়া, গর্ভবতী উটের অবহেলা, জীবন্ত কবরস্থ কন্যাশিশুর বিচার এবং আমলনামা উন্মোচনের পর কৃতকর্ম জানা (আয়াত 6)।",
         "next_ayah_link": "তারকারাজি, রাত ও সকালের শপথের মাধ্যমে ওহী ও নবুওয়াতের প্রামাণিকতা ঘোষণা।",
         "source": "তাফসীরে কাবীর ও তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75625,
+          "word_order_in_verse": 1,
+          "word_raw": "وَإِذَا",
+          "plain_text_raw": "وَإِذَا",
+          "root_token_raw": "/إذا/",
+          "norm": "واذا",
+          "match": "none"
+        },
+        {
+          "word_id": 75626,
+          "word_order_in_verse": 2,
+          "word_raw": "الْبِحَارُ",
+          "plain_text_raw": "ٱلْبِحَارُ",
+          "root_token_raw": "/بحر/",
+          "norm": "البحار",
+          "match": "none"
+        },
+        {
+          "word_id": 75627,
+          "word_order_in_verse": 3,
+          "word_raw": "سُجِّرَتْ",
+          "plain_text_raw": "سُجِّرَتْ",
+          "root_token_raw": "/سجر/",
+          "norm": "سجرت",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -670,8 +1114,46 @@
         1,
         29
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 586,
+        "word_count": 3,
+        "letter_count": 14,
+        "verse_key": "81-7",
+        "text_raw": "وَإِذَا النُّفُوسُ زُوِّجَتْ"
+      },
+      "bahouth_words": {
+        "verse_key": "81-7",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75628,
+            "word_order_in_verse": 1,
+            "word_raw": "وَإِذَا",
+            "plain_text_raw": "وَإِذَا",
+            "root_token_raw": "/إذا/",
+            "norm": "واذا",
+            "match": "none"
+          },
+          {
+            "word_id": 75629,
+            "word_order_in_verse": 2,
+            "word_raw": "النُّفُوسُ",
+            "plain_text_raw": "ٱلنُّفُوسُ",
+            "root_token_raw": "/نفس/",
+            "norm": "النفوس",
+            "match": "none"
+          },
+          {
+            "word_id": 75630,
+            "word_order_in_verse": 3,
+            "word_raw": "زُوِّجَتْ",
+            "plain_text_raw": "زُوِّجَتْ",
+            "root_token_raw": "/زوج/",
+            "norm": "زوجت",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -696,6 +1178,42 @@
         "current_ayah_focus": "সূর্য নিষ্প্রভ হওয়া, নক্ষত্রের পতন, পর্বতমালা উড়ে যাওয়া, গর্ভবতী উটের অবহেলা, জীবন্ত কবরস্থ কন্যাশিশুর বিচার এবং আমলনামা উন্মোচনের পর কৃতকর্ম জানা (আয়াত 7)।",
         "next_ayah_link": "তারকারাজি, রাত ও সকালের শপথের মাধ্যমে ওহী ও নবুওয়াতের প্রামাণিকতা ঘোষণা।",
         "source": "তাফসীরে কাবীর ও তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75628,
+          "word_order_in_verse": 1,
+          "word_raw": "وَإِذَا",
+          "plain_text_raw": "وَإِذَا",
+          "root_token_raw": "/إذا/",
+          "norm": "واذا",
+          "match": "none"
+        },
+        {
+          "word_id": 75629,
+          "word_order_in_verse": 2,
+          "word_raw": "النُّفُوسُ",
+          "plain_text_raw": "ٱلنُّفُوسُ",
+          "root_token_raw": "/نفس/",
+          "norm": "النفوس",
+          "match": "none"
+        },
+        {
+          "word_id": 75630,
+          "word_order_in_verse": 3,
+          "word_raw": "زُوِّجَتْ",
+          "plain_text_raw": "زُوِّجَتْ",
+          "root_token_raw": "/زوج/",
+          "norm": "زوجت",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -805,8 +1323,46 @@
         1,
         29
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 586,
+        "word_count": 3,
+        "letter_count": 16,
+        "verse_key": "81-8",
+        "text_raw": "وَإِذَا الْمَوْءُودَةُ سُئِلَتْ"
+      },
+      "bahouth_words": {
+        "verse_key": "81-8",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75631,
+            "word_order_in_verse": 1,
+            "word_raw": "وَإِذَا",
+            "plain_text_raw": "وَإِذَا",
+            "root_token_raw": "/إذا/",
+            "norm": "واذا",
+            "match": "none"
+          },
+          {
+            "word_id": 75632,
+            "word_order_in_verse": 2,
+            "word_raw": "الْمَوْءُودَةُ",
+            "plain_text_raw": "ٱلْمَوْءُۥدَةُ",
+            "root_token_raw": "/وأد/",
+            "norm": "الموءۥده",
+            "match": "none"
+          },
+          {
+            "word_id": 75633,
+            "word_order_in_verse": 3,
+            "word_raw": "سُئِلَتْ",
+            "plain_text_raw": "سُئِلَتْ",
+            "root_token_raw": "/سأل/",
+            "norm": "سئلت",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -871,6 +1427,42 @@
         "current_ayah_focus": "সূর্য নিষ্প্রভ হওয়া, নক্ষত্রের পতন, পর্বতমালা উড়ে যাওয়া, গর্ভবতী উটের অবহেলা, জীবন্ত কবরস্থ কন্যাশিশুর বিচার এবং আমলনামা উন্মোচনের পর কৃতকর্ম জানা (আয়াত 8)।",
         "next_ayah_link": "তারকারাজি, রাত ও সকালের শপথের মাধ্যমে ওহী ও নবুওয়াতের প্রামাণিকতা ঘোষণা।",
         "source": "তাফসীরে কাবীর ও তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75631,
+          "word_order_in_verse": 1,
+          "word_raw": "وَإِذَا",
+          "plain_text_raw": "وَإِذَا",
+          "root_token_raw": "/إذا/",
+          "norm": "واذا",
+          "match": "none"
+        },
+        {
+          "word_id": 75632,
+          "word_order_in_verse": 2,
+          "word_raw": "الْمَوْءُودَةُ",
+          "plain_text_raw": "ٱلْمَوْءُۥدَةُ",
+          "root_token_raw": "/وأد/",
+          "norm": "الموءۥده",
+          "match": "none"
+        },
+        {
+          "word_id": 75633,
+          "word_order_in_verse": 3,
+          "word_raw": "سُئِلَتْ",
+          "plain_text_raw": "سُئِلَتْ",
+          "root_token_raw": "/سأل/",
+          "norm": "سئلت",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -926,8 +1518,46 @@
         1,
         29
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 586,
+        "word_count": 3,
+        "letter_count": 10,
+        "verse_key": "81-9",
+        "text_raw": "بِأَيِّ ذَنْبٍ قُتِلَتْ"
+      },
+      "bahouth_words": {
+        "verse_key": "81-9",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75634,
+            "word_order_in_verse": 1,
+            "word_raw": "بِأَيِّ",
+            "plain_text_raw": "بِأَيِّ",
+            "root_token_raw": "/أي/",
+            "norm": "باي",
+            "match": "none"
+          },
+          {
+            "word_id": 75635,
+            "word_order_in_verse": 2,
+            "word_raw": "ذَنْبٍ",
+            "plain_text_raw": "ذَنۢبࣲ",
+            "root_token_raw": "/ذنب/",
+            "norm": "ذنۢبࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 75636,
+            "word_order_in_verse": 3,
+            "word_raw": "قُتِلَتْ",
+            "plain_text_raw": "قُتِلَتْ",
+            "root_token_raw": "/قتل/",
+            "norm": "قتلت",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -952,6 +1582,42 @@
         "current_ayah_focus": "সূর্য নিষ্প্রভ হওয়া, নক্ষত্রের পতন, পর্বতমালা উড়ে যাওয়া, গর্ভবতী উটের অবহেলা, জীবন্ত কবরস্থ কন্যাশিশুর বিচার এবং আমলনামা উন্মোচনের পর কৃতকর্ম জানা (আয়াত 9)।",
         "next_ayah_link": "তারকারাজি, রাত ও সকালের শপথের মাধ্যমে ওহী ও নবুওয়াতের প্রামাণিকতা ঘোষণা।",
         "source": "তাফসীরে কাবীর ও তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75634,
+          "word_order_in_verse": 1,
+          "word_raw": "بِأَيِّ",
+          "plain_text_raw": "بِأَيِّ",
+          "root_token_raw": "/أي/",
+          "norm": "باي",
+          "match": "none"
+        },
+        {
+          "word_id": 75635,
+          "word_order_in_verse": 2,
+          "word_raw": "ذَنْبٍ",
+          "plain_text_raw": "ذَنۢبࣲ",
+          "root_token_raw": "/ذنب/",
+          "norm": "ذنۢبࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 75636,
+          "word_order_in_verse": 3,
+          "word_raw": "قُتِلَتْ",
+          "plain_text_raw": "قُتِلَتْ",
+          "root_token_raw": "/قتل/",
+          "norm": "قتلت",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -1031,8 +1697,46 @@
         1,
         29
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 586,
+        "word_count": 3,
+        "letter_count": 13,
+        "verse_key": "81-10",
+        "text_raw": "وَإِذَا الصُّحُفُ نُشِرَتْ"
+      },
+      "bahouth_words": {
+        "verse_key": "81-10",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75637,
+            "word_order_in_verse": 1,
+            "word_raw": "وَإِذَا",
+            "plain_text_raw": "وَإِذَا",
+            "root_token_raw": "/إذا/",
+            "norm": "واذا",
+            "match": "none"
+          },
+          {
+            "word_id": 75638,
+            "word_order_in_verse": 2,
+            "word_raw": "الصُّحُفُ",
+            "plain_text_raw": "ٱلصُّحُفُ",
+            "root_token_raw": "/صحف/",
+            "norm": "الصحف",
+            "match": "none"
+          },
+          {
+            "word_id": 75639,
+            "word_order_in_verse": 3,
+            "word_raw": "نُشِرَتْ",
+            "plain_text_raw": "نُشِرَتْ",
+            "root_token_raw": "/نشر/",
+            "norm": "نشرت",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1057,6 +1761,42 @@
         "current_ayah_focus": "সূর্য নিষ্প্রভ হওয়া, নক্ষত্রের পতন, পর্বতমালা উড়ে যাওয়া, গর্ভবতী উটের অবহেলা, জীবন্ত কবরস্থ কন্যাশিশুর বিচার এবং আমলনামা উন্মোচনের পর কৃতকর্ম জানা (আয়াত 10)।",
         "next_ayah_link": "তারকারাজি, রাত ও সকালের শপথের মাধ্যমে ওহী ও নবুওয়াতের প্রামাণিকতা ঘোষণা।",
         "source": "তাফসীরে কাবীর ও তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75637,
+          "word_order_in_verse": 1,
+          "word_raw": "وَإِذَا",
+          "plain_text_raw": "وَإِذَا",
+          "root_token_raw": "/إذا/",
+          "norm": "واذا",
+          "match": "none"
+        },
+        {
+          "word_id": 75638,
+          "word_order_in_verse": 2,
+          "word_raw": "الصُّحُفُ",
+          "plain_text_raw": "ٱلصُّحُفُ",
+          "root_token_raw": "/صحف/",
+          "norm": "الصحف",
+          "match": "none"
+        },
+        {
+          "word_id": 75639,
+          "word_order_in_verse": 3,
+          "word_raw": "نُشِرَتْ",
+          "plain_text_raw": "نُشِرَتْ",
+          "root_token_raw": "/نشر/",
+          "norm": "نشرت",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -1130,8 +1870,46 @@
         1,
         29
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 586,
+        "word_count": 3,
+        "letter_count": 14,
+        "verse_key": "81-11",
+        "text_raw": "وَإِذَا السَّمَاءُ كُشِطَتْ"
+      },
+      "bahouth_words": {
+        "verse_key": "81-11",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75640,
+            "word_order_in_verse": 1,
+            "word_raw": "وَإِذَا",
+            "plain_text_raw": "وَإِذَا",
+            "root_token_raw": "/إذا/",
+            "norm": "واذا",
+            "match": "none"
+          },
+          {
+            "word_id": 75641,
+            "word_order_in_verse": 2,
+            "word_raw": "السَّمَاءُ",
+            "plain_text_raw": "ٱلسَّمَآءُ",
+            "root_token_raw": "/سمو/",
+            "norm": "السمآء",
+            "match": "none"
+          },
+          {
+            "word_id": 75642,
+            "word_order_in_verse": 3,
+            "word_raw": "كُشِطَتْ",
+            "plain_text_raw": "كُشِطَتْ",
+            "root_token_raw": "/كشط/",
+            "norm": "كشطت",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1156,6 +1934,42 @@
         "current_ayah_focus": "সূর্য নিষ্প্রভ হওয়া, নক্ষত্রের পতন, পর্বতমালা উড়ে যাওয়া, গর্ভবতী উটের অবহেলা, জীবন্ত কবরস্থ কন্যাশিশুর বিচার এবং আমলনামা উন্মোচনের পর কৃতকর্ম জানা (আয়াত 11)।",
         "next_ayah_link": "তারকারাজি, রাত ও সকালের শপথের মাধ্যমে ওহী ও নবুওয়াতের প্রামাণিকতা ঘোষণা।",
         "source": "তাফসীরে কাবীর ও তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75640,
+          "word_order_in_verse": 1,
+          "word_raw": "وَإِذَا",
+          "plain_text_raw": "وَإِذَا",
+          "root_token_raw": "/إذا/",
+          "norm": "واذا",
+          "match": "none"
+        },
+        {
+          "word_id": 75641,
+          "word_order_in_verse": 2,
+          "word_raw": "السَّمَاءُ",
+          "plain_text_raw": "ٱلسَّمَآءُ",
+          "root_token_raw": "/سمو/",
+          "norm": "السمآء",
+          "match": "none"
+        },
+        {
+          "word_id": 75642,
+          "word_order_in_verse": 3,
+          "word_raw": "كُشِطَتْ",
+          "plain_text_raw": "كُشِطَتْ",
+          "root_token_raw": "/كشط/",
+          "norm": "كشطت",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -1235,8 +2049,46 @@
         1,
         29
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 586,
+        "word_count": 3,
+        "letter_count": 14,
+        "verse_key": "81-12",
+        "text_raw": "وَإِذَا الْجَحِيمُ سُعِّرَتْ"
+      },
+      "bahouth_words": {
+        "verse_key": "81-12",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75643,
+            "word_order_in_verse": 1,
+            "word_raw": "وَإِذَا",
+            "plain_text_raw": "وَإِذَا",
+            "root_token_raw": "/إذا/",
+            "norm": "واذا",
+            "match": "none"
+          },
+          {
+            "word_id": 75644,
+            "word_order_in_verse": 2,
+            "word_raw": "الْجَحِيمُ",
+            "plain_text_raw": "ٱلْجَحِيمُ",
+            "root_token_raw": "/جحم/",
+            "norm": "الجحيم",
+            "match": "none"
+          },
+          {
+            "word_id": 75645,
+            "word_order_in_verse": 3,
+            "word_raw": "سُعِّرَتْ",
+            "plain_text_raw": "سُعِّرَتْ",
+            "root_token_raw": "/سعر/",
+            "norm": "سعرت",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1261,6 +2113,42 @@
         "current_ayah_focus": "সূর্য নিষ্প্রভ হওয়া, নক্ষত্রের পতন, পর্বতমালা উড়ে যাওয়া, গর্ভবতী উটের অবহেলা, জীবন্ত কবরস্থ কন্যাশিশুর বিচার এবং আমলনামা উন্মোচনের পর কৃতকর্ম জানা (আয়াত 12)।",
         "next_ayah_link": "তারকারাজি, রাত ও সকালের শপথের মাধ্যমে ওহী ও নবুওয়াতের প্রামাণিকতা ঘোষণা।",
         "source": "তাফসীরে কাবীর ও তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75643,
+          "word_order_in_verse": 1,
+          "word_raw": "وَإِذَا",
+          "plain_text_raw": "وَإِذَا",
+          "root_token_raw": "/إذا/",
+          "norm": "واذا",
+          "match": "none"
+        },
+        {
+          "word_id": 75644,
+          "word_order_in_verse": 2,
+          "word_raw": "الْجَحِيمُ",
+          "plain_text_raw": "ٱلْجَحِيمُ",
+          "root_token_raw": "/جحم/",
+          "norm": "الجحيم",
+          "match": "none"
+        },
+        {
+          "word_id": 75645,
+          "word_order_in_verse": 3,
+          "word_raw": "سُعِّرَتْ",
+          "plain_text_raw": "سُعِّرَتْ",
+          "root_token_raw": "/سعر/",
+          "norm": "سعرت",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -1334,8 +2222,46 @@
         1,
         29
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 586,
+        "word_count": 3,
+        "letter_count": 14,
+        "verse_key": "81-13",
+        "text_raw": "وَإِذَا الْجَنَّةُ أُزْلِفَتْ"
+      },
+      "bahouth_words": {
+        "verse_key": "81-13",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75646,
+            "word_order_in_verse": 1,
+            "word_raw": "وَإِذَا",
+            "plain_text_raw": "وَإِذَا",
+            "root_token_raw": "/إذا/",
+            "norm": "واذا",
+            "match": "none"
+          },
+          {
+            "word_id": 75647,
+            "word_order_in_verse": 2,
+            "word_raw": "الْجَنَّةُ",
+            "plain_text_raw": "ٱلْجَنَّةُ",
+            "root_token_raw": "/جنن/",
+            "norm": "الجنه",
+            "match": "none"
+          },
+          {
+            "word_id": 75648,
+            "word_order_in_verse": 3,
+            "word_raw": "أُزْلِفَتْ",
+            "plain_text_raw": "أُزْلِفَتْ",
+            "root_token_raw": "/زلف/",
+            "norm": "ازلفت",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1360,6 +2286,42 @@
         "current_ayah_focus": "সূর্য নিষ্প্রভ হওয়া, নক্ষত্রের পতন, পর্বতমালা উড়ে যাওয়া, গর্ভবতী উটের অবহেলা, জীবন্ত কবরস্থ কন্যাশিশুর বিচার এবং আমলনামা উন্মোচনের পর কৃতকর্ম জানা (আয়াত 13)।",
         "next_ayah_link": "তারকারাজি, রাত ও সকালের শপথের মাধ্যমে ওহী ও নবুওয়াতের প্রামাণিকতা ঘোষণা।",
         "source": "তাফসীরে কাবীর ও তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75646,
+          "word_order_in_verse": 1,
+          "word_raw": "وَإِذَا",
+          "plain_text_raw": "وَإِذَا",
+          "root_token_raw": "/إذا/",
+          "norm": "واذا",
+          "match": "none"
+        },
+        {
+          "word_id": 75647,
+          "word_order_in_verse": 2,
+          "word_raw": "الْجَنَّةُ",
+          "plain_text_raw": "ٱلْجَنَّةُ",
+          "root_token_raw": "/جنن/",
+          "norm": "الجنه",
+          "match": "none"
+        },
+        {
+          "word_id": 75648,
+          "word_order_in_verse": 3,
+          "word_raw": "أُزْلِفَتْ",
+          "plain_text_raw": "أُزْلِفَتْ",
+          "root_token_raw": "/زلف/",
+          "norm": "ازلفت",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -1390,8 +2352,55 @@
         1,
         29
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 586,
+        "word_count": 4,
+        "letter_count": 14,
+        "verse_key": "81-14",
+        "text_raw": "عَلِمَتْ نَفْسٌ مَا أَحْضَرَتْ"
+      },
+      "bahouth_words": {
+        "verse_key": "81-14",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 75649,
+            "word_order_in_verse": 1,
+            "word_raw": "عَلِمَتْ",
+            "plain_text_raw": "عَلِمَتْ",
+            "root_token_raw": "/علم/",
+            "norm": "علمت",
+            "match": "none"
+          },
+          {
+            "word_id": 75650,
+            "word_order_in_verse": 2,
+            "word_raw": "نَفْسٌ",
+            "plain_text_raw": "نَفْسࣱ",
+            "root_token_raw": "/نفس/",
+            "norm": "نفسࣱ",
+            "match": "none"
+          },
+          {
+            "word_id": 75651,
+            "word_order_in_verse": 3,
+            "word_raw": "مَا",
+            "plain_text_raw": "مَّآ",
+            "root_token_raw": "/ما/",
+            "norm": "مآ",
+            "match": "none"
+          },
+          {
+            "word_id": 75652,
+            "word_order_in_verse": 4,
+            "word_raw": "أَحْضَرَتْ",
+            "plain_text_raw": "أَحْضَرَتْ",
+            "root_token_raw": "/حضر/",
+            "norm": "احضرت",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": null,
       "munasabat": {
@@ -1401,6 +2410,51 @@
         "current_ayah_focus": "সূর্য নিষ্প্রভ হওয়া, নক্ষত্রের পতন, পর্বতমালা উড়ে যাওয়া, গর্ভবতী উটের অবহেলা, জীবন্ত কবরস্থ কন্যাশিশুর বিচার এবং আমলনামা উন্মোচনের পর কৃতকর্ম জানা (আয়াত 14)।",
         "next_ayah_link": "তারকারাজি, রাত ও সকালের শপথের মাধ্যমে ওহী ও নবুওয়াতের প্রামাণিকতা ঘোষণা।",
         "source": "তাফসীরে কাবীর ও তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75649,
+          "word_order_in_verse": 1,
+          "word_raw": "عَلِمَتْ",
+          "plain_text_raw": "عَلِمَتْ",
+          "root_token_raw": "/علم/",
+          "norm": "علمت",
+          "match": "none"
+        },
+        {
+          "word_id": 75650,
+          "word_order_in_verse": 2,
+          "word_raw": "نَفْسٌ",
+          "plain_text_raw": "نَفْسࣱ",
+          "root_token_raw": "/نفس/",
+          "norm": "نفسࣱ",
+          "match": "none"
+        },
+        {
+          "word_id": 75651,
+          "word_order_in_verse": 3,
+          "word_raw": "مَا",
+          "plain_text_raw": "مَّآ",
+          "root_token_raw": "/ما/",
+          "norm": "مآ",
+          "match": "none"
+        },
+        {
+          "word_id": 75652,
+          "word_order_in_verse": 4,
+          "word_raw": "أَحْضَرَتْ",
+          "plain_text_raw": "أَحْضَرَتْ",
+          "root_token_raw": "/حضر/",
+          "norm": "احضرت",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -1444,8 +2498,46 @@
         1,
         29
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 586,
+        "word_count": 3,
+        "letter_count": 13,
+        "verse_key": "81-15",
+        "text_raw": "فَلَا أُقْسِمُ بِالْخُنَّسِ"
+      },
+      "bahouth_words": {
+        "verse_key": "81-15",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75653,
+            "word_order_in_verse": 1,
+            "word_raw": "فَلَا",
+            "plain_text_raw": "فَلَآ",
+            "root_token_raw": "/لا/",
+            "norm": "فلآ",
+            "match": "none"
+          },
+          {
+            "word_id": 75654,
+            "word_order_in_verse": 2,
+            "word_raw": "أُقْسِمُ",
+            "plain_text_raw": "أُقْسِمُ",
+            "root_token_raw": "/قسم/",
+            "norm": "اقسم",
+            "match": "none"
+          },
+          {
+            "word_id": 75655,
+            "word_order_in_verse": 3,
+            "word_raw": "بِالْخُنَّسِ",
+            "plain_text_raw": "بِٱلْخُنَّسِ",
+            "root_token_raw": "/خنس/",
+            "norm": "بالخنس",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1489,6 +2581,42 @@
         "current_ayah_focus": "খুন্নাস ও কুন্নাস তারকারাজির শপথ, জিবরীল (আ.)-এর শক্তি ও মর্যাদা এবং মুহাম্মদ ﷺ-এর কোনো উন্মাদ না হওয়ার সুস্পষ্ট ঘোষণা (আয়াত 15)।",
         "next_ayah_link": "কুরআনের বিশ্বজনীন উপদেশ ও আল্লাহর ইচ্ছার অধীন মানুষের হেদায়েতের বার্তা।",
         "source": "তাফসীরে ইবনে কাসীর ও বায়যাবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75653,
+          "word_order_in_verse": 1,
+          "word_raw": "فَلَا",
+          "plain_text_raw": "فَلَآ",
+          "root_token_raw": "/لا/",
+          "norm": "فلآ",
+          "match": "none"
+        },
+        {
+          "word_id": 75654,
+          "word_order_in_verse": 2,
+          "word_raw": "أُقْسِمُ",
+          "plain_text_raw": "أُقْسِمُ",
+          "root_token_raw": "/قسم/",
+          "norm": "اقسم",
+          "match": "none"
+        },
+        {
+          "word_id": 75655,
+          "word_order_in_verse": 3,
+          "word_raw": "بِالْخُنَّسِ",
+          "plain_text_raw": "بِٱلْخُنَّسِ",
+          "root_token_raw": "/خنس/",
+          "norm": "بالخنس",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -1538,8 +2666,37 @@
         1,
         29
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 586,
+        "word_count": 2,
+        "letter_count": 11,
+        "verse_key": "81-16",
+        "text_raw": "الْجَوَارِ الْكُنَّسِ"
+      },
+      "bahouth_words": {
+        "verse_key": "81-16",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 75656,
+            "word_order_in_verse": 1,
+            "word_raw": "الْجَوَارِ",
+            "plain_text_raw": "ٱلْجَوَارِ",
+            "root_token_raw": "/جري/",
+            "norm": "الجوار",
+            "match": "none"
+          },
+          {
+            "word_id": 75657,
+            "word_order_in_verse": 2,
+            "word_raw": "الْكُنَّسِ",
+            "plain_text_raw": "ٱلْكُنَّسِ",
+            "root_token_raw": "/كنس/",
+            "norm": "الكنس",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1557,6 +2714,33 @@
         "current_ayah_focus": "খুন্নাস ও কুন্নাস তারকারাজির শপথ, জিবরীল (আ.)-এর শক্তি ও মর্যাদা এবং মুহাম্মদ ﷺ-এর কোনো উন্মাদ না হওয়ার সুস্পষ্ট ঘোষণা (আয়াত 16)।",
         "next_ayah_link": "কুরআনের বিশ্বজনীন উপদেশ ও আল্লাহর ইচ্ছার অধীন মানুষের হেদায়েতের বার্তা।",
         "source": "তাফসীরে ইবনে কাসীর ও বায়যাবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75656,
+          "word_order_in_verse": 1,
+          "word_raw": "الْجَوَارِ",
+          "plain_text_raw": "ٱلْجَوَارِ",
+          "root_token_raw": "/جري/",
+          "norm": "الجوار",
+          "match": "none"
+        },
+        {
+          "word_id": 75657,
+          "word_order_in_verse": 2,
+          "word_raw": "الْكُنَّسِ",
+          "plain_text_raw": "ٱلْكُنَّسِ",
+          "root_token_raw": "/كنس/",
+          "norm": "الكنس",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 2,
+        "site_total": 0,
+        "bahouth_total": 2
       }
     },
     {
@@ -1605,8 +2789,46 @@
         1,
         29
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 586,
+        "word_count": 3,
+        "letter_count": 13,
+        "verse_key": "81-17",
+        "text_raw": "وَاللَّيْلِ إِذَا عَسْعَسَ"
+      },
+      "bahouth_words": {
+        "verse_key": "81-17",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75658,
+            "word_order_in_verse": 1,
+            "word_raw": "وَاللَّيْلِ",
+            "plain_text_raw": "وَٱلَّيْلِ",
+            "root_token_raw": "/ليل/",
+            "norm": "واليل",
+            "match": "none"
+          },
+          {
+            "word_id": 75659,
+            "word_order_in_verse": 2,
+            "word_raw": "إِذَا",
+            "plain_text_raw": "إِذَا",
+            "root_token_raw": "/إذا/",
+            "norm": "اذا",
+            "match": "none"
+          },
+          {
+            "word_id": 75660,
+            "word_order_in_verse": 3,
+            "word_raw": "عَسْعَسَ",
+            "plain_text_raw": "عَسْعَسَ",
+            "root_token_raw": "/عسعس/",
+            "norm": "عسعس",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": null,
       "munasabat": {
@@ -1616,6 +2838,42 @@
         "current_ayah_focus": "খুন্নাস ও কুন্নাস তারকারাজির শপথ, জিবরীল (আ.)-এর শক্তি ও মর্যাদা এবং মুহাম্মদ ﷺ-এর কোনো উন্মাদ না হওয়ার সুস্পষ্ট ঘোষণা (আয়াত 17)।",
         "next_ayah_link": "কুরআনের বিশ্বজনীন উপদেশ ও আল্লাহর ইচ্ছার অধীন মানুষের হেদায়েতের বার্তা।",
         "source": "তাফসীরে ইবনে কাসীর ও বায়যাবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75658,
+          "word_order_in_verse": 1,
+          "word_raw": "وَاللَّيْلِ",
+          "plain_text_raw": "وَٱلَّيْلِ",
+          "root_token_raw": "/ليل/",
+          "norm": "واليل",
+          "match": "none"
+        },
+        {
+          "word_id": 75659,
+          "word_order_in_verse": 2,
+          "word_raw": "إِذَا",
+          "plain_text_raw": "إِذَا",
+          "root_token_raw": "/إذا/",
+          "norm": "اذا",
+          "match": "none"
+        },
+        {
+          "word_id": 75660,
+          "word_order_in_verse": 3,
+          "word_raw": "عَسْعَسَ",
+          "plain_text_raw": "عَسْعَسَ",
+          "root_token_raw": "/عسعس/",
+          "norm": "عسعس",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -1664,8 +2922,46 @@
         1,
         29
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 586,
+        "word_count": 3,
+        "letter_count": 13,
+        "verse_key": "81-18",
+        "text_raw": "وَالصُّبْحِ إِذَا تَنَفَّسَ"
+      },
+      "bahouth_words": {
+        "verse_key": "81-18",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75661,
+            "word_order_in_verse": 1,
+            "word_raw": "وَالصُّبْحِ",
+            "plain_text_raw": "وَٱلصُّبْحِ",
+            "root_token_raw": "/صبح/",
+            "norm": "والصبح",
+            "match": "none"
+          },
+          {
+            "word_id": 75662,
+            "word_order_in_verse": 2,
+            "word_raw": "إِذَا",
+            "plain_text_raw": "إِذَا",
+            "root_token_raw": "/إذا/",
+            "norm": "اذا",
+            "match": "none"
+          },
+          {
+            "word_id": 75663,
+            "word_order_in_verse": 3,
+            "word_raw": "تَنَفَّسَ",
+            "plain_text_raw": "تَنَفَّسَ",
+            "root_token_raw": "/نفس/",
+            "norm": "تنفس",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": null,
       "munasabat": {
@@ -1675,6 +2971,42 @@
         "current_ayah_focus": "খুন্নাস ও কুন্নাস তারকারাজির শপথ, জিবরীল (আ.)-এর শক্তি ও মর্যাদা এবং মুহাম্মদ ﷺ-এর কোনো উন্মাদ না হওয়ার সুস্পষ্ট ঘোষণা (আয়াত 18)।",
         "next_ayah_link": "কুরআনের বিশ্বজনীন উপদেশ ও আল্লাহর ইচ্ছার অধীন মানুষের হেদায়েতের বার্তা।",
         "source": "তাফসীরে ইবনে কাসীর ও বায়যাবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75661,
+          "word_order_in_verse": 1,
+          "word_raw": "وَالصُّبْحِ",
+          "plain_text_raw": "وَٱلصُّبْحِ",
+          "root_token_raw": "/صبح/",
+          "norm": "والصبح",
+          "match": "none"
+        },
+        {
+          "word_id": 75662,
+          "word_order_in_verse": 2,
+          "word_raw": "إِذَا",
+          "plain_text_raw": "إِذَا",
+          "root_token_raw": "/إذا/",
+          "norm": "اذا",
+          "match": "none"
+        },
+        {
+          "word_id": 75663,
+          "word_order_in_verse": 3,
+          "word_raw": "تَنَفَّسَ",
+          "plain_text_raw": "تَنَفَّسَ",
+          "root_token_raw": "/نفس/",
+          "norm": "تنفس",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -1718,8 +3050,55 @@
         1,
         29
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 586,
+        "word_count": 4,
+        "letter_count": 15,
+        "verse_key": "81-19",
+        "text_raw": "إِنَّهُ لَقَوْلُ رَسُولٍ كَرِيمٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "81-19",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 75664,
+            "word_order_in_verse": 1,
+            "word_raw": "إِنَّهُ",
+            "plain_text_raw": "إِنَّهُۥ",
+            "root_token_raw": "/إنّ/",
+            "norm": "انهۥ",
+            "match": "none"
+          },
+          {
+            "word_id": 75665,
+            "word_order_in_verse": 2,
+            "word_raw": "لَقَوْلُ",
+            "plain_text_raw": "لَقَوْلُ",
+            "root_token_raw": "/قول/",
+            "norm": "لقول",
+            "match": "none"
+          },
+          {
+            "word_id": 75666,
+            "word_order_in_verse": 3,
+            "word_raw": "رَسُولٍ",
+            "plain_text_raw": "رَسُولࣲ",
+            "root_token_raw": "/رسل/",
+            "norm": "رسولࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 75667,
+            "word_order_in_verse": 4,
+            "word_raw": "كَرِيمٍ",
+            "plain_text_raw": "كَرِيمࣲ",
+            "root_token_raw": "/كرم/",
+            "norm": "كريمࣲ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1737,6 +3116,51 @@
         "current_ayah_focus": "খুন্নাস ও কুন্নাস তারকারাজির শপথ, জিবরীল (আ.)-এর শক্তি ও মর্যাদা এবং মুহাম্মদ ﷺ-এর কোনো উন্মাদ না হওয়ার সুস্পষ্ট ঘোষণা (আয়াত 19)।",
         "next_ayah_link": "কুরআনের বিশ্বজনীন উপদেশ ও আল্লাহর ইচ্ছার অধীন মানুষের হেদায়েতের বার্তা।",
         "source": "তাফসীরে ইবনে কাসীর ও বায়যাবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75664,
+          "word_order_in_verse": 1,
+          "word_raw": "إِنَّهُ",
+          "plain_text_raw": "إِنَّهُۥ",
+          "root_token_raw": "/إنّ/",
+          "norm": "انهۥ",
+          "match": "none"
+        },
+        {
+          "word_id": 75665,
+          "word_order_in_verse": 2,
+          "word_raw": "لَقَوْلُ",
+          "plain_text_raw": "لَقَوْلُ",
+          "root_token_raw": "/قول/",
+          "norm": "لقول",
+          "match": "none"
+        },
+        {
+          "word_id": 75666,
+          "word_order_in_verse": 3,
+          "word_raw": "رَسُولٍ",
+          "plain_text_raw": "رَسُولࣲ",
+          "root_token_raw": "/رسل/",
+          "norm": "رسولࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 75667,
+          "word_order_in_verse": 4,
+          "word_raw": "كَرِيمٍ",
+          "plain_text_raw": "كَرِيمࣲ",
+          "root_token_raw": "/كرم/",
+          "norm": "كريمࣲ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -1780,8 +3204,73 @@
         1,
         29
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 586,
+        "word_count": 6,
+        "letter_count": 19,
+        "verse_key": "81-20",
+        "text_raw": "ذِي قُوَّةٍ عِنْدَ ذِي الْعَرْشِ مَكِينٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "81-20",
+        "word_count": 6,
+        "words": [
+          {
+            "word_id": 75668,
+            "word_order_in_verse": 1,
+            "word_raw": "ذِي",
+            "plain_text_raw": "ذِي",
+            "root_token_raw": "/ذو/",
+            "norm": "ذي",
+            "match": "none"
+          },
+          {
+            "word_id": 75669,
+            "word_order_in_verse": 2,
+            "word_raw": "قُوَّةٍ",
+            "plain_text_raw": "قُوَّةٍ",
+            "root_token_raw": "/قوو/",
+            "norm": "قوه",
+            "match": "none"
+          },
+          {
+            "word_id": 75670,
+            "word_order_in_verse": 3,
+            "word_raw": "عِنْدَ",
+            "plain_text_raw": "عِندَ",
+            "root_token_raw": "/عند/",
+            "norm": "عند",
+            "match": "none"
+          },
+          {
+            "word_id": 75671,
+            "word_order_in_verse": 4,
+            "word_raw": "ذِي",
+            "plain_text_raw": "ذِي",
+            "root_token_raw": "/ذو/",
+            "norm": "ذي",
+            "match": "none"
+          },
+          {
+            "word_id": 75672,
+            "word_order_in_verse": 5,
+            "word_raw": "الْعَرْشِ",
+            "plain_text_raw": "ٱلْعَرْشِ",
+            "root_token_raw": "/عرش/",
+            "norm": "العرش",
+            "match": "none"
+          },
+          {
+            "word_id": 75673,
+            "word_order_in_verse": 6,
+            "word_raw": "مَكِينٍ",
+            "plain_text_raw": "مَكِينࣲ",
+            "root_token_raw": "/مكن/",
+            "norm": "مكينࣲ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1825,6 +3314,69 @@
         "current_ayah_focus": "খুন্নাস ও কুন্নাস তারকারাজির শপথ, জিবরীল (আ.)-এর শক্তি ও মর্যাদা এবং মুহাম্মদ ﷺ-এর কোনো উন্মাদ না হওয়ার সুস্পষ্ট ঘোষণা (আয়াত 20)।",
         "next_ayah_link": "কুরআনের বিশ্বজনীন উপদেশ ও আল্লাহর ইচ্ছার অধীন মানুষের হেদায়েতের বার্তা।",
         "source": "তাফসীরে ইবনে কাসীর ও বায়যাবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75668,
+          "word_order_in_verse": 1,
+          "word_raw": "ذِي",
+          "plain_text_raw": "ذِي",
+          "root_token_raw": "/ذو/",
+          "norm": "ذي",
+          "match": "none"
+        },
+        {
+          "word_id": 75669,
+          "word_order_in_verse": 2,
+          "word_raw": "قُوَّةٍ",
+          "plain_text_raw": "قُوَّةٍ",
+          "root_token_raw": "/قوو/",
+          "norm": "قوه",
+          "match": "none"
+        },
+        {
+          "word_id": 75670,
+          "word_order_in_verse": 3,
+          "word_raw": "عِنْدَ",
+          "plain_text_raw": "عِندَ",
+          "root_token_raw": "/عند/",
+          "norm": "عند",
+          "match": "none"
+        },
+        {
+          "word_id": 75671,
+          "word_order_in_verse": 4,
+          "word_raw": "ذِي",
+          "plain_text_raw": "ذِي",
+          "root_token_raw": "/ذو/",
+          "norm": "ذي",
+          "match": "none"
+        },
+        {
+          "word_id": 75672,
+          "word_order_in_verse": 5,
+          "word_raw": "الْعَرْشِ",
+          "plain_text_raw": "ٱلْعَرْشِ",
+          "root_token_raw": "/عرش/",
+          "norm": "العرش",
+          "match": "none"
+        },
+        {
+          "word_id": 75673,
+          "word_order_in_verse": 6,
+          "word_raw": "مَكِينٍ",
+          "plain_text_raw": "مَكِينࣲ",
+          "root_token_raw": "/مكن/",
+          "norm": "مكينࣲ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 6,
+        "site_total": 0,
+        "bahouth_total": 6
       }
     },
     {
@@ -1880,8 +3432,46 @@
         1,
         29
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 586,
+        "word_count": 3,
+        "letter_count": 10,
+        "verse_key": "81-21",
+        "text_raw": "مُطَاعٍ ثَمَّ أَمِينٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "81-21",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75674,
+            "word_order_in_verse": 1,
+            "word_raw": "مُطَاعٍ",
+            "plain_text_raw": "مُّطَاعࣲ",
+            "root_token_raw": "/طوع/",
+            "norm": "مطاعࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 75675,
+            "word_order_in_verse": 2,
+            "word_raw": "ثَمَّ",
+            "plain_text_raw": "ثَمَّ",
+            "root_token_raw": "/ثَم/",
+            "norm": "ثم",
+            "match": "none"
+          },
+          {
+            "word_id": 75676,
+            "word_order_in_verse": 3,
+            "word_raw": "أَمِينٍ",
+            "plain_text_raw": "أَمِينࣲ",
+            "root_token_raw": "/أمن/",
+            "norm": "امينࣲ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1906,6 +3496,42 @@
         "current_ayah_focus": "খুন্নাস ও কুন্নাস তারকারাজির শপথ, জিবরীল (আ.)-এর শক্তি ও মর্যাদা এবং মুহাম্মদ ﷺ-এর কোনো উন্মাদ না হওয়ার সুস্পষ্ট ঘোষণা (আয়াত 21)।",
         "next_ayah_link": "কুরআনের বিশ্বজনীন উপদেশ ও আল্লাহর ইচ্ছার অধীন মানুষের হেদায়েতের বার্তা।",
         "source": "তাফসীরে ইবনে কাসীর ও বায়যাবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75674,
+          "word_order_in_verse": 1,
+          "word_raw": "مُطَاعٍ",
+          "plain_text_raw": "مُّطَاعࣲ",
+          "root_token_raw": "/طوع/",
+          "norm": "مطاعࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 75675,
+          "word_order_in_verse": 2,
+          "word_raw": "ثَمَّ",
+          "plain_text_raw": "ثَمَّ",
+          "root_token_raw": "/ثَم/",
+          "norm": "ثم",
+          "match": "none"
+        },
+        {
+          "word_id": 75676,
+          "word_order_in_verse": 3,
+          "word_raw": "أَمِينٍ",
+          "plain_text_raw": "أَمِينࣲ",
+          "root_token_raw": "/أمن/",
+          "norm": "امينࣲ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -1967,8 +3593,46 @@
         1,
         29
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 586,
+        "word_count": 3,
+        "letter_count": 15,
+        "verse_key": "81-22",
+        "text_raw": "وَمَا صَاحِبُكُمْ بِمَجْنُونٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "81-22",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75677,
+            "word_order_in_verse": 1,
+            "word_raw": "وَمَا",
+            "plain_text_raw": "وَمَا",
+            "root_token_raw": "/ما/",
+            "norm": "وما",
+            "match": "none"
+          },
+          {
+            "word_id": 75678,
+            "word_order_in_verse": 2,
+            "word_raw": "صَاحِبُكُمْ",
+            "plain_text_raw": "صَاحِبُكُم",
+            "root_token_raw": "/صحب/",
+            "norm": "صاحبكم",
+            "match": "none"
+          },
+          {
+            "word_id": 75679,
+            "word_order_in_verse": 3,
+            "word_raw": "بِمَجْنُونٍ",
+            "plain_text_raw": "بِمَجْنُونࣲ",
+            "root_token_raw": "/جنن/",
+            "norm": "بمجنونࣲ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1993,6 +3657,42 @@
         "current_ayah_focus": "খুন্নাস ও কুন্নাস তারকারাজির শপথ, জিবরীল (আ.)-এর শক্তি ও মর্যাদা এবং মুহাম্মদ ﷺ-এর কোনো উন্মাদ না হওয়ার সুস্পষ্ট ঘোষণা (আয়াত 22)।",
         "next_ayah_link": "কুরআনের বিশ্বজনীন উপদেশ ও আল্লাহর ইচ্ছার অধীন মানুষের হেদায়েতের বার্তা।",
         "source": "তাফসীরে ইবনে কাসীর ও বায়যাবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75677,
+          "word_order_in_verse": 1,
+          "word_raw": "وَمَا",
+          "plain_text_raw": "وَمَا",
+          "root_token_raw": "/ما/",
+          "norm": "وما",
+          "match": "none"
+        },
+        {
+          "word_id": 75678,
+          "word_order_in_verse": 2,
+          "word_raw": "صَاحِبُكُمْ",
+          "plain_text_raw": "صَاحِبُكُم",
+          "root_token_raw": "/صحب/",
+          "norm": "صاحبكم",
+          "match": "none"
+        },
+        {
+          "word_id": 75679,
+          "word_order_in_verse": 3,
+          "word_raw": "بِمَجْنُونٍ",
+          "plain_text_raw": "بِمَجْنُونࣲ",
+          "root_token_raw": "/جنن/",
+          "norm": "بمجنونࣲ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -2096,8 +3796,55 @@
         1,
         29
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 586,
+        "word_count": 4,
+        "letter_count": 19,
+        "verse_key": "81-23",
+        "text_raw": "وَلَقَدْ رَآهُ بِالْأُفُقِ الْمُبِينِ"
+      },
+      "bahouth_words": {
+        "verse_key": "81-23",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 75680,
+            "word_order_in_verse": 1,
+            "word_raw": "وَلَقَدْ",
+            "plain_text_raw": "وَلَقَدْ",
+            "root_token_raw": "/قد/",
+            "norm": "ولقد",
+            "match": "none"
+          },
+          {
+            "word_id": 75681,
+            "word_order_in_verse": 2,
+            "word_raw": "رَآهُ",
+            "plain_text_raw": "رَءَاهُ",
+            "root_token_raw": "/رأي/",
+            "norm": "رءاه",
+            "match": "none"
+          },
+          {
+            "word_id": 75682,
+            "word_order_in_verse": 3,
+            "word_raw": "بِالْأُفُقِ",
+            "plain_text_raw": "بِٱلْأُفُقِ",
+            "root_token_raw": "/أفق/",
+            "norm": "بالافق",
+            "match": "none"
+          },
+          {
+            "word_id": 75683,
+            "word_order_in_verse": 4,
+            "word_raw": "الْمُبِينِ",
+            "plain_text_raw": "ٱلْمُبِينِ",
+            "root_token_raw": "/بين/",
+            "norm": "المبين",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2129,6 +3876,51 @@
         "current_ayah_focus": "খুন্নাস ও কুন্নাস তারকারাজির শপথ, জিবরীল (আ.)-এর শক্তি ও মর্যাদা এবং মুহাম্মদ ﷺ-এর কোনো উন্মাদ না হওয়ার সুস্পষ্ট ঘোষণা (আয়াত 23)।",
         "next_ayah_link": "কুরআনের বিশ্বজনীন উপদেশ ও আল্লাহর ইচ্ছার অধীন মানুষের হেদায়েতের বার্তা।",
         "source": "তাফসীরে ইবনে কাসীর ও বায়যাবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75680,
+          "word_order_in_verse": 1,
+          "word_raw": "وَلَقَدْ",
+          "plain_text_raw": "وَلَقَدْ",
+          "root_token_raw": "/قد/",
+          "norm": "ولقد",
+          "match": "none"
+        },
+        {
+          "word_id": 75681,
+          "word_order_in_verse": 2,
+          "word_raw": "رَآهُ",
+          "plain_text_raw": "رَءَاهُ",
+          "root_token_raw": "/رأي/",
+          "norm": "رءاه",
+          "match": "none"
+        },
+        {
+          "word_id": 75682,
+          "word_order_in_verse": 3,
+          "word_raw": "بِالْأُفُقِ",
+          "plain_text_raw": "بِٱلْأُفُقِ",
+          "root_token_raw": "/أفق/",
+          "norm": "بالافق",
+          "match": "none"
+        },
+        {
+          "word_id": 75683,
+          "word_order_in_verse": 4,
+          "word_raw": "الْمُبِينِ",
+          "plain_text_raw": "ٱلْمُبِينِ",
+          "root_token_raw": "/بين/",
+          "norm": "المبين",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -2208,8 +4000,64 @@
         1,
         29
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 586,
+        "word_count": 5,
+        "letter_count": 18,
+        "verse_key": "81-24",
+        "text_raw": "وَمَا هُوَ عَلَى الْغَيْبِ بِضَنِينٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "81-24",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 75684,
+            "word_order_in_verse": 1,
+            "word_raw": "وَمَا",
+            "plain_text_raw": "وَمَا",
+            "root_token_raw": "/ما/",
+            "norm": "وما",
+            "match": "none"
+          },
+          {
+            "word_id": 75685,
+            "word_order_in_verse": 2,
+            "word_raw": "هُوَ",
+            "plain_text_raw": "هُوَ",
+            "root_token_raw": "/هو/",
+            "norm": "هو",
+            "match": "none"
+          },
+          {
+            "word_id": 75686,
+            "word_order_in_verse": 3,
+            "word_raw": "عَلَى",
+            "plain_text_raw": "عَلَى",
+            "root_token_raw": "/على/",
+            "norm": "علي",
+            "match": "none"
+          },
+          {
+            "word_id": 75687,
+            "word_order_in_verse": 4,
+            "word_raw": "الْغَيْبِ",
+            "plain_text_raw": "ٱلْغَيْبِ",
+            "root_token_raw": "/غيب/",
+            "norm": "الغيب",
+            "match": "none"
+          },
+          {
+            "word_id": 75688,
+            "word_order_in_verse": 5,
+            "word_raw": "بِضَنِينٍ",
+            "plain_text_raw": "بِضَنِينࣲ",
+            "root_token_raw": "/ضنن/",
+            "norm": "بضنينࣲ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2248,6 +4096,60 @@
         "current_ayah_focus": "খুন্নাস ও কুন্নাস তারকারাজির শপথ, জিবরীল (আ.)-এর শক্তি ও মর্যাদা এবং মুহাম্মদ ﷺ-এর কোনো উন্মাদ না হওয়ার সুস্পষ্ট ঘোষণা (আয়াত 24)।",
         "next_ayah_link": "কুরআনের বিশ্বজনীন উপদেশ ও আল্লাহর ইচ্ছার অধীন মানুষের হেদায়েতের বার্তা।",
         "source": "তাফসীরে ইবনে কাসীর ও বায়যাবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75684,
+          "word_order_in_verse": 1,
+          "word_raw": "وَمَا",
+          "plain_text_raw": "وَمَا",
+          "root_token_raw": "/ما/",
+          "norm": "وما",
+          "match": "none"
+        },
+        {
+          "word_id": 75685,
+          "word_order_in_verse": 2,
+          "word_raw": "هُوَ",
+          "plain_text_raw": "هُوَ",
+          "root_token_raw": "/هو/",
+          "norm": "هو",
+          "match": "none"
+        },
+        {
+          "word_id": 75686,
+          "word_order_in_verse": 3,
+          "word_raw": "عَلَى",
+          "plain_text_raw": "عَلَى",
+          "root_token_raw": "/على/",
+          "norm": "علي",
+          "match": "none"
+        },
+        {
+          "word_id": 75687,
+          "word_order_in_verse": 4,
+          "word_raw": "الْغَيْبِ",
+          "plain_text_raw": "ٱلْغَيْبِ",
+          "root_token_raw": "/غيب/",
+          "norm": "الغيب",
+          "match": "none"
+        },
+        {
+          "word_id": 75688,
+          "word_order_in_verse": 5,
+          "word_raw": "بِضَنِينٍ",
+          "plain_text_raw": "بِضَنِينࣲ",
+          "root_token_raw": "/ضنن/",
+          "norm": "بضنينࣲ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 0,
+        "bahouth_total": 5
       }
     },
     {
@@ -2291,8 +4193,64 @@
         1,
         29
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 586,
+        "word_count": 5,
+        "letter_count": 18,
+        "verse_key": "81-25",
+        "text_raw": "وَمَا هُوَ بِقَوْلِ شَيْطَانٍ رَجِيمٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "81-25",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 75689,
+            "word_order_in_verse": 1,
+            "word_raw": "وَمَا",
+            "plain_text_raw": "وَمَا",
+            "root_token_raw": "/ما/",
+            "norm": "وما",
+            "match": "none"
+          },
+          {
+            "word_id": 75690,
+            "word_order_in_verse": 2,
+            "word_raw": "هُوَ",
+            "plain_text_raw": "هُوَ",
+            "root_token_raw": "/هو/",
+            "norm": "هو",
+            "match": "none"
+          },
+          {
+            "word_id": 75691,
+            "word_order_in_verse": 3,
+            "word_raw": "بِقَوْلِ",
+            "plain_text_raw": "بِقَوْلِ",
+            "root_token_raw": "/قول/",
+            "norm": "بقول",
+            "match": "none"
+          },
+          {
+            "word_id": 75692,
+            "word_order_in_verse": 4,
+            "word_raw": "شَيْطَانٍ",
+            "plain_text_raw": "شَيْطَٰنࣲ",
+            "root_token_raw": "/شطن/",
+            "norm": "شيطنࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 75693,
+            "word_order_in_verse": 5,
+            "word_raw": "رَجِيمٍ",
+            "plain_text_raw": "رَّجِيمࣲ",
+            "root_token_raw": "/رجم/",
+            "norm": "رجيمࣲ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2310,6 +4268,60 @@
         "current_ayah_focus": "খুন্নাস ও কুন্নাস তারকারাজির শপথ, জিবরীল (আ.)-এর শক্তি ও মর্যাদা এবং মুহাম্মদ ﷺ-এর কোনো উন্মাদ না হওয়ার সুস্পষ্ট ঘোষণা (আয়াত 25)।",
         "next_ayah_link": "কুরআনের বিশ্বজনীন উপদেশ ও আল্লাহর ইচ্ছার অধীন মানুষের হেদায়েতের বার্তা।",
         "source": "তাফসীরে ইবনে কাসীর ও বায়যাবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75689,
+          "word_order_in_verse": 1,
+          "word_raw": "وَمَا",
+          "plain_text_raw": "وَمَا",
+          "root_token_raw": "/ما/",
+          "norm": "وما",
+          "match": "none"
+        },
+        {
+          "word_id": 75690,
+          "word_order_in_verse": 2,
+          "word_raw": "هُوَ",
+          "plain_text_raw": "هُوَ",
+          "root_token_raw": "/هو/",
+          "norm": "هو",
+          "match": "none"
+        },
+        {
+          "word_id": 75691,
+          "word_order_in_verse": 3,
+          "word_raw": "بِقَوْلِ",
+          "plain_text_raw": "بِقَوْلِ",
+          "root_token_raw": "/قول/",
+          "norm": "بقول",
+          "match": "none"
+        },
+        {
+          "word_id": 75692,
+          "word_order_in_verse": 4,
+          "word_raw": "شَيْطَانٍ",
+          "plain_text_raw": "شَيْطَٰنࣲ",
+          "root_token_raw": "/شطن/",
+          "norm": "شيطنࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 75693,
+          "word_order_in_verse": 5,
+          "word_raw": "رَجِيمٍ",
+          "plain_text_raw": "رَّجِيمࣲ",
+          "root_token_raw": "/رجم/",
+          "norm": "رجيمࣲ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 0,
+        "bahouth_total": 5
       }
     },
     {
@@ -2353,8 +4365,37 @@
         1,
         29
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 586,
+        "word_count": 2,
+        "letter_count": 10,
+        "verse_key": "81-26",
+        "text_raw": "فَأَيْنَ تَذْهَبُونَ"
+      },
+      "bahouth_words": {
+        "verse_key": "81-26",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 75694,
+            "word_order_in_verse": 1,
+            "word_raw": "فَأَيْنَ",
+            "plain_text_raw": "فَأَيْنَ",
+            "root_token_raw": "/أين/",
+            "norm": "فاين",
+            "match": "none"
+          },
+          {
+            "word_id": 75695,
+            "word_order_in_verse": 2,
+            "word_raw": "تَذْهَبُونَ",
+            "plain_text_raw": "تَذْهَبُونَ",
+            "root_token_raw": "/ذهب/",
+            "norm": "تذهبون",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2372,6 +4413,33 @@
         "current_ayah_focus": "কুরআন সমগ্র বিশ্বজগতের জন্য মহা উপদেশ, সরল পথে চলার ইচ্ছা এবং রব্বুল আলামীনের সার্বভৌম ইচ্ছার ওপর সবকিছু নির্ভরশীল হওয়া (আয়াত 26)।",
         "next_ayah_link": "পরবর্তী সূরা আল-ইনফিতারে আকাশ বিদীর্ণ হওয়া ও আমল লেখক সম্মানিত ফেরেশতাদের ভূমিকা।",
         "source": "তাফসীরে মা'আরিফুল কুরআন ও কাশশাফ"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75694,
+          "word_order_in_verse": 1,
+          "word_raw": "فَأَيْنَ",
+          "plain_text_raw": "فَأَيْنَ",
+          "root_token_raw": "/أين/",
+          "norm": "فاين",
+          "match": "none"
+        },
+        {
+          "word_id": 75695,
+          "word_order_in_verse": 2,
+          "word_raw": "تَذْهَبُونَ",
+          "plain_text_raw": "تَذْهَبُونَ",
+          "root_token_raw": "/ذهب/",
+          "norm": "تذهبون",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 2,
+        "site_total": 0,
+        "bahouth_total": 2
       }
     },
     {
@@ -2427,8 +4495,64 @@
         1,
         29
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 586,
+        "word_count": 5,
+        "letter_count": 18,
+        "verse_key": "81-27",
+        "text_raw": "إِنْ هُوَ إِلَّا ذِكْرٌ لِلْعَالَمِينَ"
+      },
+      "bahouth_words": {
+        "verse_key": "81-27",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 75696,
+            "word_order_in_verse": 1,
+            "word_raw": "إِنْ",
+            "plain_text_raw": "إِنْ",
+            "root_token_raw": "/إن/",
+            "norm": "ان",
+            "match": "none"
+          },
+          {
+            "word_id": 75697,
+            "word_order_in_verse": 2,
+            "word_raw": "هُوَ",
+            "plain_text_raw": "هُوَ",
+            "root_token_raw": "/هو/",
+            "norm": "هو",
+            "match": "none"
+          },
+          {
+            "word_id": 75698,
+            "word_order_in_verse": 3,
+            "word_raw": "إِلَّا",
+            "plain_text_raw": "إِلَّا",
+            "root_token_raw": "/إلا/",
+            "norm": "الا",
+            "match": "none"
+          },
+          {
+            "word_id": 75699,
+            "word_order_in_verse": 4,
+            "word_raw": "ذِكْرٌ",
+            "plain_text_raw": "ذِكْرࣱ",
+            "root_token_raw": "/ذكر/",
+            "norm": "ذكرࣱ",
+            "match": "none"
+          },
+          {
+            "word_id": 75700,
+            "word_order_in_verse": 5,
+            "word_raw": "لِلْعَالَمِينَ",
+            "plain_text_raw": "لِّلْعَٰلَمِينَ",
+            "root_token_raw": "/علم/",
+            "norm": "للعلمين",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2453,6 +4577,60 @@
         "current_ayah_focus": "কুরআন সমগ্র বিশ্বজগতের জন্য মহা উপদেশ, সরল পথে চলার ইচ্ছা এবং রব্বুল আলামীনের সার্বভৌম ইচ্ছার ওপর সবকিছু নির্ভরশীল হওয়া (আয়াত 27)।",
         "next_ayah_link": "পরবর্তী সূরা আল-ইনফিতারে আকাশ বিদীর্ণ হওয়া ও আমল লেখক সম্মানিত ফেরেশতাদের ভূমিকা।",
         "source": "তাফসীরে মা'আরিফুল কুরআন ও কাশশাফ"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75696,
+          "word_order_in_verse": 1,
+          "word_raw": "إِنْ",
+          "plain_text_raw": "إِنْ",
+          "root_token_raw": "/إن/",
+          "norm": "ان",
+          "match": "none"
+        },
+        {
+          "word_id": 75697,
+          "word_order_in_verse": 2,
+          "word_raw": "هُوَ",
+          "plain_text_raw": "هُوَ",
+          "root_token_raw": "/هو/",
+          "norm": "هو",
+          "match": "none"
+        },
+        {
+          "word_id": 75698,
+          "word_order_in_verse": 3,
+          "word_raw": "إِلَّا",
+          "plain_text_raw": "إِلَّا",
+          "root_token_raw": "/إلا/",
+          "norm": "الا",
+          "match": "none"
+        },
+        {
+          "word_id": 75699,
+          "word_order_in_verse": 4,
+          "word_raw": "ذِكْرٌ",
+          "plain_text_raw": "ذِكْرࣱ",
+          "root_token_raw": "/ذكر/",
+          "norm": "ذكرࣱ",
+          "match": "none"
+        },
+        {
+          "word_id": 75700,
+          "word_order_in_verse": 5,
+          "word_raw": "لِلْعَالَمِينَ",
+          "plain_text_raw": "لِّلْعَٰلَمِينَ",
+          "root_token_raw": "/علم/",
+          "norm": "للعلمين",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 0,
+        "bahouth_total": 5
       }
     },
     {
@@ -2550,8 +4728,64 @@
         1,
         29
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 586,
+        "word_count": 5,
+        "letter_count": 18,
+        "verse_key": "81-28",
+        "text_raw": "لِمَنْ شَاءَ مِنْكُمْ أَنْ يَسْتَقِيمَ"
+      },
+      "bahouth_words": {
+        "verse_key": "81-28",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 75701,
+            "word_order_in_verse": 1,
+            "word_raw": "لِمَنْ",
+            "plain_text_raw": "لِمَن",
+            "root_token_raw": "/مَن/",
+            "norm": "لمن",
+            "match": "none"
+          },
+          {
+            "word_id": 75702,
+            "word_order_in_verse": 2,
+            "word_raw": "شَاءَ",
+            "plain_text_raw": "شَآءَ",
+            "root_token_raw": "/شيأ/",
+            "norm": "شآء",
+            "match": "none"
+          },
+          {
+            "word_id": 75703,
+            "word_order_in_verse": 3,
+            "word_raw": "مِنْكُمْ",
+            "plain_text_raw": "مِنكُمْ",
+            "root_token_raw": "/مِن/",
+            "norm": "منكم",
+            "match": "none"
+          },
+          {
+            "word_id": 75704,
+            "word_order_in_verse": 4,
+            "word_raw": "أَنْ",
+            "plain_text_raw": "أَن",
+            "root_token_raw": "/أن/",
+            "norm": "ان",
+            "match": "none"
+          },
+          {
+            "word_id": 75705,
+            "word_order_in_verse": 5,
+            "word_raw": "يَسْتَقِيمَ",
+            "plain_text_raw": "يَسْتَقِيمَ",
+            "root_token_raw": "/قوم/",
+            "norm": "يستقيم",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2583,6 +4817,60 @@
         "current_ayah_focus": "কুরআন সমগ্র বিশ্বজগতের জন্য মহা উপদেশ, সরল পথে চলার ইচ্ছা এবং রব্বুল আলামীনের সার্বভৌম ইচ্ছার ওপর সবকিছু নির্ভরশীল হওয়া (আয়াত 28)।",
         "next_ayah_link": "পরবর্তী সূরা আল-ইনফিতারে আকাশ বিদীর্ণ হওয়া ও আমল লেখক সম্মানিত ফেরেশতাদের ভূমিকা।",
         "source": "তাফসীরে মা'আরিফুল কুরআন ও কাশশাফ"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75701,
+          "word_order_in_verse": 1,
+          "word_raw": "لِمَنْ",
+          "plain_text_raw": "لِمَن",
+          "root_token_raw": "/مَن/",
+          "norm": "لمن",
+          "match": "none"
+        },
+        {
+          "word_id": 75702,
+          "word_order_in_verse": 2,
+          "word_raw": "شَاءَ",
+          "plain_text_raw": "شَآءَ",
+          "root_token_raw": "/شيأ/",
+          "norm": "شآء",
+          "match": "none"
+        },
+        {
+          "word_id": 75703,
+          "word_order_in_verse": 3,
+          "word_raw": "مِنْكُمْ",
+          "plain_text_raw": "مِنكُمْ",
+          "root_token_raw": "/مِن/",
+          "norm": "منكم",
+          "match": "none"
+        },
+        {
+          "word_id": 75704,
+          "word_order_in_verse": 4,
+          "word_raw": "أَنْ",
+          "plain_text_raw": "أَن",
+          "root_token_raw": "/أن/",
+          "norm": "ان",
+          "match": "none"
+        },
+        {
+          "word_id": 75705,
+          "word_order_in_verse": 5,
+          "word_raw": "يَسْتَقِيمَ",
+          "plain_text_raw": "يَسْتَقِيمَ",
+          "root_token_raw": "/قوم/",
+          "norm": "يستقيم",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 0,
+        "bahouth_total": 5
       }
     },
     {
@@ -2671,8 +4959,91 @@
       "irab_covers": null,
       "shane_nuzul": "*[উৎস: আয়াত ১–২৯-এর যৌথ আলোচনা]*\n\n### আয়াত ১–২৯:\n- **কিয়ামতকে চাক্ষুষ দেখার হাদীস (জামে তিরমিযী ও মুসনাদে আহমাদ):**\n  - ইমাম তিরমিযী ও ইমাম আহমাদ হযরত আব্দুল্লাহ ইবনে উমর (রা.) হতে প্রামাণ্য সনদে বর্ণনা করেন: রাসুলুল্লাহ ﷺ ইরশاد করেছেন:\n  «مَنْ سَرَّهُ أَنْ يَنْظُرَ إِلَى يَوْمِ الْقِيَامَةِ كَأَنَّهُ رَأْيَ عَيْنٍ، فَلْيَقْرَأْ: ﴿إِذَا الشَّمْسُ كُوِّرَتْ﴾، وَ﴿إِذَا السَّمَاءُ انْفَطَرَتْ﴾، وَ﴿إِذَا السَّمَاءُ انْشَقَّتْ﴾»\n  *অনুবাদ:* \"যে ব্যক্তি কিয়ামতের বিভীষিকাময় রূপ এমনভাবে দেখতে পছন্দ করে যেন সে নিজের চোখে তা সরাসরি প্রত্যক্ষ করছে, সে যেন পাঠ করে: 'ইযাশ-শামসু কুওবিরাত' (সূরা তাকবীর), 'ইযাস-সামাউনফাত্বারাত' (সূরা ইনফিতার) এবং 'ইযাস-সামাউনশাক্ক্বাত' (সূরা ইনশিক্বাক্ব)।\"\n  [জামে তিরমিযী: ৩৩৩৩, সনদ হাসান; মুসনাদে আহমাদ: ২/২৭]।\n\n---\n\n- **আয়াত ২৯-এর শানে নুযূল (আবু জাহলের দাম্ভিকতা খণ্ডন):**\n  - ইমাম ইবনে জারীর তাবারী ও ইবনে আবি হাতিম সুলাইমান ইবনে ইয়াসার (রহ.) হতে বর্ণনা করেন: যখন ২৮ নম্বর আয়াত ﴿لِمَنْ شَاءَ مِنْكُمْ أَنْ يَسْتَقِيمَ﴾ অবতীর্ণ হয়, তখন আবু জাহল কুরাইশদের মজলিসে দাম্ভিক সুরে বলল: \"বিষয়টি তো আমাদেরই হাতে ছেড়ে দেওয়া হয়েছে! যদি আমরা চাই তবে মুহাম্মদকে অনুসরণ করে সঠিক পথে চলব, আর যদি না চাই তবে চলব না।\" তার এই কাফিরসুলভ ঔদ্ধত্য ও স্বৈরাচারী ধারণা খণ্ডন করে আল্লাহ তা‘আলা সাথে সাথে অবতীর্ণ করেন:\n  ﴿وَمَا تَشَاءُونَ إِلَّا أَنْ يَشَاءَ اللَّهُ رَبُّ الْعَالَمِينَ﴾\n  *অনুবাদ:* \"তোমরা কোনো ইচ্ছাই পোষণ করতে পারবে না, যতক্ষণ না নিখিল জাহানের প্রতিপালক আল্লাহ ইচ্ছা করেন!\"\n  [তাফসীরে তাবারী: ২৪/২৫৬; তাফসীরে ইবনে কাসীর: ৮/৩৩৪]।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 586,
+        "word_count": 8,
+        "letter_count": 32,
+        "verse_key": "81-29",
+        "text_raw": "وَمَا تَشَاءُونَ إِلَّا أَنْ يَشَاءَ اللَّهُ رَبُّ الْعَالَمِينَ"
+      },
+      "bahouth_words": {
+        "verse_key": "81-29",
+        "word_count": 8,
+        "words": [
+          {
+            "word_id": 75706,
+            "word_order_in_verse": 1,
+            "word_raw": "وَمَا",
+            "plain_text_raw": "وَمَا",
+            "root_token_raw": "/ما/",
+            "norm": "وما",
+            "match": "none"
+          },
+          {
+            "word_id": 75707,
+            "word_order_in_verse": 2,
+            "word_raw": "تَشَاءُونَ",
+            "plain_text_raw": "تَشَآءُونَ",
+            "root_token_raw": "/شيأ/",
+            "norm": "تشآءون",
+            "match": "none"
+          },
+          {
+            "word_id": 75708,
+            "word_order_in_verse": 3,
+            "word_raw": "إِلَّا",
+            "plain_text_raw": "إِلَّآ",
+            "root_token_raw": "/إلا/",
+            "norm": "الآ",
+            "match": "none"
+          },
+          {
+            "word_id": 75709,
+            "word_order_in_verse": 4,
+            "word_raw": "أَنْ",
+            "plain_text_raw": "أَن",
+            "root_token_raw": "/أن/",
+            "norm": "ان",
+            "match": "none"
+          },
+          {
+            "word_id": 75710,
+            "word_order_in_verse": 5,
+            "word_raw": "يَشَاءَ",
+            "plain_text_raw": "يَشَآءَ",
+            "root_token_raw": "/شيأ/",
+            "norm": "يشآء",
+            "match": "none"
+          },
+          {
+            "word_id": 75711,
+            "word_order_in_verse": 6,
+            "word_raw": "اللَّهُ",
+            "plain_text_raw": "ٱللَّهُ",
+            "root_token_raw": "/أله/",
+            "norm": "الله",
+            "match": "none"
+          },
+          {
+            "word_id": 75712,
+            "word_order_in_verse": 7,
+            "word_raw": "رَبُّ",
+            "plain_text_raw": "رَبُّ",
+            "root_token_raw": "/ربب/",
+            "norm": "رب",
+            "match": "none"
+          },
+          {
+            "word_id": 75713,
+            "word_order_in_verse": 8,
+            "word_raw": "الْعَالَمِينَ",
+            "plain_text_raw": "ٱلْعَٰلَمِينَ",
+            "root_token_raw": "/علم/",
+            "norm": "العلمين",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2711,6 +5082,87 @@
         "current_ayah_focus": "কুরআন সমগ্র বিশ্বজগতের জন্য মহা উপদেশ, সরল পথে চলার ইচ্ছা এবং রব্বুল আলামীনের সার্বভৌম ইচ্ছার ওপর সবকিছু নির্ভরশীল হওয়া (আয়াত 29)।",
         "next_ayah_link": "পরবর্তী সূরা আল-ইনফিতারে আকাশ বিদীর্ণ হওয়া ও আমল লেখক সম্মানিত ফেরেশতাদের ভূমিকা।",
         "source": "তাফসীরে মা'আরিফুল কুরআন ও কাশশাফ"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75706,
+          "word_order_in_verse": 1,
+          "word_raw": "وَمَا",
+          "plain_text_raw": "وَمَا",
+          "root_token_raw": "/ما/",
+          "norm": "وما",
+          "match": "none"
+        },
+        {
+          "word_id": 75707,
+          "word_order_in_verse": 2,
+          "word_raw": "تَشَاءُونَ",
+          "plain_text_raw": "تَشَآءُونَ",
+          "root_token_raw": "/شيأ/",
+          "norm": "تشآءون",
+          "match": "none"
+        },
+        {
+          "word_id": 75708,
+          "word_order_in_verse": 3,
+          "word_raw": "إِلَّا",
+          "plain_text_raw": "إِلَّآ",
+          "root_token_raw": "/إلا/",
+          "norm": "الآ",
+          "match": "none"
+        },
+        {
+          "word_id": 75709,
+          "word_order_in_verse": 4,
+          "word_raw": "أَنْ",
+          "plain_text_raw": "أَن",
+          "root_token_raw": "/أن/",
+          "norm": "ان",
+          "match": "none"
+        },
+        {
+          "word_id": 75710,
+          "word_order_in_verse": 5,
+          "word_raw": "يَشَاءَ",
+          "plain_text_raw": "يَشَآءَ",
+          "root_token_raw": "/شيأ/",
+          "norm": "يشآء",
+          "match": "none"
+        },
+        {
+          "word_id": 75711,
+          "word_order_in_verse": 6,
+          "word_raw": "اللَّهُ",
+          "plain_text_raw": "ٱللَّهُ",
+          "root_token_raw": "/أله/",
+          "norm": "الله",
+          "match": "none"
+        },
+        {
+          "word_id": 75712,
+          "word_order_in_verse": 7,
+          "word_raw": "رَبُّ",
+          "plain_text_raw": "رَبُّ",
+          "root_token_raw": "/ربب/",
+          "norm": "رب",
+          "match": "none"
+        },
+        {
+          "word_id": 75713,
+          "word_order_in_verse": 8,
+          "word_raw": "الْعَالَمِينَ",
+          "plain_text_raw": "ٱلْعَٰلَمِينَ",
+          "root_token_raw": "/علم/",
+          "norm": "العلمين",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 8,
+        "site_total": 0,
+        "bahouth_total": 8
       }
     }
   ],
@@ -2724,7 +5176,7 @@
     "irab_full": {
       "sec_id": 3,
       "title": "ই'রাব ও নাহবী বিশ্লেষণ",
-      "content": "### আয়াত ১: ﴿بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ إِذَا ٱلشَّمْسُ كُوِّرَتْ﴾\n- **ই'রাব ও ব্যাকরণ:** إِذَا: ظرف لما يستقبل من الزمان خافض لشرطه منصوب بجوابه مبني على السكون. الشَّمْسُ: نائب فاعل لفعل محذوف يفسره ما بعده تقديره كورت مرفوع بالضمة الظاهرة. كُوِّرَتْ: فعل ماض مبني للمجهول مبني على الفتح، والتاء للتأنيث، ونائب الفاعل ضمير مستتر تقديره هي والجملة مفسرة لا محل لها.\n\n### আয়াত ২: ﴿وَإِذَا ٱلنُّجُومُ ٱنكَدَرَتْ﴾\n- **ই'রাব ও ব্যাকরণ:** وَإِذَا النُّجُومُ انْكَدَرَتْ: معطوفة على الآية الأولى، 'النجوم' فاعل لفعل محذوف يفسره انكدرت مرفوع بالضمة، و'انكدرت' ماض مبني على الفتح والتاء للتأنيث.\n\n### আয়াত ৩: ﴿وَإِذَا ٱلْجِبَالُ سُيِّرَتْ﴾\n- **ই'রাব ও ব্যাকরণ:** وَإِذَا الْجِبَالُ سُيِّرَتْ: معطوفة، 'الجبال' نائب فاعل لفعل محذوف يفسره سيرت مرفوع بالضمة.\n\n### আয়াত ৪: ﴿وَإِذَا ٱلْعِشَارُ عُطِّلَتْ﴾\n- **ই'রাব ও ব্যাকরণ:** وَإِذَا الْعِشَارُ عُطِّلَتْ: معطوفة، 'العشار' نائب فاعل لفعل محذوف يفسره عطلت مرفوع بالضمة.\n\n### আয়াত ৫: ﴿وَإِذَا ٱلْوُحُوشُ حُشِرَتْ﴾\n- **ই'রাব ও ব্যাকরণ:** وَإِذَا الْوُحُوشُ حُشِرَتْ: معطوفة، 'الوحوش' نائب فاعل لفعل محذوف يفسره حشرت مرفوع بالضمة.\n\n### আয়াত ৬: ﴿وَإِذَا ٱلْبِحَارُ سُجِّرَتْ﴾\n- **ই'রাব ও ব্যাকরণ:** وَإِذَا الْبِحَارُ سُجِّرَتْ: معطوفة، 'البحار' نائب فاعل لفعل محذوف يفسره سجرت مرفوع بالضمة.\n\n### আয়াত ৭: ﴿وَإِذَا ٱلنُّفُوسُ زُوِّجَتْ﴾\n- **ই'রাব ও ব্যাকরণ:** وَإِذَا النُّفُوسُ زُوِّجَتْ: معطوفة، 'النفوس' نائب فاعل لفعل محذوف يفسره زوجت مرفوع بالضمة.\n\n### আয়াত ৮: ﴿وَإِذَا ٱلْمَوْءُۥدَةُ سُئِلَتْ﴾\n- **ই'রাব ও ব্যাকরণ:** وَإِذَا الْمَوْءُودَةُ سُئِلَتْ: معطوفة، 'الموءودة' نائب فاعل لفعل محذوف يفسره سئلت مرفوع بالضمة.\n\n### আয়াত ৯: ﴿بِأَىِّ ذَنۢبٍ قُتِلَتْ﴾\n- **ই'রাব ও ব্যাকরণ:** بِأَيِّ: الباء حرف جر، 'أي' اسم استفهام مجرور متعلق بقتلت. ذَنْبٍ: مضاف إليه مجرور بالكسرة. قُتِلَتْ: فعل ماض مبني للمجهول والتاء للتأنيث ونائب الفاعل مستتر وجملة الاستفهام في محل نصب سدت مسد مفعولي سئلت.\n\n### আয়াত ১০: ﴿وَإِذَا ٱلصُّحُفُ نُشِرَتْ﴾\n- **ই'রাব ও ব্যাকরণ:** وَإِذَا الصُّحُفُ نُشِرَتْ: معطوفة، 'الصحف' نائب فاعل لفعل محذوف يفسره نشرت مرفوع بالضمة.\n\n### আয়াত ১১: ﴿وَإِذَا ٱلسَّمَآءُ كُشِطَتْ﴾\n- **ই'রাব ও ব্যাকরণ:** وَإِذَا السَّمَاءُ كُشِطَتْ: معطوفة، 'السماء' نائب فاعل لفعل محذوف يفسره كشطت مرفوع بالضمة.\n\n### আয়াত ১২: ﴿وَإِذَا ٱلْجَحِيمُ سُعِّرَتْ﴾\n- **ই'রাব ও ব্যাকরণ:** وَإِذَا الْجَحِيمُ سُعِّرَتْ: معطوفة، 'الجحيم' نائب فاعل لفعل محذوف يفسره سعرت مرفوع بالضمة.\n\n### আয়াত ১৩: ﴿وَإِذَا ٱلْجَنَّةُ أُزْلِفَتْ﴾\n- **ই'রাব ও ব্যাকরণ:** وَإِذَا الْجَنَّةُ أُزْلِفَتْ: معطوفة، 'الجنة' نائب فاعل لفعل محذوف يفسره أزلفت مرفوع بالضمة.\n\n### আয়াত ১৪: ﴿عَلِمَتْ نَفْسٌ مَّآ أَحْضَرَتْ﴾\n- **ই'রাব ও ব্যাকরণ:** عَلِمَتْ: فعل ماض مبني على الفتح، والتاء للتأنيث (وهو جواب إذا الأولى وما عطف عليها). نَفْسٌ: فاعل مرفوع بالضمة وسوّغ التنكير إفادة العموم. مَا: اسم موصول مبني في محل نصب مفعول به لعلمت. أَحْضَرَتْ: فعل ماض والتاء للتأنيث والفاعل مستتر والصلة لا محل لها.\n\n### আয়াত ১৫: ﴿فَلَآ أُقْسِمُ بِٱلْخُنَّسِ﴾\n- **ই'রাব ও ব্যাকরণ:** فَلَا: الفاء استئنافية، 'لا' زائدة لتأكيد القسم أو نافية. أُقْسِمُ: مضارع مرفوع والفاعل مستتر وجوباً تقديره أنا. بِالْخُنَّسِ: جار ومجرور متعلق بأقسم.\n\n### আয়াত ১৬: ﴿ٱلْجَوَارِ ٱلْكُنَّسِ﴾\n- **ই'রাব ও ব্যাকরণ:** الْجَوَارِ: نعت للخنس مجرور بالكسرة المقدرة على الياء المحذوفة للتعويض بالتنوين. الْكُنَّسِ: نعت ثان للخنس مجرور بالكسرة الظاهرة.\n\n### আয়াত ১৭: ﴿وَٱلَّيْلِ إِذَا عَسْعَسَ﴾\n- **ই'রাব ও ব্যাকরণ:** وَاللَّيْلِ: الواو حرف عطف أو قسم، معطوف مجرور. إِذَا: ظرف زمان لما يستقبل متعلق بالقسم أو بمحذوف حال. عَسْعَسَ: فعل ماض والفاعل مستتر والجملة في محل جر مضاف إليه.\n\n### আয়াত ১৮: ﴿وَٱلصُّبْحِ إِذَا تَنَفَّسَ﴾\n- **ই'রাব ও ব্যাকরণ:** وَالصُّبْحِ: معطوف مجرور. إِذَا: ظرف زمان متعلق بمحذوف حال. تَنَفَّسَ: فعل ماض والفاعل مستتر والجملة مضاف إليها.\n\n### আয়াত ১৯: ﴿إِنَّهُۥ لَقَوْلُ رَسُولٍ كَرِيمٍ﴾\n- **ই'রাব ও ব্যাকরণ:** إِنَّهُ: حرف توكيد ونصب والهاء اسمها (وهذا جواب القسم). لَقَوْلُ: اللام المزحلقة للتوكيد، 'قول' خبر إن مرفوع بالضمة وهو مضاف. رَسُولٍ: مضاف إليه مجرور (وهو جبريل عليه السلام). كَرِيمٍ: نعت لرسول مجرور بالكسرة.\n\n### আয়াত ২০: ﴿ذِى قُوَّةٍ عِندَ ذِى ٱلْعَرْشِ مَكِينٍ﴾\n- **ই'রাব ও ব্যাকরণ:** ذِي: نعت ثان لرسول مجرور بالياء لأنه من الأسماء الخمسة وهو مضاف. قُوَّةٍ: مضاف إليه مجرور. عِنْدَ: ظرف مكان منصوب متعلق بمكين. ذِي الْعَرْشِ: مضاف إليه ومضاف إليه. مَكِينٍ: نعت ثالث لرسول مجرور بالكسرة الظاهرة.\n\n### আয়াত ২১: ﴿مُّطَاعٍ ثَمَّ أَمِينٍ﴾\n- **ই'রাব ও ব্যাকরণ:** مُطَاعٍ: نعت رابع مجرور بالكسرة. ثَمَّ: ظرف مكان مبني على الفتح في محل نصب متعلق بمطاع. أَمِينٍ: نعت خامس مجرور بالكسرة.\n\n### আয়াত ২২: ﴿وَمَا صَاحِبُكُم بِمَجْنُونٍ﴾\n- **ই'রাব ও ব্যাকরণ:** وَمَا: الواو استئنافية أو عاطفة، 'ما' نافية حجازية أو تميمية. صَاحِبُكُمْ: اسم ما مرفوع بالضمة والكاف مضاف إليه. بِمَجْنُونٍ: الباء حرف جر زائد لتأكيد النفي، 'مجنون' اسم مجرور لفظاً منصوب محلاً خبر ما.\n\n### আয়াত ২৩: ﴿وَلَقَدْ رَءَاهُ بِٱلْأُفُقِ ٱلْمُبِينِ﴾\n- **ই'রাব ও ব্যাকরণ:** وَلَقَدْ: الواو للقسم، اللام واقعة في جواب قسم محذوف، 'قد' حرف تحقيق. رَآهُ: فعل ماض مبني على الفتح المقدر والفاعل مستتر يعود على النبي ﷺ والهاء مفعول به يعود على جبريل عليه السلام. بِالْأُفُقِ: جار ومجرور متعلق برآه. الْمُبِينِ: نعت للأفق مجرور بالكسرة.\n\n### আয়াত ২৪: ﴿وَمَا هُوَ عَلَى ٱلْغَيْبِ بِضَنِينٍ﴾\n- **ই'রাব ও ব্যাকরণ:** وَمَا: الواو عاطفة، 'ما' نافية. هُوَ: ضمير منفصل مبتدأ أو اسم ما. عَلَى الْغَيْبِ: متعلق بضنين. بِضَنِينٍ: الباء زائدة، 'ضنين' خبر ما مجرور لفظاً منصوب محلاً بالكسرة (أي ليس ببخيل في تبليغ الوحي).\n\n### আয়াত ২৫: ﴿وَمَا هُوَ بِقَوْلِ شَيْطَـٰنٍ رَّجِيمٍ﴾\n- **ই'রাব ও ব্যাকরণ:** وَمَا هُوَ بِقَوْلِ: معطوفة وإعرابها مطابق للآية السابقه. شَيْطَانٍ: مضاف إليه مجرور. رَجِيمٍ: نعت لشيطان مجرور بالكسرة.\n\n### আয়াত ২৬: ﴿فَأَيْنَ تَذْهَبُونَ﴾\n- **ই'রাব ও ব্যাকরণ:** فَأَيْنَ: الفاء استئنافية فصيحة، 'أين' اسم استفهام مبني على الفتح في محل نصب ظرف مكان متعلق بتذهبون. تَذْهَبُونَ: مضارع مرفوع بثبوت النون والواو فاعل والجملة مستأنفة للتعجيب والإنكار.\n\n### আয়াত ২৭: ﴿إِنْ هُوَ إِلَّا ذِكْرٌ لِّلْعَـٰلَمِينَ﴾\n- **ই'রাব ও ব্যাকরণ:** إِنْ: حرف نفي بمعنى ما. هُوَ: ضمير منفصل مبتدأ. إِلَّا: أداة حصر ملغاة. ذِكْرٌ: خبر المبتدأ مرفوع بالضمة. لِلْعَالَمِينَ: جار ومجرور متعلق بنعت لذكر.\n\n### আয়াত ২৮: ﴿لِمَن شَآءَ مِنكُمْ أَن يَسْتَقِيمَ﴾\n- **ই'রাব ও ব্যাকরণ:** لِمَنْ: اللام حرف جر، 'من' اسم موصول بدل من العالمين أو متعلق بذكر. شَاءَ: ماض مبني على الفتح والفاعل مستتر. مِنْكُمْ: متعلق بمحذوف حال من فاعل شاء. أَنْ: حرف مصدري ونصب. يَسْتَقِيمَ: مضارع منصوب بالفتحة والفاعل مستتر والمصدر المؤول 'أن يستقيم' في محل نصب مفعول به لشaction.\n\n### আয়াত ২৯: ﴿وَمَا تَشَآءُونَ إِلَّآ أَن يَشَآءَ ٱللَّهُ رَبُّ ٱلْعَـٰلَمِينَ﴾\n- **ই'রাব ও ব্যাকরণ:** وَمَا: الواو استئنافية، 'ما' نافية. تَشَاءُونَ: مضارع مرفوع بثبوت النون والواو فاعل. إِلَّا: أداة حصر. أَنْ: مصدرية ناصبة. يَشَاءَ: مضارع منصوب بالفتحة. اللَّهُ: فاعل مرفوع بالضمة والمصدر المؤول في محل نصب مفعول مطلق أو حال أي إلا بمشيئة الله. رَبُّ: بدل من اسم الجلالة أو نعت مرفوع. الْعَالَمِينَ: مضاف إليه مجرور بالياء."
+      "content": "### আয়াত ১: \"بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ إِذَا ٱلشَّمْسُ كُوِّرَتْ﴾\n- **ই'রাব ও ব্যাকরণ:** إِذَا: ظرف لما يستقبل من الزمان خافض لشرطه منصوب بجوابه مبني على السكون. الشَّمْسُ: نائب فاعل لفعل محذوف يفسره ما بعده تقديره كورت مرفوع بالضمة الظاهرة. كُوِّرَتْ: فعل ماض مبني للمجهول مبني على الفتح، والتاء للتأنيث، ونائب الفاعل ضمير مستتر تقديره هي والجملة مفسرة لا محل لها.\n\n### আয়াত ২: ﴿وَإِذَا ٱلنُّجُومُ ٱنكَدَرَتْ﴾\n- **ই'রাব ও ব্যাকরণ:** وَإِذَا النُّجُومُ انْكَدَرَتْ: معطوفة على الآية الأولى، 'النجوم' فاعل لفعل محذوف يفسره انكدرت مرفوع بالضمة، و'انكدرت' ماض مبني على الفتح والتاء للتأنيث.\n\n### আয়াত ৩: ﴿وَإِذَا ٱلْجِبَالُ سُيِّرَتْ﴾\n- **ই'রাব ও ব্যাকরণ:** وَإِذَا الْجِبَالُ سُيِّرَتْ: معطوفة، 'الجبال' نائب فاعل لفعل محذوف يفسره سيرت مرفوع بالضمة.\n\n### আয়াত ৪: ﴿وَإِذَا ٱلْعِشَارُ عُطِّلَتْ﴾\n- **ই'রাব ও ব্যাকরণ:** وَإِذَا الْعِشَارُ عُطِّلَتْ: معطوفة، 'العشار' نائب فاعل لفعل محذوف يفسره عطلت مرفوع بالضمة.\n\n### আয়াত ৫: ﴿وَإِذَا ٱلْوُحُوشُ حُشِرَتْ﴾\n- **ই'রাব ও ব্যাকরণ:** وَإِذَا الْوُحُوشُ حُشِرَتْ: معطوفة، 'الوحوش' نائب فاعل لفعل محذوف يفسره حشرت مرفوع بالضمة.\n\n### আয়াত ৬: ﴿وَإِذَا ٱلْبِحَارُ سُجِّرَتْ﴾\n- **ই'রাব ও ব্যাকরণ:** وَإِذَا الْبِحَارُ سُجِّرَتْ: معطوفة، 'البحار' نائب فاعل لفعل محذوف يفسره سجرت مرفوع بالضمة.\n\n### আয়াত ৭: ﴿وَإِذَا ٱلنُّفُوسُ زُوِّجَتْ﴾\n- **ই'রাব ও ব্যাকরণ:** وَإِذَا النُّفُوسُ زُوِّجَتْ: معطوفة، 'النفوس' نائب فاعل لفعل محذوف يفسره زوجت مرفوع بالضمة.\n\n### আয়াত ৮: ﴿وَإِذَا ٱلْمَوْءُۥدَةُ سُئِلَتْ﴾\n- **ই'রাব ও ব্যাকরণ:** وَإِذَا الْمَوْءُودَةُ سُئِلَتْ: معطوفة، 'الموءودة' نائب فاعل لفعل محذوف يفسره سئلت مرفوع بالضمة.\n\n### আয়াত ৯: ﴿بِأَىِّ ذَنۢبٍ قُتِلَتْ﴾\n- **ই'রাব ও ব্যাকরণ:** بِأَيِّ: الباء حرف جر، 'أي' اسم استفهام مجرور متعلق بقتلت. ذَنْبٍ: مضاف إليه مجرور بالكسرة. قُتِلَتْ: فعل ماض مبني للمجهول والتاء للتأنيث ونائب الفاعل مستتر وجملة الاستفهام في محل نصب سدت مسد مفعولي سئلت.\n\n### আয়াত ১০: ﴿وَإِذَا ٱلصُّحُفُ نُشِرَتْ﴾\n- **ই'রাব ও ব্যাকরণ:** وَإِذَا الصُّحُفُ نُشِرَتْ: معطوفة، 'الصحف' نائب فاعل لفعل محذوف يفسره نشرت مرفوع بالضمة.\n\n### আয়াত ১১: ﴿وَإِذَا ٱلسَّمَآءُ كُشِطَتْ﴾\n- **ই'রাব ও ব্যাকরণ:** وَإِذَا السَّمَاءُ كُشِطَتْ: معطوفة، 'السماء' نائب فاعل لفعل محذوف يفسره كشطت مرفوع بالضمة.\n\n### আয়াত ১২: ﴿وَإِذَا ٱلْجَحِيمُ سُعِّرَتْ﴾\n- **ই'রাব ও ব্যাকরণ:** وَإِذَا الْجَحِيمُ سُعِّرَتْ: معطوفة، 'الجحيم' نائب فاعل لفعل محذوف يفسره سعرت مرفوع بالضمة.\n\n### আয়াত ১৩: ﴿وَإِذَا ٱلْجَنَّةُ أُزْلِفَتْ﴾\n- **ই'রাব ও ব্যাকরণ:** وَإِذَا الْجَنَّةُ أُزْلِفَتْ: معطوفة، 'الجنة' نائب فاعل لفعل محذوف يفسره أزلفت مرفوع بالضمة.\n\n### আয়াত ১৪: ﴿عَلِمَتْ نَفْسٌ مَّآ أَحْضَرَتْ﴾\n- **ই'রাব ও ব্যাকরণ:** عَلِمَتْ: فعل ماض مبني على الفتح، والتاء للتأنيث (وهو جواب إذا الأولى وما عطف عليها). نَفْسٌ: فاعل مرفوع بالضمة وسوّغ التنكير إفادة العموم. مَا: اسم موصول مبني في محل نصب مفعول به لعلمت. أَحْضَرَتْ: فعل ماض والتاء للتأنيث والفاعل مستتر والصلة لا محل لها.\n\n### আয়াত ১৫: ﴿فَلَآ أُقْسِمُ بِٱلْخُنَّسِ﴾\n- **ই'রাব ও ব্যাকরণ:** فَلَا: الفاء استئنافية، 'لا' زائدة لتأكيد القسم أو نافية. أُقْسِمُ: مضارع مرفوع والفاعل مستتر وجوباً تقديره أنا. بِالْخُنَّسِ: جار ومجرور متعلق بأقسم.\n\n### আয়াত ১৬: ﴿ٱلْجَوَارِ ٱلْكُنَّسِ﴾\n- **ই'রাব ও ব্যাকরণ:** الْجَوَارِ: نعت للخنس مجرور بالكسرة المقدرة على الياء المحذوفة للتعويض بالتنوين. الْكُنَّسِ: نعت ثان للخنس مجرور بالكسرة الظاهرة.\n\n### আয়াত ১৭: ﴿وَٱلَّيْلِ إِذَا عَسْعَسَ﴾\n- **ই'রাব ও ব্যাকরণ:** وَاللَّيْلِ: الواو حرف عطف أو قسم، معطوف مجرور. إِذَا: ظرف زمان لما يستقبل متعلق بالقسم أو بمحذوف حال. عَسْعَسَ: فعل ماض والفاعل مستتر والجملة في محل جر مضاف إليه.\n\n### আয়াত ১৮: ﴿وَٱلصُّبْحِ إِذَا تَنَفَّسَ﴾\n- **ই'রাব ও ব্যাকরণ:** وَالصُّبْحِ: معطوف مجرور. إِذَا: ظرف زمان متعلق بمحذوف حال. تَنَفَّسَ: فعل ماض والفاعل مستتر والجملة مضاف إليها.\n\n### আয়াত ১৯: ﴿إِنَّهُۥ لَقَوْلُ رَسُولٍ كَرِيمٍ﴾\n- **ই'রাব ও ব্যাকরণ:** إِنَّهُ: حرف توكيد ونصب والهاء اسمها (وهذا جواب القسم). لَقَوْلُ: اللام المزحلقة للتوكيد، 'قول' خبر إن مرفوع بالضمة وهو مضاف. رَسُولٍ: مضاف إليه مجرور (وهو جبريل عليه السلام). كَرِيمٍ: نعت لرسول مجرور بالكسرة.\n\n### আয়াত ২০: ﴿ذِى قُوَّةٍ عِندَ ذِى ٱلْعَرْشِ مَكِينٍ﴾\n- **ই'রাব ও ব্যাকরণ:** ذِي: نعت ثان لرسول مجرور بالياء لأنه من الأسماء الخمسة وهو مضاف. قُوَّةٍ: مضاف إليه مجرور. عِنْدَ: ظرف مكان منصوب متعلق بمكين. ذِي الْعَرْشِ: مضاف إليه ومضاف إليه. مَكِينٍ: نعت ثالث لرسول مجرور بالكسرة الظاهرة.\n\n### আয়াত ২১: ﴿مُّطَاعٍ ثَمَّ أَمِينٍ﴾\n- **ই'রাব ও ব্যাকরণ:** مُطَاعٍ: نعت رابع مجرور بالكسرة. ثَمَّ: ظرف مكان مبني على الفتح في محل نصب متعلق بمطاع. أَمِينٍ: نعت خامس مجرور بالكسرة.\n\n### আয়াত ২২: ﴿وَمَا صَاحِبُكُم بِمَجْنُونٍ﴾\n- **ই'রাব ও ব্যাকরণ:** وَمَا: الواو استئنافية أو عاطفة، 'ما' نافية حجازية أو تميمية. صَاحِبُكُمْ: اسم ما مرفوع بالضمة والكاف مضاف إليه. بِمَجْنُونٍ: الباء حرف جر زائد لتأكيد النفي، 'مجنون' اسم مجرور لفظاً منصوب محلاً خبر ما.\n\n### আয়াত ২৩: ﴿وَلَقَدْ رَءَاهُ بِٱلْأُفُقِ ٱلْمُبِينِ﴾\n- **ই'রাব ও ব্যাকরণ:** وَلَقَدْ: الواو للقسم، اللام واقعة في جواب قسم محذوف، 'قد' حرف تحقيق. رَآهُ: فعل ماض مبني على الفتح المقدر والفاعل مستتر يعود على النبي ﷺ والهاء مفعول به يعود على جبريل عليه السلام. بِالْأُفُقِ: جار ومجرور متعلق برآه. الْمُبِينِ: نعت للأفق مجرور بالكسرة.\n\n### আয়াত ২৪: ﴿وَمَا هُوَ عَلَى ٱلْغَيْبِ بِضَنِينٍ﴾\n- **ই'রাব ও ব্যাকরণ:** وَمَا: الواو عاطفة، 'ما' نافية. هُوَ: ضمير منفصل مبتدأ أو اسم ما. عَلَى الْغَيْبِ: متعلق بضنين. بِضَنِينٍ: الباء زائدة، 'ضنين' خبر ما مجرور لفظاً منصوب محلاً بالكسرة (أي ليس ببخيل في تبليغ الوحي).\n\n### আয়াত ২৫: ﴿وَمَا هُوَ بِقَوْلِ شَيْطَـٰنٍ رَّجِيمٍ﴾\n- **ই'রাব ও ব্যাকরণ:** وَمَا هُوَ بِقَوْلِ: معطوفة وإعرابها مطابق للآية السابقه. شَيْطَانٍ: مضاف إليه مجرور. رَجِيمٍ: نعت لشيطان مجرور بالكسرة.\n\n### আয়াত ২৬: ﴿فَأَيْنَ تَذْهَبُونَ﴾\n- **ই'রাব ও ব্যাকরণ:** فَأَيْنَ: الفاء استئنافية فصيحة، 'أين' اسم استفهام مبني على الفتح في محل نصب ظرف مكان متعلق بتذهبون. تَذْهَبُونَ: مضارع مرفوع بثبوت النون والواو فاعل والجملة مستأنفة للتعجيب والإنكار.\n\n### আয়াত ২৭: ﴿إِنْ هُوَ إِلَّا ذِكْرٌ لِّلْعَـٰلَمِينَ﴾\n- **ই'রাব ও ব্যাকরণ:** إِنْ: حرف نفي بمعنى ما. هُوَ: ضمير منفصل مبتدأ. إِلَّا: أداة حصر ملغاة. ذِكْرٌ: خبر المبتدأ مرفوع بالضمة. لِلْعَالَمِينَ: جار ومجرور متعلق بنعت لذكر.\n\n### আয়াত ২৮: ﴿لِمَن شَآءَ مِنكُمْ أَن يَسْتَقِيمَ﴾\n- **ই'রাব ও ব্যাকরণ:** لِمَنْ: اللام حرف جر، 'من' اسم موصول بدل من العالمين أو متعلق بذكر. شَاءَ: ماض مبني على الفتح والفاعل مستتر. مِنْكُمْ: متعلق بمحذوف حال من فاعل شاء. أَنْ: حرف مصدري ونصب. يَسْتَقِيمَ: مضارع منصوب بالفتحة والفاعل مستتر والمصدر المؤول 'أن يستقيم' في محل نصب مفعول به لشaction.\n\n### আয়াত ২৯: ﴿وَمَا تَشَآءُونَ إِلَّآ أَن يَشَآءَ ٱللَّهُ رَبُّ ٱلْعَـٰلَمِينَ﴾\n- **ই'রাব ও ব্যাকরণ:** وَمَا: الواو استئنافية، 'ما' نافية. تَشَاءُونَ: مضارع مرفوع بثبوت النون والواو فاعل. إِلَّا: أداة حصر. أَنْ: مصدرية ناصبة. يَشَاءَ: مضارع منصوب بالفتحة. اللَّهُ: فاعل مرفوع بالضمة والمصدر المؤول في محل نصب مفعول مطلق أو حال أي إلا بمشيئة الله. رَبُّ: بدل من اسم الجلالة أو نعت مرفوع. الْعَالَمِينَ: مضاف إليه مجرور بالياء."
     },
     "qiraat_full": {
       "sec_id": 4,
@@ -3468,21 +5920,21 @@
     "tafsir_comparative": {
       "sec_id": 5,
       "title": "তাফসীর-স্তর: **কে কী বলেছেন** (বর্ণনা ও তুলনা, রায় নয়)",
-      "content": "### ক. জালালাইন (`turath:12876`)\n- **আয়াত ১–১৪:** «إِذَا الشَّمْسُ كُوِّرَتْ» لُفَّتْ وَذَهَبَ ضَوْؤُهَا «وَإِذَا النُّجُومُ انْكَدَرَتْ» تَسَاقَطَتْ وَأَظْلَمَتْ «وَإِذَا الْجِبَالُ سُيِّرَتْ» ذُهِبَ بِهَا فِي الْهَوَاءِ هَبَاءً «وَإِذَا الْعِشَارُ» النُّوقُ الْحَوَامِلُ عَشَرَةَ أَشْهُرٍ، أَنْفَسُ أَمْوَالِ الْعَرَبِ «عُطِّلَتْ» تُرِكَتْ بِلَا رَاعٍ لِاشْتِغَالِ كُلٍّ بِنَفْسِهِ «وَإِذَا الْوُحُوشُ حُشِرَتْ» جُمِعَتْ لِيُقْتَصَّ لِبَعْضِهَا مِنْ بَعْضٍ ثُمَّ تُصْبِحُ تُرَابًا «وَإِذَا الْبِحَارُ سُجِّرَتْ» أُوقِدَتْ فَصَارَتْ نَارًا تَتَّقِدُ «وَإِذَا النُّفُوسُ زُوِّجَتْ» قُرِنَ كُلُّ صَالِحٍ بِصَالِحٍ فِي الْجَنَّةِ وَكُلُّ طَالِحٍ بِطَالِحٍ فِي النَّارِ «وَإِذَا الْمَوْءُودَةُ» الْجَارِيَةُ تُدْفَنُ حَيَّةً خَوْفَ الْعَارِ «سُئِلَتْ بِأَيِّ ذَنْبٍ قُتِلَتْ» تَوْبِيخًا لِقَاتِلِهَا «وَإِذَا الصُّحُفُ نُشِرَتْ» فُتِحَتْ لِلْحِسَابِ «وَإِذَا السَّمَاءُ كُشِطَتْ» قُلِعَتْ كَمَا يُقْلَعُ السَّقْفُ «وَإِذَا الْجَحِيمُ سُعِّرَتْ» أُوقِدَتْ إِيقَادًا شَدِيدًا «وَإِذَا الْجَنَّةُ أُزْلِفَتْ» قُرِّبَتْ لِأَهْلِهَا «عَلِمَتْ نَفْسٌ مَا أَحْضَرَتْ» جَوَابُ إِذَا وَمَا عُطِفَ عَلَيْهَا، أَيْ تَبَيَّنَ لِكُلِّ نَفْسٍ مَا قَدَّمَتْهُ مِنْ خَيْرٍ أَوْ شَرٍّ. যখন সূর্যকে গুটিয়ে তার আলো নিভিয়ে ফেলা হবে; যখন নক্ষত্ররাজি খসে আঁধারে বিলীন হবে; যখন পর্বতমালাকে ভাসমান ধূলিকণায় উড়িয়ে দেওয়া হবে; যখন আরবদের সবচেয়ে মূল্যবান দশ মাসের গর্ভবতী উটসমূহকে সবাই চরম ভয়ে অরক্ষিত ফেলে রাখবে; যখন বন্যপশুকুলকে পারস্পরিক বিচারের পর মাটিতে মিশিয়ে দিতে একত্রিত করা হবে; যখন মহাসমুদ্রসমূহ ভয়াল অগ্নিকুণ্ডে প্রজ্বলিত হবে; যখন আত্মাসমূহকে তাদের সমমনা দলের সাথে—নেককারকে নেককারের সাথে জান্নাতে এবং বদকারকে বদকারের সাথে জাহান্নামে—সংযুক্ত করা হবে; যখন জীবন্ত কবরস্থ কন্যাশিশুকে জিজ্ঞেস করা হবে: তাকে কোন্ অপরাধে হত্যা করা হয়েছিল; যখন আমলনামাসমূহ হিসাবের জন্য উন্মোচিত করা হবে; যখন মহাকাশের ছাদ চামড়ার মতো উপড়ে ফেলা হবে; যখন জাহান্নামের আগুনকে প্রচণ্ডভাবে উস্কে দেওয়া হবে; এবং যখন জান্নাতকে মুত্তাকীদের চোখের সামনে নিকটবর্তী করা হবে—তখন প্রতিটি মানুষ নিশ্চিতভাবে জানতে পারবে সে তার আমলের কী উপস্থিত করেছে!\n- **আয়াত ১৫–২১:** «فَلَا أُقْسِمُ» لَا زَائِدَةٌ «بِالْخُنَّسِ» النُّجُومِ تَخْنَسُ فِي مَجْرَاهَا أَيْ تَرْجِعُ «الْجَوَارِ الْكُنَّسِ» تَجْرِي مَعَ الشَّمْسِ وَالْقَمَرِ وَتَكْنِسُ أَيْ تَسْتَتِرُ فِي بُرُوجِهَا كَالظِّبَاءِ فِي كِنَاسِهَا «وَاللَّيْلِ إِذَا عَسْعَسَ» أَقْبَلَ بِظَلَامِهِ أَوْ أَدْبَرَ «وَالصُّبْحِ إِذَا تَنَفَّسَ» امْتَدَّ ضَوْؤُهُ «إِنَّهُ» أَيِ الْقُرْآنَ «لَقَوْلُ رَسُولٍ كَرِيمٍ» عَلَى اللَّهِ وَهُوَ جِبْرِيلُ أُضِيفَ إِلَيْهِ لِنُزُولِهِ بِهِ «ذِي قُوَّةٍ» شَدِيدِ الْبَطْشِ «عِنْدَ ذِي الْعَرْشِ مَكِينٍ» ذِي مَكَانَةٍ وَمَنْزِلَةٍ «مُطَاعٍ ثَمَّ» فِي السَّمَاوَاتِ تُطِيعُهُ الْمَلَائِكَةُ «أَمِينٍ» عَلَى الْوَحْيِ. অতএব আমি শপথ করছি সেই তারকারাজির, যা পিছু হটে দৃষ্টির আড়াল হয়; যা সূর্য ও চন্দ্রের সাথে বিচরণ করে এবং হরিণের আশ্রয়ে লুকানোর মতো আপন কক্ষপথে প্রবেশ করে লুকায়; এবং শপথ রজনীর যখন তা বিদায় নেয় কিংবা অন্ধকার নিয়ে আসে; এবং শপথ ভোরের যখন তা উন্মুক্ত আলোয় শ্বাস গ্রহণ করে—নিশ্চয়ই এই কুরআন আল্লাহর দরবারে এক সম্মানিত বার্তাবাহক জিবরীলের আনীত বাণী; যিনি মহাশক্তিধর, আরশের মালিক রবের কাছে সুউচ্চ মর্যাদায় সমাসীন, ঊর্ধ্বজগতে সকল ফেরেশতাদের কাছে পরম মান্যবর এবং ওহীর আমানতে সম্পূর্ণ বিশ্বস্ত।\n- **আয়াত ২২–২৯:** «وَمَا صَاحِبُكُمْ» مُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ «بِمَجْنُونٍ» كَمَا زَعَمْتُمْ «وَلَقَدْ رَآهُ» رَأَى مُحَمَّدٌ جِبْرِيلَ عَلَى صُورَتِهِ الَّتِي خُلِقَ عَلَيْهَا «بِالْأُفُقِ الْمُبِينِ» الْأُفُقِ الْأَعْلَى نَاحِيَةَ الْمَشْرِقِ «وَمَا هُوَ عَلَى الْغَيْبِ» الْوَحْيِ وَخَبَرِ السَّمَاءِ «بِضَنِينٍ» بِبَخِيلٍ يَكْتُمُ مِنْهُ شَيْئًا «وَمَا هُوَ بِقَوْلِ شَيْطَانٍ رَجِيمٍ» مَرْجُومٍ كَمَا يَدَّعُونَهُ «فَأَيْنَ تَذْهَبُونَ» فَأَيَّ طَرِيقٍ تَسْلُكُونَ فِي إِنْكَارِكُمْ لِلْقُرْآنِ؟ «إِنْ هُوَ إِلَّا ذِكْرٌ لِلْعَالَمِينَ لِمَنْ شَاءَ مِنْكُمْ أَنْ يَسْتَقِيمَ» يَتَّبِعَ الْحَقَّ «وَمَا تَشَاءُونَ» الِاسْتِقَامَةَ «إِلَّا أَنْ يَشَاءَ اللَّهُ رَبُّ الْعَالَمِينَ» تَوْفِيقَكُمْ لِذَلِكَ، رَدٌّ عَلَى الْقَدَرِيَّةِ. আর তোমাদের বহুদিনের পরিচিত এই সঙ্গী মুহাম্মদ ﷺ কোনো উন্মাদ নন; তিনি জিবরীল (আ.)-কে তাঁর আসল ছয়শত ডানাবিশিষ্ট মহিমাময় অবয়বে সুস্পষ্ট পূর্ব দিগন্তে স্বচক্ষে দেখেছেন। আর তিনি ওহী ও আসমানী বাণীর মতো অদৃশ্যের বিষয়ে বিন্দুমাত্র কৃপণ নন যে কোনো সত্য গোপন করবেন; আর এটি কোনো বিতাড়িত শয়তানের কথাও নয়। অতএব তোমরা সত্যের এই সুস্পষ্ট পথ ছেড়ে কোন্ দিকে বিভ্রান্ত হয়ে চলেছ? এটি তো সমগ্র সৃষ্টিজগতের জন্য এক মহা উপদেশ—তোমাদের মধ্যে যে ব্যক্তি সত্য দ্বীনের ওপর সোজা হয়ে চলতে চায় তার জন্য। আর তোমরা কোনো হিদায়েতের ইচ্ছাই কার্যকর করতে পারবে না, যতক্ষণ না নিখিল জাহানের প্রতিপালক আল্লাহ তা ইচ্ছা করেন।\n\n### খ. তাফসীর বিল-মাছুর: তাবারী (`turath:7798`) ও ইবনে কাসীর (`turath:8473`)\n- **রাসুলুল্লাহ ﷺ-এর মুখে সূরা তাকবীরের ফযীলত:** সুনানে তিরমিযীতে আব্দুল্লাহ ইবনে উমর (রা.) থেকে বর্ণিত: রাসুলুল্লাহ ﷺ বলেছেন: \"যে ব্যক্তি কিয়ামতকে চোখের সামনে সরাসরি প্রত্যক্ষ করতে চায়, সে যেন সূরা তাকবীর পাঠ করে।\"\n- **আয়াত ২৩-এর তাফসীর (জিবরীল আ.-কে স্বচক্ষে দেখা):** সহীহ বুখারী ও মুসলিমে হযরত আয়েশা ও ইবনে মাস‘ঊদ (রা.) থেকে বর্ণিত: রাসুলুল্লাহ ﷺ তাঁর গোটা জীবনে হযরত জিবরীল (আ.)-কে মাত্র দুইবার তাঁর মূল ছয়শত নূরের ডানাবিশিষ্ট মহাজাগতিক রূপ ধারণ করা অবস্থায় দেখেছিলেন—একবার নবুওয়াতের শুরুতে মক্কার দিগন্তে (যার উল্লেখ এই আয়াতে এসেছে), আর দ্বিতীয়বার মি‘রাজের রাতে সিদরাতুল মুনতাহার নিকটে (যার উল্লেখ সূরা আন-নাজমে এসেছে)।\n- **আয়াত ২৯ ও তাক্বদীরের বিধান:** ইমাম ইবনে কাসীর উল্লেখ করেন, যখন আয়াত ২৮ ﴿لِمَنْ شَاءَ مِنْكُمْ أَنْ يَسْتَقِيمَ﴾ নাযিল হলো, তখন আবু জাহল অহংকার করে বলল: \"তাহলে তো সিদ্ধান্ত আমাদের হাতেই! আমরা ইচ্ছা করলে সঠিক পথে চলব, না চাইলে চলব না।\" তখন আল্লাহ তা‘আলা তার এই অহংকার চূর্ণ করে ২৯ নম্বর আয়াত নাযিল করেন: ﴿وَمَا تَشَاءُونَ إِلَّا أَنْ يَشَاءَ اللَّهُ رَبُّ الْعَالَمِينَ﴾—অর্থাৎ আল্লাহর তাওফীক্ব ও সার্বভৌম ইচ্ছা ব্যতীত কোনো বান্দার স্বাধীন ইচ্ছাই ফলপ্রসূ হতে পারে না।"
+      "content": "### ক. জালালাইন (`turath:12876`)\n- **আয়াত ১–১৪:** «إِذَا الشَّمْسُ كُوِّرَتْ» لُفَّتْ وَذَهَبَ ضَوْؤُهَا «وَإِذَا النُّجُومُ انْكَدَرَتْ» تَسَاقَطَتْ وَأَظْلَمَتْ «وَإِذَا الْجِبَالُ سُيِّرَتْ» ذُهِبَ بِهَا فِي الْهَوَاءِ هَبَاءً «وَإِذَا الْعِشَارُ» النُّوقُ الْحَوَامِلُ عَشَرَةَ أَشْهُرٍ، أَنْفَسُ أَمْوَالِ الْعَرَبِ «عُطِّلَتْ» تُرِكَتْ بِلَا رَاعٍ لِاشْتِغَالِ كُلٍّ بِنَفْسِهِ «وَإِذَا الْوُحُوشُ حُشِرَتْ» جُمِعَتْ لِيُقْتَصَّ لِبَعْضِهَا مِنْ بَعْضٍ ثُمَّ تُصْبِحُ تُرَابًا «وَإِذَا الْبِحَارُ سُجِّرَتْ» أُوقِدَتْ فَصَارَتْ نَارًا تَتَّقِدُ «وَإِذَا النُّفُوسُ زُوِّجَتْ» قُرِنَ كُلُّ صَالِحٍ بِصَالِحٍ فِي الْجَنَّةِ وَكُلُّ طَالِحٍ بِطَالِحٍ فِي النَّارِ «وَإِذَا الْمَوْءُودَةُ»[src:bah-v] الْجَارِيَةُ تُدْفَنُ حَيَّةً خَوْفَ الْعَارِ «سُئِلَتْ بِأَيِّ ذَنْبٍ قُتِلَتْ»[src:t8473-p4374] تَوْبِيخًا لِقَاتِلِهَا «وَإِذَا الصُّحُفُ نُشِرَتْ» فُتِحَتْ لِلْحِسَابِ «وَإِذَا السَّمَاءُ كُشِطَتْ» قُلِعَتْ كَمَا يُقْلَعُ السَّقْفُ «وَإِذَا الْجَحِيمُ سُعِّرَتْ» أُوقِدَتْ إِيقَادًا شَدِيدًا «وَإِذَا الْجَنَّةُ أُزْلِفَتْ» قُرِّبَتْ لِأَهْلِهَا «عَلِمَتْ نَفْسٌ مَا أَحْضَرَتْ» جَوَابُ إِذَا وَمَا عُطِفَ عَلَيْهَا، أَيْ تَبَيَّنَ لِكُلِّ نَفْسٍ مَا قَدَّمَتْهُ مِنْ خَيْرٍ أَوْ شَرٍّ. যখন সূর্যকে গুটিয়ে তার আলো নিভিয়ে ফেলা হবে; যখন নক্ষত্ররাজি খসে আঁধারে বিলীন হবে; যখন পর্বতমালাকে ভাসমান ধূলিকণায় উড়িয়ে দেওয়া হবে; যখন আরবদের সবচেয়ে মূল্যবান দশ মাসের গর্ভবতী উটসমূহকে সবাই চরম ভয়ে অরক্ষিত ফেলে রাখবে; যখন বন্যপশুকুলকে পারস্পরিক বিচারের পর মাটিতে মিশিয়ে দিতে একত্রিত করা হবে; যখন মহাসমুদ্রসমূহ ভয়াল অগ্নিকুণ্ডে প্রজ্বলিত হবে; যখন আত্মাসমূহকে তাদের সমমনা দলের সাথে—নেককারকে নেককারের সাথে জান্নাতে এবং বদকারকে বদকারের সাথে জাহান্নামে—সংযুক্ত করা হবে; যখন জীবন্ত কবরস্থ কন্যাশিশুকে জিজ্ঞেস করা হবে: তাকে কোন্ অপরাধে হত্যা করা হয়েছিল; যখন আমলনামাসমূহ হিসাবের জন্য উন্মোচিত করা হবে; যখন মহাকাশের ছাদ চামড়ার মতো উপড়ে ফেলা হবে; যখন জাহান্নামের আগুনকে প্রচণ্ডভাবে উস্কে দেওয়া হবে; এবং যখন জান্নাতকে মুত্তাকীদের চোখের সামনে নিকটবর্তী করা হবে—তখন প্রতিটি মানুষ নিশ্চিতভাবে জানতে পারবে সে তার আমলের কী উপস্থিত করেছে!\n- **আয়াত ১৫–২১:** «فَلَا أُقْسِمُ» لَا زَائِدَةٌ «بِالْخُنَّسِ» النُّجُومِ تَخْنَسُ فِي مَجْرَاهَا أَيْ تَرْجِعُ «الْجَوَارِ الْكُنَّسِ» تَجْرِي مَعَ الشَّمْسِ وَالْقَمَرِ وَتَكْنِسُ أَيْ تَسْتَتِرُ فِي بُرُوجِهَا كَالظِّبَاءِ فِي كِنَاسِهَا «وَاللَّيْلِ إِذَا عَسْعَسَ»[src:t12876-p6501] أَقْبَلَ بِظَلَامِهِ أَوْ أَدْبَرَ «وَالصُّبْحِ إِذَا تَنَفَّسَ» امْتَدَّ ضَوْؤُهُ «إِنَّهُ» أَيِ الْقُرْآنَ «لَقَوْلُ رَسُولٍ كَرِيمٍ» عَلَى اللَّهِ وَهُوَ جِبْرِيلُ أُضِيفَ إِلَيْهِ لِنُزُولِهِ بِهِ «ذِي قُوَّةٍ» شَدِيدِ الْبَطْشِ «عِنْدَ ذِي الْعَرْشِ مَكِينٍ» ذِي مَكَانَةٍ وَمَنْزِلَةٍ «مُطَاعٍ ثَمَّ» فِي السَّمَاوَاتِ تُطِيعُهُ الْمَلَائِكَةُ «أَمِينٍ» عَلَى الْوَحْيِ. অতএব আমি শপথ করছি সেই তারকারাজির, যা পিছু হটে দৃষ্টির আড়াল হয়; যা সূর্য ও চন্দ্রের সাথে বিচরণ করে এবং হরিণের আশ্রয়ে লুকানোর মতো আপন কক্ষপথে প্রবেশ করে লুকায়; এবং শপথ রজনীর যখন তা বিদায় নেয় কিংবা অন্ধকার নিয়ে আসে; এবং শপথ ভোরের যখন তা উন্মুক্ত আলোয় শ্বাস গ্রহণ করে—নিশ্চয়ই এই কুরআন আল্লাহর দরবারে এক সম্মানিত বার্তাবাহক জিবরীলের আনীত বাণী; যিনি মহাশক্তিধর, আরশের মালিক রবের কাছে সুউচ্চ মর্যাদায় সমাসীন, ঊর্ধ্বজগতে সকল ফেরেশতাদের কাছে পরম মান্যবর এবং ওহীর আমানতে সম্পূর্ণ বিশ্বস্ত।\n- **আয়াত ২২–২৯:** «وَمَا صَاحِبُكُمْ» مُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ «بِمَجْنُونٍ» كَمَا زَعَمْتُمْ «وَلَقَدْ رَآهُ» رَأَى مُحَمَّدٌ جِبْرِيلَ عَلَى صُورَتِهِ الَّتِي خُلِقَ عَلَيْهَا «بِالْأُفُقِ الْمُبِينِ» الْأُفُقِ الْأَعْلَى نَاحِيَةَ الْمَشْرِقِ «وَمَا هُوَ عَلَى الْغَيْبِ» الْوَحْيِ وَخَبَرِ السَّمَاءِ «بِضَنِينٍ» بِبَخِيلٍ يَكْتُمُ مِنْهُ شَيْئًا «وَمَا هُوَ بِقَوْلِ شَيْطَانٍ رَجِيمٍ» مَرْجُومٍ كَمَا يَدَّعُونَهُ «فَأَيْنَ تَذْهَبُونَ» فَأَيَّ طَرِيقٍ تَسْلُكُونَ فِي إِنْكَارِكُمْ لِلْقُرْآنِ؟ «إِنْ هُوَ إِلَّا ذِكْرٌ لِلْعَالَمِينَ لِمَنْ شَاءَ مِنْكُمْ أَنْ يَسْتَقِيمَ»[src:tm-tabary-81:27] يَتَّبِعَ الْحَقَّ «وَمَا تَشَاءُونَ» الِاسْتِقَامَةَ «إِلَّا أَنْ يَشَاءَ اللَّهُ رَبُّ الْعَالَمِينَ» تَوْفِيقَكُمْ لِذَلِكَ، رَدٌّ عَلَى الْقَدَرِيَّةِ. আর তোমাদের বহুদিনের পরিচিত এই সঙ্গী মুহাম্মদ ﷺ কোনো উন্মাদ নন; তিনি জিবরীল (আ.)-কে তাঁর আসল ছয়শত ডানাবিশিষ্ট মহিমাময় অবয়বে সুস্পষ্ট পূর্ব দিগন্তে স্বচক্ষে দেখেছেন। আর তিনি ওহী ও আসমানী বাণীর মতো অদৃশ্যের বিষয়ে বিন্দুমাত্র কৃপণ নন যে কোনো সত্য গোপন করবেন; আর এটি কোনো বিতাড়িত শয়তানের কথাও নয়। অতএব তোমরা সত্যের এই সুস্পষ্ট পথ ছেড়ে কোন্ দিকে বিভ্রান্ত হয়ে চলেছ? এটি তো সমগ্র সৃষ্টিজগতের জন্য এক মহা উপদেশ—তোমাদের মধ্যে যে ব্যক্তি সত্য দ্বীনের ওপর সোজা হয়ে চলতে চায় তার জন্য। আর তোমরা কোনো হিদায়েতের ইচ্ছাই কার্যকর করতে পারবে না, যতক্ষণ না নিখিল জাহানের প্রতিপালক আল্লাহ তা ইচ্ছা করেন।\n\n### খ. তাফসীর বিল-মাছুর: তাবারী (`turath:7798`) ও ইবনে কাসীর (`turath:8473`)\n- **রাসুলুল্লাহ ﷺ-এর মুখে সূরা তাকবীরের ফযীলত:** সুনানে তিরমিযীতে আব্দুল্লাহ ইবনে উমর (রা.) থেকে বর্ণিত: রাসুলুল্লাহ ﷺ বলেছেন: \"যে ব্যক্তি কিয়ামতকে চোখের সামনে সরাসরি প্রত্যক্ষ করতে চায়, সে যেন সূরা তাকবীর পাঠ করে।\"\n- **আয়াত ২৩-এর তাফসীর (জিবরীল আ.-কে স্বচক্ষে দেখা):** সহীহ বুখারী ও মুসলিমে হযরত আয়েশা ও ইবনে মাস‘ঊদ (রা.) থেকে বর্ণিত: রাসুলুল্লাহ ﷺ তাঁর গোটা জীবনে হযরত জিবরীল (আ.)-কে মাত্র দুইবার তাঁর মূল ছয়শত নূরের ডানাবিশিষ্ট মহাজাগতিক রূপ ধারণ করা অবস্থায় দেখেছিলেন—একবার নবুওয়াতের শুরুতে মক্কার দিগন্তে (যার উল্লেখ এই আয়াতে এসেছে), আর দ্বিতীয়বার মি‘রাজের রাতে সিদরাতুল মুনতাহার নিকটে (যার উল্লেখ সূরা আন-নাজমে এসেছে)।\n- **আয়াত ২৯ ও তাক্বদীরের বিধান:** ইমাম ইবনে কাসীর উল্লেখ করেন, যখন আয়াত ২৮ ﴿لِمَنْ شَاءَ مِنْكُمْ أَنْ يَسْتَقِيمَ﴾ নাযিল হলো, তখন আবু জাহল অহংকার করে বলল: \"তাহলে তো সিদ্ধান্ত আমাদের হাতেই! আমরা ইচ্ছা করলে সঠিক পথে চলব, না চাইলে চলব না।\" তখন আল্লাহ তা‘আলা তার এই অহংকার চূর্ণ করে ২৯ নম্বর আয়াত নাযিল করেন: ﴿وَمَا تَشَاءُونَ إِلَّا أَنْ يَشَاءَ اللَّهُ رَبُّ الْعَالَمِينَ﴾—অর্থাৎ আল্লাহর তাওফীক্ব ও সার্বভৌম ইচ্ছা ব্যতীত কোনো বান্দার স্বাধীন ইচ্ছাই ফলপ্রসূ হতে পারে না।"
     },
     "hadith": {
       "sec_id": 6,
       "title": "শানে নুযূল ও সংশ্লিষ্ট ঘটনা এবং হাদীসের তাখরীজ",
-      "content": "### আয়াত ১–২৯:\n- **কিয়ামতকে চাক্ষুষ দেখার হাদীস (জামে তিরমিযী ও মুসনাদে আহমাদ):**\n  - ইমাম তিরমিযী ও ইমাম আহমাদ হযরত আব্দুল্লাহ ইবনে উমর (রা.) হতে প্রামাণ্য সনদে বর্ণনা করেন: রাসুলুল্লাহ ﷺ ইরশاد করেছেন:\n  «مَنْ سَرَّهُ أَنْ يَنْظُرَ إِلَى يَوْمِ الْقِيَامَةِ كَأَنَّهُ رَأْيَ عَيْنٍ، فَلْيَقْرَأْ: ﴿إِذَا الشَّمْسُ كُوِّرَتْ﴾، وَ﴿إِذَا السَّمَاءُ انْفَطَرَتْ﴾، وَ﴿إِذَا السَّمَاءُ انْشَقَّتْ﴾»\n  *অনুবাদ:* \"যে ব্যক্তি কিয়ামতের বিভীষিকাময় রূপ এমনভাবে দেখতে পছন্দ করে যেন সে নিজের চোখে তা সরাসরি প্রত্যক্ষ করছে, সে যেন পাঠ করে: 'ইযাশ-শামসু কুওবিরাত' (সূরা তাকবীর), 'ইযাস-সামাউনফাত্বারাত' (সূরা ইনফিতার) এবং 'ইযাস-সামাউনশাক্ক্বাত' (সূরা ইনশিক্বাক্ব)।\"\n  [জামে তিরমিযী: ৩৩৩৩, সনদ হাসান; মুসনাদে আহমাদ: ২/২৭]।\n- **আয়াত ২৯-এর শানে নুযূল (আবু জাহলের দাম্ভিকতা খণ্ডন):**\n  - ইমাম ইবনে জারীর তাবারী ও ইবনে আবি হাতিম সুলাইমান ইবনে ইয়াসার (রহ.) হতে বর্ণনা করেন: যখন ২৮ নম্বর আয়াত ﴿لِمَنْ شَاءَ مِنْكُمْ أَنْ يَسْتَقِيمَ﴾ অবতীর্ণ হয়, তখন আবু জাহল কুরাইশদের মজলিসে দাম্ভিক সুরে বলল: \"বিষয়টি তো আমাদেরই হাতে ছেড়ে দেওয়া হয়েছে! যদি আমরা চাই তবে মুহাম্মদকে অনুসরণ করে সঠিক পথে চলব, আর যদি না চাই তবে চলব না।\" তার এই কাফিরসুলভ ঔদ্ধত্য ও স্বৈরাচারী ধারণা খণ্ডন করে আল্লাহ তা‘আলা সাথে সাথে অবতীর্ণ করেন:\n  ﴿وَمَا تَشَاءُونَ إِلَّا أَنْ يَشَاءَ اللَّهُ رَبُّ الْعَالَمِينَ﴾\n  *অনুবাদ:* \"তোমরা কোনো ইচ্ছাই পোষণ করতে পারবে না, যতক্ষণ না নিখিল জাহানের প্রতিপালক আল্লাহ ইচ্ছা করেন!\"\n  [তাফসীরে তাবারী: ২৪/২৫৬; তাফসীরে ইবনে কাসীর: ৮/৩৩৪]।"
+      "content": "### আয়াত ১–২৯:\n- **কিয়ামতকে চাক্ষুষ দেখার হাদীস (জামে তিরমিযী ও মুসনাদে আহমাদ):**\n  - ইমাম তিরমিযী ও ইমাম আহমাদ হযরত আব্দুল্লাহ ইবনে উমর (রা.) হতে প্রামাণ্য সনদে বর্ণনা করেন: রাসুলুল্লাহ ﷺ ইরশاد করেছেন:\n  «مَنْ سَرَّهُ أَنْ يَنْظُرَ إِلَى يَوْمِ الْقِيَامَةِ كَأَنَّهُ رَأْيَ عَيْنٍ، فَلْيَقْرَأْ: ﴿إِذَا الشَّمْسُ كُوِّرَتْ﴾، وَ﴿إِذَا السَّمَاءُ انْفَطَرَتْ﴾[src:t8473-p4374]، وَ﴿إِذَا السَّمَاءُ انْشَقَّتْ﴾»[src:tm-qurtubi-s81][src:tm-katheer-81:1]\n  *অনুবাদ:* \"যে ব্যক্তি কিয়ামতের বিভীষিকাময় রূপ এমনভাবে দেখতে পছন্দ করে যেন সে নিজের চোখে তা সরাসরি প্রত্যক্ষ করছে, সে যেন পাঠ করে: 'ইযাশ-শামসু কুওবিরাত' (সূরা তাকবীর), 'ইযাস-সামাউনফাত্বারাত' (সূরা ইনফিতার) এবং 'ইযাস-সামাউনশাক্ক্বাত' (সূরা ইনশিক্বাক্ব)।\"\n  [জামে তিরমিযী: ৩৩৩৩, সনদ হাসান; মুসনাদে আহমাদ: ২/২৭]।\n- **আয়াত ২৯-এর শানে নুযূল (আবু জাহলের দাম্ভিকতা খণ্ডন):**\n  - ইমাম ইবনে জারীর তাবারী ও ইবনে আবি হাতিম সুলাইমান ইবনে ইয়াসার (রহ.) হতে বর্ণনা করেন: যখন ২৮ নম্বর আয়াত ﴿لِمَنْ شَاءَ مِنْكُمْ أَنْ يَسْتَقِيمَ﴾ অবতীর্ণ হয়, তখন আবু জাহল কুরাইশদের মজলিসে দাম্ভিক সুরে বলল: \"বিষয়টি তো আমাদেরই হাতে ছেড়ে দেওয়া হয়েছে! যদি আমরা চাই তবে মুহাম্মদকে অনুসরণ করে সঠিক পথে চলব, আর যদি না চাই তবে চলব না।\" তার এই কাফিরসুলভ ঔদ্ধত্য ও স্বৈরাচারী ধারণা খণ্ডন করে আল্লাহ তা‘আলা সাথে সাথে অবতীর্ণ করেন:\n  ﴿وَمَا تَشَاءُونَ إِلَّا أَنْ يَشَاءَ اللَّهُ رَبُّ الْعَالَمِينَ﴾\n  *অনুবাদ:* \"তোমরা কোনো ইচ্ছাই পোষণ করতে পারবে না, যতক্ষণ না নিখিল জাহানের প্রতিপালক আল্লাহ ইচ্ছা করেন!\"\n  [তাফসীরে তাবারী: ২৪/২৫৬; তাফসীরে ইবনে কাসীর: ৮/৩৩৪]।"
     },
     "ikhtilaf": {
       "sec_id": 7,
-      "title": "মুখাতাব ও ফিকহী পর্যালোচনা",
+      "title": "[src:tm-qurtubi-s81]মুখাতাব ও ফিকহী পর্যালোচনা",
       "content": "### ৭.১ সম্বোধিত ব্যক্তি ও মূল সুর (Addressee & Core Tone)\n- **মুখাতাব (সম্বোধিত সত্তা):** জাহেলী সমাজের পৌত্তলিক সম্প্রদায় এবং সমগ্র মানবজাতি।\n- **মূল সুর ও আবেদন:** কন্যাশিশু হত্যা প্রতিরোধ, মহাজাগতিক ওলটপালট এবং অহী ও নবুওয়তের সত্যতা।\n\n### ৭.২ আহকামের আয়াত ও আধুনিক প্রেক্ষাপট\n- **আয়াত ৮–৯:** জীবন্ত প্রোথিত কন্যাশিশুর বিচার—কোন অপরাধে তাকে হত্যা করা হয়েছিল («وَإِذَا الْمَوْءُودَةُ سُئِلَتْ بِأَيِّ ذَنبٍ قُتِلَتْ»)।\n- **আয়াত ৫:** বন্য প্রাণীদের একত্রীকরণ ও প্রাণিকল্যাণ।\n- **আয়াত ২২–২৫:** রাসূলুল্লাহ (ﷺ)-এর সুস্থ মস্তিষ্ক এবং শয়তানী কুপ্রভাব থেকে অহীর সম্পূর্ণ নিরাপত্তা।\n\n### ৭.৩ ফিকহী মতভেদ ও চার মাযহাবের বিশ্লেষণ\n১. **কন্যাভ্রূণ হত্যা ও অন্যায় গর্ভপাত (আল-মাও‘ঊদাহ):** জীবন্ত কবর দেওয়া তো স্পষ্ট হত্যা বটেই, পাশাপাশি জাহেলী যুগের দারিদ্র্য বা অপমানের ভয়ে কন্যাভ্রূণ নষ্ট করা বা কন্যাসন্তানের প্রতি বৈষম্য করা চার মাযহাবের সর্বসম্মত ফতোয়ায় কবিরা গুনাহ ও সরাসরি হত্যাকাণ্ড।\n২. **পশুদের সুরক্ষা ও পরিবেশগত দায়িত্ব:** প্রাণীদের অহেতুক হত্যা না করা এবং তাদের অধিকার নিশ্চিত করা।\n\n### ৭.৪ আধুনিক ও সমসাময়িক প্রেক্ষাপট (Contemporary Context)\n- **কন্যাভ্রূণ হত্যা (Female Foeticide):** আল্ট্রাসনোগ্রামের মাধ্যমে লিঙ্গ শনাক্ত করে কন্যাভ্রূণ গর্ভপাত ঘটানোর আধুনিক জাহেলিয়াতের বিরুদ্ধে এই আয়াত বিশ্বজনীন প্রতিরোধ গড়ে তোলে।\n- **মানসিক স্বাস্থ্য ও অপবাদ প্রতিরোধ:** সত্য প্রচারককে 'পাগল' বা মানসিকভাবে ভারসাম্যহীন বলে অপপ্রচার চালানো শাস্তিযোগ্য অপরাধ।\n\n### ৭.৫ তারজীহ ও গ্রহণযোগ্য ফতোয়া\nকন্যাভ্রূণ নষ্ট করা স্পষ্ট হত্যাকাণ্ড। কন্যাসন্তানকে স্নেহের সাথে লালন-পালন করা জান্নাত লাভের অন্যতম শ্রেষ্ঠ উসীলা।\n\n### ৭.৬ মাকাসিদুশ শারীয়াহ ও হিকমত\n- **হিফযুন নাফস ও হিফযুন নসল:** শিশুর জীবনের অধিকার রক্ষা এবং জেন্ডারভিত্তিক বৈষম্য নির্মূল করা।"
     },
     "ahkam": {
       "sec_id": 8,
-      "title": "আহকাম ও চার মাযহাবের তুলনামূলক ফিকহ",
+      "title": "[src:tm-qurtubi-s81]আহকাম ও চার মাযহাবের তুলনামূলক ফিকহ",
       "intro": "",
       "cards": [
         {

@@ -2,7 +2,7 @@
   "surah_id": 78,
   "ruku_id": 1,
   "ruku_bn": "১",
-  "status": "digital_verified_prose",
+  "status": "digital_verified",
   "ayah_start": 1,
   "ayah_end": 30,
   "ayah_range_str": "1–30",
@@ -83,8 +83,37 @@
         1,
         30
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 582,
+        "word_count": 2,
+        "letter_count": 10,
+        "verse_key": "78-1",
+        "text_raw": "عَمَّ يَتَسَاءَلُونَ"
+      },
+      "bahouth_words": {
+        "verse_key": "78-1",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 75125,
+            "word_order_in_verse": 1,
+            "word_raw": "عَمَّ",
+            "plain_text_raw": "عَمَّ",
+            "root_token_raw": "/عن/ما/",
+            "norm": "عم",
+            "match": "none"
+          },
+          {
+            "word_id": 75126,
+            "word_order_in_verse": 2,
+            "word_raw": "يَتَسَاءَلُونَ",
+            "plain_text_raw": "يَتَسَآءَلُونَ",
+            "root_token_raw": "/سأل/",
+            "norm": "يتسآءلون",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -109,6 +138,33 @@
         "current_ayah_focus": "কাফিরদের পুনরুত্থান ও মহাবার্তা (আন-নাবা) নিয়ে অনর্থক সংশয় ও অচিরেই তা জানার কঠোর হুঁশিয়ারি (আয়াত 1)।",
         "next_ayah_link": "আল্লাহর সার্বভৌম মহাশক্তি ও সৃষ্টিজগতের নয়টি অকাট্য প্রমাণের অবতারণা।",
         "source": "তাফসীরে কাবীর ও ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75125,
+          "word_order_in_verse": 1,
+          "word_raw": "عَمَّ",
+          "plain_text_raw": "عَمَّ",
+          "root_token_raw": "/عن/ما/",
+          "norm": "عم",
+          "match": "none"
+        },
+        {
+          "word_id": 75126,
+          "word_order_in_verse": 2,
+          "word_raw": "يَتَسَاءَلُونَ",
+          "plain_text_raw": "يَتَسَآءَلُونَ",
+          "root_token_raw": "/سأل/",
+          "norm": "يتسآءلون",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 2,
+        "site_total": 0,
+        "bahouth_total": 2
       }
     },
     {
@@ -174,8 +230,46 @@
         1,
         30
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 582,
+        "word_count": 3,
+        "letter_count": 13,
+        "verse_key": "78-2",
+        "text_raw": "عَنْ النَّبَإِ الْعَظِيمِ"
+      },
+      "bahouth_words": {
+        "verse_key": "78-2",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75127,
+            "word_order_in_verse": 1,
+            "word_raw": "عَنِ",
+            "plain_text_raw": "عَنِ",
+            "root_token_raw": "/عن/",
+            "norm": "عن",
+            "match": "none"
+          },
+          {
+            "word_id": 75128,
+            "word_order_in_verse": 2,
+            "word_raw": "النَّبَإِ",
+            "plain_text_raw": "ٱلنَّبَإِ",
+            "root_token_raw": "/نبأ/",
+            "norm": "النبا",
+            "match": "none"
+          },
+          {
+            "word_id": 75129,
+            "word_order_in_verse": 3,
+            "word_raw": "الْعَظِيمِ",
+            "plain_text_raw": "ٱلْعَظِيمِ",
+            "root_token_raw": "/عظم/",
+            "norm": "العظيم",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -219,6 +313,42 @@
         "current_ayah_focus": "কাফিরদের পুনরুত্থান ও মহাবার্তা (আন-নাবা) নিয়ে অনর্থক সংশয় ও অচিরেই তা জানার কঠোর হুঁশিয়ারি (আয়াত 2)।",
         "next_ayah_link": "আল্লাহর সার্বভৌম মহাশক্তি ও সৃষ্টিজগতের নয়টি অকাট্য প্রমাণের অবতারণা।",
         "source": "তাফসীরে কাবীর ও ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75127,
+          "word_order_in_verse": 1,
+          "word_raw": "عَنِ",
+          "plain_text_raw": "عَنِ",
+          "root_token_raw": "/عن/",
+          "norm": "عن",
+          "match": "none"
+        },
+        {
+          "word_id": 75128,
+          "word_order_in_verse": 2,
+          "word_raw": "النَّبَإِ",
+          "plain_text_raw": "ٱلنَّبَإِ",
+          "root_token_raw": "/نبأ/",
+          "norm": "النبا",
+          "match": "none"
+        },
+        {
+          "word_id": 75129,
+          "word_order_in_verse": 3,
+          "word_raw": "الْعَظِيمِ",
+          "plain_text_raw": "ٱلْعَظِيمِ",
+          "root_token_raw": "/عظم/",
+          "norm": "العظيم",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -280,8 +410,55 @@
         1,
         30
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 582,
+        "word_count": 4,
+        "letter_count": 16,
+        "verse_key": "78-3",
+        "text_raw": "الَّذِي هُمْ فِيهِ مُخْتَلِفُونَ"
+      },
+      "bahouth_words": {
+        "verse_key": "78-3",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 75130,
+            "word_order_in_verse": 1,
+            "word_raw": "الَّذِي",
+            "plain_text_raw": "ٱلَّذِي",
+            "root_token_raw": "/الذي/",
+            "norm": "الذي",
+            "match": "none"
+          },
+          {
+            "word_id": 75131,
+            "word_order_in_verse": 2,
+            "word_raw": "هُمْ",
+            "plain_text_raw": "هُمْ",
+            "root_token_raw": "/هم/",
+            "norm": "هم",
+            "match": "none"
+          },
+          {
+            "word_id": 75132,
+            "word_order_in_verse": 3,
+            "word_raw": "فِيهِ",
+            "plain_text_raw": "فِيهِ",
+            "root_token_raw": "/في/",
+            "norm": "فيه",
+            "match": "none"
+          },
+          {
+            "word_id": 75133,
+            "word_order_in_verse": 4,
+            "word_raw": "مُخْتَلِفُونَ",
+            "plain_text_raw": "مُخْتَلِفُونَ",
+            "root_token_raw": "/خلف/",
+            "norm": "مختلفون",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -306,6 +483,51 @@
         "current_ayah_focus": "কাফিরদের পুনরুত্থান ও মহাবার্তা (আন-নাবা) নিয়ে অনর্থক সংশয় ও অচিরেই তা জানার কঠোর হুঁশিয়ারি (আয়াত 3)।",
         "next_ayah_link": "আল্লাহর সার্বভৌম মহাশক্তি ও সৃষ্টিজগতের নয়টি অকাট্য প্রমাণের অবতারণা।",
         "source": "তাফসীরে কাবীর ও ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75130,
+          "word_order_in_verse": 1,
+          "word_raw": "الَّذِي",
+          "plain_text_raw": "ٱلَّذِي",
+          "root_token_raw": "/الذي/",
+          "norm": "الذي",
+          "match": "none"
+        },
+        {
+          "word_id": 75131,
+          "word_order_in_verse": 2,
+          "word_raw": "هُمْ",
+          "plain_text_raw": "هُمْ",
+          "root_token_raw": "/هم/",
+          "norm": "هم",
+          "match": "none"
+        },
+        {
+          "word_id": 75132,
+          "word_order_in_verse": 3,
+          "word_raw": "فِيهِ",
+          "plain_text_raw": "فِيهِ",
+          "root_token_raw": "/في/",
+          "norm": "فيه",
+          "match": "none"
+        },
+        {
+          "word_id": 75133,
+          "word_order_in_verse": 4,
+          "word_raw": "مُخْتَلِفُونَ",
+          "plain_text_raw": "مُخْتَلِفُونَ",
+          "root_token_raw": "/خلف/",
+          "norm": "مختلفون",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -336,8 +558,37 @@
         1,
         30
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 582,
+        "word_count": 2,
+        "letter_count": 10,
+        "verse_key": "78-4",
+        "text_raw": "كَلَّا سَيَعْلَمُونَ"
+      },
+      "bahouth_words": {
+        "verse_key": "78-4",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 75134,
+            "word_order_in_verse": 1,
+            "word_raw": "كَلَّا",
+            "plain_text_raw": "كَلَّا",
+            "root_token_raw": "/كلا/",
+            "norm": "كلا",
+            "match": "none"
+          },
+          {
+            "word_id": 75135,
+            "word_order_in_verse": 2,
+            "word_raw": "سَيَعْلَمُونَ",
+            "plain_text_raw": "سَيَعْلَمُونَ",
+            "root_token_raw": "/علم/",
+            "norm": "سيعلمون",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": null,
       "munasabat": {
@@ -347,6 +598,33 @@
         "current_ayah_focus": "কাফিরদের পুনরুত্থান ও মহাবার্তা (আন-নাবা) নিয়ে অনর্থক সংশয় ও অচিরেই তা জানার কঠোর হুঁশিয়ারি (আয়াত 4)।",
         "next_ayah_link": "আল্লাহর সার্বভৌম মহাশক্তি ও সৃষ্টিজগতের নয়টি অকাট্য প্রমাণের অবতারণা।",
         "source": "তাফসীরে কাবীর ও ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75134,
+          "word_order_in_verse": 1,
+          "word_raw": "كَلَّا",
+          "plain_text_raw": "كَلَّا",
+          "root_token_raw": "/كلا/",
+          "norm": "كلا",
+          "match": "none"
+        },
+        {
+          "word_id": 75135,
+          "word_order_in_verse": 2,
+          "word_raw": "سَيَعْلَمُونَ",
+          "plain_text_raw": "سَيَعْلَمُونَ",
+          "root_token_raw": "/علم/",
+          "norm": "سيعلمون",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 2,
+        "site_total": 0,
+        "bahouth_total": 2
       }
     },
     {
@@ -377,8 +655,46 @@
         1,
         30
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 582,
+        "word_count": 3,
+        "letter_count": 12,
+        "verse_key": "78-5",
+        "text_raw": "ثُمَّ كَلَّا سَيَعْلَمُونَ"
+      },
+      "bahouth_words": {
+        "verse_key": "78-5",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75136,
+            "word_order_in_verse": 1,
+            "word_raw": "ثُمَّ",
+            "plain_text_raw": "ثُمَّ",
+            "root_token_raw": "/ثم/",
+            "norm": "ثم",
+            "match": "none"
+          },
+          {
+            "word_id": 75137,
+            "word_order_in_verse": 2,
+            "word_raw": "كَلَّا",
+            "plain_text_raw": "كَلَّا",
+            "root_token_raw": "/كلا/",
+            "norm": "كلا",
+            "match": "none"
+          },
+          {
+            "word_id": 75138,
+            "word_order_in_verse": 3,
+            "word_raw": "سَيَعْلَمُونَ",
+            "plain_text_raw": "سَيَعْلَمُونَ",
+            "root_token_raw": "/علم/",
+            "norm": "سيعلمون",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": null,
       "munasabat": {
@@ -388,6 +704,42 @@
         "current_ayah_focus": "কাফিরদের পুনরুত্থান ও মহাবার্তা (আন-নাবা) নিয়ে অনর্থক সংশয় ও অচিরেই তা জানার কঠোর হুঁশিয়ারি (আয়াত 5)।",
         "next_ayah_link": "আল্লাহর সার্বভৌম মহাশক্তি ও সৃষ্টিজগতের নয়টি অকাট্য প্রমাণের অবতারণা।",
         "source": "তাফসীরে কাবীর ও ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75136,
+          "word_order_in_verse": 1,
+          "word_raw": "ثُمَّ",
+          "plain_text_raw": "ثُمَّ",
+          "root_token_raw": "/ثم/",
+          "norm": "ثم",
+          "match": "none"
+        },
+        {
+          "word_id": 75137,
+          "word_order_in_verse": 2,
+          "word_raw": "كَلَّا",
+          "plain_text_raw": "كَلَّا",
+          "root_token_raw": "/كلا/",
+          "norm": "كلا",
+          "match": "none"
+        },
+        {
+          "word_id": 75138,
+          "word_order_in_verse": 3,
+          "word_raw": "سَيَعْلَمُونَ",
+          "plain_text_raw": "سَيَعْلَمُونَ",
+          "root_token_raw": "/علم/",
+          "norm": "سيعلمون",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -455,8 +807,55 @@
         1,
         30
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 582,
+        "word_count": 4,
+        "letter_count": 17,
+        "verse_key": "78-6",
+        "text_raw": "أَلَمْ نَجْعَلْ الْأَرْضَ مِهَادًا"
+      },
+      "bahouth_words": {
+        "verse_key": "78-6",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 75139,
+            "word_order_in_verse": 1,
+            "word_raw": "أَلَمْ",
+            "plain_text_raw": "أَلَمْ",
+            "root_token_raw": "/لم/",
+            "norm": "الم",
+            "match": "none"
+          },
+          {
+            "word_id": 75140,
+            "word_order_in_verse": 2,
+            "word_raw": "نَجْعَلِ",
+            "plain_text_raw": "نَجْعَلِ",
+            "root_token_raw": "/جعل/",
+            "norm": "نجعل",
+            "match": "none"
+          },
+          {
+            "word_id": 75141,
+            "word_order_in_verse": 3,
+            "word_raw": "الْأَرْضَ",
+            "plain_text_raw": "ٱلْأَرْضَ",
+            "root_token_raw": "/أرض/",
+            "norm": "الارض",
+            "match": "none"
+          },
+          {
+            "word_id": 75142,
+            "word_order_in_verse": 4,
+            "word_raw": "مِهَادًا",
+            "plain_text_raw": "مِهَٰدࣰا",
+            "root_token_raw": "/مهد/",
+            "norm": "مهدࣰا",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -507,6 +906,51 @@
         "current_ayah_focus": "পৃথিবীকে বিছানা, পাহাড়কে পেরেক, মানবজাতির জোড়া সৃষ্টি, নিদ্রা, রাত-দিন, আকাশ, সূর্য ও মেঘমালার মাধ্যমে বৃষ্টির অফুরন্ত নেয়ামত (আয়াত 6)।",
         "next_ayah_link": "নির্ধারিত ফয়সালা দিবসের শিঙ্গায় ফুৎকার ও মহাজাগতিক রূপান্তরের ঘোষণা।",
         "source": "তাফসীরে তাবারী ও বায়যাবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75139,
+          "word_order_in_verse": 1,
+          "word_raw": "أَلَمْ",
+          "plain_text_raw": "أَلَمْ",
+          "root_token_raw": "/لم/",
+          "norm": "الم",
+          "match": "none"
+        },
+        {
+          "word_id": 75140,
+          "word_order_in_verse": 2,
+          "word_raw": "نَجْعَلِ",
+          "plain_text_raw": "نَجْعَلِ",
+          "root_token_raw": "/جعل/",
+          "norm": "نجعل",
+          "match": "none"
+        },
+        {
+          "word_id": 75141,
+          "word_order_in_verse": 3,
+          "word_raw": "الْأَرْضَ",
+          "plain_text_raw": "ٱلْأَرْضَ",
+          "root_token_raw": "/أرض/",
+          "norm": "الارض",
+          "match": "none"
+        },
+        {
+          "word_id": 75142,
+          "word_order_in_verse": 4,
+          "word_raw": "مِهَادًا",
+          "plain_text_raw": "مِهَٰدࣰا",
+          "root_token_raw": "/مهد/",
+          "norm": "مهدࣰا",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -550,8 +994,37 @@
         1,
         30
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 582,
+        "word_count": 2,
+        "letter_count": 13,
+        "verse_key": "78-7",
+        "text_raw": "وَالْجِبَالَ أَوْتَادًا"
+      },
+      "bahouth_words": {
+        "verse_key": "78-7",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 75143,
+            "word_order_in_verse": 1,
+            "word_raw": "وَالْجِبَالَ",
+            "plain_text_raw": "وَٱلْجِبَالَ",
+            "root_token_raw": "/جبل/",
+            "norm": "والجبال",
+            "match": "none"
+          },
+          {
+            "word_id": 75144,
+            "word_order_in_verse": 2,
+            "word_raw": "أَوْتَادًا",
+            "plain_text_raw": "أَوْتَادࣰا",
+            "root_token_raw": "/وتد/",
+            "norm": "اوتادࣰا",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -595,6 +1068,33 @@
         "current_ayah_focus": "পৃথিবীকে বিছানা, পাহাড়কে পেরেক, মানবজাতির জোড়া সৃষ্টি, নিদ্রা, রাত-দিন, আকাশ, সূর্য ও মেঘমালার মাধ্যমে বৃষ্টির অফুরন্ত নেয়ামত (আয়াত 7)।",
         "next_ayah_link": "নির্ধারিত ফয়সালা দিবসের শিঙ্গায় ফুৎকার ও মহাজাগতিক রূপান্তরের ঘোষণা।",
         "source": "তাফসীরে তাবারী ও বায়যাবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75143,
+          "word_order_in_verse": 1,
+          "word_raw": "وَالْجِبَالَ",
+          "plain_text_raw": "وَٱلْجِبَالَ",
+          "root_token_raw": "/جبل/",
+          "norm": "والجبال",
+          "match": "none"
+        },
+        {
+          "word_id": 75144,
+          "word_order_in_verse": 2,
+          "word_raw": "أَوْتَادًا",
+          "plain_text_raw": "أَوْتَادࣰا",
+          "root_token_raw": "/وتد/",
+          "norm": "اوتادࣰا",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 2,
+        "site_total": 0,
+        "bahouth_total": 2
       }
     },
     {
@@ -662,8 +1162,37 @@
         1,
         30
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 582,
+        "word_count": 2,
+        "letter_count": 14,
+        "verse_key": "78-8",
+        "text_raw": "وَخَلَقْنَاكُمْ أَزْوَاجًا"
+      },
+      "bahouth_words": {
+        "verse_key": "78-8",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 75145,
+            "word_order_in_verse": 1,
+            "word_raw": "وَخَلَقْنَاكُمْ",
+            "plain_text_raw": "وَخَلَقْنَٰكُمْ",
+            "root_token_raw": "/خلق/",
+            "norm": "وخلقنكم",
+            "match": "none"
+          },
+          {
+            "word_id": 75146,
+            "word_order_in_verse": 2,
+            "word_raw": "أَزْوَاجًا",
+            "plain_text_raw": "أَزْوَٰجࣰا",
+            "root_token_raw": "/زوج/",
+            "norm": "ازوجࣰا",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -688,6 +1217,33 @@
         "current_ayah_focus": "পৃথিবীকে বিছানা, পাহাড়কে পেরেক, মানবজাতির জোড়া সৃষ্টি, নিদ্রা, রাত-দিন, আকাশ, সূর্য ও মেঘমালার মাধ্যমে বৃষ্টির অফুরন্ত নেয়ামত (আয়াত 8)।",
         "next_ayah_link": "নির্ধারিত ফয়সালা দিবসের শিঙ্গায় ফুৎকার ও মহাজাগতিক রূপান্তরের ঘোষণা।",
         "source": "তাফসীরে তাবারী ও বায়যাবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75145,
+          "word_order_in_verse": 1,
+          "word_raw": "وَخَلَقْنَاكُمْ",
+          "plain_text_raw": "وَخَلَقْنَٰكُمْ",
+          "root_token_raw": "/خلق/",
+          "norm": "وخلقنكم",
+          "match": "none"
+        },
+        {
+          "word_id": 75146,
+          "word_order_in_verse": 2,
+          "word_raw": "أَزْوَاجًا",
+          "plain_text_raw": "أَزْوَٰجࣰا",
+          "root_token_raw": "/زوج/",
+          "norm": "ازوجࣰا",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 2,
+        "site_total": 0,
+        "bahouth_total": 2
       }
     },
     {
@@ -749,8 +1305,46 @@
         1,
         30
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 582,
+        "word_count": 3,
+        "letter_count": 16,
+        "verse_key": "78-9",
+        "text_raw": "وَجَعَلْنَا نَوْمَكُمْ سُبَاتًا"
+      },
+      "bahouth_words": {
+        "verse_key": "78-9",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75147,
+            "word_order_in_verse": 1,
+            "word_raw": "وَجَعَلْنَا",
+            "plain_text_raw": "وَجَعَلْنَا",
+            "root_token_raw": "/جعل/",
+            "norm": "وجعلنا",
+            "match": "none"
+          },
+          {
+            "word_id": 75148,
+            "word_order_in_verse": 2,
+            "word_raw": "نَوْمَكُمْ",
+            "plain_text_raw": "نَوْمَكُمْ",
+            "root_token_raw": "/نوم/",
+            "norm": "نومكم",
+            "match": "none"
+          },
+          {
+            "word_id": 75149,
+            "word_order_in_verse": 3,
+            "word_raw": "سُبَاتًا",
+            "plain_text_raw": "سُبَاتࣰا",
+            "root_token_raw": "/سبت/",
+            "norm": "سباتࣰا",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -775,6 +1369,42 @@
         "current_ayah_focus": "পৃথিবীকে বিছানা, পাহাড়কে পেরেক, মানবজাতির জোড়া সৃষ্টি, নিদ্রা, রাত-দিন, আকাশ, সূর্য ও মেঘমালার মাধ্যমে বৃষ্টির অফুরন্ত নেয়ামত (আয়াত 9)।",
         "next_ayah_link": "নির্ধারিত ফয়সালা দিবসের শিঙ্গায় ফুৎকার ও মহাজাগতিক রূপান্তরের ঘোষণা।",
         "source": "তাফসীরে তাবারী ও বায়যাবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75147,
+          "word_order_in_verse": 1,
+          "word_raw": "وَجَعَلْنَا",
+          "plain_text_raw": "وَجَعَلْنَا",
+          "root_token_raw": "/جعل/",
+          "norm": "وجعلنا",
+          "match": "none"
+        },
+        {
+          "word_id": 75148,
+          "word_order_in_verse": 2,
+          "word_raw": "نَوْمَكُمْ",
+          "plain_text_raw": "نَوْمَكُمْ",
+          "root_token_raw": "/نوم/",
+          "norm": "نومكم",
+          "match": "none"
+        },
+        {
+          "word_id": 75149,
+          "word_order_in_verse": 3,
+          "word_raw": "سُبَاتًا",
+          "plain_text_raw": "سُبَاتࣰا",
+          "root_token_raw": "/سبت/",
+          "norm": "سباتࣰا",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -830,8 +1460,46 @@
         1,
         30
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 582,
+        "word_count": 3,
+        "letter_count": 16,
+        "verse_key": "78-10",
+        "text_raw": "وَجَعَلْنَا اللَّيْلَ لِبَاسًا"
+      },
+      "bahouth_words": {
+        "verse_key": "78-10",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75150,
+            "word_order_in_verse": 1,
+            "word_raw": "وَجَعَلْنَا",
+            "plain_text_raw": "وَجَعَلْنَا",
+            "root_token_raw": "/جعل/",
+            "norm": "وجعلنا",
+            "match": "none"
+          },
+          {
+            "word_id": 75151,
+            "word_order_in_verse": 2,
+            "word_raw": "اللَّيْلَ",
+            "plain_text_raw": "ٱلَّيْلَ",
+            "root_token_raw": "/ليل/",
+            "norm": "اليل",
+            "match": "none"
+          },
+          {
+            "word_id": 75152,
+            "word_order_in_verse": 3,
+            "word_raw": "لِبَاسًا",
+            "plain_text_raw": "لِبَاسࣰا",
+            "root_token_raw": "/لبس/",
+            "norm": "لباسࣰا",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -856,6 +1524,42 @@
         "current_ayah_focus": "পৃথিবীকে বিছানা, পাহাড়কে পেরেক, মানবজাতির জোড়া সৃষ্টি, নিদ্রা, রাত-দিন, আকাশ, সূর্য ও মেঘমালার মাধ্যমে বৃষ্টির অফুরন্ত নেয়ামত (আয়াত 10)।",
         "next_ayah_link": "নির্ধারিত ফয়সালা দিবসের শিঙ্গায় ফুৎকার ও মহাজাগতিক রূপান্তরের ঘোষণা।",
         "source": "তাফসীরে তাবারী ও বায়যাবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75150,
+          "word_order_in_verse": 1,
+          "word_raw": "وَجَعَلْنَا",
+          "plain_text_raw": "وَجَعَلْنَا",
+          "root_token_raw": "/جعل/",
+          "norm": "وجعلنا",
+          "match": "none"
+        },
+        {
+          "word_id": 75151,
+          "word_order_in_verse": 2,
+          "word_raw": "اللَّيْلَ",
+          "plain_text_raw": "ٱلَّيْلَ",
+          "root_token_raw": "/ليل/",
+          "norm": "اليل",
+          "match": "none"
+        },
+        {
+          "word_id": 75152,
+          "word_order_in_verse": 3,
+          "word_raw": "لِبَاسًا",
+          "plain_text_raw": "لِبَاسࣰا",
+          "root_token_raw": "/لبس/",
+          "norm": "لباسࣰا",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -899,8 +1603,46 @@
         1,
         30
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 582,
+        "word_count": 3,
+        "letter_count": 17,
+        "verse_key": "78-11",
+        "text_raw": "وَجَعَلْنَا النَّهَارَ مَعَاشًا"
+      },
+      "bahouth_words": {
+        "verse_key": "78-11",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75153,
+            "word_order_in_verse": 1,
+            "word_raw": "وَجَعَلْنَا",
+            "plain_text_raw": "وَجَعَلْنَا",
+            "root_token_raw": "/جعل/",
+            "norm": "وجعلنا",
+            "match": "none"
+          },
+          {
+            "word_id": 75154,
+            "word_order_in_verse": 2,
+            "word_raw": "النَّهَارَ",
+            "plain_text_raw": "ٱلنَّهَارَ",
+            "root_token_raw": "/نهر/",
+            "norm": "النهار",
+            "match": "none"
+          },
+          {
+            "word_id": 75155,
+            "word_order_in_verse": 3,
+            "word_raw": "مَعَاشًا",
+            "plain_text_raw": "مَعَاشࣰا",
+            "root_token_raw": "/عيش/",
+            "norm": "معاشࣰا",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -918,6 +1660,42 @@
         "current_ayah_focus": "পৃথিবীকে বিছানা, পাহাড়কে পেরেক, মানবজাতির জোড়া সৃষ্টি, নিদ্রা, রাত-দিন, আকাশ, সূর্য ও মেঘমালার মাধ্যমে বৃষ্টির অফুরন্ত নেয়ামত (আয়াত 11)।",
         "next_ayah_link": "নির্ধারিত ফয়সালা দিবসের শিঙ্গায় ফুৎকার ও মহাজাগতিক রূপান্তরের ঘোষণা।",
         "source": "তাফসীরে তাবারী ও বায়যাবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75153,
+          "word_order_in_verse": 1,
+          "word_raw": "وَجَعَلْنَا",
+          "plain_text_raw": "وَجَعَلْنَا",
+          "root_token_raw": "/جعل/",
+          "norm": "وجعلنا",
+          "match": "none"
+        },
+        {
+          "word_id": 75154,
+          "word_order_in_verse": 2,
+          "word_raw": "النَّهَارَ",
+          "plain_text_raw": "ٱلنَّهَارَ",
+          "root_token_raw": "/نهر/",
+          "norm": "النهار",
+          "match": "none"
+        },
+        {
+          "word_id": 75155,
+          "word_order_in_verse": 3,
+          "word_raw": "مَعَاشًا",
+          "plain_text_raw": "مَعَاشࣰا",
+          "root_token_raw": "/عيش/",
+          "norm": "معاشࣰا",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -979,8 +1757,55 @@
         1,
         30
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 582,
+        "word_count": 4,
+        "letter_count": 20,
+        "verse_key": "78-12",
+        "text_raw": "وَبَنَيْنَا فَوْقَكُمْ سَبْعًا شِدَادًا"
+      },
+      "bahouth_words": {
+        "verse_key": "78-12",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 75156,
+            "word_order_in_verse": 1,
+            "word_raw": "وَبَنَيْنَا",
+            "plain_text_raw": "وَبَنَيْنَا",
+            "root_token_raw": "/بني/",
+            "norm": "وبنينا",
+            "match": "none"
+          },
+          {
+            "word_id": 75157,
+            "word_order_in_verse": 2,
+            "word_raw": "فَوْقَكُمْ",
+            "plain_text_raw": "فَوْقَكُمْ",
+            "root_token_raw": "/فوق/",
+            "norm": "فوقكم",
+            "match": "none"
+          },
+          {
+            "word_id": 75158,
+            "word_order_in_verse": 3,
+            "word_raw": "سَبْعًا",
+            "plain_text_raw": "سَبْعࣰا",
+            "root_token_raw": "/سبع/",
+            "norm": "سبعࣰا",
+            "match": "none"
+          },
+          {
+            "word_id": 75159,
+            "word_order_in_verse": 4,
+            "word_raw": "شِدَادًا",
+            "plain_text_raw": "شِدَادࣰا",
+            "root_token_raw": "/شدد/",
+            "norm": "شدادࣰا",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1005,6 +1830,51 @@
         "current_ayah_focus": "পৃথিবীকে বিছানা, পাহাড়কে পেরেক, মানবজাতির জোড়া সৃষ্টি, নিদ্রা, রাত-দিন, আকাশ, সূর্য ও মেঘমালার মাধ্যমে বৃষ্টির অফুরন্ত নেয়ামত (আয়াত 12)।",
         "next_ayah_link": "নির্ধারিত ফয়সালা দিবসের শিঙ্গায় ফুৎকার ও মহাজাগতিক রূপান্তরের ঘোষণা।",
         "source": "তাফসীরে তাবারী ও বায়যাবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75156,
+          "word_order_in_verse": 1,
+          "word_raw": "وَبَنَيْنَا",
+          "plain_text_raw": "وَبَنَيْنَا",
+          "root_token_raw": "/بني/",
+          "norm": "وبنينا",
+          "match": "none"
+        },
+        {
+          "word_id": 75157,
+          "word_order_in_verse": 2,
+          "word_raw": "فَوْقَكُمْ",
+          "plain_text_raw": "فَوْقَكُمْ",
+          "root_token_raw": "/فوق/",
+          "norm": "فوقكم",
+          "match": "none"
+        },
+        {
+          "word_id": 75158,
+          "word_order_in_verse": 3,
+          "word_raw": "سَبْعًا",
+          "plain_text_raw": "سَبْعࣰا",
+          "root_token_raw": "/سبع/",
+          "norm": "سبعࣰا",
+          "match": "none"
+        },
+        {
+          "word_id": 75159,
+          "word_order_in_verse": 4,
+          "word_raw": "شِدَادًا",
+          "plain_text_raw": "شِدَادࣰا",
+          "root_token_raw": "/شدد/",
+          "norm": "شدادࣰا",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -1072,8 +1942,46 @@
         1,
         30
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 582,
+        "word_count": 3,
+        "letter_count": 16,
+        "verse_key": "78-13",
+        "text_raw": "وَجَعَلْنَا سِرَاجًا وَهَّاجًا"
+      },
+      "bahouth_words": {
+        "verse_key": "78-13",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75160,
+            "word_order_in_verse": 1,
+            "word_raw": "وَجَعَلْنَا",
+            "plain_text_raw": "وَجَعَلْنَا",
+            "root_token_raw": "/جعل/",
+            "norm": "وجعلنا",
+            "match": "none"
+          },
+          {
+            "word_id": 75161,
+            "word_order_in_verse": 2,
+            "word_raw": "سِرَاجًا",
+            "plain_text_raw": "سِرَاجࣰا",
+            "root_token_raw": "/سرج/",
+            "norm": "سراجࣰا",
+            "match": "none"
+          },
+          {
+            "word_id": 75162,
+            "word_order_in_verse": 3,
+            "word_raw": "وَهَّاجًا",
+            "plain_text_raw": "وَهَّاجࣰا",
+            "root_token_raw": "/وهج/",
+            "norm": "وهاجࣰا",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1131,6 +2039,42 @@
         "current_ayah_focus": "পৃথিবীকে বিছানা, পাহাড়কে পেরেক, মানবজাতির জোড়া সৃষ্টি, নিদ্রা, রাত-দিন, আকাশ, সূর্য ও মেঘমালার মাধ্যমে বৃষ্টির অফুরন্ত নেয়ামত (আয়াত 13)।",
         "next_ayah_link": "নির্ধারিত ফয়সালা দিবসের শিঙ্গায় ফুৎকার ও মহাজাগতিক রূপান্তরের ঘোষণা।",
         "source": "তাফসীরে তাবারী ও বায়যাবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75160,
+          "word_order_in_verse": 1,
+          "word_raw": "وَجَعَلْنَا",
+          "plain_text_raw": "وَجَعَلْنَا",
+          "root_token_raw": "/جعل/",
+          "norm": "وجعلنا",
+          "match": "none"
+        },
+        {
+          "word_id": 75161,
+          "word_order_in_verse": 2,
+          "word_raw": "سِرَاجًا",
+          "plain_text_raw": "سِرَاجࣰا",
+          "root_token_raw": "/سرج/",
+          "norm": "سراجࣰا",
+          "match": "none"
+        },
+        {
+          "word_id": 75162,
+          "word_order_in_verse": 3,
+          "word_raw": "وَهَّاجًا",
+          "plain_text_raw": "وَهَّاجࣰا",
+          "root_token_raw": "/وهج/",
+          "norm": "وهاجࣰا",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -1198,8 +2142,64 @@
         1,
         30
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 582,
+        "word_count": 5,
+        "letter_count": 25,
+        "verse_key": "78-14",
+        "text_raw": "وَأَنْزَلْنَا مِنْ الْمُعْصِرَاتِ مَاءً ثَجَّاجًا"
+      },
+      "bahouth_words": {
+        "verse_key": "78-14",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 75163,
+            "word_order_in_verse": 1,
+            "word_raw": "وَأَنْزَلْنَا",
+            "plain_text_raw": "وَأَنزَلْنَا",
+            "root_token_raw": "/نزل/",
+            "norm": "وانزلنا",
+            "match": "none"
+          },
+          {
+            "word_id": 75164,
+            "word_order_in_verse": 2,
+            "word_raw": "مِنَ",
+            "plain_text_raw": "مِنَ",
+            "root_token_raw": "/مِن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 75165,
+            "word_order_in_verse": 3,
+            "word_raw": "الْمُعْصِرَاتِ",
+            "plain_text_raw": "ٱلْمُعْصِرَٰتِ",
+            "root_token_raw": "/عصر/",
+            "norm": "المعصرت",
+            "match": "none"
+          },
+          {
+            "word_id": 75166,
+            "word_order_in_verse": 4,
+            "word_raw": "مَاءً",
+            "plain_text_raw": "مَآءࣰ",
+            "root_token_raw": "/موه/",
+            "norm": "مآءࣰ",
+            "match": "none"
+          },
+          {
+            "word_id": 75167,
+            "word_order_in_verse": 5,
+            "word_raw": "ثَجَّاجًا",
+            "plain_text_raw": "ثَجَّاجࣰا",
+            "root_token_raw": "/ثجج/",
+            "norm": "ثجاجࣰا",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1231,6 +2231,60 @@
         "current_ayah_focus": "পৃথিবীকে বিছানা, পাহাড়কে পেরেক, মানবজাতির জোড়া সৃষ্টি, নিদ্রা, রাত-দিন, আকাশ, সূর্য ও মেঘমালার মাধ্যমে বৃষ্টির অফুরন্ত নেয়ামত (আয়াত 14)।",
         "next_ayah_link": "নির্ধারিত ফয়সালা দিবসের শিঙ্গায় ফুৎকার ও মহাজাগতিক রূপান্তরের ঘোষণা।",
         "source": "তাফসীরে তাবারী ও বায়যাবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75163,
+          "word_order_in_verse": 1,
+          "word_raw": "وَأَنْزَلْنَا",
+          "plain_text_raw": "وَأَنزَلْنَا",
+          "root_token_raw": "/نزل/",
+          "norm": "وانزلنا",
+          "match": "none"
+        },
+        {
+          "word_id": 75164,
+          "word_order_in_verse": 2,
+          "word_raw": "مِنَ",
+          "plain_text_raw": "مِنَ",
+          "root_token_raw": "/مِن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 75165,
+          "word_order_in_verse": 3,
+          "word_raw": "الْمُعْصِرَاتِ",
+          "plain_text_raw": "ٱلْمُعْصِرَٰتِ",
+          "root_token_raw": "/عصر/",
+          "norm": "المعصرت",
+          "match": "none"
+        },
+        {
+          "word_id": 75166,
+          "word_order_in_verse": 4,
+          "word_raw": "مَاءً",
+          "plain_text_raw": "مَآءࣰ",
+          "root_token_raw": "/موه/",
+          "norm": "مآءࣰ",
+          "match": "none"
+        },
+        {
+          "word_id": 75167,
+          "word_order_in_verse": 5,
+          "word_raw": "ثَجَّاجًا",
+          "plain_text_raw": "ثَجَّاجࣰا",
+          "root_token_raw": "/ثجج/",
+          "norm": "ثجاجࣰا",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 0,
+        "bahouth_total": 5
       }
     },
     {
@@ -1286,8 +2340,55 @@
         1,
         30
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 582,
+        "word_count": 4,
+        "letter_count": 16,
+        "verse_key": "78-15",
+        "text_raw": "لِنُخْرِجَ بِهِ حَبًّا وَنَبَاتًا"
+      },
+      "bahouth_words": {
+        "verse_key": "78-15",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 75168,
+            "word_order_in_verse": 1,
+            "word_raw": "لِنُخْرِجَ",
+            "plain_text_raw": "لِّنُخْرِجَ",
+            "root_token_raw": "/خرج/",
+            "norm": "لنخرج",
+            "match": "none"
+          },
+          {
+            "word_id": 75169,
+            "word_order_in_verse": 2,
+            "word_raw": "بِهِ",
+            "plain_text_raw": "بِهِۦ",
+            "root_token_raw": "/ب/",
+            "norm": "بهۦ",
+            "match": "none"
+          },
+          {
+            "word_id": 75170,
+            "word_order_in_verse": 3,
+            "word_raw": "حَبًّا",
+            "plain_text_raw": "حَبࣰّا",
+            "root_token_raw": "/حبب/",
+            "norm": "حبࣰا",
+            "match": "none"
+          },
+          {
+            "word_id": 75171,
+            "word_order_in_verse": 4,
+            "word_raw": "وَنَبَاتًا",
+            "plain_text_raw": "وَنَبَاتࣰا",
+            "root_token_raw": "/نبت/",
+            "norm": "ونباتࣰا",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1312,6 +2413,51 @@
         "current_ayah_focus": "পৃথিবীকে বিছানা, পাহাড়কে পেরেক, মানবজাতির জোড়া সৃষ্টি, নিদ্রা, রাত-দিন, আকাশ, সূর্য ও মেঘমালার মাধ্যমে বৃষ্টির অফুরন্ত নেয়ামত (আয়াত 15)।",
         "next_ayah_link": "নির্ধারিত ফয়সালা দিবসের শিঙ্গায় ফুৎকার ও মহাজাগতিক রূপান্তরের ঘোষণা।",
         "source": "তাফসীরে তাবারী ও বায়যাবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75168,
+          "word_order_in_verse": 1,
+          "word_raw": "لِنُخْرِجَ",
+          "plain_text_raw": "لِّنُخْرِجَ",
+          "root_token_raw": "/خرج/",
+          "norm": "لنخرج",
+          "match": "none"
+        },
+        {
+          "word_id": 75169,
+          "word_order_in_verse": 2,
+          "word_raw": "بِهِ",
+          "plain_text_raw": "بِهِۦ",
+          "root_token_raw": "/ب/",
+          "norm": "بهۦ",
+          "match": "none"
+        },
+        {
+          "word_id": 75170,
+          "word_order_in_verse": 3,
+          "word_raw": "حَبًّا",
+          "plain_text_raw": "حَبࣰّا",
+          "root_token_raw": "/حبب/",
+          "norm": "حبࣰا",
+          "match": "none"
+        },
+        {
+          "word_id": 75171,
+          "word_order_in_verse": 4,
+          "word_raw": "وَنَبَاتًا",
+          "plain_text_raw": "وَنَبَاتࣰا",
+          "root_token_raw": "/نبت/",
+          "norm": "ونباتࣰا",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -1391,8 +2537,37 @@
         1,
         30
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 582,
+        "word_count": 2,
+        "letter_count": 11,
+        "verse_key": "78-16",
+        "text_raw": "وَجَنَّاتٍ أَلْفَافًا"
+      },
+      "bahouth_words": {
+        "verse_key": "78-16",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 75172,
+            "word_order_in_verse": 1,
+            "word_raw": "وَجَنَّاتٍ",
+            "plain_text_raw": "وَجَنَّٰتٍ",
+            "root_token_raw": "/جنن/",
+            "norm": "وجنت",
+            "match": "none"
+          },
+          {
+            "word_id": 75173,
+            "word_order_in_verse": 2,
+            "word_raw": "أَلْفَافًا",
+            "plain_text_raw": "أَلْفَافًا",
+            "root_token_raw": "/لفف/",
+            "norm": "الفافا",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1417,6 +2592,33 @@
         "current_ayah_focus": "পৃথিবীকে বিছানা, পাহাড়কে পেরেক, মানবজাতির জোড়া সৃষ্টি, নিদ্রা, রাত-দিন, আকাশ, সূর্য ও মেঘমালার মাধ্যমে বৃষ্টির অফুরন্ত নেয়ামত (আয়াত 16)।",
         "next_ayah_link": "নির্ধারিত ফয়সালা দিবসের শিঙ্গায় ফুৎকার ও মহাজাগতিক রূপান্তরের ঘোষণা।",
         "source": "তাফসীরে তাবারী ও বায়যাবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75172,
+          "word_order_in_verse": 1,
+          "word_raw": "وَجَنَّاتٍ",
+          "plain_text_raw": "وَجَنَّٰتٍ",
+          "root_token_raw": "/جنن/",
+          "norm": "وجنت",
+          "match": "none"
+        },
+        {
+          "word_id": 75173,
+          "word_order_in_verse": 2,
+          "word_raw": "أَلْفَافًا",
+          "plain_text_raw": "أَلْفَافًا",
+          "root_token_raw": "/لفف/",
+          "norm": "الفافا",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 2,
+        "site_total": 0,
+        "bahouth_total": 2
       }
     },
     {
@@ -1460,8 +2662,64 @@
         1,
         30
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 582,
+        "word_count": 5,
+        "letter_count": 19,
+        "verse_key": "78-17",
+        "text_raw": "إِنَّ يَوْمَ الْفَصْلِ كَانَ مِيقَاتًا"
+      },
+      "bahouth_words": {
+        "verse_key": "78-17",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 75174,
+            "word_order_in_verse": 1,
+            "word_raw": "إِنَّ",
+            "plain_text_raw": "إِنَّ",
+            "root_token_raw": "/إنّ/",
+            "norm": "ان",
+            "match": "none"
+          },
+          {
+            "word_id": 75175,
+            "word_order_in_verse": 2,
+            "word_raw": "يَوْمَ",
+            "plain_text_raw": "يَوْمَ",
+            "root_token_raw": "/يوم/",
+            "norm": "يوم",
+            "match": "none"
+          },
+          {
+            "word_id": 75176,
+            "word_order_in_verse": 3,
+            "word_raw": "الْفَصْلِ",
+            "plain_text_raw": "ٱلْفَصْلِ",
+            "root_token_raw": "/فصل/",
+            "norm": "الفصل",
+            "match": "none"
+          },
+          {
+            "word_id": 75177,
+            "word_order_in_verse": 4,
+            "word_raw": "كَانَ",
+            "plain_text_raw": "كَانَ",
+            "root_token_raw": "/كون/",
+            "norm": "كان",
+            "match": "none"
+          },
+          {
+            "word_id": 75178,
+            "word_order_in_verse": 5,
+            "word_raw": "مِيقَاتًا",
+            "plain_text_raw": "مِيقَٰتࣰا",
+            "root_token_raw": "/وقت/",
+            "norm": "ميقتࣰا",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1479,6 +2737,60 @@
         "current_ayah_focus": "ফয়সালার নির্ধারিত সময়, শিঙ্গায় ফুৎকারে দলে দলে আগমন, আকাশের দ্বার উন্মুক্ত হওয়া ও পাহাড়ের মরীচিকা সম ধ্বংস (আয়াত 17)।",
         "next_ayah_link": "জাহান্নামের ওঁৎ পেতে থাকা এবং সীমালঙ্ঘনকারীদের বাসস্থান হিসেবে প্রস্তুতির বিবরণ।",
         "source": "তাফসীরে মা'আরিফুল কুরআন ও কাশশাফ"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75174,
+          "word_order_in_verse": 1,
+          "word_raw": "إِنَّ",
+          "plain_text_raw": "إِنَّ",
+          "root_token_raw": "/إنّ/",
+          "norm": "ان",
+          "match": "none"
+        },
+        {
+          "word_id": 75175,
+          "word_order_in_verse": 2,
+          "word_raw": "يَوْمَ",
+          "plain_text_raw": "يَوْمَ",
+          "root_token_raw": "/يوم/",
+          "norm": "يوم",
+          "match": "none"
+        },
+        {
+          "word_id": 75176,
+          "word_order_in_verse": 3,
+          "word_raw": "الْفَصْلِ",
+          "plain_text_raw": "ٱلْفَصْلِ",
+          "root_token_raw": "/فصل/",
+          "norm": "الفصل",
+          "match": "none"
+        },
+        {
+          "word_id": 75177,
+          "word_order_in_verse": 4,
+          "word_raw": "كَانَ",
+          "plain_text_raw": "كَانَ",
+          "root_token_raw": "/كون/",
+          "norm": "كان",
+          "match": "none"
+        },
+        {
+          "word_id": 75178,
+          "word_order_in_verse": 5,
+          "word_raw": "مِيقَاتًا",
+          "plain_text_raw": "مِيقَٰتࣰا",
+          "root_token_raw": "/وقت/",
+          "norm": "ميقتࣰا",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 0,
+        "bahouth_total": 5
       }
     },
     {
@@ -1540,8 +2852,73 @@
         1,
         30
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 582,
+        "word_count": 6,
+        "letter_count": 26,
+        "verse_key": "78-18",
+        "text_raw": "يَوْمَ يُنْفَخُ فِي الصُّورِ فَتَأْتُونَ أَفْوَاجًا"
+      },
+      "bahouth_words": {
+        "verse_key": "78-18",
+        "word_count": 6,
+        "words": [
+          {
+            "word_id": 75179,
+            "word_order_in_verse": 1,
+            "word_raw": "يَوْمَ",
+            "plain_text_raw": "يَوْمَ",
+            "root_token_raw": "/يوم/",
+            "norm": "يوم",
+            "match": "none"
+          },
+          {
+            "word_id": 75180,
+            "word_order_in_verse": 2,
+            "word_raw": "يُنْفَخُ",
+            "plain_text_raw": "يُنفَخُ",
+            "root_token_raw": "/نفخ/",
+            "norm": "ينفخ",
+            "match": "none"
+          },
+          {
+            "word_id": 75181,
+            "word_order_in_verse": 3,
+            "word_raw": "فِي",
+            "plain_text_raw": "فِي",
+            "root_token_raw": "/في/",
+            "norm": "في",
+            "match": "none"
+          },
+          {
+            "word_id": 75182,
+            "word_order_in_verse": 4,
+            "word_raw": "الصُّورِ",
+            "plain_text_raw": "ٱلصُّورِ",
+            "root_token_raw": "/صور/",
+            "norm": "الصور",
+            "match": "none"
+          },
+          {
+            "word_id": 75183,
+            "word_order_in_verse": 5,
+            "word_raw": "فَتَأْتُونَ",
+            "plain_text_raw": "فَتَأْتُونَ",
+            "root_token_raw": "/أتي/",
+            "norm": "فتاتون",
+            "match": "none"
+          },
+          {
+            "word_id": 75184,
+            "word_order_in_verse": 6,
+            "word_raw": "أَفْوَاجًا",
+            "plain_text_raw": "أَفْوَاجࣰا",
+            "root_token_raw": "/فوج/",
+            "norm": "افواجࣰا",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1566,6 +2943,69 @@
         "current_ayah_focus": "ফয়সালার নির্ধারিত সময়, শিঙ্গায় ফুৎকারে দলে দলে আগমন, আকাশের দ্বার উন্মুক্ত হওয়া ও পাহাড়ের মরীচিকা সম ধ্বংস (আয়াত 18)।",
         "next_ayah_link": "জাহান্নামের ওঁৎ পেতে থাকা এবং সীমালঙ্ঘনকারীদের বাসস্থান হিসেবে প্রস্তুতির বিবরণ।",
         "source": "তাফসীরে মা'আরিফুল কুরআন ও কাশশাফ"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75179,
+          "word_order_in_verse": 1,
+          "word_raw": "يَوْمَ",
+          "plain_text_raw": "يَوْمَ",
+          "root_token_raw": "/يوم/",
+          "norm": "يوم",
+          "match": "none"
+        },
+        {
+          "word_id": 75180,
+          "word_order_in_verse": 2,
+          "word_raw": "يُنْفَخُ",
+          "plain_text_raw": "يُنفَخُ",
+          "root_token_raw": "/نفخ/",
+          "norm": "ينفخ",
+          "match": "none"
+        },
+        {
+          "word_id": 75181,
+          "word_order_in_verse": 3,
+          "word_raw": "فِي",
+          "plain_text_raw": "فِي",
+          "root_token_raw": "/في/",
+          "norm": "في",
+          "match": "none"
+        },
+        {
+          "word_id": 75182,
+          "word_order_in_verse": 4,
+          "word_raw": "الصُّورِ",
+          "plain_text_raw": "ٱلصُّورِ",
+          "root_token_raw": "/صور/",
+          "norm": "الصور",
+          "match": "none"
+        },
+        {
+          "word_id": 75183,
+          "word_order_in_verse": 5,
+          "word_raw": "فَتَأْتُونَ",
+          "plain_text_raw": "فَتَأْتُونَ",
+          "root_token_raw": "/أتي/",
+          "norm": "فتاتون",
+          "match": "none"
+        },
+        {
+          "word_id": 75184,
+          "word_order_in_verse": 6,
+          "word_raw": "أَفْوَاجًا",
+          "plain_text_raw": "أَفْوَاجࣰا",
+          "root_token_raw": "/فوج/",
+          "norm": "افواجࣰا",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 6,
+        "site_total": 0,
+        "bahouth_total": 6
       }
     },
     {
@@ -1657,8 +3097,55 @@
         1,
         30
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 582,
+        "word_count": 4,
+        "letter_count": 22,
+        "verse_key": "78-19",
+        "text_raw": "وَفُتِحَتْ السَّمَاءُ فَكَانَتْ أَبْوَابًا"
+      },
+      "bahouth_words": {
+        "verse_key": "78-19",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 75185,
+            "word_order_in_verse": 1,
+            "word_raw": "وَفُتِحَتِ",
+            "plain_text_raw": "وَفُتِحَتِ",
+            "root_token_raw": "/فتح/",
+            "norm": "وفتحت",
+            "match": "none"
+          },
+          {
+            "word_id": 75186,
+            "word_order_in_verse": 2,
+            "word_raw": "السَّمَاءُ",
+            "plain_text_raw": "ٱلسَّمَآءُ",
+            "root_token_raw": "/سمو/",
+            "norm": "السمآء",
+            "match": "none"
+          },
+          {
+            "word_id": 75187,
+            "word_order_in_verse": 3,
+            "word_raw": "فَكَانَتْ",
+            "plain_text_raw": "فَكَانَتْ",
+            "root_token_raw": "/كون/",
+            "norm": "فكانت",
+            "match": "none"
+          },
+          {
+            "word_id": 75188,
+            "word_order_in_verse": 4,
+            "word_raw": "أَبْوَابًا",
+            "plain_text_raw": "أَبْوَٰبࣰا",
+            "root_token_raw": "/بوب/",
+            "norm": "ابوبࣰا",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1697,6 +3184,51 @@
         "current_ayah_focus": "ফয়সালার নির্ধারিত সময়, শিঙ্গায় ফুৎকারে দলে দলে আগমন, আকাশের দ্বার উন্মুক্ত হওয়া ও পাহাড়ের মরীচিকা সম ধ্বংস (আয়াত 19)।",
         "next_ayah_link": "জাহান্নামের ওঁৎ পেতে থাকা এবং সীমালঙ্ঘনকারীদের বাসস্থান হিসেবে প্রস্তুতির বিবরণ।",
         "source": "তাফসীরে মা'আরিফুল কুরআন ও কাশশাফ"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75185,
+          "word_order_in_verse": 1,
+          "word_raw": "وَفُتِحَتِ",
+          "plain_text_raw": "وَفُتِحَتِ",
+          "root_token_raw": "/فتح/",
+          "norm": "وفتحت",
+          "match": "none"
+        },
+        {
+          "word_id": 75186,
+          "word_order_in_verse": 2,
+          "word_raw": "السَّمَاءُ",
+          "plain_text_raw": "ٱلسَّمَآءُ",
+          "root_token_raw": "/سمو/",
+          "norm": "السمآء",
+          "match": "none"
+        },
+        {
+          "word_id": 75187,
+          "word_order_in_verse": 3,
+          "word_raw": "فَكَانَتْ",
+          "plain_text_raw": "فَكَانَتْ",
+          "root_token_raw": "/كون/",
+          "norm": "فكانت",
+          "match": "none"
+        },
+        {
+          "word_id": 75188,
+          "word_order_in_verse": 4,
+          "word_raw": "أَبْوَابًا",
+          "plain_text_raw": "أَبْوَٰبࣰا",
+          "root_token_raw": "/بوب/",
+          "norm": "ابوبࣰا",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -1776,8 +3308,55 @@
         1,
         30
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 582,
+        "word_count": 4,
+        "letter_count": 21,
+        "verse_key": "78-20",
+        "text_raw": "وَسُيِّرَتِ الْجِبَالُ فَكَانَتْ سَرَابًا"
+      },
+      "bahouth_words": {
+        "verse_key": "78-20",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 75189,
+            "word_order_in_verse": 1,
+            "word_raw": "وَسُيِّرَتِ",
+            "plain_text_raw": "وَسُيِّرَتِ",
+            "root_token_raw": "/سير/",
+            "norm": "وسيرت",
+            "match": "none"
+          },
+          {
+            "word_id": 75190,
+            "word_order_in_verse": 2,
+            "word_raw": "الْجِبَالُ",
+            "plain_text_raw": "ٱلْجِبَالُ",
+            "root_token_raw": "/جبل/",
+            "norm": "الجبال",
+            "match": "none"
+          },
+          {
+            "word_id": 75191,
+            "word_order_in_verse": 3,
+            "word_raw": "فَكَانَتْ",
+            "plain_text_raw": "فَكَانَتْ",
+            "root_token_raw": "/كون/",
+            "norm": "فكانت",
+            "match": "none"
+          },
+          {
+            "word_id": 75192,
+            "word_order_in_verse": 4,
+            "word_raw": "سَرَابًا",
+            "plain_text_raw": "سَرَابًا",
+            "root_token_raw": "/سرب/",
+            "norm": "سرابا",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1809,6 +3388,51 @@
         "current_ayah_focus": "ফয়সালার নির্ধারিত সময়, শিঙ্গায় ফুৎকারে দলে দলে আগমন, আকাশের দ্বার উন্মুক্ত হওয়া ও পাহাড়ের মরীচিকা সম ধ্বংস (আয়াত 20)।",
         "next_ayah_link": "জাহান্নামের ওঁৎ পেতে থাকা এবং সীমালঙ্ঘনকারীদের বাসস্থান হিসেবে প্রস্তুতির বিবরণ।",
         "source": "তাফসীরে মা'আরিফুল কুরআন ও কাশশাফ"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75189,
+          "word_order_in_verse": 1,
+          "word_raw": "وَسُيِّرَتِ",
+          "plain_text_raw": "وَسُيِّرَتِ",
+          "root_token_raw": "/سير/",
+          "norm": "وسيرت",
+          "match": "none"
+        },
+        {
+          "word_id": 75190,
+          "word_order_in_verse": 2,
+          "word_raw": "الْجِبَالُ",
+          "plain_text_raw": "ٱلْجِبَالُ",
+          "root_token_raw": "/جبل/",
+          "norm": "الجبال",
+          "match": "none"
+        },
+        {
+          "word_id": 75191,
+          "word_order_in_verse": 3,
+          "word_raw": "فَكَانَتْ",
+          "plain_text_raw": "فَكَانَتْ",
+          "root_token_raw": "/كون/",
+          "norm": "فكانت",
+          "match": "none"
+        },
+        {
+          "word_id": 75192,
+          "word_order_in_verse": 4,
+          "word_raw": "سَرَابًا",
+          "plain_text_raw": "سَرَابًا",
+          "root_token_raw": "/سرب/",
+          "norm": "سرابا",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -1839,8 +3463,55 @@
         1,
         30
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 582,
+        "word_count": 4,
+        "letter_count": 16,
+        "verse_key": "78-21",
+        "text_raw": "إِنَّ جَهَنَّمَ كَانَتْ مِرْصَادًا"
+      },
+      "bahouth_words": {
+        "verse_key": "78-21",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 75193,
+            "word_order_in_verse": 1,
+            "word_raw": "إِنَّ",
+            "plain_text_raw": "إِنَّ",
+            "root_token_raw": "/إنّ/",
+            "norm": "ان",
+            "match": "none"
+          },
+          {
+            "word_id": 75194,
+            "word_order_in_verse": 2,
+            "word_raw": "جَهَنَّمَ",
+            "plain_text_raw": "جَهَنَّمَ",
+            "root_token_raw": "/جهنم/",
+            "norm": "جهنم",
+            "match": "none"
+          },
+          {
+            "word_id": 75195,
+            "word_order_in_verse": 3,
+            "word_raw": "كَانَتْ",
+            "plain_text_raw": "كَانَتْ",
+            "root_token_raw": "/كون/",
+            "norm": "كانت",
+            "match": "none"
+          },
+          {
+            "word_id": 75196,
+            "word_order_in_verse": 4,
+            "word_raw": "مِرْصَادًا",
+            "plain_text_raw": "مِرْصَادࣰا",
+            "root_token_raw": "/رصد/",
+            "norm": "مرصادࣰا",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": null,
       "tahqeeq": [
@@ -1876,6 +3547,51 @@
         "current_ayah_focus": "জাহান্নামের চিরন্তন যুগপরম্পরা (আহক্বাব), ফুটন্ত পানি ও পুঁজ ছাড়া কোনো শীতলতার অনুপস্থিতি এবং তাদের কৃতকর্মের অবিকল প্রতিফল (আয়াত 21)।",
         "next_ayah_link": "জাহান্নামের শাস্তির অবিরত ধারাবাহিকতা।",
         "source": "তাফসীরে ইবনে কাসীর ও কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75193,
+          "word_order_in_verse": 1,
+          "word_raw": "إِنَّ",
+          "plain_text_raw": "إِنَّ",
+          "root_token_raw": "/إنّ/",
+          "norm": "ان",
+          "match": "none"
+        },
+        {
+          "word_id": 75194,
+          "word_order_in_verse": 2,
+          "word_raw": "جَهَنَّمَ",
+          "plain_text_raw": "جَهَنَّمَ",
+          "root_token_raw": "/جهنم/",
+          "norm": "جهنم",
+          "match": "none"
+        },
+        {
+          "word_id": 75195,
+          "word_order_in_verse": 3,
+          "word_raw": "كَانَتْ",
+          "plain_text_raw": "كَانَتْ",
+          "root_token_raw": "/كون/",
+          "norm": "كانت",
+          "match": "none"
+        },
+        {
+          "word_id": 75196,
+          "word_order_in_verse": 4,
+          "word_raw": "مِرْصَادًا",
+          "plain_text_raw": "مِرْصَادࣰا",
+          "root_token_raw": "/رصد/",
+          "norm": "مرصادࣰا",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -1925,8 +3641,37 @@
         1,
         30
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 582,
+        "word_count": 2,
+        "letter_count": 11,
+        "verse_key": "78-22",
+        "text_raw": "لِلطَّاغِينَ مَآبًا"
+      },
+      "bahouth_words": {
+        "verse_key": "78-22",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 75197,
+            "word_order_in_verse": 1,
+            "word_raw": "لِلطَّاغِينَ",
+            "plain_text_raw": "لِّلطَّٰغِينَ",
+            "root_token_raw": "/طغو/",
+            "norm": "للطغين",
+            "match": "none"
+          },
+          {
+            "word_id": 75198,
+            "word_order_in_verse": 2,
+            "word_raw": "مَآبًا",
+            "plain_text_raw": "مَـَٔابࣰا",
+            "root_token_raw": "/أوب/",
+            "norm": "مٔابࣰا",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1944,6 +3689,33 @@
         "current_ayah_focus": "জাহান্নামের চিরন্তন যুগপরম্পরা (আহক্বাব), ফুটন্ত পানি ও পুঁজ ছাড়া কোনো শীতলতার অনুপস্থিতি এবং তাদের কৃতকর্মের অবিকল প্রতিফল (আয়াত 22)।",
         "next_ayah_link": "জাহান্নামের শাস্তির অবিরত ধারাবাহিকতা।",
         "source": "তাফসীরে ইবনে কাসীর ও কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75197,
+          "word_order_in_verse": 1,
+          "word_raw": "لِلطَّاغِينَ",
+          "plain_text_raw": "لِّلطَّٰغِينَ",
+          "root_token_raw": "/طغو/",
+          "norm": "للطغين",
+          "match": "none"
+        },
+        {
+          "word_id": 75198,
+          "word_order_in_verse": 2,
+          "word_raw": "مَآبًا",
+          "plain_text_raw": "مَـَٔابࣰا",
+          "root_token_raw": "/أوب/",
+          "norm": "مٔابࣰا",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 2,
+        "site_total": 0,
+        "bahouth_total": 2
       }
     },
     {
@@ -1987,8 +3759,46 @@
         1,
         30
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 582,
+        "word_count": 3,
+        "letter_count": 16,
+        "verse_key": "78-23",
+        "text_raw": "لَابِثِينَ فِيهَا أَحْقَابًا"
+      },
+      "bahouth_words": {
+        "verse_key": "78-23",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75199,
+            "word_order_in_verse": 1,
+            "word_raw": "لَابِثِينَ",
+            "plain_text_raw": "لَّٰبِثِينَ",
+            "root_token_raw": "/لبث/",
+            "norm": "لبثين",
+            "match": "none"
+          },
+          {
+            "word_id": 75200,
+            "word_order_in_verse": 2,
+            "word_raw": "فِيهَا",
+            "plain_text_raw": "فِيهَآ",
+            "root_token_raw": "/في/",
+            "norm": "فيهآ",
+            "match": "none"
+          },
+          {
+            "word_id": 75201,
+            "word_order_in_verse": 3,
+            "word_raw": "أَحْقَابًا",
+            "plain_text_raw": "أَحْقَابࣰا",
+            "root_token_raw": "/حقب/",
+            "norm": "احقابࣰا",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2006,6 +3816,42 @@
         "current_ayah_focus": "জাহান্নামের চিরন্তন যুগপরম্পরা (আহক্বাব), ফুটন্ত পানি ও পুঁজ ছাড়া কোনো শীতলতার অনুপস্থিতি এবং তাদের কৃতকর্মের অবিকল প্রতিফল (আয়াত 23)।",
         "next_ayah_link": "জাহান্নামের শাস্তির অবিরত ধারাবাহিকতা।",
         "source": "তাফসীরে ইবনে কাসীর ও কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75199,
+          "word_order_in_verse": 1,
+          "word_raw": "لَابِثِينَ",
+          "plain_text_raw": "لَّٰبِثِينَ",
+          "root_token_raw": "/لبث/",
+          "norm": "لبثين",
+          "match": "none"
+        },
+        {
+          "word_id": 75200,
+          "word_order_in_verse": 2,
+          "word_raw": "فِيهَا",
+          "plain_text_raw": "فِيهَآ",
+          "root_token_raw": "/في/",
+          "norm": "فيهآ",
+          "match": "none"
+        },
+        {
+          "word_id": 75201,
+          "word_order_in_verse": 3,
+          "word_raw": "أَحْقَابًا",
+          "plain_text_raw": "أَحْقَابࣰا",
+          "root_token_raw": "/حقب/",
+          "norm": "احقابࣰا",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -2073,8 +3919,73 @@
         1,
         30
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 582,
+        "word_count": 6,
+        "letter_count": 24,
+        "verse_key": "78-24",
+        "text_raw": "لَا يَذُوقُونَ فِيهَا بَرْدًا وَلَا شَرَابًا"
+      },
+      "bahouth_words": {
+        "verse_key": "78-24",
+        "word_count": 6,
+        "words": [
+          {
+            "word_id": 75202,
+            "word_order_in_verse": 1,
+            "word_raw": "لَا",
+            "plain_text_raw": "لَّا",
+            "root_token_raw": "/لا/",
+            "norm": "لا",
+            "match": "none"
+          },
+          {
+            "word_id": 75203,
+            "word_order_in_verse": 2,
+            "word_raw": "يَذُوقُونَ",
+            "plain_text_raw": "يَذُوقُونَ",
+            "root_token_raw": "/ذوق/",
+            "norm": "يذوقون",
+            "match": "none"
+          },
+          {
+            "word_id": 75204,
+            "word_order_in_verse": 3,
+            "word_raw": "فِيهَا",
+            "plain_text_raw": "فِيهَا",
+            "root_token_raw": "/في/",
+            "norm": "فيها",
+            "match": "none"
+          },
+          {
+            "word_id": 75205,
+            "word_order_in_verse": 4,
+            "word_raw": "بَرْدًا",
+            "plain_text_raw": "بَرْدࣰا",
+            "root_token_raw": "/برد/",
+            "norm": "بردࣰا",
+            "match": "none"
+          },
+          {
+            "word_id": 75206,
+            "word_order_in_verse": 5,
+            "word_raw": "وَلَا",
+            "plain_text_raw": "وَلَا",
+            "root_token_raw": "/لا/",
+            "norm": "ولا",
+            "match": "none"
+          },
+          {
+            "word_id": 75207,
+            "word_order_in_verse": 6,
+            "word_raw": "شَرَابًا",
+            "plain_text_raw": "شَرَابًا",
+            "root_token_raw": "/شرب/",
+            "norm": "شرابا",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2099,6 +4010,69 @@
         "current_ayah_focus": "জাহান্নামের চিরন্তন যুগপরম্পরা (আহক্বাব), ফুটন্ত পানি ও পুঁজ ছাড়া কোনো শীতলতার অনুপস্থিতি এবং তাদের কৃতকর্মের অবিকল প্রতিফল (আয়াত 24)।",
         "next_ayah_link": "জাহান্নামের শাস্তির অবিরত ধারাবাহিকতা।",
         "source": "তাফসীরে ইবনে কাসীর ও কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75202,
+          "word_order_in_verse": 1,
+          "word_raw": "لَا",
+          "plain_text_raw": "لَّا",
+          "root_token_raw": "/لا/",
+          "norm": "لا",
+          "match": "none"
+        },
+        {
+          "word_id": 75203,
+          "word_order_in_verse": 2,
+          "word_raw": "يَذُوقُونَ",
+          "plain_text_raw": "يَذُوقُونَ",
+          "root_token_raw": "/ذوق/",
+          "norm": "يذوقون",
+          "match": "none"
+        },
+        {
+          "word_id": 75204,
+          "word_order_in_verse": 3,
+          "word_raw": "فِيهَا",
+          "plain_text_raw": "فِيهَا",
+          "root_token_raw": "/في/",
+          "norm": "فيها",
+          "match": "none"
+        },
+        {
+          "word_id": 75205,
+          "word_order_in_verse": 4,
+          "word_raw": "بَرْدًا",
+          "plain_text_raw": "بَرْدࣰا",
+          "root_token_raw": "/برد/",
+          "norm": "بردࣰا",
+          "match": "none"
+        },
+        {
+          "word_id": 75206,
+          "word_order_in_verse": 5,
+          "word_raw": "وَلَا",
+          "plain_text_raw": "وَلَا",
+          "root_token_raw": "/لا/",
+          "norm": "ولا",
+          "match": "none"
+        },
+        {
+          "word_id": 75207,
+          "word_order_in_verse": 6,
+          "word_raw": "شَرَابًا",
+          "plain_text_raw": "شَرَابًا",
+          "root_token_raw": "/شرب/",
+          "norm": "شرابا",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 6,
+        "site_total": 0,
+        "bahouth_total": 6
       }
     },
     {
@@ -2154,8 +4128,46 @@
         1,
         30
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 582,
+        "word_count": 3,
+        "letter_count": 14,
+        "verse_key": "78-25",
+        "text_raw": "إِلَّا حَمِيمًا وَغَسَّاقًا"
+      },
+      "bahouth_words": {
+        "verse_key": "78-25",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75208,
+            "word_order_in_verse": 1,
+            "word_raw": "إِلَّا",
+            "plain_text_raw": "إِلَّا",
+            "root_token_raw": "/إلا/",
+            "norm": "الا",
+            "match": "none"
+          },
+          {
+            "word_id": 75209,
+            "word_order_in_verse": 2,
+            "word_raw": "حَمِيمًا",
+            "plain_text_raw": "حَمِيمࣰا",
+            "root_token_raw": "/حمم/",
+            "norm": "حميمࣰا",
+            "match": "none"
+          },
+          {
+            "word_id": 75210,
+            "word_order_in_verse": 3,
+            "word_raw": "وَغَسَّاقًا",
+            "plain_text_raw": "وَغَسَّاقࣰا",
+            "root_token_raw": "/غسق/",
+            "norm": "وغساقࣰا",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2180,6 +4192,42 @@
         "current_ayah_focus": "জাহান্নামের চিরন্তন যুগপরম্পরা (আহক্বাব), ফুটন্ত পানি ও পুঁজ ছাড়া কোনো শীতলতার অনুপস্থিতি এবং তাদের কৃতকর্মের অবিকল প্রতিফল (আয়াত 25)।",
         "next_ayah_link": "জাহান্নামের শাস্তির অবিরত ধারাবাহিকতা।",
         "source": "তাফসীরে ইবনে কাসীর ও কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75208,
+          "word_order_in_verse": 1,
+          "word_raw": "إِلَّا",
+          "plain_text_raw": "إِلَّا",
+          "root_token_raw": "/إلا/",
+          "norm": "الا",
+          "match": "none"
+        },
+        {
+          "word_id": 75209,
+          "word_order_in_verse": 2,
+          "word_raw": "حَمِيمًا",
+          "plain_text_raw": "حَمِيمࣰا",
+          "root_token_raw": "/حمم/",
+          "norm": "حميمࣰا",
+          "match": "none"
+        },
+        {
+          "word_id": 75210,
+          "word_order_in_verse": 3,
+          "word_raw": "وَغَسَّاقًا",
+          "plain_text_raw": "وَغَسَّاقࣰا",
+          "root_token_raw": "/غسق/",
+          "norm": "وغساقࣰا",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -2259,8 +4307,37 @@
         1,
         30
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 582,
+        "word_count": 2,
+        "letter_count": 9,
+        "verse_key": "78-26",
+        "text_raw": "جَزَاءً وِفَاقًا"
+      },
+      "bahouth_words": {
+        "verse_key": "78-26",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 75211,
+            "word_order_in_verse": 1,
+            "word_raw": "جَزَاءً",
+            "plain_text_raw": "جَزَآءࣰ",
+            "root_token_raw": "/جزي/",
+            "norm": "جزآءࣰ",
+            "match": "none"
+          },
+          {
+            "word_id": 75212,
+            "word_order_in_verse": 2,
+            "word_raw": "وِفَاقًا",
+            "plain_text_raw": "وِفَاقًا",
+            "root_token_raw": "/وفق/",
+            "norm": "وفاقا",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2292,6 +4369,33 @@
         "current_ayah_focus": "জাহান্নামের চিরন্তন যুগপরম্পরা (আহক্বাব), ফুটন্ত পানি ও পুঁজ ছাড়া কোনো শীতলতার অনুপস্থিতি এবং তাদের কৃতকর্মের অবিকল প্রতিফল (আয়াত 26)।",
         "next_ayah_link": "জাহান্নামের শাস্তির অবিরত ধারাবাহিকতা।",
         "source": "তাফসীরে ইবনে কাসীর ও কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75211,
+          "word_order_in_verse": 1,
+          "word_raw": "جَزَاءً",
+          "plain_text_raw": "جَزَآءࣰ",
+          "root_token_raw": "/جزي/",
+          "norm": "جزآءࣰ",
+          "match": "none"
+        },
+        {
+          "word_id": 75212,
+          "word_order_in_verse": 2,
+          "word_raw": "وِفَاقًا",
+          "plain_text_raw": "وِفَاقًا",
+          "root_token_raw": "/وفق/",
+          "norm": "وفاقا",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 2,
+        "site_total": 0,
+        "bahouth_total": 2
       }
     },
     {
@@ -2353,8 +4457,64 @@
         1,
         30
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 582,
+        "word_count": 5,
+        "letter_count": 21,
+        "verse_key": "78-27",
+        "text_raw": "إِنَّهُمْ كَانُوا لَا يَرْجُونَ حِسَابًا"
+      },
+      "bahouth_words": {
+        "verse_key": "78-27",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 75213,
+            "word_order_in_verse": 1,
+            "word_raw": "إِنَّهُمْ",
+            "plain_text_raw": "إِنَّهُمْ",
+            "root_token_raw": "/إنّ/",
+            "norm": "انهم",
+            "match": "none"
+          },
+          {
+            "word_id": 75214,
+            "word_order_in_verse": 2,
+            "word_raw": "كَانُوا",
+            "plain_text_raw": "كَانُوا۟",
+            "root_token_raw": "/كون/",
+            "norm": "كانوا۟",
+            "match": "none"
+          },
+          {
+            "word_id": 75215,
+            "word_order_in_verse": 3,
+            "word_raw": "لَا",
+            "plain_text_raw": "لَا",
+            "root_token_raw": "/لا/",
+            "norm": "لا",
+            "match": "none"
+          },
+          {
+            "word_id": 75216,
+            "word_order_in_verse": 4,
+            "word_raw": "يَرْجُونَ",
+            "plain_text_raw": "يَرْجُونَ",
+            "root_token_raw": "/رجو/",
+            "norm": "يرجون",
+            "match": "none"
+          },
+          {
+            "word_id": 75217,
+            "word_order_in_verse": 5,
+            "word_raw": "حِسَابًا",
+            "plain_text_raw": "حِسَابࣰا",
+            "root_token_raw": "/حسب/",
+            "norm": "حسابࣰا",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2379,6 +4539,60 @@
         "current_ayah_focus": "জাহান্নামের চিরন্তন যুগপরম্পরা (আহক্বাব), ফুটন্ত পানি ও পুঁজ ছাড়া কোনো শীতলতার অনুপস্থিতি এবং তাদের কৃতকর্মের অবিকল প্রতিফল (আয়াত 27)।",
         "next_ayah_link": "জাহান্নামের শাস্তির অবিরত ধারাবাহিকতা।",
         "source": "তাফসীরে ইবনে কাসীর ও কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75213,
+          "word_order_in_verse": 1,
+          "word_raw": "إِنَّهُمْ",
+          "plain_text_raw": "إِنَّهُمْ",
+          "root_token_raw": "/إنّ/",
+          "norm": "انهم",
+          "match": "none"
+        },
+        {
+          "word_id": 75214,
+          "word_order_in_verse": 2,
+          "word_raw": "كَانُوا",
+          "plain_text_raw": "كَانُوا۟",
+          "root_token_raw": "/كون/",
+          "norm": "كانوا۟",
+          "match": "none"
+        },
+        {
+          "word_id": 75215,
+          "word_order_in_verse": 3,
+          "word_raw": "لَا",
+          "plain_text_raw": "لَا",
+          "root_token_raw": "/لا/",
+          "norm": "لا",
+          "match": "none"
+        },
+        {
+          "word_id": 75216,
+          "word_order_in_verse": 4,
+          "word_raw": "يَرْجُونَ",
+          "plain_text_raw": "يَرْجُونَ",
+          "root_token_raw": "/رجو/",
+          "norm": "يرجون",
+          "match": "none"
+        },
+        {
+          "word_id": 75217,
+          "word_order_in_verse": 5,
+          "word_raw": "حِسَابًا",
+          "plain_text_raw": "حِسَابࣰا",
+          "root_token_raw": "/حسب/",
+          "norm": "حسابࣰا",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 0,
+        "bahouth_total": 5
       }
     },
     {
@@ -2440,8 +4654,46 @@
         1,
         30
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 582,
+        "word_count": 3,
+        "letter_count": 18,
+        "verse_key": "78-28",
+        "text_raw": "وَكَذَّبُوا بِآيَاتِنَا كِذَّابًا"
+      },
+      "bahouth_words": {
+        "verse_key": "78-28",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75218,
+            "word_order_in_verse": 1,
+            "word_raw": "وَكَذَّبُوا",
+            "plain_text_raw": "وَكَذَّبُوا۟",
+            "root_token_raw": "/كذب/",
+            "norm": "وكذبوا۟",
+            "match": "none"
+          },
+          {
+            "word_id": 75219,
+            "word_order_in_verse": 2,
+            "word_raw": "بِآيَاتِنَا",
+            "plain_text_raw": "بِـَٔايَٰتِنَا",
+            "root_token_raw": "/أيي/",
+            "norm": "بٔايتنا",
+            "match": "none"
+          },
+          {
+            "word_id": 75220,
+            "word_order_in_verse": 3,
+            "word_raw": "كِذَّابًا",
+            "plain_text_raw": "كِذَّابࣰا",
+            "root_token_raw": "/كذب/",
+            "norm": "كذابࣰا",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2466,6 +4718,42 @@
         "current_ayah_focus": "জাহান্নামের চিরন্তন যুগপরম্পরা (আহক্বাব), ফুটন্ত পানি ও পুঁজ ছাড়া কোনো শীতলতার অনুপস্থিতি এবং তাদের কৃতকর্মের অবিকল প্রতিফল (আয়াত 28)।",
         "next_ayah_link": "জাহান্নামের শাস্তির অবিরত ধারাবাহিকতা।",
         "source": "তাফসীরে ইবনে কাসীর ও কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75218,
+          "word_order_in_verse": 1,
+          "word_raw": "وَكَذَّبُوا",
+          "plain_text_raw": "وَكَذَّبُوا۟",
+          "root_token_raw": "/كذب/",
+          "norm": "وكذبوا۟",
+          "match": "none"
+        },
+        {
+          "word_id": 75219,
+          "word_order_in_verse": 2,
+          "word_raw": "بِآيَاتِنَا",
+          "plain_text_raw": "بِـَٔايَٰتِنَا",
+          "root_token_raw": "/أيي/",
+          "norm": "بٔايتنا",
+          "match": "none"
+        },
+        {
+          "word_id": 75220,
+          "word_order_in_verse": 3,
+          "word_raw": "كِذَّابًا",
+          "plain_text_raw": "كِذَّابࣰا",
+          "root_token_raw": "/كذب/",
+          "norm": "كذابࣰا",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -2563,8 +4851,55 @@
         1,
         30
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 582,
+        "word_count": 4,
+        "letter_count": 18,
+        "verse_key": "78-29",
+        "text_raw": "وَكُلَّ شَيْءٍ أَحْصَيْنَاهُ كِتَابًا"
+      },
+      "bahouth_words": {
+        "verse_key": "78-29",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 75221,
+            "word_order_in_verse": 1,
+            "word_raw": "وَكُلَّ",
+            "plain_text_raw": "وَكُلَّ",
+            "root_token_raw": "/كلل/",
+            "norm": "وكل",
+            "match": "none"
+          },
+          {
+            "word_id": 75222,
+            "word_order_in_verse": 2,
+            "word_raw": "شَيْءٍ",
+            "plain_text_raw": "شَيْءٍ",
+            "root_token_raw": "/شيأ/",
+            "norm": "شيء",
+            "match": "none"
+          },
+          {
+            "word_id": 75223,
+            "word_order_in_verse": 3,
+            "word_raw": "أَحْصَيْنَاهُ",
+            "plain_text_raw": "أَحْصَيْنَٰهُ",
+            "root_token_raw": "/حصي/",
+            "norm": "احصينه",
+            "match": "none"
+          },
+          {
+            "word_id": 75224,
+            "word_order_in_verse": 4,
+            "word_raw": "كِتَابًا",
+            "plain_text_raw": "كِتَٰبࣰا",
+            "root_token_raw": "/كتب/",
+            "norm": "كتبࣰا",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2596,6 +4931,51 @@
         "current_ayah_focus": "জাহান্নামের চিরন্তন যুগপরম্পরা (আহক্বাব), ফুটন্ত পানি ও পুঁজ ছাড়া কোনো শীতলতার অনুপস্থিতি এবং তাদের কৃতকর্মের অবিকল প্রতিফল (আয়াত 29)।",
         "next_ayah_link": "জাহান্নামের শাস্তির অবিরত ধারাবাহিকতা।",
         "source": "তাফসীরে ইবনে কাসীর ও কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75221,
+          "word_order_in_verse": 1,
+          "word_raw": "وَكُلَّ",
+          "plain_text_raw": "وَكُلَّ",
+          "root_token_raw": "/كلل/",
+          "norm": "وكل",
+          "match": "none"
+        },
+        {
+          "word_id": 75222,
+          "word_order_in_verse": 2,
+          "word_raw": "شَيْءٍ",
+          "plain_text_raw": "شَيْءٍ",
+          "root_token_raw": "/شيأ/",
+          "norm": "شيء",
+          "match": "none"
+        },
+        {
+          "word_id": 75223,
+          "word_order_in_verse": 3,
+          "word_raw": "أَحْصَيْنَاهُ",
+          "plain_text_raw": "أَحْصَيْنَٰهُ",
+          "root_token_raw": "/حصي/",
+          "norm": "احصينه",
+          "match": "none"
+        },
+        {
+          "word_id": 75224,
+          "word_order_in_verse": 4,
+          "word_raw": "كِتَابًا",
+          "plain_text_raw": "كِتَٰبࣰا",
+          "root_token_raw": "/كتب/",
+          "norm": "كتبࣰا",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -2681,8 +5061,64 @@
         1,
         30
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 582,
+        "word_count": 5,
+        "letter_count": 23,
+        "verse_key": "78-30",
+        "text_raw": "فَذُوقُوا فَلَنْ نَزِيدَكُمْ إِلَّا عَذَابًا"
+      },
+      "bahouth_words": {
+        "verse_key": "78-30",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 75225,
+            "word_order_in_verse": 1,
+            "word_raw": "فَذُوقُوا",
+            "plain_text_raw": "فَذُوقُوا۟",
+            "root_token_raw": "/ذوق/",
+            "norm": "فذوقوا۟",
+            "match": "none"
+          },
+          {
+            "word_id": 75226,
+            "word_order_in_verse": 2,
+            "word_raw": "فَلَنْ",
+            "plain_text_raw": "فَلَن",
+            "root_token_raw": "/لن/",
+            "norm": "فلن",
+            "match": "none"
+          },
+          {
+            "word_id": 75227,
+            "word_order_in_verse": 3,
+            "word_raw": "نَزِيدَكُمْ",
+            "plain_text_raw": "نَّزِيدَكُمْ",
+            "root_token_raw": "/زيد/",
+            "norm": "نزيدكم",
+            "match": "none"
+          },
+          {
+            "word_id": 75228,
+            "word_order_in_verse": 4,
+            "word_raw": "إِلَّا",
+            "plain_text_raw": "إِلَّا",
+            "root_token_raw": "/إلا/",
+            "norm": "الا",
+            "match": "none"
+          },
+          {
+            "word_id": 75229,
+            "word_order_in_verse": 5,
+            "word_raw": "عَذَابًا",
+            "plain_text_raw": "عَذَابًا",
+            "root_token_raw": "/عذب/",
+            "norm": "عذابا",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2707,6 +5143,60 @@
         "current_ayah_focus": "জাহান্নামের চিরন্তন যুগপরম্পরা (আহক্বাব), ফুটন্ত পানি ও পুঁজ ছাড়া কোনো শীতলতার অনুপস্থিতি এবং তাদের কৃতকর্মের অবিকল প্রতিফল (আয়াত 30)।",
         "next_ayah_link": "পরবর্তী রুকুতে মুত্তাকীদের জান্নাতী কামিয়াবী ও সফলতার মহিমান্বিত বিবরণ।",
         "source": "তাফসীরে ইবনে কাসীর ও কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75225,
+          "word_order_in_verse": 1,
+          "word_raw": "فَذُوقُوا",
+          "plain_text_raw": "فَذُوقُوا۟",
+          "root_token_raw": "/ذوق/",
+          "norm": "فذوقوا۟",
+          "match": "none"
+        },
+        {
+          "word_id": 75226,
+          "word_order_in_verse": 2,
+          "word_raw": "فَلَنْ",
+          "plain_text_raw": "فَلَن",
+          "root_token_raw": "/لن/",
+          "norm": "فلن",
+          "match": "none"
+        },
+        {
+          "word_id": 75227,
+          "word_order_in_verse": 3,
+          "word_raw": "نَزِيدَكُمْ",
+          "plain_text_raw": "نَّزِيدَكُمْ",
+          "root_token_raw": "/زيد/",
+          "norm": "نزيدكم",
+          "match": "none"
+        },
+        {
+          "word_id": 75228,
+          "word_order_in_verse": 4,
+          "word_raw": "إِلَّا",
+          "plain_text_raw": "إِلَّا",
+          "root_token_raw": "/إلا/",
+          "norm": "الا",
+          "match": "none"
+        },
+        {
+          "word_id": 75229,
+          "word_order_in_verse": 5,
+          "word_raw": "عَذَابًا",
+          "plain_text_raw": "عَذَابًا",
+          "root_token_raw": "/عذب/",
+          "norm": "عذابا",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 0,
+        "bahouth_total": 5
       }
     }
   ],
@@ -3601,7 +6091,7 @@
     "hadith": {
       "sec_id": 6,
       "title": "শানে নুযূল ও সংশ্লিষ্ট ঘটনা এবং হাদীসের তাখরীজ",
-      "content": "### আয়াত ১–৩০:\n- **নাযিলের ঐতিহাসিক পটভূমি ও কুরাইশদের বিতর্ক (তাফসীরে তাবারী ও ইবনে কাসীর):**\n  - ইমাম ইবনে জারীর তাবারী ও ইবনে আবি হাতিম হযরত আব্দুল্লাহ ইবনে আব্বাস ও হাসান বসরী (রহ.) থেকে বর্ণনা করেন: রাসুলুল্লাহ ﷺ যখন মক্কায় প্রথম নবুওয়াতের ঘোষণা দিলেন এবং তাওহীদের সাথে সাথে পুনরুত্থান ও পরকালের হিসাবের সংবাদ প্রদান করলেন, তখন মক্কার মুশরিকরা বিস্মিত ও ক্ষুব্ধ হয়ে উঠল। তারা বিভিন্ন মজলিসে ও কাবা প্রাঙ্গণে বৃত্তাকারে বসে পরস্পরে তীব্র তর্ক ও বিদ্রূপ শুরু করল। তাদের বক্তব্য ছিল: \"মানুষ মারা গিয়ে হাড়-কঙ্কালে পরিণত হওয়ার পর আবার জীবিত হবে—এ এক অসম্ভব ও অবাস্তব কল্পনা!\" তাদের এই অজ্ঞতাপূর্ণ অস্বীকৃতি ও কূটতর্কের প্রেক্ষিতে আল্লাহ তা‘আলা অবতীর্ণ করেন:\n  ﴿عَمَّ يَتَسَاءَلُونَ ۝ عَنِ النَّبَإِ الْعَظِيمِ ۝ الَّذِي هُمْ فِيهِ مُخْتَلِفُونَ﴾\n  [তাফসীরে তাবারী: ২৪/১৫২; তাফসীরে ইবনে কাসীর: ৮/২৯৯]।\n- **রাসুলুল্লাহ ﷺ-এর দাড়ি ও চুল মোবারক পেকে যাওয়ার হাদীস (জামে তিরমিযী):**\n  - হযরত আব্দুল্লাহ ইবনে আব্বাস (রা.) থেকে বর্ণিত: হযরত আবু বকর সিদ্দীক (রা.) আরয করলেন: \"হে আল্লাহর রাসুল! আপনি তো বৃদ্ধ হয়ে গেলেন!\" রাসুলুল্লাহ ﷺ ইরশাদ করলেন:\n  «شَيَّبَتْنِي هُودٌ، وَالْوَاقِعَةُ، وَالْمُرْسَلَاتُ، وَعَمَّ يَتَسَاءَلُونَ، وَإِذَا الشَّمْسُ كُوِّرَتْ»\n  \"সূরা হূদ, আল-ওয়াকি‘আহ, আল-মুরসালাত, 'আম্মা ইয়াতাসা'আলূন' (সূরা আন-নাবা) এবং 'ইযাশ-শামসু কুওবিরাত' (সূরা তাকবীর) আমাকে বার্ধক্যে উপনীত করেছে।\" [জামে তিরমিযী: ৩২৯৭, সনদ সহীহ]। কারণ এই সূরাসমূহে কিয়ামতের মহাপ্রলয়, কবর থেকে উত্থিত হওয়ার ভয়াবহতা এবং জাহান্নামের লেলিহান আগুনের অবর্ণনীয় আজাবের বিবরণ রয়েছে।"
+      "content": "### আয়াত ১–৩০:\n- **নাযিলের ঐতিহাসিক পটভূমি ও কুরাইশদের বিতর্ক (তাফসীরে তাবারী ও ইবনে কাসীর):**\n  - ইমাম ইবনে জারীর তাবারী ও ইবনে আবি হাতিম হযরত আব্দুল্লাহ ইবনে আব্বাস ও হাসান বসরী (রহ.) থেকে বর্ণনা করেন: রাসুলুল্লাহ ﷺ যখন মক্কায় প্রথম নবুওয়াতের ঘোষণা দিলেন এবং তাওহীদের সাথে সাথে পুনরুত্থান ও পরকালের হিসাবের সংবাদ প্রদান করলেন, তখন মক্কার মুশরিকরা বিস্মিত ও ক্ষুব্ধ হয়ে উঠল। তারা বিভিন্ন মজলিসে ও কাবা প্রাঙ্গণে বৃত্তাকারে বসে পরস্পরে তীব্র তর্ক ও বিদ্রূপ শুরু করল। তাদের বক্তব্য ছিল: \"মানুষ মারা গিয়ে হাড়-কঙ্কালে পরিণত হওয়ার পর আবার জীবিত হবে—এ এক অসম্ভব ও অবাস্তব কল্পনা!\" তাদের এই অজ্ঞতাপূর্ণ অস্বীকৃতি ও কূটতর্কের প্রেক্ষিতে আল্লাহ তা‘আলা অবতীর্ণ করেন:\n  ﴿عَمَّ يَتَسَاءَلُونَ ۝ عَنِ النَّبَإِ الْعَظِيمِ ۝ الَّذِي هُمْ فِيهِ مُخْتَلِفُونَ﴾\n  [তাফসীরে তাবারী: ২৪/১৫২; তাফসীরে ইবনে কাসীর: ৮/২৯৯]।\n- **রাসুলুল্লাহ ﷺ-এর দাড়ি ও চুল মোবারক পেকে যাওয়ার হাদীস (জামে তিরমিযী):**\n  - হযরত আব্দুল্লাহ ইবনে আব্বাস (রা.) থেকে বর্ণিত: হযরত আবু বকর সিদ্দীক (রা.) আরয করলেন: \"হে আল্লাহর রাসুল! আপনি তো বৃদ্ধ হয়ে গেলেন!\" রাসুলুল্লাহ ﷺ ইরশাদ করলেন:\n  «شَيَّبَتْنِي هُودٌ، وَالْوَاقِعَةُ، وَالْمُرْسَلَاتُ، وَعَمَّ يَتَسَاءَلُونَ، وَإِذَا الشَّمْسُ كُوِّرَتْ»[src:t8473-p2101]\n  \"সূরা হূদ, আল-ওয়াকি‘আহ, আল-মুরসালাত, 'আম্মা ইয়াতাসা'আলূন' (সূরা আন-নাবা) এবং 'ইযাশ-শামসু কুওবিরাত' (সূরা তাকবীর) আমাকে বার্ধক্যে উপনীত করেছে।\" [জামে তিরমিযী: ৩২৯৭, সনদ সহীহ]। কারণ এই সূরাসমূহে কিয়ামতের মহাপ্রলয়, কবর থেকে উত্থিত হওয়ার ভয়াবহতা এবং জাহান্নামের লেলিহান আগুনের অবর্ণনীয় আজাবের বিবরণ রয়েছে।"
     },
     "ikhtilaf": {
       "sec_id": 7,
@@ -3629,7 +6119,7 @@
             "পাহাড়-নদী ইত্যাদির ক্ষতিসাধন নিষিদ্ধ; পরিবেশগত ক্ষতিপূরণ ওয়াজিব।"
           ],
           "sources": [
-            "আল-মাবসূত (আস-সারাখসী), খণ্ড ২৩, পৃষ্ঠা ১৬৭"
+            "আল-মাবসূত (আস-সারাখসী), খণ্ড ২৩, পৃষ্ঠা ১৬৭ যাচাইসাপেক্ষ"
           ]
         },
         {
@@ -3652,7 +6142,7 @@
           ]
         }
       ],
-      "content": "| ক্রম | আহকামের বিষয় ও সংশ্লিষ্ট আয়াত | হানাফী মাযহাব | মালিকী মাযহাব | শাফেঈ মাযহাব | হাম্বলী মাযহাব ও বিশ্লেষণ |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| ১ | প্রাকৃতিক বাস্তুতন্ত্র ও পরিবেশ সংরক্ষণ (আয়াত ৬–১৬) | গাছপালা ও জীববৈচিত্র্য অহেতুক ধ্বংস করা মাকরূহ তাহরীমী; সম্পদের অপচয় হারাম। | পরিবেশের ক্ষতিসাধন নিষিদ্ধ (লা যারারা ওয়ালা যিরার); জমি আবাদ করা মুস্তাহাব। | উন্মুক্ত প্রাকৃতিক সম্পদ রক্ষা ফরযে কেফায়াহ; পরিবেশ দূষণ শাস্তিযোগ্য অপরাধ। | পাহাড়-নদী ইত্যাদির ক্ষতিসাধন নিষিদ্ধ; পরিবেশগত ক্ষতিপূরণ ওয়াজিব।<br>**তারজীহ:** পরিবেশের ভারসাম্য নষ্টকারী কর্মকাণ্ড শরীয়তের দৃষ্টিতে নিষিদ্ধ।<br>**সমসাময়িক উদাহরণ:** পাহাড় কেটে পরিবেশ বিপর্যয় ঘটানো এবং শিল্পবর্জ্য নদীতে ফেলে জলজ প্রাণী ধ্বংসের আইনি নিষেধাজ্ঞা।<br>উৎস: আল-মাবসূত (আস-সারাখসী), খণ্ড ২৩, পৃষ্ঠা ১৬৭ |\n| ২ | অপরাধের অনুপাতে ন্যায়সঙ্গত শাস্তিবিধান (আয়াত ২১–৩০) | হাদ্দ ও তা‘যীরে অপরাধের মাত্রা লঙ্ঘন করা হারাম; কোনো অবিচার জায়েয নয়। | শাস্তি অপরাধের সমানুপাতিক হওয়া ওয়াজিব; জুলুম ও অত্যাচার সম্পূর্ণ নিষিদ্ধ। | বিচারকের জন্য অপরাধের পরিমাণের বাইরে ব্যক্তিগত আক্রোশে শাস্তি বাড়ানো হারাম। | ন্যায়বিচারের মূলনীতি রক্ষা অপরিহার্য; আনুপাতিক শাস্তির বাইরে নির্যাতন অবৈধ।<br>**তারজীহ:** বিচারিক প্রক্রিয়ায় অপরাধের সমতুল্য ইনসাফপূর্ণ শাস্তি নিশ্চিত করা ওয়াজিব।<br>**সমসাময়িক উদাহরণ:** রিমান্ডের নামে হেফাজতে অমানবিক নির্যাতন ও অতিরিক্ত শাস্তি প্রতিরোধ।<br>উৎস: তাফসীরে কুরতুবী, খণ্ড ১৯, পৃষ্ঠা ১৭৫–১৮২ |"
+      "content": "| ক্রম | আহকামের বিষয় ও সংশ্লিষ্ট আয়াত | হানাফী মাযহাব | মালিকী মাযহাব | শাফেঈ মাযহাব | হাম্বলী মাযহাব ও বিশ্লেষণ |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| ১ | প্রাকৃতিক বাস্তুতন্ত্র ও পরিবেশ সংরক্ষণ (আয়াত ৬–১৬) | গাছপালা ও জীববৈচিত্র্য অহেতুক ধ্বংস করা মাকরূহ তাহরীমী; সম্পদের অপচয় হারাম। | পরিবেশের ক্ষতিসাধন নিষিদ্ধ (লা যারারা ওয়ালা যিরার); জমি আবাদ করা মুস্তাহাব। | উন্মুক্ত প্রাকৃতিক সম্পদ রক্ষা ফরযে কেফায়াহ; পরিবেশ দূষণ শাস্তিযোগ্য অপরাধ। | পাহাড়-নদী ইত্যাদির ক্ষতিসাধন নিষিদ্ধ; পরিবেশগত ক্ষতিপূরণ ওয়াজিব।<br>**তারজীহ:** পরিবেশের ভারসাম্য নষ্টকারী কর্মকাণ্ড শরীয়তের দৃষ্টিতে নিষিদ্ধ।<br>**সমসাময়িক উদাহরণ:** পাহাড় কেটে পরিবেশ বিপর্যয় ঘটানো এবং শিল্পবর্জ্য নদীতে ফেলে জলজ প্রাণী ধ্বংসের আইনি নিষেধাজ্ঞা।<br>উৎস: আল-মাবসূত (আস-সারাখসী), খণ্ড ২৩, পৃষ্ঠা ১৬৭ যাচাইসাপেক্ষ |\n| ২ | অপরাধের অনুপাতে ন্যায়সঙ্গত শাস্তিবিধান (আয়াত ২১–৩০) | হাদ্দ ও তা‘যীরে অপরাধের মাত্রা লঙ্ঘন করা হারাম; কোনো অবিচার জায়েয নয়। | শাস্তি অপরাধের সমানুপাতিক হওয়া ওয়াজিব; জুলুম ও অত্যাচার সম্পূর্ণ নিষিদ্ধ। | বিচারকের জন্য অপরাধের পরিমাণের বাইরে ব্যক্তিগত আক্রোশে শাস্তি বাড়ানো হারাম। | ন্যায়বিচারের মূলনীতি রক্ষা অপরিহার্য; আনুপাতিক শাস্তির বাইরে নির্যাতন অবৈধ।<br>**তারজীহ:** বিচারিক প্রক্রিয়ায় অপরাধের সমতুল্য ইনসাফপূর্ণ শাস্তি নিশ্চিত করা ওয়াজিব।<br>**সমসাময়িক উদাহরণ:** রিমান্ডের নামে হেফাজতে অমানবিক নির্যাতন ও অতিরিক্ত শাস্তি প্রতিরোধ।<br>উৎস: তাফসীরে কুরতুবী, খণ্ড ১৯, পৃষ্ঠা ১৭৫–১৮২ |"
     },
     "ulumul_quran": {
       "sec_id": 9,

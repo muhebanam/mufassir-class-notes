@@ -1001,7 +1001,14 @@ def build_all_web_data(limit_surahs=None):
         bahouth_words = {}
         bahouth_topics = {}
         sources_dir = s_dir / "_sources"
-        meta_file = sources_dir / "bahouth_verse_meta.json"
+        alt_sources_dir = BASE_DIR / f"surah_{sid}" / "_sources"
+        def _resolve_src(fname):
+            p = sources_dir / fname
+            if p.exists():
+                return p
+            alt = alt_sources_dir / fname
+            return alt if alt.exists() else p
+        meta_file = _resolve_src("bahouth_verse_meta.json")
         if meta_file.exists():
             try:
                 with open(meta_file, "r", encoding="utf-8") as f:
@@ -1019,12 +1026,17 @@ def build_all_web_data(limit_surahs=None):
             except Exception as e:
                 print(f"Warning: Failed to load bahouth_verse_meta: {e}")
 
-        words_file = sources_dir / "bahouth_words.json"
+        words_file = _resolve_src("bahouth_words.json")
+        if not words_file.exists():
+            alt_w = alt_sources_dir / f"words_surah{sid}.json"
+            if alt_w.exists():
+                words_file = alt_w
         if words_file.exists():
             try:
                 with open(words_file, "r", encoding="utf-8") as f:
                     env = json.load(f)
-                for a in env.get("data", []):
+                items_list = env if isinstance(env, list) else env.get("data", [])
+                for a in items_list:
                     # data format: [{"verse_key": "25-1", "word_count": 9, "words": [...]}]
                     vkey = a.get("verse_key", "")
                     if "-" in vkey:
@@ -1037,7 +1049,7 @@ def build_all_web_data(limit_surahs=None):
             except Exception as e:
                 print(f"Warning: Failed to load bahouth_words: {e}")
 
-        topics_file = sources_dir / "bahouth_topics.json"
+        topics_file = _resolve_src("bahouth_topics.json")
         if topics_file.exists():
             try:
                 with open(topics_file, "r", encoding="utf-8") as f:
@@ -1266,6 +1278,7 @@ def build_all_web_data(limit_surahs=None):
 
     # Calculate global totals across all surahs
     total_gold = 0
+    total_digital = 0
     total_needs_work = 0
     total_prose = 0
     total_rukus = 0
@@ -1278,6 +1291,8 @@ def build_all_web_data(limit_surahs=None):
                     total_rukus += 1
                     if r.get("status") == "gold":
                         total_gold += 1
+                    elif r.get("status") == "digital_verified":
+                        total_digital += 1
                     elif r.get("status") == "digital_verified_prose":
                         total_prose += 1
                     else:
@@ -1298,6 +1313,7 @@ def build_all_web_data(limit_surahs=None):
         "total_ayahs": len(final_search_index),
         "status_counts": {
             "gold": total_gold,
+            "digital_verified": total_digital,
             "digital_verified_prose": total_prose,
             "needs_work": total_needs_work
         }
@@ -1306,7 +1322,7 @@ def build_all_web_data(limit_surahs=None):
     with open(site_meta_tmp, "w", encoding="utf-8") as f:
         json.dump(site_meta, f, ensure_ascii=False, indent=2)
     os.replace(site_meta_tmp, DATA_DIR / "site_meta.json")
-    print(f"Saved site_meta.json: {total_gold} Gold, {total_prose} Digital-verified (prose), {total_needs_work} Needs Work, {len(final_search_index)} total ayahs.")
+    print(f"Saved site_meta.json: {total_gold} Gold, {total_digital} Digital-verified (sealed), {total_prose} Digital-verified (prose), {total_needs_work} Needs Work, {len(final_search_index)} total ayahs.")
 
 if __name__ == "__main__":
     import argparse

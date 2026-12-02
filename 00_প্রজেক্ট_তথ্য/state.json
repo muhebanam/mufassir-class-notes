@@ -1,8 +1,8 @@
 {
   "project": "তাফসীরুল জালালাইন গবেষণা প্রকল্প (সূরা ২৪–১১৪)",
-  "version": "4.0-b-rollout-verified",
-  "updated_at": "2026-12-01T08:21:00+06:00",
-  "status": "DIGITAL_VERIFIED_PROSE",
+  "version": "5.0-sealed-digital-verified",
+  "updated_at": "2026-12-02T07:09:00+06:00",
+  "status": "DIGITAL_VERIFIED_SEALED",
   "total_surahs_in_scope": 91,
   "completed_surahs_count": 91,
   "completed_surahs": [
@@ -103,7 +103,7 @@
   "total_surahs_remaining": 0,
   "active_surah": null,
   "active_ruku": null,
-  "global_audit_result": "TOTAL RUKUS AUDITED: 259 | DIGITAL_VERIFIED_PROSE: 259 (sealed_partial: 130, prose: 129) | NEEDS_WORK: 0 | GOLD: 0 (pending human jp approve) | WEB DATA: 3445/3445 Uthmani VERIFIED",
+  "global_audit_result": "TOTAL RUKUS AUDITED: 259 | DIGITAL_VERIFIED (SEALED): 259 (100%) | DIGITAL_VERIFIED_PROSE: 0 | NEEDS_WORK: 0 | GOLD: 0 (pending human jp approve) | WEB DATA: 3445/3445 Uthmani VERIFIED",
   "phases": {
     "পর্যায় ১": "সূরা ২৪ (আন-নূর) — ৯ রুকু (১০০% সম্পন্ন ও নিরীক্ষিত)",
     "পর্যায় ২": "সূরা ২৫–৪০ (১৬টি সূরা — ৯৬ রুকু — ১০০% সম্পন্ন ও নিরীক্ষিত)",
@@ -114,8 +114,8 @@
   "b_rollout_summary": {
     "scope": "Surahs 24 to 114 (91 Surahs, 259 Rukus, 3445 Ayahs)",
     "sources_json_count": 259,
-    "audit_status": "259/259 digital_verified_prose (sealed_partial: 130, prose: 129), 0 needs_work",
-    "web_verification": "3445/3445 exact Tanzil Uthmani, 259/259 Rukus, 0 mismatches",
-    "status": "VERIFIED - Option B Rollout complete; ready for optional full-sealed upgrade & human jp approve"
+    "audit_status": "259/259 digital_verified (sealed), 0 digital_verified_prose, 0 needs_work",
+    "web_verification": "3445/3445 exact Tanzil Uthmani, 259/259 Rukus, 0 generic Shan-e-Nuzul stubs, 91/91 8-section intros",
+    "status": "SEALED_DIGITAL_VERIFIED - All 259 rukus sealed & verified; ready for human jp approve to reach gold"
   }
 }

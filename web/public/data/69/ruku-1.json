@@ -2,7 +2,7 @@
   "surah_id": 69,
   "ruku_id": 1,
   "ruku_bn": "১",
-  "status": "digital_verified_prose",
+  "status": "digital_verified",
   "ayah_start": 1,
   "ayah_end": 37,
   "ayah_range_str": "1–37",
@@ -55,8 +55,28 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১:\n- **শানে নুযূল:** স্বতন্ত্র শানে নুযূল নেই; এটি কিয়ামতের সুনিশ্চিত মহাপ্রলয়ের গভীর আগমনী সংকেত।\n- **তাফসীর ও আছার:** ইমাম ইবনে কাসীর বলেন, কিয়ামতের অন্যতম নাম হলো আল-হাক্বক্বাহ; কারণ সেদিন যা প্রতিশ্রুতি দেওয়া হয়েছে তা অক্ষরে অক্ষরে সত্য প্রমাণিত হবে।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 566,
+        "word_count": 1,
+        "letter_count": 6,
+        "verse_key": "69-1",
+        "text_raw": "الْحَاقَّةُ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-1",
+        "word_count": 1,
+        "words": [
+          {
+            "word_id": 73097,
+            "word_order_in_verse": 1,
+            "word_raw": "الْحَاقَّةُ",
+            "plain_text_raw": "ٱلْحَآقَّةُ",
+            "root_token_raw": "/حقق/",
+            "norm": "الحآقه",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -100,6 +120,24 @@
         "current_ayah_focus": "সুনিশ্চিত সত্য মহাপ্রলয়—আল-হাক্বক্বাহর ঘোষণা।",
         "next_ayah_link": "মহাপ্রলয়ের নাম ঘোষণার পর এর ভয়াবহতা স্পষ্ট করতে প্রশ্ন করা হয়েছে।",
         "source": "তাফসীরে কাবীর ও নাযমুদ দুরার"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73097,
+          "word_order_in_verse": 1,
+          "word_raw": "الْحَاقَّةُ",
+          "plain_text_raw": "ٱلْحَآقَّةُ",
+          "root_token_raw": "/حقق/",
+          "norm": "الحآقه",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 1,
+        "site_total": 0,
+        "bahouth_total": 1
       }
     },
     {
@@ -148,8 +186,37 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২:\n- **শানে নুযূল:** স্বতন্ত্র শানে নুযূল নেই; মহাপ্রলয়ের তীব্রতা বর্ণনার প্রারম্ভিক অলংকার।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 566,
+        "word_count": 2,
+        "letter_count": 8,
+        "verse_key": "69-2",
+        "text_raw": "مَا الْحَاقَّةُ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-2",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 73098,
+            "word_order_in_verse": 1,
+            "word_raw": "مَا",
+            "plain_text_raw": "مَا",
+            "root_token_raw": "/ما/",
+            "norm": "ما",
+            "match": "none"
+          },
+          {
+            "word_id": 73099,
+            "word_order_in_verse": 2,
+            "word_raw": "الْحَاقَّةُ",
+            "plain_text_raw": "ٱلْحَآقَّةُ",
+            "root_token_raw": "/حقق/",
+            "norm": "الحآقه",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -167,6 +234,33 @@
         "current_ayah_focus": "সুনিশ্চিত মহাপ্রলয় কী এবং আপনি কি জানেন তা কতই না ভয়াবহ ও বাস্তব!",
         "next_ayah_link": "মহাপ্রলয়ের গুরুত্ব বর্ণনার পর অতীত যুগে যারা একে অস্বীকার করেছিল তাদের ধ্বংসের বিবরণ এসেছে।",
         "source": "তাফসীরে ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73098,
+          "word_order_in_verse": 1,
+          "word_raw": "مَا",
+          "plain_text_raw": "مَا",
+          "root_token_raw": "/ما/",
+          "norm": "ما",
+          "match": "none"
+        },
+        {
+          "word_id": 73099,
+          "word_order_in_verse": 2,
+          "word_raw": "الْحَاقَّةُ",
+          "plain_text_raw": "ٱلْحَآقَّةُ",
+          "root_token_raw": "/حقق/",
+          "norm": "الحآقه",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 2,
+        "site_total": 0,
+        "bahouth_total": 2
       }
     },
     {
@@ -239,8 +333,55 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৩:\n- **শানে নুযূল:** স্বতন্ত্র শানে নুযূল নেই; মানবজ্ঞানের সীমানা ছাড়িয়ে কিয়ামতের ব্যাপ্তি বোঝানোর ঐশী শৈলী।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 566,
+        "word_count": 4,
+        "letter_count": 16,
+        "verse_key": "69-3",
+        "text_raw": "وَمَا أَدْرَاكَ مَا الْحَاقَّةُ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-3",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 73100,
+            "word_order_in_verse": 1,
+            "word_raw": "وَمَا",
+            "plain_text_raw": "وَمَآ",
+            "root_token_raw": "/ما/",
+            "norm": "ومآ",
+            "match": "none"
+          },
+          {
+            "word_id": 73101,
+            "word_order_in_verse": 2,
+            "word_raw": "أَدْرَاكَ",
+            "plain_text_raw": "أَدْرَىٰكَ",
+            "root_token_raw": "/دري/",
+            "norm": "ادريك",
+            "match": "none"
+          },
+          {
+            "word_id": 73102,
+            "word_order_in_verse": 3,
+            "word_raw": "مَا",
+            "plain_text_raw": "مَا",
+            "root_token_raw": "/ما/",
+            "norm": "ما",
+            "match": "none"
+          },
+          {
+            "word_id": 73103,
+            "word_order_in_verse": 4,
+            "word_raw": "الْحَاقَّةُ",
+            "plain_text_raw": "ٱلْحَآقَّةُ",
+            "root_token_raw": "/حقق/",
+            "norm": "الحآقه",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -265,6 +406,51 @@
         "current_ayah_focus": "সুনিশ্চিত মহাপ্রলয় কী এবং আপনি কি জানেন তা কতই না ভয়াবহ ও বাস্তব!",
         "next_ayah_link": "মহাপ্রলয়ের গুরুত্ব বর্ণনার পর অতীত যুগে যারা একে অস্বীকার করেছিল তাদের ধ্বংসের বিবরণ এসেছে।",
         "source": "তাফসীরে ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73100,
+          "word_order_in_verse": 1,
+          "word_raw": "وَمَا",
+          "plain_text_raw": "وَمَآ",
+          "root_token_raw": "/ما/",
+          "norm": "ومآ",
+          "match": "none"
+        },
+        {
+          "word_id": 73101,
+          "word_order_in_verse": 2,
+          "word_raw": "أَدْرَاكَ",
+          "plain_text_raw": "أَدْرَىٰكَ",
+          "root_token_raw": "/دري/",
+          "norm": "ادريك",
+          "match": "none"
+        },
+        {
+          "word_id": 73102,
+          "word_order_in_verse": 3,
+          "word_raw": "مَا",
+          "plain_text_raw": "مَا",
+          "root_token_raw": "/ما/",
+          "norm": "ما",
+          "match": "none"
+        },
+        {
+          "word_id": 73103,
+          "word_order_in_verse": 4,
+          "word_raw": "الْحَاقَّةُ",
+          "plain_text_raw": "ٱلْحَآقَّةُ",
+          "root_token_raw": "/حقق/",
+          "norm": "الحآقه",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -317,8 +503,55 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৪:\n- **শানে নুযূল:** কিয়ামত অস্বীকারকারী প্রাচীন দুই পরাক্রমশালী জাতি সামূদ ও আদের ঐতিহাসিক ধ্বংসের উল্লেখ।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 566,
+        "word_count": 4,
+        "letter_count": 20,
+        "verse_key": "69-4",
+        "text_raw": "كَذَّبَتْ ثَمُودُ وَعَادٌ بِالْقَارِعَةِ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-4",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 73104,
+            "word_order_in_verse": 1,
+            "word_raw": "كَذَّبَتْ",
+            "plain_text_raw": "كَذَّبَتْ",
+            "root_token_raw": "/كذب/",
+            "norm": "كذبت",
+            "match": "none"
+          },
+          {
+            "word_id": 73105,
+            "word_order_in_verse": 2,
+            "word_raw": "ثَمُودُ",
+            "plain_text_raw": "ثَمُودُ",
+            "root_token_raw": "/ثمود/",
+            "norm": "ثمود",
+            "match": "none"
+          },
+          {
+            "word_id": 73106,
+            "word_order_in_verse": 3,
+            "word_raw": "وَعَادٌ",
+            "plain_text_raw": "وَعَادُۢ",
+            "root_token_raw": "/عاد/",
+            "norm": "وعادۢ",
+            "match": "none"
+          },
+          {
+            "word_id": 73107,
+            "word_order_in_verse": 4,
+            "word_raw": "بِالْقَارِعَةِ",
+            "plain_text_raw": "بِٱلْقَارِعَةِ",
+            "root_token_raw": "/قرع/",
+            "norm": "بالقارعه",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -369,6 +602,51 @@
         "current_ayah_focus": "সামূদের বিকট ধ্বনিতে বিনাশ, আদের সাত রাত আট দিনের কনকনে ঘূর্ণিঝড়ে ধ্বংস, ফেরাউনের পতন এবং নূহ (আ.)-এর নৌকায় মুমিনদের রক্ষা পাওয়ার ঐতিহাসিক শিক্ষা।",
         "next_ayah_link": "অতীতের খণ্ড ধ্বংসের পর কিয়ামতের সামগ্রিক মহাধ্বংসের দৃশ্য পরবর্তী আয়াতে চিত্রিত হয়েছে।",
         "source": "তাফসীরে তাবারী ও তাফসীরে কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73104,
+          "word_order_in_verse": 1,
+          "word_raw": "كَذَّبَتْ",
+          "plain_text_raw": "كَذَّبَتْ",
+          "root_token_raw": "/كذب/",
+          "norm": "كذبت",
+          "match": "none"
+        },
+        {
+          "word_id": 73105,
+          "word_order_in_verse": 2,
+          "word_raw": "ثَمُودُ",
+          "plain_text_raw": "ثَمُودُ",
+          "root_token_raw": "/ثمود/",
+          "norm": "ثمود",
+          "match": "none"
+        },
+        {
+          "word_id": 73106,
+          "word_order_in_verse": 3,
+          "word_raw": "وَعَادٌ",
+          "plain_text_raw": "وَعَادُۢ",
+          "root_token_raw": "/عاد/",
+          "norm": "وعادۢ",
+          "match": "none"
+        },
+        {
+          "word_id": 73107,
+          "word_order_in_verse": 4,
+          "word_raw": "بِالْقَارِعَةِ",
+          "plain_text_raw": "بِٱلْقَارِعَةِ",
+          "root_token_raw": "/قرع/",
+          "norm": "بالقارعه",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -433,8 +711,55 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৫:\n- **শানে নুযূল ও সামূদ জাতির ধ্বংস:** সালিহ (আ.)-এর কওম যখন অলৌকিক উটনীকে হত্যা করে তিন দিনের সময় চাইল, তখন জিবরীল (আ.)-এর এক বিকট আকাশচেরা গর্জনে (ত্বাগিয়াহ) তাদের কলিজা ছিঁড়ে সবাই মুখ থুবড়ে মরে পড়ে রইল। (তাফসীরে তাবারী ২৪/১৫৬)।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 566,
+        "word_count": 4,
+        "letter_count": 23,
+        "verse_key": "69-5",
+        "text_raw": "فَأَمَّا ثَمُودُ فَأُهْلِكُوا بِالطَّاغِيَةِ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-5",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 73108,
+            "word_order_in_verse": 1,
+            "word_raw": "فَأَمَّا",
+            "plain_text_raw": "فَأَمَّا",
+            "root_token_raw": "/أما/",
+            "norm": "فاما",
+            "match": "none"
+          },
+          {
+            "word_id": 73109,
+            "word_order_in_verse": 2,
+            "word_raw": "ثَمُودُ",
+            "plain_text_raw": "ثَمُودُ",
+            "root_token_raw": "/ثمود/",
+            "norm": "ثمود",
+            "match": "none"
+          },
+          {
+            "word_id": 73110,
+            "word_order_in_verse": 3,
+            "word_raw": "فَأُهْلِكُوا",
+            "plain_text_raw": "فَأُهْلِكُوا۟",
+            "root_token_raw": "/هلك/",
+            "norm": "فاهلكوا۟",
+            "match": "none"
+          },
+          {
+            "word_id": 73111,
+            "word_order_in_verse": 4,
+            "word_raw": "بِالطَّاغِيَةِ",
+            "plain_text_raw": "بِٱلطَّاغِيَةِ",
+            "root_token_raw": "/طغو/",
+            "norm": "بالطاغيه",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -466,6 +791,51 @@
         "current_ayah_focus": "সামূদের বিকট ধ্বনিতে বিনাশ, আদের সাত রাত আট দিনের কনকনে ঘূর্ণিঝড়ে ধ্বংস, ফেরাউনের পতন এবং নূহ (আ.)-এর নৌকায় মুমিনদের রক্ষা পাওয়ার ঐতিহাসিক শিক্ষা।",
         "next_ayah_link": "অতীতের খণ্ড ধ্বংসের পর কিয়ামতের সামগ্রিক মহাধ্বংসের দৃশ্য পরবর্তী আয়াতে চিত্রিত হয়েছে।",
         "source": "তাফসীরে তাবারী ও তাফসীরে কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73108,
+          "word_order_in_verse": 1,
+          "word_raw": "فَأَمَّا",
+          "plain_text_raw": "فَأَمَّا",
+          "root_token_raw": "/أما/",
+          "norm": "فاما",
+          "match": "none"
+        },
+        {
+          "word_id": 73109,
+          "word_order_in_verse": 2,
+          "word_raw": "ثَمُودُ",
+          "plain_text_raw": "ثَمُودُ",
+          "root_token_raw": "/ثمود/",
+          "norm": "ثمود",
+          "match": "none"
+        },
+        {
+          "word_id": 73110,
+          "word_order_in_verse": 3,
+          "word_raw": "فَأُهْلِكُوا",
+          "plain_text_raw": "فَأُهْلِكُوا۟",
+          "root_token_raw": "/هلك/",
+          "norm": "فاهلكوا۟",
+          "match": "none"
+        },
+        {
+          "word_id": 73111,
+          "word_order_in_verse": 4,
+          "word_raw": "بِالطَّاغِيَةِ",
+          "plain_text_raw": "بِٱلطَّاغِيَةِ",
+          "root_token_raw": "/طغو/",
+          "norm": "بالطاغيه",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -545,8 +915,73 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৬:\n- **শানে নুযূল ও আদ জাতির ধ্বংস:** হূদ (আ.)-এর কওম নিজেদের শারীরিক শক্তি নিয়ে গর্ব করে বলেছিল: 'আমাদের চেয়ে শক্তিশালী কে আছে?' আল্লাহ বাতাস দিয়ে তাদের শূন্যে তুলে আছড়ে মেরে ধ্বংস করলেন।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 566,
+        "word_count": 6,
+        "letter_count": 27,
+        "verse_key": "69-6",
+        "text_raw": "وَأَمَّا عَادٌ فَأُهْلِكُوا بِرِيحٍ صَرْصَرٍ عَاتِيَةٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-6",
+        "word_count": 6,
+        "words": [
+          {
+            "word_id": 73112,
+            "word_order_in_verse": 1,
+            "word_raw": "وَأَمَّا",
+            "plain_text_raw": "وَأَمَّا",
+            "root_token_raw": "/أما/",
+            "norm": "واما",
+            "match": "none"
+          },
+          {
+            "word_id": 73113,
+            "word_order_in_verse": 2,
+            "word_raw": "عَادٌ",
+            "plain_text_raw": "عَادࣱ",
+            "root_token_raw": "/عاد/",
+            "norm": "عادࣱ",
+            "match": "none"
+          },
+          {
+            "word_id": 73114,
+            "word_order_in_verse": 3,
+            "word_raw": "فَأُهْلِكُوا",
+            "plain_text_raw": "فَأُهْلِكُوا۟",
+            "root_token_raw": "/هلك/",
+            "norm": "فاهلكوا۟",
+            "match": "none"
+          },
+          {
+            "word_id": 73115,
+            "word_order_in_verse": 4,
+            "word_raw": "بِرِيحٍ",
+            "plain_text_raw": "بِرِيحࣲ",
+            "root_token_raw": "/روح/",
+            "norm": "بريحࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 73116,
+            "word_order_in_verse": 5,
+            "word_raw": "صَرْصَرٍ",
+            "plain_text_raw": "صَرْصَرٍ",
+            "root_token_raw": "/صرصر/",
+            "norm": "صرصر",
+            "match": "none"
+          },
+          {
+            "word_id": 73117,
+            "word_order_in_verse": 6,
+            "word_raw": "عَاتِيَةٍ",
+            "plain_text_raw": "عَاتِيَةࣲ",
+            "root_token_raw": "/عتو/",
+            "norm": "عاتيهࣲ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -604,6 +1039,69 @@
         "current_ayah_focus": "সামূদের বিকট ধ্বনিতে বিনাশ, আদের সাত রাত আট দিনের কনকনে ঘূর্ণিঝড়ে ধ্বংস, ফেরাউনের পতন এবং নূহ (আ.)-এর নৌকায় মুমিনদের রক্ষা পাওয়ার ঐতিহাসিক শিক্ষা।",
         "next_ayah_link": "অতীতের খণ্ড ধ্বংসের পর কিয়ামতের সামগ্রিক মহাধ্বংসের দৃশ্য পরবর্তী আয়াতে চিত্রিত হয়েছে।",
         "source": "তাফসীরে তাবারী ও তাফসীরে কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73112,
+          "word_order_in_verse": 1,
+          "word_raw": "وَأَمَّا",
+          "plain_text_raw": "وَأَمَّا",
+          "root_token_raw": "/أما/",
+          "norm": "واما",
+          "match": "none"
+        },
+        {
+          "word_id": 73113,
+          "word_order_in_verse": 2,
+          "word_raw": "عَادٌ",
+          "plain_text_raw": "عَادࣱ",
+          "root_token_raw": "/عاد/",
+          "norm": "عادࣱ",
+          "match": "none"
+        },
+        {
+          "word_id": 73114,
+          "word_order_in_verse": 3,
+          "word_raw": "فَأُهْلِكُوا",
+          "plain_text_raw": "فَأُهْلِكُوا۟",
+          "root_token_raw": "/هلك/",
+          "norm": "فاهلكوا۟",
+          "match": "none"
+        },
+        {
+          "word_id": 73115,
+          "word_order_in_verse": 4,
+          "word_raw": "بِرِيحٍ",
+          "plain_text_raw": "بِرِيحࣲ",
+          "root_token_raw": "/روح/",
+          "norm": "بريحࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 73116,
+          "word_order_in_verse": 5,
+          "word_raw": "صَرْصَرٍ",
+          "plain_text_raw": "صَرْصَرٍ",
+          "root_token_raw": "/صرصر/",
+          "norm": "صرصر",
+          "match": "none"
+        },
+        {
+          "word_id": 73117,
+          "word_order_in_verse": 6,
+          "word_raw": "عَاتِيَةٍ",
+          "plain_text_raw": "عَاتِيَةࣲ",
+          "root_token_raw": "/عتو/",
+          "norm": "عاتيهࣲ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 6,
+        "site_total": 0,
+        "bahouth_total": 6
       }
     },
     {
@@ -814,8 +1312,154 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৭:\n- **শানে নুযূল ও হাদীস তাখরীজ:** সহীহ বুখারী ও মুসলিমে হযরত ইবনে আব্বাস (রা.) থেকে বর্ণিত:\n  > রাসূলুল্লাহ (ﷺ) বলেছেন: \"আমাকে পূবালী বাতাস (সাবা) দিয়ে সাহায্য করা হয়েছে, আর আদ জাতিকে পশ্চিমী কনকনে বাতাস (দাবূর) দিয়ে ধ্বংস করা হয়েছিল।\" (সহীহ বুখারী ১০৩৫, সহীহ মুসলিম ৯০০)।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 566,
+        "word_count": 15,
+        "letter_count": 68,
+        "verse_key": "69-7",
+        "text_raw": "سَخَّرَهَا عَلَيْهِمْ سَبْعَ لَيَالٍ وَثَمَانِيَةَ أَيَّامٍ حُسُومًا فَتَرَى الْقَوْمَ فِيهَا صَرْعَى كَأَنَّهُمْ أَعْجَازُ نَخْلٍ خَاوِيَةٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-7",
+        "word_count": 15,
+        "words": [
+          {
+            "word_id": 73118,
+            "word_order_in_verse": 1,
+            "word_raw": "سَخَّرَهَا",
+            "plain_text_raw": "سَخَّرَهَا",
+            "root_token_raw": "/سخر/",
+            "norm": "سخرها",
+            "match": "none"
+          },
+          {
+            "word_id": 73119,
+            "word_order_in_verse": 2,
+            "word_raw": "عَلَيْهِمْ",
+            "plain_text_raw": "عَلَيْهِمْ",
+            "root_token_raw": "/على/",
+            "norm": "عليهم",
+            "match": "none"
+          },
+          {
+            "word_id": 73120,
+            "word_order_in_verse": 3,
+            "word_raw": "سَبْعَ",
+            "plain_text_raw": "سَبْعَ",
+            "root_token_raw": "/سبع/",
+            "norm": "سبع",
+            "match": "none"
+          },
+          {
+            "word_id": 73121,
+            "word_order_in_verse": 4,
+            "word_raw": "لَيَالٍ",
+            "plain_text_raw": "لَيَالࣲ",
+            "root_token_raw": "/ليل/",
+            "norm": "ليالࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 73122,
+            "word_order_in_verse": 5,
+            "word_raw": "وَثَمَانِيَةَ",
+            "plain_text_raw": "وَثَمَٰنِيَةَ",
+            "root_token_raw": "/ثمن/",
+            "norm": "وثمنيه",
+            "match": "none"
+          },
+          {
+            "word_id": 73123,
+            "word_order_in_verse": 6,
+            "word_raw": "أَيَّامٍ",
+            "plain_text_raw": "أَيَّامٍ",
+            "root_token_raw": "/يوم/",
+            "norm": "ايام",
+            "match": "none"
+          },
+          {
+            "word_id": 73124,
+            "word_order_in_verse": 7,
+            "word_raw": "حُسُومًا",
+            "plain_text_raw": "حُسُومࣰاۖ",
+            "root_token_raw": "/حسم/",
+            "norm": "حسومࣰاۖ",
+            "match": "none"
+          },
+          {
+            "word_id": 73125,
+            "word_order_in_verse": 8,
+            "word_raw": "فَتَرَى",
+            "plain_text_raw": "فَتَرَى",
+            "root_token_raw": "/رأي/",
+            "norm": "فتري",
+            "match": "none"
+          },
+          {
+            "word_id": 73126,
+            "word_order_in_verse": 9,
+            "word_raw": "الْقَوْمَ",
+            "plain_text_raw": "ٱلْقَوْمَ",
+            "root_token_raw": "/قوم/",
+            "norm": "القوم",
+            "match": "none"
+          },
+          {
+            "word_id": 73127,
+            "word_order_in_verse": 10,
+            "word_raw": "فِيهَا",
+            "plain_text_raw": "فِيهَا",
+            "root_token_raw": "/في/",
+            "norm": "فيها",
+            "match": "none"
+          },
+          {
+            "word_id": 73128,
+            "word_order_in_verse": 11,
+            "word_raw": "صَرْعَى",
+            "plain_text_raw": "صَرْعَىٰ",
+            "root_token_raw": "/صرع/",
+            "norm": "صرعي",
+            "match": "none"
+          },
+          {
+            "word_id": 73129,
+            "word_order_in_verse": 12,
+            "word_raw": "كَأَنَّهُمْ",
+            "plain_text_raw": "كَأَنَّهُمْ",
+            "root_token_raw": "/كأنّ/",
+            "norm": "كانهم",
+            "match": "none"
+          },
+          {
+            "word_id": 73130,
+            "word_order_in_verse": 13,
+            "word_raw": "أَعْجَازُ",
+            "plain_text_raw": "أَعْجَازُ",
+            "root_token_raw": "/عجز/",
+            "norm": "اعجاز",
+            "match": "none"
+          },
+          {
+            "word_id": 73131,
+            "word_order_in_verse": 14,
+            "word_raw": "نَخْلٍ",
+            "plain_text_raw": "نَخْلٍ",
+            "root_token_raw": "/نخل/",
+            "norm": "نخل",
+            "match": "none"
+          },
+          {
+            "word_id": 73132,
+            "word_order_in_verse": 15,
+            "word_raw": "خَاوِيَةٍ",
+            "plain_text_raw": "خَاوِيَةࣲ",
+            "root_token_raw": "/خوي/",
+            "norm": "خاويهࣲ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -929,6 +1573,150 @@
         "current_ayah_focus": "সামূদের বিকট ধ্বনিতে বিনাশ, আদের সাত রাত আট দিনের কনকনে ঘূর্ণিঝড়ে ধ্বংস, ফেরাউনের পতন এবং নূহ (আ.)-এর নৌকায় মুমিনদের রক্ষা পাওয়ার ঐতিহাসিক শিক্ষা।",
         "next_ayah_link": "অতীতের খণ্ড ধ্বংসের পর কিয়ামতের সামগ্রিক মহাধ্বংসের দৃশ্য পরবর্তী আয়াতে চিত্রিত হয়েছে।",
         "source": "তাফসীরে তাবারী ও তাফসীরে কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73118,
+          "word_order_in_verse": 1,
+          "word_raw": "سَخَّرَهَا",
+          "plain_text_raw": "سَخَّرَهَا",
+          "root_token_raw": "/سخر/",
+          "norm": "سخرها",
+          "match": "none"
+        },
+        {
+          "word_id": 73119,
+          "word_order_in_verse": 2,
+          "word_raw": "عَلَيْهِمْ",
+          "plain_text_raw": "عَلَيْهِمْ",
+          "root_token_raw": "/على/",
+          "norm": "عليهم",
+          "match": "none"
+        },
+        {
+          "word_id": 73120,
+          "word_order_in_verse": 3,
+          "word_raw": "سَبْعَ",
+          "plain_text_raw": "سَبْعَ",
+          "root_token_raw": "/سبع/",
+          "norm": "سبع",
+          "match": "none"
+        },
+        {
+          "word_id": 73121,
+          "word_order_in_verse": 4,
+          "word_raw": "لَيَالٍ",
+          "plain_text_raw": "لَيَالࣲ",
+          "root_token_raw": "/ليل/",
+          "norm": "ليالࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 73122,
+          "word_order_in_verse": 5,
+          "word_raw": "وَثَمَانِيَةَ",
+          "plain_text_raw": "وَثَمَٰنِيَةَ",
+          "root_token_raw": "/ثمن/",
+          "norm": "وثمنيه",
+          "match": "none"
+        },
+        {
+          "word_id": 73123,
+          "word_order_in_verse": 6,
+          "word_raw": "أَيَّامٍ",
+          "plain_text_raw": "أَيَّامٍ",
+          "root_token_raw": "/يوم/",
+          "norm": "ايام",
+          "match": "none"
+        },
+        {
+          "word_id": 73124,
+          "word_order_in_verse": 7,
+          "word_raw": "حُسُومًا",
+          "plain_text_raw": "حُسُومࣰاۖ",
+          "root_token_raw": "/حسم/",
+          "norm": "حسومࣰاۖ",
+          "match": "none"
+        },
+        {
+          "word_id": 73125,
+          "word_order_in_verse": 8,
+          "word_raw": "فَتَرَى",
+          "plain_text_raw": "فَتَرَى",
+          "root_token_raw": "/رأي/",
+          "norm": "فتري",
+          "match": "none"
+        },
+        {
+          "word_id": 73126,
+          "word_order_in_verse": 9,
+          "word_raw": "الْقَوْمَ",
+          "plain_text_raw": "ٱلْقَوْمَ",
+          "root_token_raw": "/قوم/",
+          "norm": "القوم",
+          "match": "none"
+        },
+        {
+          "word_id": 73127,
+          "word_order_in_verse": 10,
+          "word_raw": "فِيهَا",
+          "plain_text_raw": "فِيهَا",
+          "root_token_raw": "/في/",
+          "norm": "فيها",
+          "match": "none"
+        },
+        {
+          "word_id": 73128,
+          "word_order_in_verse": 11,
+          "word_raw": "صَرْعَى",
+          "plain_text_raw": "صَرْعَىٰ",
+          "root_token_raw": "/صرع/",
+          "norm": "صرعي",
+          "match": "none"
+        },
+        {
+          "word_id": 73129,
+          "word_order_in_verse": 12,
+          "word_raw": "كَأَنَّهُمْ",
+          "plain_text_raw": "كَأَنَّهُمْ",
+          "root_token_raw": "/كأنّ/",
+          "norm": "كانهم",
+          "match": "none"
+        },
+        {
+          "word_id": 73130,
+          "word_order_in_verse": 13,
+          "word_raw": "أَعْجَازُ",
+          "plain_text_raw": "أَعْجَازُ",
+          "root_token_raw": "/عجز/",
+          "norm": "اعجاز",
+          "match": "none"
+        },
+        {
+          "word_id": 73131,
+          "word_order_in_verse": 14,
+          "word_raw": "نَخْلٍ",
+          "plain_text_raw": "نَخْلٍ",
+          "root_token_raw": "/نخل/",
+          "norm": "نخل",
+          "match": "none"
+        },
+        {
+          "word_id": 73132,
+          "word_order_in_verse": 15,
+          "word_raw": "خَاوِيَةٍ",
+          "plain_text_raw": "خَاوِيَةࣲ",
+          "root_token_raw": "/خوي/",
+          "norm": "خاويهࣲ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 15,
+        "site_total": 0,
+        "bahouth_total": 15
       }
     },
     {
@@ -1029,8 +1817,64 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৮:\n- **শানে নুযূল:** স্বতন্ত্র শানে নুযূল নেই; আদ জাতির একজন লোকও না বেঁচে থাকার ঐতিহাসিক চাক্ষুষ প্রমাণ।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 566,
+        "word_count": 5,
+        "letter_count": 16,
+        "verse_key": "69-8",
+        "text_raw": "فَهَلْ تَرَى لَهُمْ مِنْ بَاقِيَةٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-8",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 73133,
+            "word_order_in_verse": 1,
+            "word_raw": "فَهَلْ",
+            "plain_text_raw": "فَهَلْ",
+            "root_token_raw": "/هل/",
+            "norm": "فهل",
+            "match": "none"
+          },
+          {
+            "word_id": 73134,
+            "word_order_in_verse": 2,
+            "word_raw": "تَرَى",
+            "plain_text_raw": "تَرَىٰ",
+            "root_token_raw": "/رأي/",
+            "norm": "تري",
+            "match": "none"
+          },
+          {
+            "word_id": 73135,
+            "word_order_in_verse": 3,
+            "word_raw": "لَهُمْ",
+            "plain_text_raw": "لَهُم",
+            "root_token_raw": "/ل/",
+            "norm": "لهم",
+            "match": "none"
+          },
+          {
+            "word_id": 73136,
+            "word_order_in_verse": 4,
+            "word_raw": "مِنْ",
+            "plain_text_raw": "مِّنۢ",
+            "root_token_raw": "/مِن/",
+            "norm": "منۢ",
+            "match": "none"
+          },
+          {
+            "word_id": 73137,
+            "word_order_in_verse": 5,
+            "word_raw": "بَاقِيَةٍ",
+            "plain_text_raw": "بَاقِيَةࣲ",
+            "root_token_raw": "/بقي/",
+            "norm": "باقيهࣲ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1076,6 +1920,60 @@
         "current_ayah_focus": "সামূদের বিকট ধ্বনিতে বিনাশ, আদের সাত রাত আট দিনের কনকনে ঘূর্ণিঝড়ে ধ্বংস, ফেরাউনের পতন এবং নূহ (আ.)-এর নৌকায় মুমিনদের রক্ষা পাওয়ার ঐতিহাসিক শিক্ষা।",
         "next_ayah_link": "অতীতের খণ্ড ধ্বংসের পর কিয়ামতের সামগ্রিক মহাধ্বংসের দৃশ্য পরবর্তী আয়াতে চিত্রিত হয়েছে।",
         "source": "তাফসীরে তাবারী ও তাফসীরে কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73133,
+          "word_order_in_verse": 1,
+          "word_raw": "فَهَلْ",
+          "plain_text_raw": "فَهَلْ",
+          "root_token_raw": "/هل/",
+          "norm": "فهل",
+          "match": "none"
+        },
+        {
+          "word_id": 73134,
+          "word_order_in_verse": 2,
+          "word_raw": "تَرَى",
+          "plain_text_raw": "تَرَىٰ",
+          "root_token_raw": "/رأي/",
+          "norm": "تري",
+          "match": "none"
+        },
+        {
+          "word_id": 73135,
+          "word_order_in_verse": 3,
+          "word_raw": "لَهُمْ",
+          "plain_text_raw": "لَهُم",
+          "root_token_raw": "/ل/",
+          "norm": "لهم",
+          "match": "none"
+        },
+        {
+          "word_id": 73136,
+          "word_order_in_verse": 4,
+          "word_raw": "مِنْ",
+          "plain_text_raw": "مِّنۢ",
+          "root_token_raw": "/مِن/",
+          "norm": "منۢ",
+          "match": "none"
+        },
+        {
+          "word_id": 73137,
+          "word_order_in_verse": 5,
+          "word_raw": "بَاقِيَةٍ",
+          "plain_text_raw": "بَاقِيَةࣲ",
+          "root_token_raw": "/بقي/",
+          "norm": "باقيهࣲ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 0,
+        "bahouth_total": 5
       }
     },
     {
@@ -1182,8 +2080,73 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৯:\n- **শানে নুযূল:** ফেরাউন ও লূত (আ.)-এর উল্টে দেওয়া সমকামী জনপদের পাপাচারে লিপ্ত হওয়ার বিবরণ।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 567,
+        "word_count": 6,
+        "letter_count": 34,
+        "verse_key": "69-9",
+        "text_raw": "وَجَاءَ فِرْعَوْنُ وَمَنْ قَبْلَهُ وَالْمُؤْتَفِكَاتُ بِالْخَاطِئَةِ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-9",
+        "word_count": 6,
+        "words": [
+          {
+            "word_id": 73138,
+            "word_order_in_verse": 1,
+            "word_raw": "وَجَاءَ",
+            "plain_text_raw": "وَجَآءَ",
+            "root_token_raw": "/جيأ/",
+            "norm": "وجآء",
+            "match": "none"
+          },
+          {
+            "word_id": 73139,
+            "word_order_in_verse": 2,
+            "word_raw": "فِرْعَوْنُ",
+            "plain_text_raw": "فِرْعَوْنُ",
+            "root_token_raw": "/فرعون/",
+            "norm": "فرعون",
+            "match": "none"
+          },
+          {
+            "word_id": 73140,
+            "word_order_in_verse": 3,
+            "word_raw": "وَمَنْ",
+            "plain_text_raw": "وَمَن",
+            "root_token_raw": "/مَن/",
+            "norm": "ومن",
+            "match": "none"
+          },
+          {
+            "word_id": 73141,
+            "word_order_in_verse": 4,
+            "word_raw": "قَبْلَهُ",
+            "plain_text_raw": "قَبْلَهُۥ",
+            "root_token_raw": "/قبل/",
+            "norm": "قبلهۥ",
+            "match": "none"
+          },
+          {
+            "word_id": 73142,
+            "word_order_in_verse": 5,
+            "word_raw": "وَالْمُؤْتَفِكَاتُ",
+            "plain_text_raw": "وَٱلْمُؤْتَفِكَٰتُ",
+            "root_token_raw": "/أفك/",
+            "norm": "والمؤتفكت",
+            "match": "none"
+          },
+          {
+            "word_id": 73143,
+            "word_order_in_verse": 6,
+            "word_raw": "بِالْخَاطِئَةِ",
+            "plain_text_raw": "بِٱلْخَاطِئَةِ",
+            "root_token_raw": "/خطأ/",
+            "norm": "بالخاطئه",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1222,6 +2185,69 @@
         "current_ayah_focus": "সামূদের বিকট ধ্বনিতে বিনাশ, আদের সাত রাত আট দিনের কনকনে ঘূর্ণিঝড়ে ধ্বংস, ফেরাউনের পতন এবং নূহ (আ.)-এর নৌকায় মুমিনদের রক্ষা পাওয়ার ঐতিহাসিক শিক্ষা।",
         "next_ayah_link": "অতীতের খণ্ড ধ্বংসের পর কিয়ামতের সামগ্রিক মহাধ্বংসের দৃশ্য পরবর্তী আয়াতে চিত্রিত হয়েছে।",
         "source": "তাফসীরে তাবারী ও তাফসীরে কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73138,
+          "word_order_in_verse": 1,
+          "word_raw": "وَجَاءَ",
+          "plain_text_raw": "وَجَآءَ",
+          "root_token_raw": "/جيأ/",
+          "norm": "وجآء",
+          "match": "none"
+        },
+        {
+          "word_id": 73139,
+          "word_order_in_verse": 2,
+          "word_raw": "فِرْعَوْنُ",
+          "plain_text_raw": "فِرْعَوْنُ",
+          "root_token_raw": "/فرعون/",
+          "norm": "فرعون",
+          "match": "none"
+        },
+        {
+          "word_id": 73140,
+          "word_order_in_verse": 3,
+          "word_raw": "وَمَنْ",
+          "plain_text_raw": "وَمَن",
+          "root_token_raw": "/مَن/",
+          "norm": "ومن",
+          "match": "none"
+        },
+        {
+          "word_id": 73141,
+          "word_order_in_verse": 4,
+          "word_raw": "قَبْلَهُ",
+          "plain_text_raw": "قَبْلَهُۥ",
+          "root_token_raw": "/قبل/",
+          "norm": "قبلهۥ",
+          "match": "none"
+        },
+        {
+          "word_id": 73142,
+          "word_order_in_verse": 5,
+          "word_raw": "وَالْمُؤْتَفِكَاتُ",
+          "plain_text_raw": "وَٱلْمُؤْتَفِكَٰتُ",
+          "root_token_raw": "/أفك/",
+          "norm": "والمؤتفكت",
+          "match": "none"
+        },
+        {
+          "word_id": 73143,
+          "word_order_in_verse": 6,
+          "word_raw": "بِالْخَاطِئَةِ",
+          "plain_text_raw": "بِٱلْخَاطِئَةِ",
+          "root_token_raw": "/خطأ/",
+          "norm": "بالخاطئه",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 6,
+        "site_total": 0,
+        "bahouth_total": 6
       }
     },
     {
@@ -1358,8 +2384,73 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১০:\n- **শানে নুযূল:** রাসূলের অবাধ্যতার কারণে ফেরাউনকে লোহিত সাগরে এবং লূতের কওমকে পাথর বর্ষণ করে ধ্বংস করার চূড়ান্ত পাকড়াও।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 567,
+        "word_count": 6,
+        "letter_count": 28,
+        "verse_key": "69-10",
+        "text_raw": "فَعَصَوْا رَسُولَ رَبِّهِمْ فَأَخَذَهُمْ أَخْذَةً رَابِيَةً"
+      },
+      "bahouth_words": {
+        "verse_key": "69-10",
+        "word_count": 6,
+        "words": [
+          {
+            "word_id": 73144,
+            "word_order_in_verse": 1,
+            "word_raw": "فَعَصَوْا",
+            "plain_text_raw": "فَعَصَوْا۟",
+            "root_token_raw": "/عصي/",
+            "norm": "فعصوا۟",
+            "match": "none"
+          },
+          {
+            "word_id": 73145,
+            "word_order_in_verse": 2,
+            "word_raw": "رَسُولَ",
+            "plain_text_raw": "رَسُولَ",
+            "root_token_raw": "/رسل/",
+            "norm": "رسول",
+            "match": "none"
+          },
+          {
+            "word_id": 73146,
+            "word_order_in_verse": 3,
+            "word_raw": "رَبِّهِمْ",
+            "plain_text_raw": "رَبِّهِمْ",
+            "root_token_raw": "/ربب/",
+            "norm": "ربهم",
+            "match": "none"
+          },
+          {
+            "word_id": 73147,
+            "word_order_in_verse": 4,
+            "word_raw": "فَأَخَذَهُمْ",
+            "plain_text_raw": "فَأَخَذَهُمْ",
+            "root_token_raw": "/أخذ/",
+            "norm": "فاخذهم",
+            "match": "none"
+          },
+          {
+            "word_id": 73148,
+            "word_order_in_verse": 5,
+            "word_raw": "أَخْذَةً",
+            "plain_text_raw": "أَخْذَةࣰ",
+            "root_token_raw": "/أخذ/",
+            "norm": "اخذهࣰ",
+            "match": "none"
+          },
+          {
+            "word_id": 73149,
+            "word_order_in_verse": 6,
+            "word_raw": "رَابِيَةً",
+            "plain_text_raw": "رَّابِيَةً",
+            "root_token_raw": "/ربو/",
+            "norm": "رابيه",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1438,6 +2529,69 @@
         "current_ayah_focus": "সামূদের বিকট ধ্বনিতে বিনাশ, আদের সাত রাত আট দিনের কনকনে ঘূর্ণিঝড়ে ধ্বংস, ফেরাউনের পতন এবং নূহ (আ.)-এর নৌকায় মুমিনদের রক্ষা পাওয়ার ঐতিহাসিক শিক্ষা।",
         "next_ayah_link": "অতীতের খণ্ড ধ্বংসের পর কিয়ামতের সামগ্রিক মহাধ্বংসের দৃশ্য পরবর্তী আয়াতে চিত্রিত হয়েছে।",
         "source": "তাফসীরে তাবারী ও তাফসীরে কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73144,
+          "word_order_in_verse": 1,
+          "word_raw": "فَعَصَوْا",
+          "plain_text_raw": "فَعَصَوْا۟",
+          "root_token_raw": "/عصي/",
+          "norm": "فعصوا۟",
+          "match": "none"
+        },
+        {
+          "word_id": 73145,
+          "word_order_in_verse": 2,
+          "word_raw": "رَسُولَ",
+          "plain_text_raw": "رَسُولَ",
+          "root_token_raw": "/رسل/",
+          "norm": "رسول",
+          "match": "none"
+        },
+        {
+          "word_id": 73146,
+          "word_order_in_verse": 3,
+          "word_raw": "رَبِّهِمْ",
+          "plain_text_raw": "رَبِّهِمْ",
+          "root_token_raw": "/ربب/",
+          "norm": "ربهم",
+          "match": "none"
+        },
+        {
+          "word_id": 73147,
+          "word_order_in_verse": 4,
+          "word_raw": "فَأَخَذَهُمْ",
+          "plain_text_raw": "فَأَخَذَهُمْ",
+          "root_token_raw": "/أخذ/",
+          "norm": "فاخذهم",
+          "match": "none"
+        },
+        {
+          "word_id": 73148,
+          "word_order_in_verse": 5,
+          "word_raw": "أَخْذَةً",
+          "plain_text_raw": "أَخْذَةࣰ",
+          "root_token_raw": "/أخذ/",
+          "norm": "اخذهࣰ",
+          "match": "none"
+        },
+        {
+          "word_id": 73149,
+          "word_order_in_verse": 6,
+          "word_raw": "رَابِيَةً",
+          "plain_text_raw": "رَّابِيَةً",
+          "root_token_raw": "/ربو/",
+          "norm": "رابيه",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 6,
+        "site_total": 0,
+        "bahouth_total": 6
       }
     },
     {
@@ -1526,8 +2680,82 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১১:\n- **শানে নুযূল ও মহাপ্লাবনের ঐতিহাসিক রক্ষা:** নূহ (আ.)-এর নৌকায় মুমিনদের আরোহণ করিয়ে সমগ্র মানবজাতির অস্তিত্বকে বিলীন হওয়া থেকে রক্ষার ঐশী করুণা।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 567,
+        "word_count": 7,
+        "letter_count": 30,
+        "verse_key": "69-11",
+        "text_raw": "إِنَّا لَمَّا طَغَى الْمَاءُ حَمَلْنَاكُمْ فِي الْجَارِيَةِ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-11",
+        "word_count": 7,
+        "words": [
+          {
+            "word_id": 73150,
+            "word_order_in_verse": 1,
+            "word_raw": "إِنَّا",
+            "plain_text_raw": "إِنَّا",
+            "root_token_raw": "/إنّ/",
+            "norm": "انا",
+            "match": "none"
+          },
+          {
+            "word_id": 73151,
+            "word_order_in_verse": 2,
+            "word_raw": "لَمَّا",
+            "plain_text_raw": "لَمَّا",
+            "root_token_raw": "/لما/",
+            "norm": "لما",
+            "match": "none"
+          },
+          {
+            "word_id": 73152,
+            "word_order_in_verse": 3,
+            "word_raw": "طَغَى",
+            "plain_text_raw": "طَغَا",
+            "root_token_raw": "/طغو/",
+            "norm": "طغا",
+            "match": "none"
+          },
+          {
+            "word_id": 73153,
+            "word_order_in_verse": 4,
+            "word_raw": "الْمَاءُ",
+            "plain_text_raw": "ٱلْمَآءُ",
+            "root_token_raw": "/موه/",
+            "norm": "المآء",
+            "match": "none"
+          },
+          {
+            "word_id": 73154,
+            "word_order_in_verse": 5,
+            "word_raw": "حَمَلْنَاكُمْ",
+            "plain_text_raw": "حَمَلْنَٰكُمْ",
+            "root_token_raw": "/حمل/",
+            "norm": "حملنكم",
+            "match": "none"
+          },
+          {
+            "word_id": 73155,
+            "word_order_in_verse": 6,
+            "word_raw": "فِي",
+            "plain_text_raw": "فِي",
+            "root_token_raw": "/في/",
+            "norm": "في",
+            "match": "none"
+          },
+          {
+            "word_id": 73156,
+            "word_order_in_verse": 7,
+            "word_raw": "الْجَارِيَةِ",
+            "plain_text_raw": "ٱلْجَارِيَةِ",
+            "root_token_raw": "/جري/",
+            "norm": "الجاريه",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1566,6 +2794,78 @@
         "current_ayah_focus": "সামূদের বিকট ধ্বনিতে বিনাশ, আদের সাত রাত আট দিনের কনকনে ঘূর্ণিঝড়ে ধ্বংস, ফেরাউনের পতন এবং নূহ (আ.)-এর নৌকায় মুমিনদের রক্ষা পাওয়ার ঐতিহাসিক শিক্ষা।",
         "next_ayah_link": "অতীতের খণ্ড ধ্বংসের পর কিয়ামতের সামগ্রিক মহাধ্বংসের দৃশ্য পরবর্তী আয়াতে চিত্রিত হয়েছে।",
         "source": "তাফসীরে তাবারী ও তাফসীরে কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73150,
+          "word_order_in_verse": 1,
+          "word_raw": "إِنَّا",
+          "plain_text_raw": "إِنَّا",
+          "root_token_raw": "/إنّ/",
+          "norm": "انا",
+          "match": "none"
+        },
+        {
+          "word_id": 73151,
+          "word_order_in_verse": 2,
+          "word_raw": "لَمَّا",
+          "plain_text_raw": "لَمَّا",
+          "root_token_raw": "/لما/",
+          "norm": "لما",
+          "match": "none"
+        },
+        {
+          "word_id": 73152,
+          "word_order_in_verse": 3,
+          "word_raw": "طَغَى",
+          "plain_text_raw": "طَغَا",
+          "root_token_raw": "/طغو/",
+          "norm": "طغا",
+          "match": "none"
+        },
+        {
+          "word_id": 73153,
+          "word_order_in_verse": 4,
+          "word_raw": "الْمَاءُ",
+          "plain_text_raw": "ٱلْمَآءُ",
+          "root_token_raw": "/موه/",
+          "norm": "المآء",
+          "match": "none"
+        },
+        {
+          "word_id": 73154,
+          "word_order_in_verse": 5,
+          "word_raw": "حَمَلْنَاكُمْ",
+          "plain_text_raw": "حَمَلْنَٰكُمْ",
+          "root_token_raw": "/حمل/",
+          "norm": "حملنكم",
+          "match": "none"
+        },
+        {
+          "word_id": 73155,
+          "word_order_in_verse": 6,
+          "word_raw": "فِي",
+          "plain_text_raw": "فِي",
+          "root_token_raw": "/في/",
+          "norm": "في",
+          "match": "none"
+        },
+        {
+          "word_id": 73156,
+          "word_order_in_verse": 7,
+          "word_raw": "الْجَارِيَةِ",
+          "plain_text_raw": "ٱلْجَارِيَةِ",
+          "root_token_raw": "/جري/",
+          "norm": "الجاريه",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 7,
+        "site_total": 0,
+        "bahouth_total": 7
       }
     },
     {
@@ -1676,10 +2976,75 @@
       ],
       "irab": "### আয়াত ১২:\n- **বাক্য ও গঠনরীতি:** تفصيل إعراب الآية الكريمة حسب قواعد النحو العربي.\n- **শব্দভিত্তিক ই'রাব:** مفردات الآية الكريمة في محلها الإعرابي.",
       "irab_covers": null,
-      "shane_nuzul": "### আয়াত ১২:\n- **শানে নুযূল ও হযরত আলী (রা.)-এর স্মৃতিশক্তি:** মুস্তাদরাকে হাকিম ও তাফসীরে ইবনে কাসীরে হযরত বুরায়দা (রা.) থেকে বর্ণিত:\n  > রাসূলুল্লাহ (ﷺ) হযরত আলীকে লক্ষ্য করে বললেন: \"আমাকে নির্দেশ দেওয়া হয়েছে যেন আমি তোমাকে কাছে টানি এবং দ্বীন শিক্ষা দিই, আর তোমার কান যেন তা পূর্ণরূপে সংরক্ষণ করে রাখে; আর এ আয়াতেই আল্লাহ তা অবতীর্ণ করেছেন: {وَتَعِيَهَا أُذُنٌ وَاعِيَةٌ}।\" হযরত আলী (রা.) বলেন: এর পর থেকে আমি রাসূলুল্লাহর মুখ থেকে যা শুনেছি তা আর কখনো ভুলিনি!\n  > **উৎস ও মান:** মুস্তাদরাকে হাকিম (৩/১৬৫), তাফসীরে ইবনে কাসীর (৮/২১০), তাফসীরে তাবারী (২৪/১৬১); সনদ হাসান।",
+      "shane_nuzul": "### আয়াত ১২:\n- **শানে নুযূল ও হযরত আলী (রা.)-এর স্মৃতিশক্তি:** মুস্তাদরাকে হাকিম ও তাফসীরে ইবনে কাসীরে হযরত বুরায়দা (রা.) থেকে বর্ণিত:\n  > রাসূলুল্লাহ (ﷺ) হযরত আলীকে লক্ষ্য করে বললেন: \"আমাকে নির্দেশ দেওয়া হয়েছে যেন আমি তোমাকে কাছে টানি এবং দ্বীন শিক্ষা দিই, আর তোমার কান যেন তা পূর্ণরূপে সংরক্ষণ করে রাখে; আর এ আয়াতেই আল্লাহ তা অবতীর্ণ করেছেন: {وَتَعِيَهَا أُذُنٌ وَاعِيَةٌ}।\" হযরত আলী (রা.) বলেন: এর পর থেকে আমি রাসূলুল্লাহর মুখ থেকে যা শুনেছি তা আর কখনো ভুলিনি!\n  > **উৎস ও মান:** মুস্তাদরাকে হাকিম (৩/১৬৫) যাচাইসাপেক্ষ, তাফসীরে ইবনে কাসীর (৮/২১০) যাচাইসাপেক্ষ, তাফসীরে তাবারী (২৪/১৬১) যাচাইসাপেক্ষ; সনদ হাসান।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 567,
+        "word_count": 6,
+        "letter_count": 29,
+        "verse_key": "69-12",
+        "text_raw": "لِنَجْعَلَهَا لَكُمْ تَذْكِرَةً وَتَعِيَهَا أُذُنٌ وَاعِيَةٌ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-12",
+        "word_count": 6,
+        "words": [
+          {
+            "word_id": 73157,
+            "word_order_in_verse": 1,
+            "word_raw": "لِنَجْعَلَهَا",
+            "plain_text_raw": "لِنَجْعَلَهَا",
+            "root_token_raw": "/جعل/",
+            "norm": "لنجعلها",
+            "match": "none"
+          },
+          {
+            "word_id": 73158,
+            "word_order_in_verse": 2,
+            "word_raw": "لَكُمْ",
+            "plain_text_raw": "لَكُمْ",
+            "root_token_raw": "/ل/",
+            "norm": "لكم",
+            "match": "none"
+          },
+          {
+            "word_id": 73159,
+            "word_order_in_verse": 3,
+            "word_raw": "تَذْكِرَةً",
+            "plain_text_raw": "تَذْكِرَةࣰ",
+            "root_token_raw": "/ذكر/",
+            "norm": "تذكرهࣰ",
+            "match": "none"
+          },
+          {
+            "word_id": 73160,
+            "word_order_in_verse": 4,
+            "word_raw": "وَتَعِيَهَا",
+            "plain_text_raw": "وَتَعِيَهَآ",
+            "root_token_raw": "/وعي/",
+            "norm": "وتعيهآ",
+            "match": "none"
+          },
+          {
+            "word_id": 73161,
+            "word_order_in_verse": 5,
+            "word_raw": "أُذُنٌ",
+            "plain_text_raw": "أُذُنࣱ",
+            "root_token_raw": "/أذن/",
+            "norm": "اذنࣱ",
+            "match": "none"
+          },
+          {
+            "word_id": 73162,
+            "word_order_in_verse": 6,
+            "word_raw": "وَاعِيَةٌ",
+            "plain_text_raw": "وَٰعِيَةࣱ",
+            "root_token_raw": "/وعي/",
+            "norm": "وعيهࣱ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1758,6 +3123,69 @@
         "current_ayah_focus": "সামূদের বিকট ধ্বনিতে বিনাশ, আদের সাত রাত আট দিনের কনকনে ঘূর্ণিঝড়ে ধ্বংস, ফেরাউনের পতন এবং নূহ (আ.)-এর নৌকায় মুমিনদের রক্ষা পাওয়ার ঐতিহাসিক শিক্ষা।",
         "next_ayah_link": "অতীতের খণ্ড ধ্বংসের পর কিয়ামতের সামগ্রিক মহাধ্বংসের দৃশ্য পরবর্তী আয়াতে চিত্রিত হয়েছে।",
         "source": "তাফসীরে তাবারী ও তাফসীরে কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73157,
+          "word_order_in_verse": 1,
+          "word_raw": "لِنَجْعَلَهَا",
+          "plain_text_raw": "لِنَجْعَلَهَا",
+          "root_token_raw": "/جعل/",
+          "norm": "لنجعلها",
+          "match": "none"
+        },
+        {
+          "word_id": 73158,
+          "word_order_in_verse": 2,
+          "word_raw": "لَكُمْ",
+          "plain_text_raw": "لَكُمْ",
+          "root_token_raw": "/ل/",
+          "norm": "لكم",
+          "match": "none"
+        },
+        {
+          "word_id": 73159,
+          "word_order_in_verse": 3,
+          "word_raw": "تَذْكِرَةً",
+          "plain_text_raw": "تَذْكِرَةࣰ",
+          "root_token_raw": "/ذكر/",
+          "norm": "تذكرهࣰ",
+          "match": "none"
+        },
+        {
+          "word_id": 73160,
+          "word_order_in_verse": 4,
+          "word_raw": "وَتَعِيَهَا",
+          "plain_text_raw": "وَتَعِيَهَآ",
+          "root_token_raw": "/وعي/",
+          "norm": "وتعيهآ",
+          "match": "none"
+        },
+        {
+          "word_id": 73161,
+          "word_order_in_verse": 5,
+          "word_raw": "أُذُنٌ",
+          "plain_text_raw": "أُذُنࣱ",
+          "root_token_raw": "/أذن/",
+          "norm": "اذنࣱ",
+          "match": "none"
+        },
+        {
+          "word_id": 73162,
+          "word_order_in_verse": 6,
+          "word_raw": "وَاعِيَةٌ",
+          "plain_text_raw": "وَٰعِيَةࣱ",
+          "root_token_raw": "/وعي/",
+          "norm": "وعيهࣱ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 6,
+        "site_total": 0,
+        "bahouth_total": 6
       }
     },
     {
@@ -1846,8 +3274,73 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১৩:\n- **শানে নুযূল:** শিঙ্গায় প্রথম ফুৎকারের মহাধ্বংস সংক্রান্ত তাত্ত্বিক আয়াত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 567,
+        "word_count": 6,
+        "letter_count": 23,
+        "verse_key": "69-13",
+        "text_raw": "فَإِذَا نُفِخَ فِي الصُّورِ نَفْخَةٌ وَاحِدَةٌ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-13",
+        "word_count": 6,
+        "words": [
+          {
+            "word_id": 73163,
+            "word_order_in_verse": 1,
+            "word_raw": "فَإِذَا",
+            "plain_text_raw": "فَإِذَا",
+            "root_token_raw": "/إذا/",
+            "norm": "فاذا",
+            "match": "none"
+          },
+          {
+            "word_id": 73164,
+            "word_order_in_verse": 2,
+            "word_raw": "نُفِخَ",
+            "plain_text_raw": "نُفِخَ",
+            "root_token_raw": "/نفخ/",
+            "norm": "نفخ",
+            "match": "none"
+          },
+          {
+            "word_id": 73165,
+            "word_order_in_verse": 3,
+            "word_raw": "فِي",
+            "plain_text_raw": "فِي",
+            "root_token_raw": "/في/",
+            "norm": "في",
+            "match": "none"
+          },
+          {
+            "word_id": 73166,
+            "word_order_in_verse": 4,
+            "word_raw": "الصُّورِ",
+            "plain_text_raw": "ٱلصُّورِ",
+            "root_token_raw": "/صور/",
+            "norm": "الصور",
+            "match": "none"
+          },
+          {
+            "word_id": 73167,
+            "word_order_in_verse": 5,
+            "word_raw": "نَفْخَةٌ",
+            "plain_text_raw": "نَفْخَةࣱ",
+            "root_token_raw": "/نفخ/",
+            "norm": "نفخهࣱ",
+            "match": "none"
+          },
+          {
+            "word_id": 73168,
+            "word_order_in_verse": 6,
+            "word_raw": "وَاحِدَةٌ",
+            "plain_text_raw": "وَٰحِدَةࣱ",
+            "root_token_raw": "/وحد/",
+            "norm": "وحدهࣱ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1893,6 +3386,69 @@
         "current_ayah_focus": "শিঙ্গায় একক ফুৎকার, পৃথিবী ও পর্বতমালা চূর্ণ হওয়া, আসমান বিদীর্ণ হওয়া, আট ফেরেশতার আরশ বহন এবং আল্লাহর সামনে সকলের উন্মোচিত হওয়া।",
         "next_ayah_link": "মহাহিসাবের পর যার যার আমলনামা ডান ও বাম হাতে প্রাপ্তির চমকপ্রদ দৃশ্য শুরু হয়েছে।",
         "source": "তাফসীরে কাবীর ও নাযমুদ দুরার"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73163,
+          "word_order_in_verse": 1,
+          "word_raw": "فَإِذَا",
+          "plain_text_raw": "فَإِذَا",
+          "root_token_raw": "/إذا/",
+          "norm": "فاذا",
+          "match": "none"
+        },
+        {
+          "word_id": 73164,
+          "word_order_in_verse": 2,
+          "word_raw": "نُفِخَ",
+          "plain_text_raw": "نُفِخَ",
+          "root_token_raw": "/نفخ/",
+          "norm": "نفخ",
+          "match": "none"
+        },
+        {
+          "word_id": 73165,
+          "word_order_in_verse": 3,
+          "word_raw": "فِي",
+          "plain_text_raw": "فِي",
+          "root_token_raw": "/في/",
+          "norm": "في",
+          "match": "none"
+        },
+        {
+          "word_id": 73166,
+          "word_order_in_verse": 4,
+          "word_raw": "الصُّورِ",
+          "plain_text_raw": "ٱلصُّورِ",
+          "root_token_raw": "/صور/",
+          "norm": "الصور",
+          "match": "none"
+        },
+        {
+          "word_id": 73167,
+          "word_order_in_verse": 5,
+          "word_raw": "نَفْخَةٌ",
+          "plain_text_raw": "نَفْخَةࣱ",
+          "root_token_raw": "/نفخ/",
+          "norm": "نفخهࣱ",
+          "match": "none"
+        },
+        {
+          "word_id": 73168,
+          "word_order_in_verse": 6,
+          "word_raw": "وَاحِدَةٌ",
+          "plain_text_raw": "وَٰحِدَةࣱ",
+          "root_token_raw": "/وحد/",
+          "norm": "وحدهࣱ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 6,
+        "site_total": 0,
+        "bahouth_total": 6
       }
     },
     {
@@ -1981,8 +3537,73 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১৪:\n- **শানে নুযূল:** পৃথিবী ও পর্বতমালার এক আঘাতে ধুলিস্যাৎ হয়ে সমতল ময়দানে রূপ নেওয়ার বিবরণ।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 567,
+        "word_count": 6,
+        "letter_count": 30,
+        "verse_key": "69-14",
+        "text_raw": "وَحُمِلَتِ الْأَرْضُ وَالْجِبَالُ فَدُكَّتَا دَكَّةً وَاحِدَةً"
+      },
+      "bahouth_words": {
+        "verse_key": "69-14",
+        "word_count": 6,
+        "words": [
+          {
+            "word_id": 73169,
+            "word_order_in_verse": 1,
+            "word_raw": "وَحُمِلَتِ",
+            "plain_text_raw": "وَحُمِلَتِ",
+            "root_token_raw": "/حمل/",
+            "norm": "وحملت",
+            "match": "none"
+          },
+          {
+            "word_id": 73170,
+            "word_order_in_verse": 2,
+            "word_raw": "الْأَرْضُ",
+            "plain_text_raw": "ٱلْأَرْضُ",
+            "root_token_raw": "/أرض/",
+            "norm": "الارض",
+            "match": "none"
+          },
+          {
+            "word_id": 73171,
+            "word_order_in_verse": 3,
+            "word_raw": "وَالْجِبَالُ",
+            "plain_text_raw": "وَٱلْجِبَالُ",
+            "root_token_raw": "/جبل/",
+            "norm": "والجبال",
+            "match": "none"
+          },
+          {
+            "word_id": 73172,
+            "word_order_in_verse": 4,
+            "word_raw": "فَدُكَّتَا",
+            "plain_text_raw": "فَدُكَّتَا",
+            "root_token_raw": "/دكك/",
+            "norm": "فدكتا",
+            "match": "none"
+          },
+          {
+            "word_id": 73173,
+            "word_order_in_verse": 5,
+            "word_raw": "دَكَّةً",
+            "plain_text_raw": "دَكَّةࣰ",
+            "root_token_raw": "/دكك/",
+            "norm": "دكهࣰ",
+            "match": "none"
+          },
+          {
+            "word_id": 73174,
+            "word_order_in_verse": 6,
+            "word_raw": "وَاحِدَةً",
+            "plain_text_raw": "وَٰحِدَةࣰ",
+            "root_token_raw": "/وحد/",
+            "norm": "وحدهࣰ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2047,6 +3668,69 @@
         "current_ayah_focus": "শিঙ্গায় একক ফুৎকার, পৃথিবী ও পর্বতমালা চূর্ণ হওয়া, আসমান বিদীর্ণ হওয়া, আট ফেরেশতার আরশ বহন এবং আল্লাহর সামনে সকলের উন্মোচিত হওয়া।",
         "next_ayah_link": "মহাহিসাবের পর যার যার আমলনামা ডান ও বাম হাতে প্রাপ্তির চমকপ্রদ দৃশ্য শুরু হয়েছে।",
         "source": "তাফসীরে কাবীর ও নাযমুদ দুরার"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73169,
+          "word_order_in_verse": 1,
+          "word_raw": "وَحُمِلَتِ",
+          "plain_text_raw": "وَحُمِلَتِ",
+          "root_token_raw": "/حمل/",
+          "norm": "وحملت",
+          "match": "none"
+        },
+        {
+          "word_id": 73170,
+          "word_order_in_verse": 2,
+          "word_raw": "الْأَرْضُ",
+          "plain_text_raw": "ٱلْأَرْضُ",
+          "root_token_raw": "/أرض/",
+          "norm": "الارض",
+          "match": "none"
+        },
+        {
+          "word_id": 73171,
+          "word_order_in_verse": 3,
+          "word_raw": "وَالْجِبَالُ",
+          "plain_text_raw": "وَٱلْجِبَالُ",
+          "root_token_raw": "/جبل/",
+          "norm": "والجبال",
+          "match": "none"
+        },
+        {
+          "word_id": 73172,
+          "word_order_in_verse": 4,
+          "word_raw": "فَدُكَّتَا",
+          "plain_text_raw": "فَدُكَّتَا",
+          "root_token_raw": "/دكك/",
+          "norm": "فدكتا",
+          "match": "none"
+        },
+        {
+          "word_id": 73173,
+          "word_order_in_verse": 5,
+          "word_raw": "دَكَّةً",
+          "plain_text_raw": "دَكَّةࣰ",
+          "root_token_raw": "/دكك/",
+          "norm": "دكهࣰ",
+          "match": "none"
+        },
+        {
+          "word_id": 73174,
+          "word_order_in_verse": 6,
+          "word_raw": "وَاحِدَةً",
+          "plain_text_raw": "وَٰحِدَةࣰ",
+          "root_token_raw": "/وحد/",
+          "norm": "وحدهࣰ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 6,
+        "site_total": 0,
+        "bahouth_total": 6
       }
     },
     {
@@ -2119,8 +3803,46 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১৫:\n- **শানে নুযূল:** কিয়ামতের মহাসংঘটন বাস্তবে সংঘটিত হওয়ার ঘোষণা।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 567,
+        "word_count": 3,
+        "letter_count": 17,
+        "verse_key": "69-15",
+        "text_raw": "فَيَوْمَئِذٍ وَقَعَتِ الْوَاقِعَةُ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-15",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 73175,
+            "word_order_in_verse": 1,
+            "word_raw": "فَيَوْمَئِذٍ",
+            "plain_text_raw": "فَيَوْمَئِذࣲ",
+            "root_token_raw": "/يوم/إذ/",
+            "norm": "فيومئذࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 73176,
+            "word_order_in_verse": 2,
+            "word_raw": "وَقَعَتِ",
+            "plain_text_raw": "وَقَعَتِ",
+            "root_token_raw": "/وقع/",
+            "norm": "وقعت",
+            "match": "none"
+          },
+          {
+            "word_id": 73177,
+            "word_order_in_verse": 3,
+            "word_raw": "الْوَاقِعَةُ",
+            "plain_text_raw": "ٱلْوَاقِعَةُ",
+            "root_token_raw": "/وقع/",
+            "norm": "الواقعه",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2152,6 +3874,42 @@
         "current_ayah_focus": "শিঙ্গায় একক ফুৎকার, পৃথিবী ও পর্বতমালা চূর্ণ হওয়া, আসমান বিদীর্ণ হওয়া, আট ফেরেশতার আরশ বহন এবং আল্লাহর সামনে সকলের উন্মোচিত হওয়া।",
         "next_ayah_link": "মহাহিসাবের পর যার যার আমলনামা ডান ও বাম হাতে প্রাপ্তির চমকপ্রদ দৃশ্য শুরু হয়েছে।",
         "source": "তাফসীরে কাবীর ও নাযমুদ দুরার"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73175,
+          "word_order_in_verse": 1,
+          "word_raw": "فَيَوْمَئِذٍ",
+          "plain_text_raw": "فَيَوْمَئِذࣲ",
+          "root_token_raw": "/يوم/إذ/",
+          "norm": "فيومئذࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 73176,
+          "word_order_in_verse": 2,
+          "word_raw": "وَقَعَتِ",
+          "plain_text_raw": "وَقَعَتِ",
+          "root_token_raw": "/وقع/",
+          "norm": "وقعت",
+          "match": "none"
+        },
+        {
+          "word_id": 73177,
+          "word_order_in_verse": 3,
+          "word_raw": "الْوَاقِعَةُ",
+          "plain_text_raw": "ٱلْوَاقِعَةُ",
+          "root_token_raw": "/وقع/",
+          "norm": "الواقعه",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -2270,8 +4028,64 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১৬:\n- **শানে নুযূল:** আসমানের ফাটল ধরে দুর্বল ও বিশৃঙ্খল হয়ে পড়ার দৃশ্য।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 567,
+        "word_count": 5,
+        "letter_count": 25,
+        "verse_key": "69-16",
+        "text_raw": "وَانْشَقَّتِ السَّمَاءُ فَهِيَ يَوْمَئِذٍ وَاهِيَةٌ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-16",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 73178,
+            "word_order_in_verse": 1,
+            "word_raw": "وَانْشَقَّتِ",
+            "plain_text_raw": "وَٱنشَقَّتِ",
+            "root_token_raw": "/شقق/",
+            "norm": "وانشقت",
+            "match": "none"
+          },
+          {
+            "word_id": 73179,
+            "word_order_in_verse": 2,
+            "word_raw": "السَّمَاءُ",
+            "plain_text_raw": "ٱلسَّمَآءُ",
+            "root_token_raw": "/سمو/",
+            "norm": "السمآء",
+            "match": "none"
+          },
+          {
+            "word_id": 73180,
+            "word_order_in_verse": 3,
+            "word_raw": "فَهِيَ",
+            "plain_text_raw": "فَهِيَ",
+            "root_token_raw": "/هي/",
+            "norm": "فهي",
+            "match": "none"
+          },
+          {
+            "word_id": 73181,
+            "word_order_in_verse": 4,
+            "word_raw": "يَوْمَئِذٍ",
+            "plain_text_raw": "يَوْمَئِذࣲ",
+            "root_token_raw": "/يوم/إذ/",
+            "norm": "يومئذࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 73182,
+            "word_order_in_verse": 5,
+            "word_raw": "وَاهِيَةٌ",
+            "plain_text_raw": "وَاهِيَةࣱ",
+            "root_token_raw": "/وهي/",
+            "norm": "واهيهࣱ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2331,6 +4145,60 @@
         "current_ayah_focus": "শিঙ্গায় একক ফুৎকার, পৃথিবী ও পর্বতমালা চূর্ণ হওয়া, আসমান বিদীর্ণ হওয়া, আট ফেরেশতার আরশ বহন এবং আল্লাহর সামনে সকলের উন্মোচিত হওয়া।",
         "next_ayah_link": "মহাহিসাবের পর যার যার আমলনামা ডান ও বাম হাতে প্রাপ্তির চমকপ্রদ দৃশ্য শুরু হয়েছে।",
         "source": "তাফসীরে কাবীর ও নাযমুদ দুরার"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73178,
+          "word_order_in_verse": 1,
+          "word_raw": "وَانْشَقَّتِ",
+          "plain_text_raw": "وَٱنشَقَّتِ",
+          "root_token_raw": "/شقق/",
+          "norm": "وانشقت",
+          "match": "none"
+        },
+        {
+          "word_id": 73179,
+          "word_order_in_verse": 2,
+          "word_raw": "السَّمَاءُ",
+          "plain_text_raw": "ٱلسَّمَآءُ",
+          "root_token_raw": "/سمو/",
+          "norm": "السمآء",
+          "match": "none"
+        },
+        {
+          "word_id": 73180,
+          "word_order_in_verse": 3,
+          "word_raw": "فَهِيَ",
+          "plain_text_raw": "فَهِيَ",
+          "root_token_raw": "/هي/",
+          "norm": "فهي",
+          "match": "none"
+        },
+        {
+          "word_id": 73181,
+          "word_order_in_verse": 4,
+          "word_raw": "يَوْمَئِذٍ",
+          "plain_text_raw": "يَوْمَئِذࣲ",
+          "root_token_raw": "/يوم/إذ/",
+          "norm": "يومئذࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 73182,
+          "word_order_in_verse": 5,
+          "word_raw": "وَاهِيَةٌ",
+          "plain_text_raw": "وَاهِيَةࣱ",
+          "root_token_raw": "/وهي/",
+          "norm": "واهيهࣱ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 0,
+        "bahouth_total": 5
       }
     },
     {
@@ -2425,8 +4293,100 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১৭:\n- **শানে নুযূল ও আরশ বহনকারী ফেরেশতাগণ:** সুনানে আবূ দাঊদে হযরত জাবির ইবনে আব্দুল্লাহ (রা.) থেকে বর্ণিত, রাসূলুল্লাহ (ﷺ) বলেছেন:\n  > «أُذِنَ لِي أَنْ أُحَدِّثَ عَنْ مَلَكٍ مِنْ مَلَائِكَةِ اللَّهِ مِنْ حَمَلَةِ العَرْشِ، إِنَّ مَا بَيْنَ شَحْمَةِ أُذُنِهِ إِلَى عَاتِقِهِ مَسِيرَةُ سَبْعِمِائَةِ عَامٍ».\n  > *(আমাকে আরশ বহনকারী ফেরেশতাদের মধ্য থেকে একজন ফেরেশতার শারীরিক গঠন সম্পর্কে বলার অনুমতি দেওয়া হয়েছে; নিশ্চয় তাঁর কানের লতি থেকে তাঁর কাঁধের মধ্যবর্তী দূরত্ব হলো দ্রুতগামী পাখির সাতশত বছরের পথ!)*\n  > **উৎস ও মান:** সুনানে আবূ দাঊদ (হাদীস ৪৭২৭—সনদ সহীহ)।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 567,
+        "word_count": 9,
+        "letter_count": 43,
+        "verse_key": "69-17",
+        "text_raw": "وَالْمَلَكُ عَلَى أَرْجَائِهَا وَيَحْمِلُ عَرْشَ رَبِّكَ فَوْقَهُمْ يَوْمَئِذٍ ثَمَانِيَةٌ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-17",
+        "word_count": 9,
+        "words": [
+          {
+            "word_id": 73183,
+            "word_order_in_verse": 1,
+            "word_raw": "وَالْمَلَكُ",
+            "plain_text_raw": "وَٱلْمَلَكُ",
+            "root_token_raw": "/ألك/",
+            "norm": "والملك",
+            "match": "none"
+          },
+          {
+            "word_id": 73184,
+            "word_order_in_verse": 2,
+            "word_raw": "عَلَى",
+            "plain_text_raw": "عَلَىٰٓ",
+            "root_token_raw": "/على/",
+            "norm": "عليٓ",
+            "match": "none"
+          },
+          {
+            "word_id": 73185,
+            "word_order_in_verse": 3,
+            "word_raw": "أَرْجَائِهَا",
+            "plain_text_raw": "أَرْجَآئِهَاۚ",
+            "root_token_raw": "/رجو/",
+            "norm": "ارجآئهاۚ",
+            "match": "none"
+          },
+          {
+            "word_id": 73186,
+            "word_order_in_verse": 4,
+            "word_raw": "وَيَحْمِلُ",
+            "plain_text_raw": "وَيَحْمِلُ",
+            "root_token_raw": "/حمل/",
+            "norm": "ويحمل",
+            "match": "none"
+          },
+          {
+            "word_id": 73187,
+            "word_order_in_verse": 5,
+            "word_raw": "عَرْشَ",
+            "plain_text_raw": "عَرْشَ",
+            "root_token_raw": "/عرش/",
+            "norm": "عرش",
+            "match": "none"
+          },
+          {
+            "word_id": 73188,
+            "word_order_in_verse": 6,
+            "word_raw": "رَبِّكَ",
+            "plain_text_raw": "رَبِّكَ",
+            "root_token_raw": "/ربب/",
+            "norm": "ربك",
+            "match": "none"
+          },
+          {
+            "word_id": 73189,
+            "word_order_in_verse": 7,
+            "word_raw": "فَوْقَهُمْ",
+            "plain_text_raw": "فَوْقَهُمْ",
+            "root_token_raw": "/فوق/",
+            "norm": "فوقهم",
+            "match": "none"
+          },
+          {
+            "word_id": 73190,
+            "word_order_in_verse": 8,
+            "word_raw": "يَوْمَئِذٍ",
+            "plain_text_raw": "يَوْمَئِذࣲ",
+            "root_token_raw": "/يوم/إذ/",
+            "norm": "يومئذࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 73191,
+            "word_order_in_verse": 9,
+            "word_raw": "ثَمَانِيَةٌ",
+            "plain_text_raw": "ثَمَٰنِيَةࣱ",
+            "root_token_raw": "/ثمن/",
+            "norm": "ثمنيهࣱ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2498,6 +4458,96 @@
         "current_ayah_focus": "শিঙ্গায় একক ফুৎকার, পৃথিবী ও পর্বতমালা চূর্ণ হওয়া, আসমান বিদীর্ণ হওয়া, আট ফেরেশতার আরশ বহন এবং আল্লাহর সামনে সকলের উন্মোচিত হওয়া।",
         "next_ayah_link": "মহাহিসাবের পর যার যার আমলনামা ডান ও বাম হাতে প্রাপ্তির চমকপ্রদ দৃশ্য শুরু হয়েছে।",
         "source": "তাফসীরে কাবীর ও নাযমুদ দুরার"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73183,
+          "word_order_in_verse": 1,
+          "word_raw": "وَالْمَلَكُ",
+          "plain_text_raw": "وَٱلْمَلَكُ",
+          "root_token_raw": "/ألك/",
+          "norm": "والملك",
+          "match": "none"
+        },
+        {
+          "word_id": 73184,
+          "word_order_in_verse": 2,
+          "word_raw": "عَلَى",
+          "plain_text_raw": "عَلَىٰٓ",
+          "root_token_raw": "/على/",
+          "norm": "عليٓ",
+          "match": "none"
+        },
+        {
+          "word_id": 73185,
+          "word_order_in_verse": 3,
+          "word_raw": "أَرْجَائِهَا",
+          "plain_text_raw": "أَرْجَآئِهَاۚ",
+          "root_token_raw": "/رجو/",
+          "norm": "ارجآئهاۚ",
+          "match": "none"
+        },
+        {
+          "word_id": 73186,
+          "word_order_in_verse": 4,
+          "word_raw": "وَيَحْمِلُ",
+          "plain_text_raw": "وَيَحْمِلُ",
+          "root_token_raw": "/حمل/",
+          "norm": "ويحمل",
+          "match": "none"
+        },
+        {
+          "word_id": 73187,
+          "word_order_in_verse": 5,
+          "word_raw": "عَرْشَ",
+          "plain_text_raw": "عَرْشَ",
+          "root_token_raw": "/عرش/",
+          "norm": "عرش",
+          "match": "none"
+        },
+        {
+          "word_id": 73188,
+          "word_order_in_verse": 6,
+          "word_raw": "رَبِّكَ",
+          "plain_text_raw": "رَبِّكَ",
+          "root_token_raw": "/ربب/",
+          "norm": "ربك",
+          "match": "none"
+        },
+        {
+          "word_id": 73189,
+          "word_order_in_verse": 7,
+          "word_raw": "فَوْقَهُمْ",
+          "plain_text_raw": "فَوْقَهُمْ",
+          "root_token_raw": "/فوق/",
+          "norm": "فوقهم",
+          "match": "none"
+        },
+        {
+          "word_id": 73190,
+          "word_order_in_verse": 8,
+          "word_raw": "يَوْمَئِذٍ",
+          "plain_text_raw": "يَوْمَئِذࣲ",
+          "root_token_raw": "/يوم/إذ/",
+          "norm": "يومئذࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 73191,
+          "word_order_in_verse": 9,
+          "word_raw": "ثَمَانِيَةٌ",
+          "plain_text_raw": "ثَمَٰنِيَةࣱ",
+          "root_token_raw": "/ثمن/",
+          "norm": "ثمنيهࣱ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 9,
+        "site_total": 0,
+        "bahouth_total": 9
       }
     },
     {
@@ -2586,8 +4636,73 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১৮:\n- **শানে নুযূল ও গোপনহীন উপস্থিতি:** সহীহ মুসলিমে হযরত আয়েশা (রা.) থেকে বর্ণিত, রাসূলুল্লাহ (ﷺ) বলেছেন: \"কিয়ামতের দিন মানুষকে নগ্নপদ, বস্ত্রহীন ও খাতনাহীন অবস্থায় সমবেত করা হবে।\" আয়েশা (রা.) বললেন: \"হে আল্লাহর রাসূল! নারী-পুরুষ একে অপরের দিকে তাকাবে না?\" তিনি বললেন: \"হে আয়েশা! সেদিনের পরিস্থিতি এত ভয়াবহ হবে যে কারো দিকে তাকানোর মতো অবস্থা কারো থাকবে না!\" (সহীহ মুসলিম, হাদীস ২৮৫৯)।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 567,
+        "word_count": 6,
+        "letter_count": 26,
+        "verse_key": "69-18",
+        "text_raw": "يَوْمَئِذٍ تُعْرَضُونَ لَا تَخْفَى مِنْكُمْ خَافِيَةٌ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-18",
+        "word_count": 6,
+        "words": [
+          {
+            "word_id": 73192,
+            "word_order_in_verse": 1,
+            "word_raw": "يَوْمَئِذٍ",
+            "plain_text_raw": "يَوْمَئِذࣲ",
+            "root_token_raw": "/يوم/إذ/",
+            "norm": "يومئذࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 73193,
+            "word_order_in_verse": 2,
+            "word_raw": "تُعْرَضُونَ",
+            "plain_text_raw": "تُعْرَضُونَ",
+            "root_token_raw": "/عرض/",
+            "norm": "تعرضون",
+            "match": "none"
+          },
+          {
+            "word_id": 73194,
+            "word_order_in_verse": 3,
+            "word_raw": "لَا",
+            "plain_text_raw": "لَا",
+            "root_token_raw": "/لا/",
+            "norm": "لا",
+            "match": "none"
+          },
+          {
+            "word_id": 73195,
+            "word_order_in_verse": 4,
+            "word_raw": "تَخْفَى",
+            "plain_text_raw": "تَخْفَىٰ",
+            "root_token_raw": "/خفي/",
+            "norm": "تخفي",
+            "match": "none"
+          },
+          {
+            "word_id": 73196,
+            "word_order_in_verse": 5,
+            "word_raw": "مِنْكُمْ",
+            "plain_text_raw": "مِنكُمْ",
+            "root_token_raw": "/مِن/",
+            "norm": "منكم",
+            "match": "none"
+          },
+          {
+            "word_id": 73197,
+            "word_order_in_verse": 6,
+            "word_raw": "خَافِيَةٌ",
+            "plain_text_raw": "خَافِيَةࣱ",
+            "root_token_raw": "/خفي/",
+            "norm": "خافيهࣱ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2626,6 +4741,69 @@
         "current_ayah_focus": "শিঙ্গায় একক ফুৎকার, পৃথিবী ও পর্বতমালা চূর্ণ হওয়া, আসমান বিদীর্ণ হওয়া, আট ফেরেশতার আরশ বহন এবং আল্লাহর সামনে সকলের উন্মোচিত হওয়া।",
         "next_ayah_link": "মহাহিসাবের পর যার যার আমলনামা ডান ও বাম হাতে প্রাপ্তির চমকপ্রদ দৃশ্য শুরু হয়েছে।",
         "source": "তাফসীরে কাবীর ও নাযমুদ দুরার"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73192,
+          "word_order_in_verse": 1,
+          "word_raw": "يَوْمَئِذٍ",
+          "plain_text_raw": "يَوْمَئِذࣲ",
+          "root_token_raw": "/يوم/إذ/",
+          "norm": "يومئذࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 73193,
+          "word_order_in_verse": 2,
+          "word_raw": "تُعْرَضُونَ",
+          "plain_text_raw": "تُعْرَضُونَ",
+          "root_token_raw": "/عرض/",
+          "norm": "تعرضون",
+          "match": "none"
+        },
+        {
+          "word_id": 73194,
+          "word_order_in_verse": 3,
+          "word_raw": "لَا",
+          "plain_text_raw": "لَا",
+          "root_token_raw": "/لا/",
+          "norm": "لا",
+          "match": "none"
+        },
+        {
+          "word_id": 73195,
+          "word_order_in_verse": 4,
+          "word_raw": "تَخْفَى",
+          "plain_text_raw": "تَخْفَىٰ",
+          "root_token_raw": "/خفي/",
+          "norm": "تخفي",
+          "match": "none"
+        },
+        {
+          "word_id": 73196,
+          "word_order_in_verse": 5,
+          "word_raw": "مِنْكُمْ",
+          "plain_text_raw": "مِنكُمْ",
+          "root_token_raw": "/مِن/",
+          "norm": "منكم",
+          "match": "none"
+        },
+        {
+          "word_id": 73197,
+          "word_order_in_verse": 6,
+          "word_raw": "خَافِيَةٌ",
+          "plain_text_raw": "خَافِيَةࣱ",
+          "root_token_raw": "/خفي/",
+          "norm": "خافيهࣱ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 6,
+        "site_total": 0,
+        "bahouth_total": 6
       }
     },
     {
@@ -2762,8 +4940,100 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১৯:\n- **শানে নুযূল ও ডান হাতে আমলনামা:** সহীহ বুখারীতে হযরত আব্দুল্লাহ ইবনে উমর (রা.) থেকে বর্ণিত 'নাজওয়া' বা গোপনে হিসাব গ্রহণের হাদীস:\n  > আল্লাহ মুমিন বান্দাকে কাছে ডেকে স্বীয় পর্দায় ঢেকে নেবেন এবং বলবেন: তুমি কি অমুক পাপ স্বীকার করো? বান্দা বলবে: হাঁ হে আমার রব! এভাবে সকল পাপ স্বীকারের পর আল্লাহ বলবেন: 'আমি দুনিয়াতে তোমার এ পাপ গোপন রেখেছিলাম, আর আজ আমি তোমাকে তা ক্ষমা করে দিলাম!' অতঃপর তাকে তার ডান হাতে নেক আমলের আমলনামা দেওয়া হবে। (সহীহ বুখারী ২৪৪১, সহীহ মুসলিম ২৭৬৮)।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 567,
+        "word_count": 9,
+        "letter_count": 42,
+        "verse_key": "69-19",
+        "text_raw": "فَأَمَّا مَنْ أُوتِيَ كِتَابَهُ بِيَمِينِهِ فَيَقُولُ هَاؤُمُ اقْرَءُوا كِتَابِيَهْ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-19",
+        "word_count": 9,
+        "words": [
+          {
+            "word_id": 73198,
+            "word_order_in_verse": 1,
+            "word_raw": "فَأَمَّا",
+            "plain_text_raw": "فَأَمَّا",
+            "root_token_raw": "/أما/",
+            "norm": "فاما",
+            "match": "none"
+          },
+          {
+            "word_id": 73199,
+            "word_order_in_verse": 2,
+            "word_raw": "مَنْ",
+            "plain_text_raw": "مَنْ",
+            "root_token_raw": "/مَن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 73200,
+            "word_order_in_verse": 3,
+            "word_raw": "أُوتِيَ",
+            "plain_text_raw": "أُوتِيَ",
+            "root_token_raw": "/أتي/",
+            "norm": "اوتي",
+            "match": "none"
+          },
+          {
+            "word_id": 73201,
+            "word_order_in_verse": 4,
+            "word_raw": "كِتَابَهُ",
+            "plain_text_raw": "كِتَٰبَهُۥ",
+            "root_token_raw": "/كتب/",
+            "norm": "كتبهۥ",
+            "match": "none"
+          },
+          {
+            "word_id": 73202,
+            "word_order_in_verse": 5,
+            "word_raw": "بِيَمِينِهِ",
+            "plain_text_raw": "بِيَمِينِهِۦ",
+            "root_token_raw": "/يمن/",
+            "norm": "بيمينهۦ",
+            "match": "none"
+          },
+          {
+            "word_id": 73203,
+            "word_order_in_verse": 6,
+            "word_raw": "فَيَقُولُ",
+            "plain_text_raw": "فَيَقُولُ",
+            "root_token_raw": "/قول/",
+            "norm": "فيقول",
+            "match": "none"
+          },
+          {
+            "word_id": 73204,
+            "word_order_in_verse": 7,
+            "word_raw": "هَاؤُمُ",
+            "plain_text_raw": "هَآؤُمُ",
+            "root_token_raw": "/هاء/",
+            "norm": "هآؤم",
+            "match": "none"
+          },
+          {
+            "word_id": 73205,
+            "word_order_in_verse": 8,
+            "word_raw": "اقْرَءُوا",
+            "plain_text_raw": "ٱقْرَءُوا۟",
+            "root_token_raw": "/قرأ/",
+            "norm": "اقرءوا۟",
+            "match": "none"
+          },
+          {
+            "word_id": 73206,
+            "word_order_in_verse": 9,
+            "word_raw": "كِتَابِيَهْ",
+            "plain_text_raw": "كِتَٰبِيَهْ",
+            "root_token_raw": "/كتب/",
+            "norm": "كتبيه",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2849,6 +5119,96 @@
         "current_ayah_focus": "ডান হাতে আমলনামা পেয়ে উল্লাস—'পড়ো আমার আমলনামা!', সন্তোষজনক জীবন, সুউচ্চ জান্নাত এবং বিগত দিনের আমলের বিনিময়ে তৃপ্তিভরে আহারের সুসংবাদ।",
         "next_ayah_link": "মুমিনের আনন্দের বিপরীতে পাপী দুর্ভাগাদের বাম হাতে আমলনামা পাওয়ার মর্মান্তিক আর্তনাদ শুরু হয়েছে।",
         "source": "তাফসীরে ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73198,
+          "word_order_in_verse": 1,
+          "word_raw": "فَأَمَّا",
+          "plain_text_raw": "فَأَمَّا",
+          "root_token_raw": "/أما/",
+          "norm": "فاما",
+          "match": "none"
+        },
+        {
+          "word_id": 73199,
+          "word_order_in_verse": 2,
+          "word_raw": "مَنْ",
+          "plain_text_raw": "مَنْ",
+          "root_token_raw": "/مَن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 73200,
+          "word_order_in_verse": 3,
+          "word_raw": "أُوتِيَ",
+          "plain_text_raw": "أُوتِيَ",
+          "root_token_raw": "/أتي/",
+          "norm": "اوتي",
+          "match": "none"
+        },
+        {
+          "word_id": 73201,
+          "word_order_in_verse": 4,
+          "word_raw": "كِتَابَهُ",
+          "plain_text_raw": "كِتَٰبَهُۥ",
+          "root_token_raw": "/كتب/",
+          "norm": "كتبهۥ",
+          "match": "none"
+        },
+        {
+          "word_id": 73202,
+          "word_order_in_verse": 5,
+          "word_raw": "بِيَمِينِهِ",
+          "plain_text_raw": "بِيَمِينِهِۦ",
+          "root_token_raw": "/يمن/",
+          "norm": "بيمينهۦ",
+          "match": "none"
+        },
+        {
+          "word_id": 73203,
+          "word_order_in_verse": 6,
+          "word_raw": "فَيَقُولُ",
+          "plain_text_raw": "فَيَقُولُ",
+          "root_token_raw": "/قول/",
+          "norm": "فيقول",
+          "match": "none"
+        },
+        {
+          "word_id": 73204,
+          "word_order_in_verse": 7,
+          "word_raw": "هَاؤُمُ",
+          "plain_text_raw": "هَآؤُمُ",
+          "root_token_raw": "/هاء/",
+          "norm": "هآؤم",
+          "match": "none"
+        },
+        {
+          "word_id": 73205,
+          "word_order_in_verse": 8,
+          "word_raw": "اقْرَءُوا",
+          "plain_text_raw": "ٱقْرَءُوا۟",
+          "root_token_raw": "/قرأ/",
+          "norm": "اقرءوا۟",
+          "match": "none"
+        },
+        {
+          "word_id": 73206,
+          "word_order_in_verse": 9,
+          "word_raw": "كِتَابِيَهْ",
+          "plain_text_raw": "كِتَٰبِيَهْ",
+          "root_token_raw": "/كتب/",
+          "norm": "كتبيه",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 9,
+        "site_total": 0,
+        "bahouth_total": 9
       }
     },
     {
@@ -2901,8 +5261,64 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২০:\n- **শানে নুযূল:** মুমিনের হিসাবের নিশ্চিত বিশ্বাস ও প্রস্তুতি।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 567,
+        "word_count": 5,
+        "letter_count": 20,
+        "verse_key": "69-20",
+        "text_raw": "إِنِّي ظَنَنْتُ أَنِّي مُلَاقٍ حِسَابِيَهْ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-20",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 73207,
+            "word_order_in_verse": 1,
+            "word_raw": "إِنِّي",
+            "plain_text_raw": "إِنِّي",
+            "root_token_raw": "/إنّ/",
+            "norm": "اني",
+            "match": "none"
+          },
+          {
+            "word_id": 73208,
+            "word_order_in_verse": 2,
+            "word_raw": "ظَنَنْتُ",
+            "plain_text_raw": "ظَنَنتُ",
+            "root_token_raw": "/ظنن/",
+            "norm": "ظننت",
+            "match": "none"
+          },
+          {
+            "word_id": 73209,
+            "word_order_in_verse": 3,
+            "word_raw": "أَنِّي",
+            "plain_text_raw": "أَنِّي",
+            "root_token_raw": "/أنّ/",
+            "norm": "اني",
+            "match": "none"
+          },
+          {
+            "word_id": 73210,
+            "word_order_in_verse": 4,
+            "word_raw": "مُلَاقٍ",
+            "plain_text_raw": "مُلَٰقٍ",
+            "root_token_raw": "/لقي/",
+            "norm": "ملق",
+            "match": "none"
+          },
+          {
+            "word_id": 73211,
+            "word_order_in_verse": 5,
+            "word_raw": "حِسَابِيَهْ",
+            "plain_text_raw": "حِسَابِيَهْ",
+            "root_token_raw": "/حسب/",
+            "norm": "حسابيه",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2927,6 +5343,60 @@
         "current_ayah_focus": "ডান হাতে আমলনামা পেয়ে উল্লাস—'পড়ো আমার আমলনামা!', সন্তোষজনক জীবন, সুউচ্চ জান্নাত এবং বিগত দিনের আমলের বিনিময়ে তৃপ্তিভরে আহারের সুসংবাদ।",
         "next_ayah_link": "মুমিনের আনন্দের বিপরীতে পাপী দুর্ভাগাদের বাম হাতে আমলনামা পাওয়ার মর্মান্তিক আর্তনাদ শুরু হয়েছে।",
         "source": "তাফসীরে ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73207,
+          "word_order_in_verse": 1,
+          "word_raw": "إِنِّي",
+          "plain_text_raw": "إِنِّي",
+          "root_token_raw": "/إنّ/",
+          "norm": "اني",
+          "match": "none"
+        },
+        {
+          "word_id": 73208,
+          "word_order_in_verse": 2,
+          "word_raw": "ظَنَنْتُ",
+          "plain_text_raw": "ظَنَنتُ",
+          "root_token_raw": "/ظنن/",
+          "norm": "ظننت",
+          "match": "none"
+        },
+        {
+          "word_id": 73209,
+          "word_order_in_verse": 3,
+          "word_raw": "أَنِّي",
+          "plain_text_raw": "أَنِّي",
+          "root_token_raw": "/أنّ/",
+          "norm": "اني",
+          "match": "none"
+        },
+        {
+          "word_id": 73210,
+          "word_order_in_verse": 4,
+          "word_raw": "مُلَاقٍ",
+          "plain_text_raw": "مُلَٰقٍ",
+          "root_token_raw": "/لقي/",
+          "norm": "ملق",
+          "match": "none"
+        },
+        {
+          "word_id": 73211,
+          "word_order_in_verse": 5,
+          "word_raw": "حِسَابِيَهْ",
+          "plain_text_raw": "حِسَابِيَهْ",
+          "root_token_raw": "/حسب/",
+          "norm": "حسابيه",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 0,
+        "bahouth_total": 5
       }
     },
     {
@@ -2997,8 +5467,55 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২১:\n- **শানে নুযূল:** জান্নাতে পরম সন্তোষজনক অনন্ত জীবন।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 567,
+        "word_count": 4,
+        "letter_count": 14,
+        "verse_key": "69-21",
+        "text_raw": "فَهُوَ فِي عِيشَةٍ رَاضِيَةٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-21",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 73212,
+            "word_order_in_verse": 1,
+            "word_raw": "فَهُوَ",
+            "plain_text_raw": "فَهُوَ",
+            "root_token_raw": "/هو/",
+            "norm": "فهو",
+            "match": "none"
+          },
+          {
+            "word_id": 73213,
+            "word_order_in_verse": 2,
+            "word_raw": "فِي",
+            "plain_text_raw": "فِي",
+            "root_token_raw": "/في/",
+            "norm": "في",
+            "match": "none"
+          },
+          {
+            "word_id": 73214,
+            "word_order_in_verse": 3,
+            "word_raw": "عِيشَةٍ",
+            "plain_text_raw": "عِيشَةࣲ",
+            "root_token_raw": "/عيش/",
+            "norm": "عيشهࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 73215,
+            "word_order_in_verse": 4,
+            "word_raw": "رَاضِيَةٍ",
+            "plain_text_raw": "رَّاضِيَةࣲ",
+            "root_token_raw": "/رضو/",
+            "norm": "راضيهࣲ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -3030,6 +5547,51 @@
         "current_ayah_focus": "ডান হাতে আমলনামা পেয়ে উল্লাস—'পড়ো আমার আমলনামা!', সন্তোষজনক জীবন, সুউচ্চ জান্নাত এবং বিগত দিনের আমলের বিনিময়ে তৃপ্তিভরে আহারের সুসংবাদ।",
         "next_ayah_link": "মুমিনের আনন্দের বিপরীতে পাপী দুর্ভাগাদের বাম হাতে আমলনামা পাওয়ার মর্মান্তিক আর্তনাদ শুরু হয়েছে।",
         "source": "তাফসীরে ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73212,
+          "word_order_in_verse": 1,
+          "word_raw": "فَهُوَ",
+          "plain_text_raw": "فَهُوَ",
+          "root_token_raw": "/هو/",
+          "norm": "فهو",
+          "match": "none"
+        },
+        {
+          "word_id": 73213,
+          "word_order_in_verse": 2,
+          "word_raw": "فِي",
+          "plain_text_raw": "فِي",
+          "root_token_raw": "/في/",
+          "norm": "في",
+          "match": "none"
+        },
+        {
+          "word_id": 73214,
+          "word_order_in_verse": 3,
+          "word_raw": "عِيشَةٍ",
+          "plain_text_raw": "عِيشَةࣲ",
+          "root_token_raw": "/عيش/",
+          "norm": "عيشهࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 73215,
+          "word_order_in_verse": 4,
+          "word_raw": "رَاضِيَةٍ",
+          "plain_text_raw": "رَّاضِيَةࣲ",
+          "root_token_raw": "/رضو/",
+          "norm": "راضيهࣲ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -3082,8 +5644,46 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২২:\n- **শানে নুযূল:** সুউচ্চ জান্নাত ও সুউচ্চ মর্যাদা।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 567,
+        "word_count": 3,
+        "letter_count": 10,
+        "verse_key": "69-22",
+        "text_raw": "فِي جَنَّةٍ عَالِيَةٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-22",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 73216,
+            "word_order_in_verse": 1,
+            "word_raw": "فِي",
+            "plain_text_raw": "فِي",
+            "root_token_raw": "/في/",
+            "norm": "في",
+            "match": "none"
+          },
+          {
+            "word_id": 73217,
+            "word_order_in_verse": 2,
+            "word_raw": "جَنَّةٍ",
+            "plain_text_raw": "جَنَّةٍ",
+            "root_token_raw": "/جنن/",
+            "norm": "جنه",
+            "match": "none"
+          },
+          {
+            "word_id": 73218,
+            "word_order_in_verse": 3,
+            "word_raw": "عَالِيَةٍ",
+            "plain_text_raw": "عَالِيَةࣲ",
+            "root_token_raw": "/علو/",
+            "norm": "عاليهࣲ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -3108,6 +5708,42 @@
         "current_ayah_focus": "ডান হাতে আমলনামা পেয়ে উল্লাস—'পড়ো আমার আমলনামা!', সন্তোষজনক জীবন, সুউচ্চ জান্নাত এবং বিগত দিনের আমলের বিনিময়ে তৃপ্তিভরে আহারের সুসংবাদ।",
         "next_ayah_link": "মুমিনের আনন্দের বিপরীতে পাপী দুর্ভাগাদের বাম হাতে আমলনামা পাওয়ার মর্মান্তিক আর্তনাদ শুরু হয়েছে।",
         "source": "তাফসীরে ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73216,
+          "word_order_in_verse": 1,
+          "word_raw": "فِي",
+          "plain_text_raw": "فِي",
+          "root_token_raw": "/في/",
+          "norm": "في",
+          "match": "none"
+        },
+        {
+          "word_id": 73217,
+          "word_order_in_verse": 2,
+          "word_raw": "جَنَّةٍ",
+          "plain_text_raw": "جَنَّةٍ",
+          "root_token_raw": "/جنن/",
+          "norm": "جنه",
+          "match": "none"
+        },
+        {
+          "word_id": 73218,
+          "word_order_in_verse": 3,
+          "word_raw": "عَالِيَةٍ",
+          "plain_text_raw": "عَالِيَةࣲ",
+          "root_token_raw": "/علو/",
+          "norm": "عاليهࣲ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -3148,8 +5784,37 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৩:\n- **শানে নুযূল:** জান্নাতের ফলসমূহ হাতের নাগালের কাছে ঝুঁকে থাকা।\n- **হাদীস তাখরীজ:** ইবনে আব্বাস (রা.) বলেন: মুমিন শুয়ে থাকলেও ফলগুলো তার মুখের কাছে চলে আসবে, সে শুয়ে শুয়েই আহার করতে পারবে। (তাফসীরে ইবনে কাসীর ৮/২১২)।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 567,
+        "word_count": 2,
+        "letter_count": 11,
+        "verse_key": "69-23",
+        "text_raw": "قُطُوفُهَا دَانِيَةٌ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-23",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 73219,
+            "word_order_in_verse": 1,
+            "word_raw": "قُطُوفُهَا",
+            "plain_text_raw": "قُطُوفُهَا",
+            "root_token_raw": "/قطف/",
+            "norm": "قطوفها",
+            "match": "none"
+          },
+          {
+            "word_id": 73220,
+            "word_order_in_verse": 2,
+            "word_raw": "دَانِيَةٌ",
+            "plain_text_raw": "دَانِيَةࣱ",
+            "root_token_raw": "/دنو/",
+            "norm": "دانيهࣱ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -3193,6 +5858,33 @@
         "current_ayah_focus": "ডান হাতে আমলনামা পেয়ে উল্লাস—'পড়ো আমার আমলনামা!', সন্তোষজনক জীবন, সুউচ্চ জান্নাত এবং বিগত দিনের আমলের বিনিময়ে তৃপ্তিভরে আহারের সুসংবাদ।",
         "next_ayah_link": "মুমিনের আনন্দের বিপরীতে পাপী দুর্ভাগাদের বাম হাতে আমলনামা পাওয়ার মর্মান্তিক আর্তনাদ শুরু হয়েছে।",
         "source": "তাফসীরে ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73219,
+          "word_order_in_verse": 1,
+          "word_raw": "قُطُوفُهَا",
+          "plain_text_raw": "قُطُوفُهَا",
+          "root_token_raw": "/قطف/",
+          "norm": "قطوفها",
+          "match": "none"
+        },
+        {
+          "word_id": 73220,
+          "word_order_in_verse": 2,
+          "word_raw": "دَانِيَةٌ",
+          "plain_text_raw": "دَانِيَةࣱ",
+          "root_token_raw": "/دنو/",
+          "norm": "دانيهࣱ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 2,
+        "site_total": 0,
+        "bahouth_total": 2
       }
     },
     {
@@ -3287,8 +5979,91 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৪:\n- **শানে নুযূল:** বিগত দিনের রোযা, নামায ও ত্যাগের বিনিময়ে তৃপ্তিভরে জান্নাতের নিয়ামত ভোগের আহ্বান।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 567,
+        "word_count": 8,
+        "letter_count": 40,
+        "verse_key": "69-24",
+        "text_raw": "كُلُوا وَاشْرَبُوا هَنِيئًا بِمَا أَسْلَفْتُمْ فِي الْأَيَّامِ الْخَالِيَةِ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-24",
+        "word_count": 8,
+        "words": [
+          {
+            "word_id": 73221,
+            "word_order_in_verse": 1,
+            "word_raw": "كُلُوا",
+            "plain_text_raw": "كُلُوا۟",
+            "root_token_raw": "/أكل/",
+            "norm": "كلوا۟",
+            "match": "none"
+          },
+          {
+            "word_id": 73222,
+            "word_order_in_verse": 2,
+            "word_raw": "وَاشْرَبُوا",
+            "plain_text_raw": "وَٱشْرَبُوا۟",
+            "root_token_raw": "/شرب/",
+            "norm": "واشربوا۟",
+            "match": "none"
+          },
+          {
+            "word_id": 73223,
+            "word_order_in_verse": 3,
+            "word_raw": "هَنِيئًا",
+            "plain_text_raw": "هَنِيٓـَٔۢا",
+            "root_token_raw": "/هنأ/",
+            "norm": "هنيٓٔۢا",
+            "match": "none"
+          },
+          {
+            "word_id": 73224,
+            "word_order_in_verse": 4,
+            "word_raw": "بِمَا",
+            "plain_text_raw": "بِمَآ",
+            "root_token_raw": "/ما/",
+            "norm": "بمآ",
+            "match": "none"
+          },
+          {
+            "word_id": 73225,
+            "word_order_in_verse": 5,
+            "word_raw": "أَسْلَفْتُمْ",
+            "plain_text_raw": "أَسْلَفْتُمْ",
+            "root_token_raw": "/سلف/",
+            "norm": "اسلفتم",
+            "match": "none"
+          },
+          {
+            "word_id": 73226,
+            "word_order_in_verse": 6,
+            "word_raw": "فِي",
+            "plain_text_raw": "فِي",
+            "root_token_raw": "/في/",
+            "norm": "في",
+            "match": "none"
+          },
+          {
+            "word_id": 73227,
+            "word_order_in_verse": 7,
+            "word_raw": "الْأَيَّامِ",
+            "plain_text_raw": "ٱلْأَيَّامِ",
+            "root_token_raw": "/يوم/",
+            "norm": "الايام",
+            "match": "none"
+          },
+          {
+            "word_id": 73228,
+            "word_order_in_verse": 8,
+            "word_raw": "الْخَالِيَةِ",
+            "plain_text_raw": "ٱلْخَالِيَةِ",
+            "root_token_raw": "/خلو/",
+            "norm": "الخاليه",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -3327,6 +6102,87 @@
         "current_ayah_focus": "ডান হাতে আমলনামা পেয়ে উল্লাস—'পড়ো আমার আমলনামা!', সন্তোষজনক জীবন, সুউচ্চ জান্নাত এবং বিগত দিনের আমলের বিনিময়ে তৃপ্তিভরে আহারের সুসংবাদ।",
         "next_ayah_link": "মুমিনের আনন্দের বিপরীতে পাপী দুর্ভাগাদের বাম হাতে আমলনামা পাওয়ার মর্মান্তিক আর্তনাদ শুরু হয়েছে।",
         "source": "তাফসীরে ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73221,
+          "word_order_in_verse": 1,
+          "word_raw": "كُلُوا",
+          "plain_text_raw": "كُلُوا۟",
+          "root_token_raw": "/أكل/",
+          "norm": "كلوا۟",
+          "match": "none"
+        },
+        {
+          "word_id": 73222,
+          "word_order_in_verse": 2,
+          "word_raw": "وَاشْرَبُوا",
+          "plain_text_raw": "وَٱشْرَبُوا۟",
+          "root_token_raw": "/شرب/",
+          "norm": "واشربوا۟",
+          "match": "none"
+        },
+        {
+          "word_id": 73223,
+          "word_order_in_verse": 3,
+          "word_raw": "هَنِيئًا",
+          "plain_text_raw": "هَنِيٓـَٔۢا",
+          "root_token_raw": "/هنأ/",
+          "norm": "هنيٓٔۢا",
+          "match": "none"
+        },
+        {
+          "word_id": 73224,
+          "word_order_in_verse": 4,
+          "word_raw": "بِمَا",
+          "plain_text_raw": "بِمَآ",
+          "root_token_raw": "/ما/",
+          "norm": "بمآ",
+          "match": "none"
+        },
+        {
+          "word_id": 73225,
+          "word_order_in_verse": 5,
+          "word_raw": "أَسْلَفْتُمْ",
+          "plain_text_raw": "أَسْلَفْتُمْ",
+          "root_token_raw": "/سلف/",
+          "norm": "اسلفتم",
+          "match": "none"
+        },
+        {
+          "word_id": 73226,
+          "word_order_in_verse": 6,
+          "word_raw": "فِي",
+          "plain_text_raw": "فِي",
+          "root_token_raw": "/في/",
+          "norm": "في",
+          "match": "none"
+        },
+        {
+          "word_id": 73227,
+          "word_order_in_verse": 7,
+          "word_raw": "الْأَيَّامِ",
+          "plain_text_raw": "ٱلْأَيَّامِ",
+          "root_token_raw": "/يوم/",
+          "norm": "الايام",
+          "match": "none"
+        },
+        {
+          "word_id": 73228,
+          "word_order_in_verse": 8,
+          "word_raw": "الْخَالِيَةِ",
+          "plain_text_raw": "ٱلْخَالِيَةِ",
+          "root_token_raw": "/خلو/",
+          "norm": "الخاليه",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 8,
+        "site_total": 0,
+        "bahouth_total": 8
       }
     },
     {
@@ -3463,8 +6319,109 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৫:\n- **শানে নুযূল:** বাম হাতে পেছনের দিক দিয়ে আমলনামা পাওয়া কাফিরের চরম অনুশোচনা ও লাঞ্ছনা।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 567,
+        "word_count": 10,
+        "letter_count": 44,
+        "verse_key": "69-25",
+        "text_raw": "وَأَمَّا مَنْ أُوتِيَ كِتَابَهُ بِشِمَالِهِ فَيَقُولُ يَالَيْتَنِي لَمْ أُوتَ كِتَابِيَهْ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-25",
+        "word_count": 10,
+        "words": [
+          {
+            "word_id": 73229,
+            "word_order_in_verse": 1,
+            "word_raw": "وَأَمَّا",
+            "plain_text_raw": "وَأَمَّا",
+            "root_token_raw": "/أما/",
+            "norm": "واما",
+            "match": "none"
+          },
+          {
+            "word_id": 73230,
+            "word_order_in_verse": 2,
+            "word_raw": "مَنْ",
+            "plain_text_raw": "مَنْ",
+            "root_token_raw": "/مَن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 73231,
+            "word_order_in_verse": 3,
+            "word_raw": "أُوتِيَ",
+            "plain_text_raw": "أُوتِيَ",
+            "root_token_raw": "/أتي/",
+            "norm": "اوتي",
+            "match": "none"
+          },
+          {
+            "word_id": 73232,
+            "word_order_in_verse": 4,
+            "word_raw": "كِتَابَهُ",
+            "plain_text_raw": "كِتَٰبَهُۥ",
+            "root_token_raw": "/كتب/",
+            "norm": "كتبهۥ",
+            "match": "none"
+          },
+          {
+            "word_id": 73233,
+            "word_order_in_verse": 5,
+            "word_raw": "بِشِمَالِهِ",
+            "plain_text_raw": "بِشِمَالِهِۦ",
+            "root_token_raw": "/شمل/",
+            "norm": "بشمالهۦ",
+            "match": "none"
+          },
+          {
+            "word_id": 73234,
+            "word_order_in_verse": 6,
+            "word_raw": "فَيَقُولُ",
+            "plain_text_raw": "فَيَقُولُ",
+            "root_token_raw": "/قول/",
+            "norm": "فيقول",
+            "match": "none"
+          },
+          {
+            "word_id": 73235,
+            "word_order_in_verse": 7,
+            "word_raw": "يَالَيْتَنِي",
+            "plain_text_raw": "يَٰلَيْتَنِي",
+            "root_token_raw": "/يا/ليت/",
+            "norm": "يليتني",
+            "match": "none"
+          },
+          {
+            "word_id": 73236,
+            "word_order_in_verse": 8,
+            "word_raw": "لَمْ",
+            "plain_text_raw": "لَمْ",
+            "root_token_raw": "/لم/",
+            "norm": "لم",
+            "match": "none"
+          },
+          {
+            "word_id": 73237,
+            "word_order_in_verse": 9,
+            "word_raw": "أُوتَ",
+            "plain_text_raw": "أُوتَ",
+            "root_token_raw": "/أتي/",
+            "norm": "اوت",
+            "match": "none"
+          },
+          {
+            "word_id": 73238,
+            "word_order_in_verse": 10,
+            "word_raw": "كِتَابِيَهْ",
+            "plain_text_raw": "كِتَٰبِيَهْ",
+            "root_token_raw": "/كتب/",
+            "norm": "كتبيه",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -3524,6 +6481,105 @@
         "current_ayah_focus": "হায়! যদি আমলনামা না দেওয়া হতো, সম্পদ ও ক্ষমতা আজ নিষ্ফল, ৭০ গজ শিকলে বাঁধা, ফুটন্ত পুঁজ পান করানো—কারণ সে ঈমান আনেনি এবং মিসকীনকে খাবার দিতে উৎসাহ দেয়নি।",
         "next_ayah_link": "প্রথম রুকুর শাস্তির বিবরণের পর দ্বিতীয় রুকুর শুরুতে দৃশ্য ও অদৃশ্যের শপথ করে কুরআনের সত্যতা প্রমাণিত হয়েছে।",
         "source": "তাফসীরে কুরতুবী ও নাযমুদ দুরার"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73229,
+          "word_order_in_verse": 1,
+          "word_raw": "وَأَمَّا",
+          "plain_text_raw": "وَأَمَّا",
+          "root_token_raw": "/أما/",
+          "norm": "واما",
+          "match": "none"
+        },
+        {
+          "word_id": 73230,
+          "word_order_in_verse": 2,
+          "word_raw": "مَنْ",
+          "plain_text_raw": "مَنْ",
+          "root_token_raw": "/مَن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 73231,
+          "word_order_in_verse": 3,
+          "word_raw": "أُوتِيَ",
+          "plain_text_raw": "أُوتِيَ",
+          "root_token_raw": "/أتي/",
+          "norm": "اوتي",
+          "match": "none"
+        },
+        {
+          "word_id": 73232,
+          "word_order_in_verse": 4,
+          "word_raw": "كِتَابَهُ",
+          "plain_text_raw": "كِتَٰبَهُۥ",
+          "root_token_raw": "/كتب/",
+          "norm": "كتبهۥ",
+          "match": "none"
+        },
+        {
+          "word_id": 73233,
+          "word_order_in_verse": 5,
+          "word_raw": "بِشِمَالِهِ",
+          "plain_text_raw": "بِشِمَالِهِۦ",
+          "root_token_raw": "/شمل/",
+          "norm": "بشمالهۦ",
+          "match": "none"
+        },
+        {
+          "word_id": 73234,
+          "word_order_in_verse": 6,
+          "word_raw": "فَيَقُولُ",
+          "plain_text_raw": "فَيَقُولُ",
+          "root_token_raw": "/قول/",
+          "norm": "فيقول",
+          "match": "none"
+        },
+        {
+          "word_id": 73235,
+          "word_order_in_verse": 7,
+          "word_raw": "يَالَيْتَنِي",
+          "plain_text_raw": "يَٰلَيْتَنِي",
+          "root_token_raw": "/يا/ليت/",
+          "norm": "يليتني",
+          "match": "none"
+        },
+        {
+          "word_id": 73236,
+          "word_order_in_verse": 8,
+          "word_raw": "لَمْ",
+          "plain_text_raw": "لَمْ",
+          "root_token_raw": "/لم/",
+          "norm": "لم",
+          "match": "none"
+        },
+        {
+          "word_id": 73237,
+          "word_order_in_verse": 9,
+          "word_raw": "أُوتَ",
+          "plain_text_raw": "أُوتَ",
+          "root_token_raw": "/أتي/",
+          "norm": "اوت",
+          "match": "none"
+        },
+        {
+          "word_id": 73238,
+          "word_order_in_verse": 10,
+          "word_raw": "كِتَابِيَهْ",
+          "plain_text_raw": "كِتَٰبِيَهْ",
+          "root_token_raw": "/كتب/",
+          "norm": "كتبيه",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 10,
+        "site_total": 0,
+        "bahouth_total": 10
       }
     },
     {
@@ -3600,8 +6656,55 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৬:\n- **শানে নুযূল:** নিজের ধ্বংসাত্মক হিসাবের মুখোমুখি না হওয়ার নিষ্ফল আকুতি।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 567,
+        "word_count": 4,
+        "letter_count": 14,
+        "verse_key": "69-26",
+        "text_raw": "وَلَمْ أَدْرِ مَا حِسَابِيَهْ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-26",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 73239,
+            "word_order_in_verse": 1,
+            "word_raw": "وَلَمْ",
+            "plain_text_raw": "وَلَمْ",
+            "root_token_raw": "/لم/",
+            "norm": "ولم",
+            "match": "none"
+          },
+          {
+            "word_id": 73240,
+            "word_order_in_verse": 2,
+            "word_raw": "أَدْرِ",
+            "plain_text_raw": "أَدْرِ",
+            "root_token_raw": "/دري/",
+            "norm": "ادر",
+            "match": "none"
+          },
+          {
+            "word_id": 73241,
+            "word_order_in_verse": 3,
+            "word_raw": "مَا",
+            "plain_text_raw": "مَا",
+            "root_token_raw": "/ما/",
+            "norm": "ما",
+            "match": "none"
+          },
+          {
+            "word_id": 73242,
+            "word_order_in_verse": 4,
+            "word_raw": "حِسَابِيَهْ",
+            "plain_text_raw": "حِسَابِيَهْ",
+            "root_token_raw": "/حسب/",
+            "norm": "حسابيه",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -3633,6 +6736,51 @@
         "current_ayah_focus": "হায়! যদি আমলনামা না দেওয়া হতো, সম্পদ ও ক্ষমতা আজ নিষ্ফল, ৭০ গজ শিকলে বাঁধা, ফুটন্ত পুঁজ পান করানো—কারণ সে ঈমান আনেনি এবং মিসকীনকে খাবার দিতে উৎসাহ দেয়নি।",
         "next_ayah_link": "প্রথম রুকুর শাস্তির বিবরণের পর দ্বিতীয় রুকুর শুরুতে দৃশ্য ও অদৃশ্যের শপথ করে কুরআনের সত্যতা প্রমাণিত হয়েছে।",
         "source": "তাফসীরে কুরতুবী ও নাযমুদ দুরার"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73239,
+          "word_order_in_verse": 1,
+          "word_raw": "وَلَمْ",
+          "plain_text_raw": "وَلَمْ",
+          "root_token_raw": "/لم/",
+          "norm": "ولم",
+          "match": "none"
+        },
+        {
+          "word_id": 73240,
+          "word_order_in_verse": 2,
+          "word_raw": "أَدْرِ",
+          "plain_text_raw": "أَدْرِ",
+          "root_token_raw": "/دري/",
+          "norm": "ادر",
+          "match": "none"
+        },
+        {
+          "word_id": 73241,
+          "word_order_in_verse": 3,
+          "word_raw": "مَا",
+          "plain_text_raw": "مَا",
+          "root_token_raw": "/ما/",
+          "norm": "ما",
+          "match": "none"
+        },
+        {
+          "word_id": 73242,
+          "word_order_in_verse": 4,
+          "word_raw": "حِسَابِيَهْ",
+          "plain_text_raw": "حِسَابِيَهْ",
+          "root_token_raw": "/حسب/",
+          "norm": "حسابيه",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -3673,8 +6821,46 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৭:\n- **শানে নুযূল:** দুনিয়ার মৃত্যুই যেন তার স্থায়ী শেষ পরিণতি হতো এবং সে আর জীবিত না হতো—এই মর্মান্তিক আশা।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 567,
+        "word_count": 3,
+        "letter_count": 18,
+        "verse_key": "69-27",
+        "text_raw": "يَالَيْتَهَا كَانَتْ الْقَاضِيَةَ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-27",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 73243,
+            "word_order_in_verse": 1,
+            "word_raw": "يَالَيْتَهَا",
+            "plain_text_raw": "يَٰلَيْتَهَا",
+            "root_token_raw": "/يا/ليت/",
+            "norm": "يليتها",
+            "match": "none"
+          },
+          {
+            "word_id": 73244,
+            "word_order_in_verse": 2,
+            "word_raw": "كَانَتِ",
+            "plain_text_raw": "كَانَتِ",
+            "root_token_raw": "/كون/",
+            "norm": "كانت",
+            "match": "none"
+          },
+          {
+            "word_id": 73245,
+            "word_order_in_verse": 3,
+            "word_raw": "الْقَاضِيَةَ",
+            "plain_text_raw": "ٱلْقَاضِيَةَ",
+            "root_token_raw": "/قضي/",
+            "norm": "القاضيه",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -3692,6 +6878,42 @@
         "current_ayah_focus": "হায়! যদি আমলনামা না দেওয়া হতো, সম্পদ ও ক্ষমতা আজ নিষ্ফল, ৭০ গজ শিকলে বাঁধা, ফুটন্ত পুঁজ পান করানো—কারণ সে ঈমান আনেনি এবং মিসকীনকে খাবার দিতে উৎসাহ দেয়নি।",
         "next_ayah_link": "প্রথম রুকুর শাস্তির বিবরণের পর দ্বিতীয় রুকুর শুরুতে দৃশ্য ও অদৃশ্যের শপথ করে কুরআনের সত্যতা প্রমাণিত হয়েছে।",
         "source": "তাফসীরে কুরতুবী ও নাযমুদ দুরার"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73243,
+          "word_order_in_verse": 1,
+          "word_raw": "يَالَيْتَهَا",
+          "plain_text_raw": "يَٰلَيْتَهَا",
+          "root_token_raw": "/يا/ليت/",
+          "norm": "يليتها",
+          "match": "none"
+        },
+        {
+          "word_id": 73244,
+          "word_order_in_verse": 2,
+          "word_raw": "كَانَتِ",
+          "plain_text_raw": "كَانَتِ",
+          "root_token_raw": "/كون/",
+          "norm": "كانت",
+          "match": "none"
+        },
+        {
+          "word_id": 73245,
+          "word_order_in_verse": 3,
+          "word_raw": "الْقَاضِيَةَ",
+          "plain_text_raw": "ٱلْقَاضِيَةَ",
+          "root_token_raw": "/قضي/",
+          "norm": "القاضيه",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -3762,8 +6984,55 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৮:\n- **শানে নুযূল:** দুনিয়ার ব্যাংকে জমা করা ধন-সম্পদ আজ আল্লাহর আযাব থেকে সামান্যতমও না বাঁচাতে পারার চাক্ষুষ উপলব্ধি।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 567,
+        "word_count": 4,
+        "letter_count": 14,
+        "verse_key": "69-28",
+        "text_raw": "مَا أَغْنَى عَنِّي مَالِيَهْ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-28",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 73246,
+            "word_order_in_verse": 1,
+            "word_raw": "مَا",
+            "plain_text_raw": "مَآ",
+            "root_token_raw": "/ما/",
+            "norm": "مآ",
+            "match": "none"
+          },
+          {
+            "word_id": 73247,
+            "word_order_in_verse": 2,
+            "word_raw": "أَغْنَى",
+            "plain_text_raw": "أَغْنَىٰ",
+            "root_token_raw": "/غني/",
+            "norm": "اغني",
+            "match": "none"
+          },
+          {
+            "word_id": 73248,
+            "word_order_in_verse": 3,
+            "word_raw": "عَنِّي",
+            "plain_text_raw": "عَنِّي",
+            "root_token_raw": "/عن/",
+            "norm": "عني",
+            "match": "none"
+          },
+          {
+            "word_id": 73249,
+            "word_order_in_verse": 4,
+            "word_raw": "مَالِيَهْ",
+            "plain_text_raw": "مَالِيَهْ͏ۜ",
+            "root_token_raw": "/مول/",
+            "norm": "ماليه͏ۜ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -3795,6 +7064,51 @@
         "current_ayah_focus": "হায়! যদি আমলনামা না দেওয়া হতো, সম্পদ ও ক্ষমতা আজ নিষ্ফল, ৭০ গজ শিকলে বাঁধা, ফুটন্ত পুঁজ পান করানো—কারণ সে ঈমান আনেনি এবং মিসকীনকে খাবার দিতে উৎসাহ দেয়নি।",
         "next_ayah_link": "প্রথম রুকুর শাস্তির বিবরণের পর দ্বিতীয় রুকুর শুরুতে দৃশ্য ও অদৃশ্যের শপথ করে কুরআনের সত্যতা প্রমাণিত হয়েছে।",
         "source": "তাফসীরে কুরতুবী ও নাযমুদ দুরার"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73246,
+          "word_order_in_verse": 1,
+          "word_raw": "مَا",
+          "plain_text_raw": "مَآ",
+          "root_token_raw": "/ما/",
+          "norm": "مآ",
+          "match": "none"
+        },
+        {
+          "word_id": 73247,
+          "word_order_in_verse": 2,
+          "word_raw": "أَغْنَى",
+          "plain_text_raw": "أَغْنَىٰ",
+          "root_token_raw": "/غني/",
+          "norm": "اغني",
+          "match": "none"
+        },
+        {
+          "word_id": 73248,
+          "word_order_in_verse": 3,
+          "word_raw": "عَنِّي",
+          "plain_text_raw": "عَنِّي",
+          "root_token_raw": "/عن/",
+          "norm": "عني",
+          "match": "none"
+        },
+        {
+          "word_id": 73249,
+          "word_order_in_verse": 4,
+          "word_raw": "مَالِيَهْ",
+          "plain_text_raw": "مَالِيَهْ͏ۜ",
+          "root_token_raw": "/مول/",
+          "norm": "ماليه͏ۜ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -3847,8 +7161,46 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৯:\n- **শানে নুযূল:** রাজনৈতিক ক্ষমতা, প্রভাব ও কর্তৃত্বের চিরতরে বিলুপ্তি।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 567,
+        "word_count": 3,
+        "letter_count": 13,
+        "verse_key": "69-29",
+        "text_raw": "هَلَكَ عَنِّي سُلْطَانِيَهْ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-29",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 73250,
+            "word_order_in_verse": 1,
+            "word_raw": "هَلَكَ",
+            "plain_text_raw": "هَلَكَ",
+            "root_token_raw": "/هلك/",
+            "norm": "هلك",
+            "match": "none"
+          },
+          {
+            "word_id": 73251,
+            "word_order_in_verse": 2,
+            "word_raw": "عَنِّي",
+            "plain_text_raw": "عَنِّي",
+            "root_token_raw": "/عن/",
+            "norm": "عني",
+            "match": "none"
+          },
+          {
+            "word_id": 73252,
+            "word_order_in_verse": 3,
+            "word_raw": "سُلْطَانِيَهْ",
+            "plain_text_raw": "سُلْطَٰنِيَهْ",
+            "root_token_raw": "/سلط/",
+            "norm": "سلطنيه",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -3873,6 +7225,42 @@
         "current_ayah_focus": "হায়! যদি আমলনামা না দেওয়া হতো, সম্পদ ও ক্ষমতা আজ নিষ্ফল, ৭০ গজ শিকলে বাঁধা, ফুটন্ত পুঁজ পান করানো—কারণ সে ঈমান আনেনি এবং মিসকীনকে খাবার দিতে উৎসাহ দেয়নি।",
         "next_ayah_link": "প্রথম রুকুর শাস্তির বিবরণের পর দ্বিতীয় রুকুর শুরুতে দৃশ্য ও অদৃশ্যের শপথ করে কুরআনের সত্যতা প্রমাণিত হয়েছে।",
         "source": "তাফসীরে কুরতুবী ও নাযমুদ দুরার"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73250,
+          "word_order_in_verse": 1,
+          "word_raw": "هَلَكَ",
+          "plain_text_raw": "هَلَكَ",
+          "root_token_raw": "/هلك/",
+          "norm": "هلك",
+          "match": "none"
+        },
+        {
+          "word_id": 73251,
+          "word_order_in_verse": 2,
+          "word_raw": "عَنِّي",
+          "plain_text_raw": "عَنِّي",
+          "root_token_raw": "/عن/",
+          "norm": "عني",
+          "match": "none"
+        },
+        {
+          "word_id": 73252,
+          "word_order_in_verse": 3,
+          "word_raw": "سُلْطَانِيَهْ",
+          "plain_text_raw": "سُلْطَٰنِيَهْ",
+          "root_token_raw": "/سلط/",
+          "norm": "سلطنيه",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -3925,8 +7313,37 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৩০:\n- **শানে নুযূল ও আছার:** ইবনে আব্বাস (রা.) বলেন: যখন আল্লাহ বলবেন: {خُذُوهُ فَغُلُّوهُ} (তাকে ধরো এবং বেড়ী পরিয়ে দাও), তখন সত্তর হাজার ফেরেশতা তার ওপর ঝাঁপিয়ে পড়বে এবং একটিমাত্র আদেশে তার গলা ও হাত পেঁচিয়ে ফেলবে। (তাফসীরে ইবনে কাসীর ৮/২১৩)।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 567,
+        "word_count": 2,
+        "letter_count": 9,
+        "verse_key": "69-30",
+        "text_raw": "خُذُوهُ فَغُلُّوهُ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-30",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 73253,
+            "word_order_in_verse": 1,
+            "word_raw": "خُذُوهُ",
+            "plain_text_raw": "خُذُوهُ",
+            "root_token_raw": "/أخذ/",
+            "norm": "خذوه",
+            "match": "none"
+          },
+          {
+            "word_id": 73254,
+            "word_order_in_verse": 2,
+            "word_raw": "فَغُلُّوهُ",
+            "plain_text_raw": "فَغُلُّوهُ",
+            "root_token_raw": "/غلل/",
+            "norm": "فغلوه",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -3977,6 +7394,33 @@
         "current_ayah_focus": "হায়! যদি আমলনামা না দেওয়া হতো, সম্পদ ও ক্ষমতা আজ নিষ্ফল, ৭০ গজ শিকলে বাঁধা, ফুটন্ত পুঁজ পান করানো—কারণ সে ঈমান আনেনি এবং মিসকীনকে খাবার দিতে উৎসাহ দেয়নি।",
         "next_ayah_link": "প্রথম রুকুর শাস্তির বিবরণের পর দ্বিতীয় রুকুর শুরুতে দৃশ্য ও অদৃশ্যের শপথ করে কুরআনের সত্যতা প্রমাণিত হয়েছে।",
         "source": "তাফসীরে কুরতুবী ও নাযমুদ দুরার"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73253,
+          "word_order_in_verse": 1,
+          "word_raw": "خُذُوهُ",
+          "plain_text_raw": "خُذُوهُ",
+          "root_token_raw": "/أخذ/",
+          "norm": "خذوه",
+          "match": "none"
+        },
+        {
+          "word_id": 73254,
+          "word_order_in_verse": 2,
+          "word_raw": "فَغُلُّوهُ",
+          "plain_text_raw": "فَغُلُّوهُ",
+          "root_token_raw": "/غلل/",
+          "norm": "فغلوه",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 2,
+        "site_total": 0,
+        "bahouth_total": 2
       }
     },
     {
@@ -4017,8 +7461,46 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৩১:\n- **শানে নুযূল:** প্রজ্বলিত জাহান্নামের আগুনে নিক্ষেপ।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 567,
+        "word_count": 3,
+        "letter_count": 12,
+        "verse_key": "69-31",
+        "text_raw": "ثُمَّ الْجَحِيمَ صَلُّوهُ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-31",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 73255,
+            "word_order_in_verse": 1,
+            "word_raw": "ثُمَّ",
+            "plain_text_raw": "ثُمَّ",
+            "root_token_raw": "/ثم/",
+            "norm": "ثم",
+            "match": "none"
+          },
+          {
+            "word_id": 73256,
+            "word_order_in_verse": 2,
+            "word_raw": "الْجَحِيمَ",
+            "plain_text_raw": "ٱلْجَحِيمَ",
+            "root_token_raw": "/جحم/",
+            "norm": "الجحيم",
+            "match": "none"
+          },
+          {
+            "word_id": 73257,
+            "word_order_in_verse": 3,
+            "word_raw": "صَلُّوهُ",
+            "plain_text_raw": "صَلُّوهُ",
+            "root_token_raw": "/صلي/",
+            "norm": "صلوه",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -4036,6 +7518,42 @@
         "current_ayah_focus": "হায়! যদি আমলনামা না দেওয়া হতো, সম্পদ ও ক্ষমতা আজ নিষ্ফল, ৭০ গজ শিকলে বাঁধা, ফুটন্ত পুঁজ পান করানো—কারণ সে ঈমান আনেনি এবং মিসকীনকে খাবার দিতে উৎসাহ দেয়নি।",
         "next_ayah_link": "প্রথম রুকুর শাস্তির বিবরণের পর দ্বিতীয় রুকুর শুরুতে দৃশ্য ও অদৃশ্যের শপথ করে কুরআনের সত্যতা প্রমাণিত হয়েছে।",
         "source": "তাফসীরে কুরতুবী ও নাযমুদ দুরার"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73255,
+          "word_order_in_verse": 1,
+          "word_raw": "ثُمَّ",
+          "plain_text_raw": "ثُمَّ",
+          "root_token_raw": "/ثم/",
+          "norm": "ثم",
+          "match": "none"
+        },
+        {
+          "word_id": 73256,
+          "word_order_in_verse": 2,
+          "word_raw": "الْجَحِيمَ",
+          "plain_text_raw": "ٱلْجَحِيمَ",
+          "root_token_raw": "/جحم/",
+          "norm": "الجحيم",
+          "match": "none"
+        },
+        {
+          "word_id": 73257,
+          "word_order_in_verse": 3,
+          "word_raw": "صَلُّوهُ",
+          "plain_text_raw": "صَلُّوهُ",
+          "root_token_raw": "/صلي/",
+          "norm": "صلوه",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -4100,8 +7618,82 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৩২:\n- **শানে নুযূল:** সত্তর গজ দীর্ঘ বিষাক্ত লোহার শিকলে অপরাধীকে বেঁধে ফেলা।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 567,
+        "word_count": 7,
+        "letter_count": 31,
+        "verse_key": "69-32",
+        "text_raw": "ثُمَّ فِي سِلْسِلَةٍ ذَرْعُهَا سَبْعُونَ ذِرَاعًا فَاسْلُكُوهُ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-32",
+        "word_count": 7,
+        "words": [
+          {
+            "word_id": 73258,
+            "word_order_in_verse": 1,
+            "word_raw": "ثُمَّ",
+            "plain_text_raw": "ثُمَّ",
+            "root_token_raw": "/ثم/",
+            "norm": "ثم",
+            "match": "none"
+          },
+          {
+            "word_id": 73259,
+            "word_order_in_verse": 2,
+            "word_raw": "فِي",
+            "plain_text_raw": "فِي",
+            "root_token_raw": "/في/",
+            "norm": "في",
+            "match": "none"
+          },
+          {
+            "word_id": 73260,
+            "word_order_in_verse": 3,
+            "word_raw": "سِلْسِلَةٍ",
+            "plain_text_raw": "سِلْسِلَةࣲ",
+            "root_token_raw": "/سلسل/",
+            "norm": "سلسلهࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 73261,
+            "word_order_in_verse": 4,
+            "word_raw": "ذَرْعُهَا",
+            "plain_text_raw": "ذَرْعُهَا",
+            "root_token_raw": "/ذرع/",
+            "norm": "ذرعها",
+            "match": "none"
+          },
+          {
+            "word_id": 73262,
+            "word_order_in_verse": 5,
+            "word_raw": "سَبْعُونَ",
+            "plain_text_raw": "سَبْعُونَ",
+            "root_token_raw": "/سبع/",
+            "norm": "سبعون",
+            "match": "none"
+          },
+          {
+            "word_id": 73263,
+            "word_order_in_verse": 6,
+            "word_raw": "ذِرَاعًا",
+            "plain_text_raw": "ذِرَاعࣰا",
+            "root_token_raw": "/ذرع/",
+            "norm": "ذراعࣰا",
+            "match": "none"
+          },
+          {
+            "word_id": 73264,
+            "word_order_in_verse": 7,
+            "word_raw": "فَاسْلُكُوهُ",
+            "plain_text_raw": "فَٱسْلُكُوهُ",
+            "root_token_raw": "/سلك/",
+            "norm": "فاسلكوه",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -4133,6 +7725,78 @@
         "current_ayah_focus": "হায়! যদি আমলনামা না দেওয়া হতো, সম্পদ ও ক্ষমতা আজ নিষ্ফল, ৭০ গজ শিকলে বাঁধা, ফুটন্ত পুঁজ পান করানো—কারণ সে ঈমান আনেনি এবং মিসকীনকে খাবার দিতে উৎসাহ দেয়নি।",
         "next_ayah_link": "প্রথম রুকুর শাস্তির বিবরণের পর দ্বিতীয় রুকুর শুরুতে দৃশ্য ও অদৃশ্যের শপথ করে কুরআনের সত্যতা প্রমাণিত হয়েছে।",
         "source": "তাফসীরে কুরতুবী ও নাযমুদ দুরার"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73258,
+          "word_order_in_verse": 1,
+          "word_raw": "ثُمَّ",
+          "plain_text_raw": "ثُمَّ",
+          "root_token_raw": "/ثم/",
+          "norm": "ثم",
+          "match": "none"
+        },
+        {
+          "word_id": 73259,
+          "word_order_in_verse": 2,
+          "word_raw": "فِي",
+          "plain_text_raw": "فِي",
+          "root_token_raw": "/في/",
+          "norm": "في",
+          "match": "none"
+        },
+        {
+          "word_id": 73260,
+          "word_order_in_verse": 3,
+          "word_raw": "سِلْسِلَةٍ",
+          "plain_text_raw": "سِلْسِلَةࣲ",
+          "root_token_raw": "/سلسل/",
+          "norm": "سلسلهࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 73261,
+          "word_order_in_verse": 4,
+          "word_raw": "ذَرْعُهَا",
+          "plain_text_raw": "ذَرْعُهَا",
+          "root_token_raw": "/ذرع/",
+          "norm": "ذرعها",
+          "match": "none"
+        },
+        {
+          "word_id": 73262,
+          "word_order_in_verse": 5,
+          "word_raw": "سَبْعُونَ",
+          "plain_text_raw": "سَبْعُونَ",
+          "root_token_raw": "/سبع/",
+          "norm": "سبعون",
+          "match": "none"
+        },
+        {
+          "word_id": 73263,
+          "word_order_in_verse": 6,
+          "word_raw": "ذِرَاعًا",
+          "plain_text_raw": "ذِرَاعࣰا",
+          "root_token_raw": "/ذرع/",
+          "norm": "ذراعࣰا",
+          "match": "none"
+        },
+        {
+          "word_id": 73264,
+          "word_order_in_verse": 7,
+          "word_raw": "فَاسْلُكُوهُ",
+          "plain_text_raw": "فَٱسْلُكُوهُ",
+          "root_token_raw": "/سلك/",
+          "norm": "فاسلكوه",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 7,
+        "site_total": 0,
+        "bahouth_total": 7
       }
     },
     {
@@ -4179,8 +7843,73 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৩৩:\n- **শানে নুযূল:** সে দুনিয়াতে আল্লাহর সাথে কুফরি করত এবং শিরকে লিপ্ত ছিল।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 567,
+        "word_count": 6,
+        "letter_count": 23,
+        "verse_key": "69-33",
+        "text_raw": "إِنَّهُ كَانَ لَا يُؤْمِنُ بِاللَّهِ الْعَظِيمِ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-33",
+        "word_count": 6,
+        "words": [
+          {
+            "word_id": 73265,
+            "word_order_in_verse": 1,
+            "word_raw": "إِنَّهُ",
+            "plain_text_raw": "إِنَّهُۥ",
+            "root_token_raw": "/إنّ/",
+            "norm": "انهۥ",
+            "match": "none"
+          },
+          {
+            "word_id": 73266,
+            "word_order_in_verse": 2,
+            "word_raw": "كَانَ",
+            "plain_text_raw": "كَانَ",
+            "root_token_raw": "/كون/",
+            "norm": "كان",
+            "match": "none"
+          },
+          {
+            "word_id": 73267,
+            "word_order_in_verse": 3,
+            "word_raw": "لَا",
+            "plain_text_raw": "لَا",
+            "root_token_raw": "/لا/",
+            "norm": "لا",
+            "match": "none"
+          },
+          {
+            "word_id": 73268,
+            "word_order_in_verse": 4,
+            "word_raw": "يُؤْمِنُ",
+            "plain_text_raw": "يُؤْمِنُ",
+            "root_token_raw": "/أمن/",
+            "norm": "يؤمن",
+            "match": "none"
+          },
+          {
+            "word_id": 73269,
+            "word_order_in_verse": 5,
+            "word_raw": "بِاللَّهِ",
+            "plain_text_raw": "بِٱللَّهِ",
+            "root_token_raw": "/أله/",
+            "norm": "بالله",
+            "match": "none"
+          },
+          {
+            "word_id": 73270,
+            "word_order_in_verse": 6,
+            "word_raw": "الْعَظِيمِ",
+            "plain_text_raw": "ٱلْعَظِيمِ",
+            "root_token_raw": "/عظم/",
+            "norm": "العظيم",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -4198,6 +7927,69 @@
         "current_ayah_focus": "হায়! যদি আমলনামা না দেওয়া হতো, সম্পদ ও ক্ষমতা আজ নিষ্ফল, ৭০ গজ শিকলে বাঁধা, ফুটন্ত পুঁজ পান করানো—কারণ সে ঈমান আনেনি এবং মিসকীনকে খাবার দিতে উৎসাহ দেয়নি।",
         "next_ayah_link": "প্রথম রুকুর শাস্তির বিবরণের পর দ্বিতীয় রুকুর শুরুতে দৃশ্য ও অদৃশ্যের শপথ করে কুরআনের সত্যতা প্রমাণিত হয়েছে।",
         "source": "তাফসীরে কুরতুবী ও নাযমুদ দুরার"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73265,
+          "word_order_in_verse": 1,
+          "word_raw": "إِنَّهُ",
+          "plain_text_raw": "إِنَّهُۥ",
+          "root_token_raw": "/إنّ/",
+          "norm": "انهۥ",
+          "match": "none"
+        },
+        {
+          "word_id": 73266,
+          "word_order_in_verse": 2,
+          "word_raw": "كَانَ",
+          "plain_text_raw": "كَانَ",
+          "root_token_raw": "/كون/",
+          "norm": "كان",
+          "match": "none"
+        },
+        {
+          "word_id": 73267,
+          "word_order_in_verse": 3,
+          "word_raw": "لَا",
+          "plain_text_raw": "لَا",
+          "root_token_raw": "/لا/",
+          "norm": "لا",
+          "match": "none"
+        },
+        {
+          "word_id": 73268,
+          "word_order_in_verse": 4,
+          "word_raw": "يُؤْمِنُ",
+          "plain_text_raw": "يُؤْمِنُ",
+          "root_token_raw": "/أمن/",
+          "norm": "يؤمن",
+          "match": "none"
+        },
+        {
+          "word_id": 73269,
+          "word_order_in_verse": 5,
+          "word_raw": "بِاللَّهِ",
+          "plain_text_raw": "بِٱللَّهِ",
+          "root_token_raw": "/أله/",
+          "norm": "بالله",
+          "match": "none"
+        },
+        {
+          "word_id": 73270,
+          "word_order_in_verse": 6,
+          "word_raw": "الْعَظِيمِ",
+          "plain_text_raw": "ٱلْعَظِيمِ",
+          "root_token_raw": "/عظم/",
+          "norm": "العظيم",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 6,
+        "site_total": 0,
+        "bahouth_total": 6
       }
     },
     {
@@ -4225,8 +8017,64 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৩৪:\n- **শানে নুযূল ও মিসকীনের খাদ্য:** হাসান বসরী (রহ.) বলেন: ইসলামে দরিদ্র ও মিসকীনদের খাদ্য দেওয়া এবং উৎসাহিত করা ঈমানের অপরিহার্য দাবি। কৃপণতা ও স্বার্থপরতা মানুষকে জাহান্নামের অতলে ঠেলে দেয়।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 567,
+        "word_count": 5,
+        "letter_count": 20,
+        "verse_key": "69-34",
+        "text_raw": "وَلَا يَحُضُّ عَلَى طَعَامِ الْمِسْكِينِ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-34",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 73271,
+            "word_order_in_verse": 1,
+            "word_raw": "وَلَا",
+            "plain_text_raw": "وَلَا",
+            "root_token_raw": "/لا/",
+            "norm": "ولا",
+            "match": "none"
+          },
+          {
+            "word_id": 73272,
+            "word_order_in_verse": 2,
+            "word_raw": "يَحُضُّ",
+            "plain_text_raw": "يَحُضُّ",
+            "root_token_raw": "/حضض/",
+            "norm": "يحض",
+            "match": "none"
+          },
+          {
+            "word_id": 73273,
+            "word_order_in_verse": 3,
+            "word_raw": "عَلَى",
+            "plain_text_raw": "عَلَىٰ",
+            "root_token_raw": "/على/",
+            "norm": "علي",
+            "match": "none"
+          },
+          {
+            "word_id": 73274,
+            "word_order_in_verse": 4,
+            "word_raw": "طَعَامِ",
+            "plain_text_raw": "طَعَامِ",
+            "root_token_raw": "/طعم/",
+            "norm": "طعام",
+            "match": "none"
+          },
+          {
+            "word_id": 73275,
+            "word_order_in_verse": 5,
+            "word_raw": "الْمِسْكِينِ",
+            "plain_text_raw": "ٱلْمِسْكِينِ",
+            "root_token_raw": "/سكن/",
+            "norm": "المسكين",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": null,
       "munasabat": {
@@ -4236,6 +8084,60 @@
         "current_ayah_focus": "হায়! যদি আমলনামা না দেওয়া হতো, সম্পদ ও ক্ষমতা আজ নিষ্ফল, ৭০ গজ শিকলে বাঁধা, ফুটন্ত পুঁজ পান করানো—কারণ সে ঈমান আনেনি এবং মিসকীনকে খাবার দিতে উৎসাহ দেয়নি।",
         "next_ayah_link": "প্রথম রুকুর শাস্তির বিবরণের পর দ্বিতীয় রুকুর শুরুতে দৃশ্য ও অদৃশ্যের শপথ করে কুরআনের সত্যতা প্রমাণিত হয়েছে।",
         "source": "তাফসীরে কুরতুবী ও নাযমুদ দুরার"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73271,
+          "word_order_in_verse": 1,
+          "word_raw": "وَلَا",
+          "plain_text_raw": "وَلَا",
+          "root_token_raw": "/لا/",
+          "norm": "ولا",
+          "match": "none"
+        },
+        {
+          "word_id": 73272,
+          "word_order_in_verse": 2,
+          "word_raw": "يَحُضُّ",
+          "plain_text_raw": "يَحُضُّ",
+          "root_token_raw": "/حضض/",
+          "norm": "يحض",
+          "match": "none"
+        },
+        {
+          "word_id": 73273,
+          "word_order_in_verse": 3,
+          "word_raw": "عَلَى",
+          "plain_text_raw": "عَلَىٰ",
+          "root_token_raw": "/على/",
+          "norm": "علي",
+          "match": "none"
+        },
+        {
+          "word_id": 73274,
+          "word_order_in_verse": 4,
+          "word_raw": "طَعَامِ",
+          "plain_text_raw": "طَعَامِ",
+          "root_token_raw": "/طعم/",
+          "norm": "طعام",
+          "match": "none"
+        },
+        {
+          "word_id": 73275,
+          "word_order_in_verse": 5,
+          "word_raw": "الْمِسْكِينِ",
+          "plain_text_raw": "ٱلْمِسْكِينِ",
+          "root_token_raw": "/سكن/",
+          "norm": "المسكين",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 0,
+        "bahouth_total": 5
       }
     },
     {
@@ -4276,8 +8178,64 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৩৫:\n- **শানে নুযূল:** কিয়ামতের দিন কোনো অন্তরঙ্গ বন্ধু বা সুপারিশকারী না থাকা।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 567,
+        "word_count": 5,
+        "letter_count": 20,
+        "verse_key": "69-35",
+        "text_raw": "فَلَيْسَ لَهُ الْيَوْمَ هَاهُنَا حَمِيمٌ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-35",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 73276,
+            "word_order_in_verse": 1,
+            "word_raw": "فَلَيْسَ",
+            "plain_text_raw": "فَلَيْسَ",
+            "root_token_raw": "/ليس/",
+            "norm": "فليس",
+            "match": "none"
+          },
+          {
+            "word_id": 73277,
+            "word_order_in_verse": 2,
+            "word_raw": "لَهُ",
+            "plain_text_raw": "لَهُ",
+            "root_token_raw": "/ل/",
+            "norm": "له",
+            "match": "none"
+          },
+          {
+            "word_id": 73278,
+            "word_order_in_verse": 3,
+            "word_raw": "الْيَوْمَ",
+            "plain_text_raw": "ٱلْيَوْمَ",
+            "root_token_raw": "/يوم/",
+            "norm": "اليوم",
+            "match": "none"
+          },
+          {
+            "word_id": 73279,
+            "word_order_in_verse": 4,
+            "word_raw": "هَاهُنَا",
+            "plain_text_raw": "هَٰهُنَا",
+            "root_token_raw": "/هنا/",
+            "norm": "ههنا",
+            "match": "none"
+          },
+          {
+            "word_id": 73280,
+            "word_order_in_verse": 5,
+            "word_raw": "حَمِيمٌ",
+            "plain_text_raw": "حَمِيمࣱ",
+            "root_token_raw": "/حمم/",
+            "norm": "حميمࣱ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -4295,6 +8253,60 @@
         "current_ayah_focus": "হায়! যদি আমলনামা না দেওয়া হতো, সম্পদ ও ক্ষমতা আজ নিষ্ফল, ৭০ গজ শিকলে বাঁধা, ফুটন্ত পুঁজ পান করানো—কারণ সে ঈমান আনেনি এবং মিসকীনকে খাবার দিতে উৎসাহ দেয়নি।",
         "next_ayah_link": "প্রথম রুকুর শাস্তির বিবরণের পর দ্বিতীয় রুকুর শুরুতে দৃশ্য ও অদৃশ্যের শপথ করে কুরআনের সত্যতা প্রমাণিত হয়েছে।",
         "source": "তাফসীরে কুরতুবী ও নাযমুদ দুরার"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73276,
+          "word_order_in_verse": 1,
+          "word_raw": "فَلَيْسَ",
+          "plain_text_raw": "فَلَيْسَ",
+          "root_token_raw": "/ليس/",
+          "norm": "فليس",
+          "match": "none"
+        },
+        {
+          "word_id": 73277,
+          "word_order_in_verse": 2,
+          "word_raw": "لَهُ",
+          "plain_text_raw": "لَهُ",
+          "root_token_raw": "/ل/",
+          "norm": "له",
+          "match": "none"
+        },
+        {
+          "word_id": 73278,
+          "word_order_in_verse": 3,
+          "word_raw": "الْيَوْمَ",
+          "plain_text_raw": "ٱلْيَوْمَ",
+          "root_token_raw": "/يوم/",
+          "norm": "اليوم",
+          "match": "none"
+        },
+        {
+          "word_id": 73279,
+          "word_order_in_verse": 4,
+          "word_raw": "هَاهُنَا",
+          "plain_text_raw": "هَٰهُنَا",
+          "root_token_raw": "/هنا/",
+          "norm": "ههنا",
+          "match": "none"
+        },
+        {
+          "word_id": 73280,
+          "word_order_in_verse": 5,
+          "word_raw": "حَمِيمٌ",
+          "plain_text_raw": "حَمِيمࣱ",
+          "root_token_raw": "/حمم/",
+          "norm": "حميمࣱ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 0,
+        "bahouth_total": 5
       }
     },
     {
@@ -4367,8 +8379,64 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৩৬:\n- **শানে নুযূল ও গিসলীন:** 'গিসলীন' হলো জাহান্নামীদের পোড়া চামড়া ও ক্ষতের পুঁজ-রক্তের সংমিশ্রণ, যা হবে জাহান্নামীদের পানীয়।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 568,
+        "word_count": 5,
+        "letter_count": 17,
+        "verse_key": "69-36",
+        "text_raw": "وَلَا طَعَامٌ إِلَّا مِنْ غِسْلِينٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-36",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 73281,
+            "word_order_in_verse": 1,
+            "word_raw": "وَلَا",
+            "plain_text_raw": "وَلَا",
+            "root_token_raw": "/لا/",
+            "norm": "ولا",
+            "match": "none"
+          },
+          {
+            "word_id": 73282,
+            "word_order_in_verse": 2,
+            "word_raw": "طَعَامٌ",
+            "plain_text_raw": "طَعَامٌ",
+            "root_token_raw": "/طعم/",
+            "norm": "طعام",
+            "match": "none"
+          },
+          {
+            "word_id": 73283,
+            "word_order_in_verse": 3,
+            "word_raw": "إِلَّا",
+            "plain_text_raw": "إِلَّا",
+            "root_token_raw": "/إلا/",
+            "norm": "الا",
+            "match": "none"
+          },
+          {
+            "word_id": 73284,
+            "word_order_in_verse": 4,
+            "word_raw": "مِنْ",
+            "plain_text_raw": "مِنْ",
+            "root_token_raw": "/مِن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 73285,
+            "word_order_in_verse": 5,
+            "word_raw": "غِسْلِينٍ",
+            "plain_text_raw": "غِسْلِينࣲ",
+            "root_token_raw": "/غسل/",
+            "norm": "غسلينࣲ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -4419,6 +8487,60 @@
         "current_ayah_focus": "হায়! যদি আমলনামা না দেওয়া হতো, সম্পদ ও ক্ষমতা আজ নিষ্ফল, ৭০ গজ শিকলে বাঁধা, ফুটন্ত পুঁজ পান করানো—কারণ সে ঈমান আনেনি এবং মিসকীনকে খাবার দিতে উৎসাহ দেয়নি।",
         "next_ayah_link": "প্রথম রুকুর শাস্তির বিবরণের পর দ্বিতীয় রুকুর শুরুতে দৃশ্য ও অদৃশ্যের শপথ করে কুরআনের সত্যতা প্রমাণিত হয়েছে।",
         "source": "তাফসীরে কুরতুবী ও নাযমুদ দুরার"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73281,
+          "word_order_in_verse": 1,
+          "word_raw": "وَلَا",
+          "plain_text_raw": "وَلَا",
+          "root_token_raw": "/لا/",
+          "norm": "ولا",
+          "match": "none"
+        },
+        {
+          "word_id": 73282,
+          "word_order_in_verse": 2,
+          "word_raw": "طَعَامٌ",
+          "plain_text_raw": "طَعَامٌ",
+          "root_token_raw": "/طعم/",
+          "norm": "طعام",
+          "match": "none"
+        },
+        {
+          "word_id": 73283,
+          "word_order_in_verse": 3,
+          "word_raw": "إِلَّا",
+          "plain_text_raw": "إِلَّا",
+          "root_token_raw": "/إلا/",
+          "norm": "الا",
+          "match": "none"
+        },
+        {
+          "word_id": 73284,
+          "word_order_in_verse": 4,
+          "word_raw": "مِنْ",
+          "plain_text_raw": "مِنْ",
+          "root_token_raw": "/مِن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 73285,
+          "word_order_in_verse": 5,
+          "word_raw": "غِسْلِينٍ",
+          "plain_text_raw": "غِسْلِينࣲ",
+          "root_token_raw": "/غسل/",
+          "norm": "غسلينࣲ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 0,
+        "bahouth_total": 5
       }
     },
     {
@@ -4489,8 +8611,55 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৩৭:\n- **শানে নুযূল:** চরম পাপাচারী কাফির ছাড়া আর কেউ এই বিষাক্ত খাদ্য খাবে না।\n\n---",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 568,
+        "word_count": 4,
+        "letter_count": 18,
+        "verse_key": "69-37",
+        "text_raw": "لَا يَأْكُلُهُ إِلَّا الْخَاطِئُونَ"
+      },
+      "bahouth_words": {
+        "verse_key": "69-37",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 73286,
+            "word_order_in_verse": 1,
+            "word_raw": "لَا",
+            "plain_text_raw": "لَّا",
+            "root_token_raw": "/لا/",
+            "norm": "لا",
+            "match": "none"
+          },
+          {
+            "word_id": 73287,
+            "word_order_in_verse": 2,
+            "word_raw": "يَأْكُلُهُ",
+            "plain_text_raw": "يَأْكُلُهُۥٓ",
+            "root_token_raw": "/أكل/",
+            "norm": "ياكلهۥٓ",
+            "match": "none"
+          },
+          {
+            "word_id": 73288,
+            "word_order_in_verse": 3,
+            "word_raw": "إِلَّا",
+            "plain_text_raw": "إِلَّا",
+            "root_token_raw": "/إلا/",
+            "norm": "الا",
+            "match": "none"
+          },
+          {
+            "word_id": 73289,
+            "word_order_in_verse": 4,
+            "word_raw": "الْخَاطِئُونَ",
+            "plain_text_raw": "ٱلْخَٰطِـُٔونَ",
+            "root_token_raw": "/خطأ/",
+            "norm": "الخطٔون",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -4515,6 +8684,51 @@
         "current_ayah_focus": "হায়! যদি আমলনামা না দেওয়া হতো, সম্পদ ও ক্ষমতা আজ নিষ্ফল, ৭০ গজ শিকলে বাঁধা, ফুটন্ত পুঁজ পান করানো—কারণ সে ঈমান আনেনি এবং মিসকীনকে খাবার দিতে উৎসাহ দেয়নি।",
         "next_ayah_link": "প্রথম রুকুর শাস্তির বিবরণের পর দ্বিতীয় রুকুর শুরুতে দৃশ্য ও অদৃশ্যের শপথ করে কুরআনের সত্যতা প্রমাণিত হয়েছে।",
         "source": "তাফসীরে কুরতুবী ও নাযমুদ দুরার"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 73286,
+          "word_order_in_verse": 1,
+          "word_raw": "لَا",
+          "plain_text_raw": "لَّا",
+          "root_token_raw": "/لا/",
+          "norm": "لا",
+          "match": "none"
+        },
+        {
+          "word_id": 73287,
+          "word_order_in_verse": 2,
+          "word_raw": "يَأْكُلُهُ",
+          "plain_text_raw": "يَأْكُلُهُۥٓ",
+          "root_token_raw": "/أكل/",
+          "norm": "ياكلهۥٓ",
+          "match": "none"
+        },
+        {
+          "word_id": 73288,
+          "word_order_in_verse": 3,
+          "word_raw": "إِلَّا",
+          "plain_text_raw": "إِلَّا",
+          "root_token_raw": "/إلا/",
+          "norm": "الا",
+          "match": "none"
+        },
+        {
+          "word_id": 73289,
+          "word_order_in_verse": 4,
+          "word_raw": "الْخَاطِئُونَ",
+          "plain_text_raw": "ٱلْخَٰطِـُٔونَ",
+          "root_token_raw": "/خطأ/",
+          "norm": "الخطٔون",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     }
   ],
@@ -6339,7 +10553,7 @@
     "hadith": {
       "sec_id": 6,
       "title": "শানে নুযূল ও সংশ্লিষ্ট ঘটনা এবং হাদীসের তাখরীজ",
-      "content": "### আয়াত ১:\n- **শানে নুযূল:** স্বতন্ত্র শানে নুযূল নেই; এটি কিয়ামতের সুনিশ্চিত মহাপ্রলয়ের গভীর আগমনী সংকেত।\n- **তাফসীর ও আছার:** ইমাম ইবনে কাসীর বলেন, কিয়ামতের অন্যতম নাম হলো আল-হাক্বক্বাহ; কারণ সেদিন যা প্রতিশ্রুতি দেওয়া হয়েছে তা অক্ষরে অক্ষরে সত্য প্রমাণিত হবে।\n\n### আয়াত ২:\n- **শানে নুযূল:** স্বতন্ত্র শানে নুযূল নেই; মহাপ্রলয়ের তীব্রতা বর্ণনার প্রারম্ভিক অলংকার।\n\n### আয়াত ৩:\n- **শানে নুযূল:** স্বতন্ত্র শানে নুযূল নেই; মানবজ্ঞানের সীমানা ছাড়িয়ে কিয়ামতের ব্যাপ্তি বোঝানোর ঐশী শৈলী।\n\n### আয়াত ৪:\n- **শানে নুযূল:** কিয়ামত অস্বীকারকারী প্রাচীন দুই পরাক্রমশালী জাতি সামূদ ও আদের ঐতিহাসিক ধ্বংসের উল্লেখ।\n\n### আয়াত ৫:\n- **শানে নুযূল ও সামূদ জাতির ধ্বংস:** সালিহ (আ.)-এর কওম যখন অলৌকিক উটনীকে হত্যা করে তিন দিনের সময় চাইল, তখন জিবরীল (আ.)-এর এক বিকট আকাশচেরা গর্জনে (ত্বাগিয়াহ) তাদের কলিজা ছিঁড়ে সবাই মুখ থুবড়ে মরে পড়ে রইল। (তাফসীরে তাবারী ২৪/১৫৬)।\n\n### আয়াত ৬:\n- **শানে নুযূল ও আদ জাতির ধ্বংস:** হূদ (আ.)-এর কওম নিজেদের শারীরিক শক্তি নিয়ে গর্ব করে বলেছিল: 'আমাদের চেয়ে শক্তিশালী কে আছে?' আল্লাহ বাতাস দিয়ে তাদের শূন্যে তুলে আছড়ে মেরে ধ্বংস করলেন।\n\n### আয়াত ৭:\n- **শানে নুযূল ও হাদীস তাখরীজ:** সহীহ বুখারী ও মুসলিমে হযরত ইবনে আব্বাস (রা.) থেকে বর্ণিত:\n  > রাসূলুল্লাহ (ﷺ) বলেছেন: \"আমাকে পূবালী বাতাস (সাবা) দিয়ে সাহায্য করা হয়েছে, আর আদ জাতিকে পশ্চিমী কনকনে বাতাস (দাবূর) দিয়ে ধ্বংস করা হয়েছিল।\" (সহীহ বুখারী ১০৩৫, সহীহ মুসলিম ৯০০)।\n\n### আয়াত ৮:\n- **শানে নুযূল:** স্বতন্ত্র শানে নুযূল নেই; আদ জাতির একজন লোকও না বেঁচে থাকার ঐতিহাসিক চাক্ষুষ প্রমাণ।\n\n### আয়াত ৯:\n- **শানে নুযূল:** ফেরাউন ও লূত (আ.)-এর উল্টে দেওয়া সমকামী জনপদের পাপাচারে লিপ্ত হওয়ার বিবরণ।\n\n### আয়াত ১০:\n- **শানে নুযূল:** রাসূলের অবাধ্যতার কারণে ফেরাউনকে লোহিত সাগরে এবং লূতের কওমকে পাথর বর্ষণ করে ধ্বংস করার চূড়ান্ত পাকড়াও।\n\n### আয়াত ১১:\n- **শানে নুযূল ও মহাপ্লাবনের ঐতিহাসিক রক্ষা:** নূহ (আ.)-এর নৌকায় মুমিনদের আরোহণ করিয়ে সমগ্র মানবজাতির অস্তিত্বকে বিলীন হওয়া থেকে রক্ষার ঐশী করুণা।\n\n### আয়াত ১২:\n- **শানে নুযূল ও হযরত আলী (রা.)-এর স্মৃতিশক্তি:** মুস্তাদরাকে হাকিম ও তাফসীরে ইবনে কাসীরে হযরত বুরায়দা (রা.) থেকে বর্ণিত:\n  > রাসূলুল্লাহ (ﷺ) হযরত আলীকে লক্ষ্য করে বললেন: \"আমাকে নির্দেশ দেওয়া হয়েছে যেন আমি তোমাকে কাছে টানি এবং দ্বীন শিক্ষা দিই, আর তোমার কান যেন তা পূর্ণরূপে সংরক্ষণ করে রাখে; আর এ আয়াতেই আল্লাহ তা অবতীর্ণ করেছেন: {وَتَعِيَهَا أُذُنٌ وَاعِيَةٌ}।\" হযরত আলী (রা.) বলেন: এর পর থেকে আমি রাসূলুল্লাহর মুখ থেকে যা শুনেছি তা আর কখনো ভুলিনি!\n  > **উৎস ও মান:** মুস্তাদরাকে হাকিম (৩/১৬৫), তাফসীরে ইবনে কাসীর (৮/২১০), তাফসীরে তাবারী (২৪/১৬১); সনদ হাসান।\n\n### আয়াত ১৩:\n- **শানে নুযূল:** শিঙ্গায় প্রথম ফুৎকারের মহাধ্বংস সংক্রান্ত তাত্ত্বিক আয়াত।\n\n### আয়াত ১৪:\n- **শানে নুযূল:** পৃথিবী ও পর্বতমালার এক আঘাতে ধুলিস্যাৎ হয়ে সমতল ময়দানে রূপ নেওয়ার বিবরণ।\n\n### আয়াত ১৫:\n- **শানে নুযূল:** কিয়ামতের মহাসংঘটন বাস্তবে সংঘটিত হওয়ার ঘোষণা।\n\n### আয়াত ১৬:\n- **শানে নুযূল:** আসমানের ফাটল ধরে দুর্বল ও বিশৃঙ্খল হয়ে পড়ার দৃশ্য।\n\n### আয়াত ১৭:\n- **শানে নুযূল ও আরশ বহনকারী ফেরেশতাগণ:** সুনানে আবূ দাঊদে হযরত জাবির ইবনে আব্দুল্লাহ (রা.) থেকে বর্ণিত, রাসূলুল্লাহ (ﷺ) বলেছেন:\n  > «أُذِنَ لِي أَنْ أُحَدِّثَ عَنْ مَلَكٍ مِنْ مَلَائِكَةِ اللَّهِ مِنْ حَمَلَةِ العَرْشِ، إِنَّ مَا بَيْنَ شَحْمَةِ أُذُنِهِ إِلَى عَاتِقِهِ مَسِيرَةُ سَبْعِمِائَةِ عَامٍ».\n  > *(আমাকে আরশ বহনকারী ফেরেশতাদের মধ্য থেকে একজন ফেরেশতার শারীরিক গঠন সম্পর্কে বলার অনুমতি দেওয়া হয়েছে; নিশ্চয় তাঁর কানের লতি থেকে তাঁর কাঁধের মধ্যবর্তী দূরত্ব হলো দ্রুতগামী পাখির সাতশত বছরের পথ!)*\n  > **উৎস ও মান:** সুনানে আবূ দাঊদ (হাদীস ৪৭২৭—সনদ সহীহ)।\n\n### আয়াত ১৮:\n- **শানে নুযূল ও গোপনহীন উপস্থিতি:** সহীহ মুসলিমে হযরত আয়েশা (রা.) থেকে বর্ণিত, রাসূলুল্লাহ (ﷺ) বলেছেন: \"কিয়ামতের দিন মানুষকে নগ্নপদ, বস্ত্রহীন ও খাতনাহীন অবস্থায় সমবেত করা হবে।\" আয়েশা (রা.) বললেন: \"হে আল্লাহর রাসূল! নারী-পুরুষ একে অপরের দিকে তাকাবে না?\" তিনি বললেন: \"হে আয়েশা! সেদিনের পরিস্থিতি এত ভয়াবহ হবে যে কারো দিকে তাকানোর মতো অবস্থা কারো থাকবে না!\" (সহীহ মুসলিম, হাদীস ২৮৫৯)।\n\n### আয়াত ১৯:\n- **শানে নুযূল ও ডান হাতে আমলনামা:** সহীহ বুখারীতে হযরত আব্দুল্লাহ ইবনে উমর (রা.) থেকে বর্ণিত 'নাজওয়া' বা গোপনে হিসাব গ্রহণের হাদীস:\n  > আল্লাহ মুমিন বান্দাকে কাছে ডেকে স্বীয় পর্দায় ঢেকে নেবেন এবং বলবেন: তুমি কি অমুক পাপ স্বীকার করো? বান্দা বলবে: হাঁ হে আমার রব! এভাবে সকল পাপ স্বীকারের পর আল্লাহ বলবেন: 'আমি দুনিয়াতে তোমার এ পাপ গোপন রেখেছিলাম, আর আজ আমি তোমাকে তা ক্ষমা করে দিলাম!' অতঃপর তাকে তার ডান হাতে নেক আমলের আমলনামা দেওয়া হবে। (সহীহ বুখারী ২৪৪১, সহীহ মুসলিম ২৭৬৮)।\n\n### আয়াত ২০:\n- **শানে নুযূল:** মুমিনের হিসাবের নিশ্চিত বিশ্বাস ও প্রস্তুতি।\n\n### আয়াত ২১:\n- **শানে নুযূল:** জান্নাতে পরম সন্তোষজনক অনন্ত জীবন।\n\n### আয়াত ২২:\n- **শানে নুযূল:** সুউচ্চ জান্নাত ও সুউচ্চ মর্যাদা।\n\n### আয়াত ২৩:\n- **শানে নুযূল:** জান্নাতের ফলসমূহ হাতের নাগালের কাছে ঝুঁকে থাকা।\n- **হাদীস তাখরীজ:** ইবনে আব্বাস (রা.) বলেন: মুমিন শুয়ে থাকলেও ফলগুলো তার মুখের কাছে চলে আসবে, সে শুয়ে শুয়েই আহার করতে পারবে। (তাফসীরে ইবনে কাসীর ৮/২১২)।\n\n### আয়াত ২৪:\n- **শানে নুযূল:** বিগত দিনের রোযা, নামায ও ত্যাগের বিনিময়ে তৃপ্তিভরে জান্নাতের নিয়ামত ভোগের আহ্বান।\n\n### আয়াত ২৫:\n- **শানে নুযূল:** বাম হাতে পেছনের দিক দিয়ে আমলনামা পাওয়া কাফিরের চরম অনুশোচনা ও লাঞ্ছনা।\n\n### আয়াত ২৬:\n- **শানে নুযূল:** নিজের ধ্বংসাত্মক হিসাবের মুখোমুখি না হওয়ার নিষ্ফল আকুতি।\n\n### আয়াত ২৭:\n- **শানে নুযূল:** দুনিয়ার মৃত্যুই যেন তার স্থায়ী শেষ পরিণতি হতো এবং সে আর জীবিত না হতো—এই মর্মান্তিক আশা।\n\n### আয়াত ২৮:\n- **শানে নুযূল:** দুনিয়ার ব্যাংকে জমা করা ধন-সম্পদ আজ আল্লাহর আযাব থেকে সামান্যতমও না বাঁচাতে পারার চাক্ষুষ উপলব্ধি।\n\n### আয়াত ২৯:\n- **শানে নুযূল:** রাজনৈতিক ক্ষমতা, প্রভাব ও কর্তৃত্বের চিরতরে বিলুপ্তি।\n\n### আয়াত ৩০:\n- **শানে নুযূল ও আছার:** ইবনে আব্বাস (রা.) বলেন: যখন আল্লাহ বলবেন: {خُذُوهُ فَغُلُّوهُ} (তাকে ধরো এবং বেড়ী পরিয়ে দাও), তখন সত্তর হাজার ফেরেশতা তার ওপর ঝাঁপিয়ে পড়বে এবং একটিমাত্র আদেশে তার গলা ও হাত পেঁচিয়ে ফেলবে। (তাফসীরে ইবনে কাসীর ৮/২১৩)।\n\n### আয়াত ৩১:\n- **শানে নুযূল:** প্রজ্বলিত জাহান্নামের আগুনে নিক্ষেপ।\n\n### আয়াত ৩২:\n- **শানে নুযূল:** সত্তর গজ দীর্ঘ বিষাক্ত লোহার শিকলে অপরাধীকে বেঁধে ফেলা।\n\n### আয়াত ৩৩:\n- **শানে নুযূল:** সে দুনিয়াতে আল্লাহর সাথে কুফরি করত এবং শিরকে লিপ্ত ছিল।\n\n### আয়াত ৩৪:\n- **শানে নুযূল ও মিসকীনের খাদ্য:** হাসান বসরী (রহ.) বলেন: ইসলামে দরিদ্র ও মিসকীনদের খাদ্য দেওয়া এবং উৎসাহিত করা ঈমানের অপরিহার্য দাবি। কৃপণতা ও স্বার্থপরতা মানুষকে জাহান্নামের অতলে ঠেলে দেয়।\n\n### আয়াত ৩৫:\n- **শানে নুযূল:** কিয়ামতের দিন কোনো অন্তরঙ্গ বন্ধু বা সুপারিশকারী না থাকা।\n\n### আয়াত ৩৬:\n- **শানে নুযূল ও গিসলীন:** 'গিসলীন' হলো জাহান্নামীদের পোড়া চামড়া ও ক্ষতের পুঁজ-রক্তের সংমিশ্রণ, যা হবে জাহান্নামীদের পানীয়।\n\n### আয়াত ৩৭:\n- **শানে নুযূল:** চরম পাপাচারী কাফির ছাড়া আর কেউ এই বিষাক্ত খাদ্য খাবে না।\n\n---"
+      "content": "### আয়াত ১:\n- **শানে নুযূল:** স্বতন্ত্র শানে নুযূল নেই; এটি কিয়ামতের সুনিশ্চিত মহাপ্রলয়ের গভীর আগমনী সংকেত।\n- **তাফসীর ও আছার:** ইমাম ইবনে কাসীর বলেন, কিয়ামতের অন্যতম নাম হলো আল-হাক্বক্বাহ; কারণ সেদিন যা প্রতিশ্রুতি দেওয়া হয়েছে তা অক্ষরে অক্ষরে সত্য প্রমাণিত হবে।\n\n### আয়াত ২:\n- **শানে নুযূল:** স্বতন্ত্র শানে নুযূল নেই; মহাপ্রলয়ের তীব্রতা বর্ণনার প্রারম্ভিক অলংকার।\n\n### আয়াত ৩:\n- **শানে নুযূল:** স্বতন্ত্র শানে নুযূল নেই; মানবজ্ঞানের সীমানা ছাড়িয়ে কিয়ামতের ব্যাপ্তি বোঝানোর ঐশী শৈলী।\n\n### আয়াত ৪:\n- **শানে নুযূল:** কিয়ামত অস্বীকারকারী প্রাচীন দুই পরাক্রমশালী জাতি সামূদ ও আদের ঐতিহাসিক ধ্বংসের উল্লেখ।\n\n### আয়াত ৫:\n- **শানে নুযূল ও সামূদ জাতির ধ্বংস:** সালিহ (আ.)-এর কওম যখন অলৌকিক উটনীকে হত্যা করে তিন দিনের সময় চাইল, তখন জিবরীল (আ.)-এর এক বিকট আকাশচেরা গর্জনে (ত্বাগিয়াহ) তাদের কলিজা ছিঁড়ে সবাই মুখ থুবড়ে মরে পড়ে রইল। (তাফসীরে তাবারী ২৪/১৫৬)।\n\n### আয়াত ৬:\n- **শানে নুযূল ও আদ জাতির ধ্বংস:** হূদ (আ.)-এর কওম নিজেদের শারীরিক শক্তি নিয়ে গর্ব করে বলেছিল: 'আমাদের চেয়ে শক্তিশালী কে আছে?' আল্লাহ বাতাস দিয়ে তাদের শূন্যে তুলে আছড়ে মেরে ধ্বংস করলেন।\n\n### আয়াত ৭:\n- **শানে নুযূল ও হাদীস তাখরীজ:** সহীহ বুখারী ও মুসলিমে হযরত ইবনে আব্বাস (রা.) থেকে বর্ণিত:\n  > রাসূলুল্লাহ (ﷺ) বলেছেন: \"আমাকে পূবালী বাতাস (সাবা) দিয়ে সাহায্য করা হয়েছে, আর আদ জাতিকে পশ্চিমী কনকনে বাতাস (দাবূর) দিয়ে ধ্বংস করা হয়েছিল।\" (সহীহ বুখারী ১০৩৫, সহীহ মুসলিম ৯০০)।\n\n### আয়াত ৮:\n- **শানে নুযূল:** স্বতন্ত্র শানে নুযূল নেই; আদ জাতির একজন লোকও না বেঁচে থাকার ঐতিহাসিক চাক্ষুষ প্রমাণ।\n\n### আয়াত ৯:\n- **শানে নুযূল:** ফেরাউন ও লূত (আ.)-এর উল্টে দেওয়া সমকামী জনপদের পাপাচারে লিপ্ত হওয়ার বিবরণ।\n\n### আয়াত ১০:\n- **শানে নুযূল:** রাসূলের অবাধ্যতার কারণে ফেরাউনকে লোহিত সাগরে এবং লূতের কওমকে পাথর বর্ষণ করে ধ্বংস করার চূড়ান্ত পাকড়াও।\n\n### আয়াত ১১:\n- **শানে নুযূল ও মহাপ্লাবনের ঐতিহাসিক রক্ষা:** নূহ (আ.)-এর নৌকায় মুমিনদের আরোহণ করিয়ে সমগ্র মানবজাতির অস্তিত্বকে বিলীন হওয়া থেকে রক্ষার ঐশী করুণা।\n\n### আয়াত ১২:\n- **শানে নুযূল ও হযরত আলী (রা.)-এর স্মৃতিশক্তি:** মুস্তাদরাকে হাকিম ও তাফসীরে ইবনে কাসীরে হযরত বুরায়দা (রা.) থেকে বর্ণিত:\n  > রাসূলুল্লাহ (ﷺ) হযরত আলীকে লক্ষ্য করে বললেন: \"আমাকে নির্দেশ দেওয়া হয়েছে যেন আমি তোমাকে কাছে টানি এবং দ্বীন শিক্ষা দিই, আর তোমার কান যেন তা পূর্ণরূপে সংরক্ষণ করে রাখে; আর এ আয়াতেই আল্লাহ তা অবতীর্ণ করেছেন: {وَتَعِيَهَا أُذُنٌ وَاعِيَةٌ}।\" হযরত আলী (রা.) বলেন: এর পর থেকে আমি রাসূলুল্লাহর মুখ থেকে যা শুনেছি তা আর কখনো ভুলিনি!\n  > **উৎস ও মান:** মুস্তাদরাকে হাকিম (৩/১৬৫) যাচাইসাপেক্ষ, তাফসীরে ইবনে কাসীর (৮/২১০) যাচাইসাপেক্ষ, তাফসীরে তাবারী (২৪/১৬১) যাচাইসাপেক্ষ; সনদ হাসান।\n\n### আয়াত ১৩:\n- **শানে নুযূল:** শিঙ্গায় প্রথম ফুৎকারের মহাধ্বংস সংক্রান্ত তাত্ত্বিক আয়াত।\n\n### আয়াত ১৪:\n- **শানে নুযূল:** পৃথিবী ও পর্বতমালার এক আঘাতে ধুলিস্যাৎ হয়ে সমতল ময়দানে রূপ নেওয়ার বিবরণ।\n\n### আয়াত ১৫:\n- **শানে নুযূল:** কিয়ামতের মহাসংঘটন বাস্তবে সংঘটিত হওয়ার ঘোষণা।\n\n### আয়াত ১৬:\n- **শানে নুযূল:** আসমানের ফাটল ধরে দুর্বল ও বিশৃঙ্খল হয়ে পড়ার দৃশ্য।\n\n### আয়াত ১৭:\n- **শানে নুযূল ও আরশ বহনকারী ফেরেশতাগণ:** সুনানে আবূ দাঊদে হযরত জাবির ইবনে আব্দুল্লাহ (রা.) থেকে বর্ণিত, রাসূলুল্লাহ (ﷺ) বলেছেন:\n  > «أُذِنَ لِي أَنْ أُحَدِّثَ عَنْ مَلَكٍ مِنْ مَلَائِكَةِ اللَّهِ مِنْ حَمَلَةِ العَرْشِ، إِنَّ مَا بَيْنَ شَحْمَةِ أُذُنِهِ إِلَى عَاتِقِهِ مَسِيرَةُ سَبْعِمِائَةِ عَامٍ»[src:t8473-p4258].\n  > *(আমাকে আরশ বহনকারী ফেরেশতাদের মধ্য থেকে একজন ফেরেশতার শারীরিক গঠন সম্পর্কে বলার অনুমতি দেওয়া হয়েছে; নিশ্চয় তাঁর কানের লতি থেকে তাঁর কাঁধের মধ্যবর্তী দূরত্ব হলো দ্রুতগামী পাখির সাতশত বছরের পথ!)*\n  > **উৎস ও মান:** সুনানে আবূ দাঊদ (হাদীস ৪৭২৭—সনদ সহীহ)।\n\n### আয়াত ১৮:\n- **শানে নুযূল ও গোপনহীন উপস্থিতি:** সহীহ মুসলিমে হযরত আয়েশা (রা.) থেকে বর্ণিত, রাসূলুল্লাহ (ﷺ) বলেছেন: \"কিয়ামতের দিন মানুষকে নগ্নপদ, বস্ত্রহীন ও খাতনাহীন অবস্থায় সমবেত করা হবে।\" আয়েশা (রা.) বললেন: \"হে আল্লাহর রাসূল! নারী-পুরুষ একে অপরের দিকে তাকাবে না?\" তিনি বললেন: \"হে আয়েশা! সেদিনের পরিস্থিতি এত ভয়াবহ হবে যে কারো দিকে তাকানোর মতো অবস্থা কারো থাকবে না!\" (সহীহ মুসলিম, হাদীস ২৮৫৯)।\n\n### আয়াত ১৯:\n- **শানে নুযূল ও ডান হাতে আমলনামা:** সহীহ বুখারীতে হযরত আব্দুল্লাহ ইবনে উমর (রা.) থেকে বর্ণিত 'নাজওয়া' বা গোপনে হিসাব গ্রহণের হাদীস:\n  > আল্লাহ মুমিন বান্দাকে কাছে ডেকে স্বীয় পর্দায় ঢেকে নেবেন এবং বলবেন: তুমি কি অমুক পাপ স্বীকার করো? বান্দা বলবে: হাঁ হে আমার রব! এভাবে সকল পাপ স্বীকারের পর আল্লাহ বলবেন: 'আমি দুনিয়াতে তোমার এ পাপ গোপন রেখেছিলাম, আর আজ আমি তোমাকে তা ক্ষমা করে দিলাম!' অতঃপর তাকে তার ডান হাতে নেক আমলের আমলনামা দেওয়া হবে। (সহীহ বুখারী ২৪৪১, সহীহ মুসলিম ২৭৬৮)।\n\n### আয়াত ২০:\n- **শানে নুযূল:** মুমিনের হিসাবের নিশ্চিত বিশ্বাস ও প্রস্তুতি।\n\n### আয়াত ২১:\n- **শানে নুযূল:** জান্নাতে পরম সন্তোষজনক অনন্ত জীবন।\n\n### আয়াত ২২:\n- **শানে নুযূল:** সুউচ্চ জান্নাত ও সুউচ্চ মর্যাদা।\n\n### আয়াত ২৩:\n- **শানে নুযূল:** জান্নাতের ফলসমূহ হাতের নাগালের কাছে ঝুঁকে থাকা।\n- **হাদীস তাখরীজ:** ইবনে আব্বাস (রা.) বলেন: মুমিন শুয়ে থাকলেও ফলগুলো তার মুখের কাছে চলে আসবে, সে শুয়ে শুয়েই আহার করতে পারবে। (তাফসীরে ইবনে কাসীর ৮/২১২)।\n\n### আয়াত ২৪:\n- **শানে নুযূল:** বিগত দিনের রোযা, নামায ও ত্যাগের বিনিময়ে তৃপ্তিভরে জান্নাতের নিয়ামত ভোগের আহ্বান।\n\n### আয়াত ২৫:\n- **শানে নুযূল:** বাম হাতে পেছনের দিক দিয়ে আমলনামা পাওয়া কাফিরের চরম অনুশোচনা ও লাঞ্ছনা।\n\n### আয়াত ২৬:\n- **শানে নুযূল:** নিজের ধ্বংসাত্মক হিসাবের মুখোমুখি না হওয়ার নিষ্ফল আকুতি।\n\n### আয়াত ২৭:\n- **শানে নুযূল:** দুনিয়ার মৃত্যুই যেন তার স্থায়ী শেষ পরিণতি হতো এবং সে আর জীবিত না হতো—এই মর্মান্তিক আশা।\n\n### আয়াত ২৮:\n- **শানে নুযূল:** দুনিয়ার ব্যাংকে জমা করা ধন-সম্পদ আজ আল্লাহর আযাব থেকে সামান্যতমও না বাঁচাতে পারার চাক্ষুষ উপলব্ধি।\n\n### আয়াত ২৯:\n- **শানে নুযূল:** রাজনৈতিক ক্ষমতা, প্রভাব ও কর্তৃত্বের চিরতরে বিলুপ্তি।\n\n### আয়াত ৩০:\n- **শানে নুযূল ও আছার:** ইবনে আব্বাস (রা.) বলেন: যখন আল্লাহ বলবেন: {خُذُوهُ فَغُلُّوهُ} (তাকে ধরো এবং বেড়ী পরিয়ে দাও), তখন সত্তর হাজার ফেরেশতা তার ওপর ঝাঁপিয়ে পড়বে এবং একটিমাত্র আদেশে তার গলা ও হাত পেঁচিয়ে ফেলবে। (তাফসীরে ইবনে কাসীর ৮/২১৩)।\n\n### আয়াত ৩১:\n- **শানে নুযূল:** প্রজ্বলিত জাহান্নামের আগুনে নিক্ষেপ।\n\n### আয়াত ৩২:\n- **শানে নুযূল:** সত্তর গজ দীর্ঘ বিষাক্ত লোহার শিকলে অপরাধীকে বেঁধে ফেলা।\n\n### আয়াত ৩৩:\n- **শানে নুযূল:** সে দুনিয়াতে আল্লাহর সাথে কুফরি করত এবং শিরকে লিপ্ত ছিল।\n\n### আয়াত ৩৪:\n- **শানে নুযূল ও মিসকীনের খাদ্য:** হাসান বসরী (রহ.) বলেন: ইসলামে দরিদ্র ও মিসকীনদের খাদ্য দেওয়া এবং উৎসাহিত করা ঈমানের অপরিহার্য দাবি। কৃপণতা ও স্বার্থপরতা মানুষকে জাহান্নামের অতলে ঠেলে দেয়।\n\n### আয়াত ৩৫:\n- **শানে নুযূল:** কিয়ামতের দিন কোনো অন্তরঙ্গ বন্ধু বা সুপারিশকারী না থাকা।\n\n### আয়াত ৩৬:\n- **শানে নুযূল ও গিসলীন:** 'গিসলীন' হলো জাহান্নামীদের পোড়া চামড়া ও ক্ষতের পুঁজ-রক্তের সংমিশ্রণ, যা হবে জাহান্নামীদের পানীয়।\n\n### আয়াত ৩৭:\n- **শানে নুযূল:** চরম পাপাচারী কাফির ছাড়া আর কেউ এই বিষাক্ত খাদ্য খাবে না।\n\n---"
     },
     "ikhtilaf": {
       "sec_id": 7,

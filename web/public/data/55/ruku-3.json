@@ -2,7 +2,7 @@
   "surah_id": 55,
   "ruku_id": 3,
   "ruku_bn": "৩",
-  "status": "digital_verified_prose",
+  "status": "digital_verified",
   "ayah_start": 46,
   "ayah_end": 78,
   "ayah_range_str": "46–78",
@@ -95,8 +95,66 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৪৬:\n**হাদীস তাখরীজ:** জামে তিরমিযী ও তাফসীর তাবারী: আবু বকর (রা.) আল্লাহর ভয়ে কেঁদে ব্যাকুল হতেন, তখন তাঁকে এবং প্রতিটি মুখলিস মুত্তাকীকে সান্ত্বনা দিয়ে এই আয়াত নাযিল হয়: যে ব্যক্তি রবের সামনে দাঁড়ানোর ভয় অন্তরে লালন করে তার জন্য দুটি জান্নাত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 533,
+        "word_count": 5,
+        "letter_count": 19,
+        "verse_key": "55-46",
+        "text_raw": "وَلِمَنْ خَافَ مَقَامَ رَبِّهِ جَنَّتَانِ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-46",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 68752,
+            "word_order_in_verse": 1,
+            "word_raw": "وَلِمَنْ",
+            "plain_text_raw": "وَلِمَنْ",
+            "root_token_raw": "/مَن/",
+            "norm": "ولمن",
+            "match": "none"
+          },
+          {
+            "word_id": 68753,
+            "word_order_in_verse": 2,
+            "word_raw": "خَافَ",
+            "plain_text_raw": "خَافَ",
+            "root_token_raw": "/خوف/",
+            "norm": "خاف",
+            "match": "none"
+          },
+          {
+            "word_id": 68754,
+            "word_order_in_verse": 3,
+            "word_raw": "مَقَامَ",
+            "plain_text_raw": "مَقَامَ",
+            "root_token_raw": "/قوم/",
+            "norm": "مقام",
+            "match": "none"
+          },
+          {
+            "word_id": 68755,
+            "word_order_in_verse": 4,
+            "word_raw": "رَبِّهِ",
+            "plain_text_raw": "رَبِّهِۦ",
+            "root_token_raw": "/ربب/",
+            "norm": "ربهۦ",
+            "match": "none"
+          },
+          {
+            "word_id": 68756,
+            "word_order_in_verse": 5,
+            "word_raw": "جَنَّتَانِ",
+            "plain_text_raw": "جَنَّتَانِ",
+            "root_token_raw": "/جنن/",
+            "norm": "جنتان",
+            "match": "text",
+            "site_meaning_bn": "তার জন্য রয়েছে দুটি জান্নাত।",
+            "site_arabic": "جَنَّتَانِ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -119,6 +177,62 @@
         "current_ayah_focus": "যে তার রবের সামনে দাঁড়ানোর ভয় অন্তরে পোষণ করে তার জন্য দুটি জান্নাত।",
         "next_ayah_link": "ষোলতমবার উভয় জাতির প্রতি নেয়ামতের স্মরণ।",
         "source": "তাফসীর তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68752,
+          "word_order_in_verse": 1,
+          "word_raw": "وَلِمَنْ",
+          "plain_text_raw": "وَلِمَنْ",
+          "root_token_raw": "/مَن/",
+          "norm": "ولمن",
+          "match": "none"
+        },
+        {
+          "word_id": 68753,
+          "word_order_in_verse": 2,
+          "word_raw": "خَافَ",
+          "plain_text_raw": "خَافَ",
+          "root_token_raw": "/خوف/",
+          "norm": "خاف",
+          "match": "none"
+        },
+        {
+          "word_id": 68754,
+          "word_order_in_verse": 3,
+          "word_raw": "مَقَامَ",
+          "plain_text_raw": "مَقَامَ",
+          "root_token_raw": "/قوم/",
+          "norm": "مقام",
+          "match": "none"
+        },
+        {
+          "word_id": 68755,
+          "word_order_in_verse": 4,
+          "word_raw": "رَبِّهِ",
+          "plain_text_raw": "رَبِّهِۦ",
+          "root_token_raw": "/ربب/",
+          "norm": "ربهۦ",
+          "match": "none"
+        },
+        {
+          "word_id": 68756,
+          "word_order_in_verse": 5,
+          "word_raw": "جَنَّتَانِ",
+          "plain_text_raw": "جَنَّتَانِ",
+          "root_token_raw": "/جنن/",
+          "norm": "جنتان",
+          "match": "text",
+          "site_meaning_bn": "তার জন্য রয়েছে দুটি জান্নাত।",
+          "site_arabic": "جَنَّتَانِ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 0,
+        "none": 4,
+        "site_total": 3,
+        "bahouth_total": 5
       }
     },
     {
@@ -177,8 +291,63 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৪৭:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 533,
+        "word_count": 4,
+        "letter_count": 19,
+        "verse_key": "55-47",
+        "text_raw": "فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-47",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 68757,
+            "word_order_in_verse": 1,
+            "word_raw": "فَبِأَيِّ",
+            "plain_text_raw": "فَبِأَيِّ",
+            "root_token_raw": "/أي/",
+            "norm": "فباي",
+            "match": "text",
+            "site_meaning_bn": "অতএব কোন্",
+            "site_arabic": "فَبِأَيِّ"
+          },
+          {
+            "word_id": 68758,
+            "word_order_in_verse": 2,
+            "word_raw": "آلَاءِ",
+            "plain_text_raw": "ءَالَآءِ",
+            "root_token_raw": "/ألي/",
+            "norm": "ءالآء",
+            "match": "order",
+            "site_meaning_bn": "নেয়ামতকে",
+            "site_arabic": "آلَاءِ"
+          },
+          {
+            "word_id": 68759,
+            "word_order_in_verse": 3,
+            "word_raw": "رَبِّكُمَا",
+            "plain_text_raw": "رَبِّكُمَا",
+            "root_token_raw": "/ربب/",
+            "norm": "ربكما",
+            "match": "text",
+            "site_meaning_bn": "তোমাদের রবের",
+            "site_arabic": "رَبِّكُمَا"
+          },
+          {
+            "word_id": 68760,
+            "word_order_in_verse": 4,
+            "word_raw": "تُكَذِّبَانِ",
+            "plain_text_raw": "تُكَذِّبَانِ",
+            "root_token_raw": "/كذب/",
+            "norm": "تكذبان",
+            "match": "text",
+            "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+            "site_arabic": "تُكَذِّبَانِ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -201,6 +370,59 @@
         "current_ayah_focus": "অতএব হে মানব ও জ্বিন! তোমরা তোমাদের রবের কোন্ কোন্ নেয়ামতকে অস্বীকার করবে?",
         "next_ayah_link": "পরবর্তী অনন্য নেয়ামত বা মহাজাগতিক সত্যের বিবরণ।",
         "source": "তাফসীর তাবারী, ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68757,
+          "word_order_in_verse": 1,
+          "word_raw": "فَبِأَيِّ",
+          "plain_text_raw": "فَبِأَيِّ",
+          "root_token_raw": "/أي/",
+          "norm": "فباي",
+          "match": "text",
+          "site_meaning_bn": "অতএব কোন্",
+          "site_arabic": "فَبِأَيِّ"
+        },
+        {
+          "word_id": 68758,
+          "word_order_in_verse": 2,
+          "word_raw": "آلَاءِ",
+          "plain_text_raw": "ءَالَآءِ",
+          "root_token_raw": "/ألي/",
+          "norm": "ءالآء",
+          "match": "order",
+          "site_meaning_bn": "নেয়ামতকে",
+          "site_arabic": "آلَاءِ"
+        },
+        {
+          "word_id": 68759,
+          "word_order_in_verse": 3,
+          "word_raw": "رَبِّكُمَا",
+          "plain_text_raw": "رَبِّكُمَا",
+          "root_token_raw": "/ربب/",
+          "norm": "ربكما",
+          "match": "text",
+          "site_meaning_bn": "তোমাদের রবের",
+          "site_arabic": "رَبِّكُمَا"
+        },
+        {
+          "word_id": 68760,
+          "word_order_in_verse": 4,
+          "word_raw": "تُكَذِّبَانِ",
+          "plain_text_raw": "تُكَذِّبَانِ",
+          "root_token_raw": "/كذب/",
+          "norm": "تكذبان",
+          "match": "text",
+          "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+          "site_arabic": "تُكَذِّبَانِ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 3,
+        "order": 1,
+        "none": 0,
+        "site_total": 4,
+        "bahouth_total": 4
       }
     },
     {
@@ -228,8 +450,41 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৪৮:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 533,
+        "word_count": 2,
+        "letter_count": 10,
+        "verse_key": "55-48",
+        "text_raw": "ذَوَاتَا أَفْنَانٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-48",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 68761,
+            "word_order_in_verse": 1,
+            "word_raw": "ذَوَاتَا",
+            "plain_text_raw": "ذَوَاتَآ",
+            "root_token_raw": "/ذو/",
+            "norm": "ذواتآ",
+            "match": "order",
+            "site_meaning_bn": "উভয় উদ্যানই",
+            "site_arabic": "ذَوَاتَا"
+          },
+          {
+            "word_id": 68762,
+            "word_order_in_verse": 2,
+            "word_raw": "أَفْنَانٍ",
+            "plain_text_raw": "أَفْنَانࣲ",
+            "root_token_raw": "/فنن/",
+            "norm": "افنانࣲ",
+            "match": "order",
+            "site_meaning_bn": "সুশোভিত ঘন শাখা-প্রশাখাবিশিষ্ট।",
+            "site_arabic": "أَفْنَانٍ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": null,
       "munasabat": {
@@ -237,6 +492,37 @@
         "current_ayah_focus": "উভয় জান্নাতই সুবিশাল সুশোভিত ফলবতী শাখা-প্রশাখাবিশিষ্ট।",
         "next_ayah_link": "সতেরোতমবার উভয় জাতির প্রতি নেয়ামতের স্মরণ।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68761,
+          "word_order_in_verse": 1,
+          "word_raw": "ذَوَاتَا",
+          "plain_text_raw": "ذَوَاتَآ",
+          "root_token_raw": "/ذو/",
+          "norm": "ذواتآ",
+          "match": "order",
+          "site_meaning_bn": "উভয় উদ্যানই",
+          "site_arabic": "ذَوَاتَا"
+        },
+        {
+          "word_id": 68762,
+          "word_order_in_verse": 2,
+          "word_raw": "أَفْنَانٍ",
+          "plain_text_raw": "أَفْنَانࣲ",
+          "root_token_raw": "/فنن/",
+          "norm": "افنانࣲ",
+          "match": "order",
+          "site_meaning_bn": "সুশোভিত ঘন শাখা-প্রশাখাবিশিষ্ট।",
+          "site_arabic": "أَفْنَانٍ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 2,
+        "none": 0,
+        "site_total": 2,
+        "bahouth_total": 2
       }
     },
     {
@@ -295,8 +581,63 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৪৯:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 533,
+        "word_count": 4,
+        "letter_count": 19,
+        "verse_key": "55-49",
+        "text_raw": "فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-49",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 68763,
+            "word_order_in_verse": 1,
+            "word_raw": "فَبِأَيِّ",
+            "plain_text_raw": "فَبِأَيِّ",
+            "root_token_raw": "/أي/",
+            "norm": "فباي",
+            "match": "text",
+            "site_meaning_bn": "অতএব কোন্",
+            "site_arabic": "فَبِأَيِّ"
+          },
+          {
+            "word_id": 68764,
+            "word_order_in_verse": 2,
+            "word_raw": "آلَاءِ",
+            "plain_text_raw": "ءَالَآءِ",
+            "root_token_raw": "/ألي/",
+            "norm": "ءالآء",
+            "match": "order",
+            "site_meaning_bn": "নেয়ামতকে",
+            "site_arabic": "آلَاءِ"
+          },
+          {
+            "word_id": 68765,
+            "word_order_in_verse": 3,
+            "word_raw": "رَبِّكُمَا",
+            "plain_text_raw": "رَبِّكُمَا",
+            "root_token_raw": "/ربب/",
+            "norm": "ربكما",
+            "match": "text",
+            "site_meaning_bn": "তোমাদের রবের",
+            "site_arabic": "رَبِّكُمَا"
+          },
+          {
+            "word_id": 68766,
+            "word_order_in_verse": 4,
+            "word_raw": "تُكَذِّبَانِ",
+            "plain_text_raw": "تُكَذِّبَانِ",
+            "root_token_raw": "/كذب/",
+            "norm": "تكذبان",
+            "match": "text",
+            "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+            "site_arabic": "تُكَذِّبَانِ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -319,6 +660,59 @@
         "current_ayah_focus": "অতএব হে মানব ও জ্বিন! তোমরা তোমাদের রবের কোন্ কোন্ নেয়ামতকে অস্বীকার করবে?",
         "next_ayah_link": "পরবর্তী অনন্য নেয়ামত বা মহাজাগতিক সত্যের বিবরণ।",
         "source": "তাফসীর তাবারী, ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68763,
+          "word_order_in_verse": 1,
+          "word_raw": "فَبِأَيِّ",
+          "plain_text_raw": "فَبِأَيِّ",
+          "root_token_raw": "/أي/",
+          "norm": "فباي",
+          "match": "text",
+          "site_meaning_bn": "অতএব কোন্",
+          "site_arabic": "فَبِأَيِّ"
+        },
+        {
+          "word_id": 68764,
+          "word_order_in_verse": 2,
+          "word_raw": "آلَاءِ",
+          "plain_text_raw": "ءَالَآءِ",
+          "root_token_raw": "/ألي/",
+          "norm": "ءالآء",
+          "match": "order",
+          "site_meaning_bn": "নেয়ামতকে",
+          "site_arabic": "آلَاءِ"
+        },
+        {
+          "word_id": 68765,
+          "word_order_in_verse": 3,
+          "word_raw": "رَبِّكُمَا",
+          "plain_text_raw": "رَبِّكُمَا",
+          "root_token_raw": "/ربب/",
+          "norm": "ربكما",
+          "match": "text",
+          "site_meaning_bn": "তোমাদের রবের",
+          "site_arabic": "رَبِّكُمَا"
+        },
+        {
+          "word_id": 68766,
+          "word_order_in_verse": 4,
+          "word_raw": "تُكَذِّبَانِ",
+          "plain_text_raw": "تُكَذِّبَانِ",
+          "root_token_raw": "/كذب/",
+          "norm": "تكذبان",
+          "match": "text",
+          "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+          "site_arabic": "تُكَذِّبَانِ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 3,
+        "order": 1,
+        "none": 0,
+        "site_total": 4,
+        "bahouth_total": 4
       }
     },
     {
@@ -359,8 +753,52 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৫০:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 533,
+        "word_count": 3,
+        "letter_count": 16,
+        "verse_key": "55-50",
+        "text_raw": "فِيهِمَا عَيْنَانِ تَجْرِيَانِ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-50",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 68767,
+            "word_order_in_verse": 1,
+            "word_raw": "فِيهِمَا",
+            "plain_text_raw": "فِيهِمَا",
+            "root_token_raw": "/في/",
+            "norm": "فيهما",
+            "match": "text",
+            "site_meaning_bn": "উভয়ের মধ্যে রয়েছে",
+            "site_arabic": "فِيهِمَا"
+          },
+          {
+            "word_id": 68768,
+            "word_order_in_verse": 2,
+            "word_raw": "عَيْنَانِ",
+            "plain_text_raw": "عَيْنَانِ",
+            "root_token_raw": "/عين/",
+            "norm": "عينان",
+            "match": "text",
+            "site_meaning_bn": "দুটি প্রস্রবণ",
+            "site_arabic": "عَيْنَانِ"
+          },
+          {
+            "word_id": 68769,
+            "word_order_in_verse": 3,
+            "word_raw": "تَجْرِيَانِ",
+            "plain_text_raw": "تَجْرِيَانِ",
+            "root_token_raw": "/جري/",
+            "norm": "تجريان",
+            "match": "text",
+            "site_meaning_bn": "যা প্রবহমান।",
+            "site_arabic": "تَجْرِيَانِ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -376,6 +814,48 @@
         "current_ayah_focus": "উভয় জান্নাতের মধ্যে রয়েছে সর্বদা প্রবহমান দুটি প্রস্রবণ।",
         "next_ayah_link": "আঠারোতমবার উভয় জাতির প্রতি নেয়ামতের স্মরণ।",
         "source": "তাফসীর কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68767,
+          "word_order_in_verse": 1,
+          "word_raw": "فِيهِمَا",
+          "plain_text_raw": "فِيهِمَا",
+          "root_token_raw": "/في/",
+          "norm": "فيهما",
+          "match": "text",
+          "site_meaning_bn": "উভয়ের মধ্যে রয়েছে",
+          "site_arabic": "فِيهِمَا"
+        },
+        {
+          "word_id": 68768,
+          "word_order_in_verse": 2,
+          "word_raw": "عَيْنَانِ",
+          "plain_text_raw": "عَيْنَانِ",
+          "root_token_raw": "/عين/",
+          "norm": "عينان",
+          "match": "text",
+          "site_meaning_bn": "দুটি প্রস্রবণ",
+          "site_arabic": "عَيْنَانِ"
+        },
+        {
+          "word_id": 68769,
+          "word_order_in_verse": 3,
+          "word_raw": "تَجْرِيَانِ",
+          "plain_text_raw": "تَجْرِيَانِ",
+          "root_token_raw": "/جري/",
+          "norm": "تجريان",
+          "match": "text",
+          "site_meaning_bn": "যা প্রবহমান।",
+          "site_arabic": "تَجْرِيَانِ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 3,
+        "order": 0,
+        "none": 0,
+        "site_total": 3,
+        "bahouth_total": 3
       }
     },
     {
@@ -434,8 +914,63 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৫১:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 533,
+        "word_count": 4,
+        "letter_count": 19,
+        "verse_key": "55-51",
+        "text_raw": "فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-51",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 68770,
+            "word_order_in_verse": 1,
+            "word_raw": "فَبِأَيِّ",
+            "plain_text_raw": "فَبِأَيِّ",
+            "root_token_raw": "/أي/",
+            "norm": "فباي",
+            "match": "text",
+            "site_meaning_bn": "অতএব কোন্",
+            "site_arabic": "فَبِأَيِّ"
+          },
+          {
+            "word_id": 68771,
+            "word_order_in_verse": 2,
+            "word_raw": "آلَاءِ",
+            "plain_text_raw": "ءَالَآءِ",
+            "root_token_raw": "/ألي/",
+            "norm": "ءالآء",
+            "match": "order",
+            "site_meaning_bn": "নেয়ামতকে",
+            "site_arabic": "آلَاءِ"
+          },
+          {
+            "word_id": 68772,
+            "word_order_in_verse": 3,
+            "word_raw": "رَبِّكُمَا",
+            "plain_text_raw": "رَبِّكُمَا",
+            "root_token_raw": "/ربب/",
+            "norm": "ربكما",
+            "match": "text",
+            "site_meaning_bn": "তোমাদের রবের",
+            "site_arabic": "رَبِّكُمَا"
+          },
+          {
+            "word_id": 68773,
+            "word_order_in_verse": 4,
+            "word_raw": "تُكَذِّبَانِ",
+            "plain_text_raw": "تُكَذِّبَانِ",
+            "root_token_raw": "/كذب/",
+            "norm": "تكذبان",
+            "match": "text",
+            "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+            "site_arabic": "تُكَذِّبَانِ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -458,6 +993,59 @@
         "current_ayah_focus": "অতএব হে মানব ও জ্বিন! তোমরা তোমাদের রবের কোন্ কোন্ নেয়ামতকে অস্বীকার করবে?",
         "next_ayah_link": "পরবর্তী অনন্য নেয়ামত বা মহাজাগতিক সত্যের বিবরণ।",
         "source": "তাফসীর তাবারী, ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68770,
+          "word_order_in_verse": 1,
+          "word_raw": "فَبِأَيِّ",
+          "plain_text_raw": "فَبِأَيِّ",
+          "root_token_raw": "/أي/",
+          "norm": "فباي",
+          "match": "text",
+          "site_meaning_bn": "অতএব কোন্",
+          "site_arabic": "فَبِأَيِّ"
+        },
+        {
+          "word_id": 68771,
+          "word_order_in_verse": 2,
+          "word_raw": "آلَاءِ",
+          "plain_text_raw": "ءَالَآءِ",
+          "root_token_raw": "/ألي/",
+          "norm": "ءالآء",
+          "match": "order",
+          "site_meaning_bn": "নেয়ামতকে",
+          "site_arabic": "آلَاءِ"
+        },
+        {
+          "word_id": 68772,
+          "word_order_in_verse": 3,
+          "word_raw": "رَبِّكُمَا",
+          "plain_text_raw": "رَبِّكُمَا",
+          "root_token_raw": "/ربب/",
+          "norm": "ربكما",
+          "match": "text",
+          "site_meaning_bn": "তোমাদের রবের",
+          "site_arabic": "رَبِّكُمَا"
+        },
+        {
+          "word_id": 68773,
+          "word_order_in_verse": 4,
+          "word_raw": "تُكَذِّبَانِ",
+          "plain_text_raw": "تُكَذِّبَانِ",
+          "root_token_raw": "/كذب/",
+          "norm": "تكذبان",
+          "match": "text",
+          "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+          "site_arabic": "تُكَذِّبَانِ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 3,
+        "order": 1,
+        "none": 0,
+        "site_total": 4,
+        "bahouth_total": 4
       }
     },
     {
@@ -510,8 +1098,68 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৫২:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 533,
+        "word_count": 5,
+        "letter_count": 19,
+        "verse_key": "55-52",
+        "text_raw": "فِيهِمَا مِنْ كُلِّ فَاكِهَةٍ زَوْجَانِ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-52",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 68774,
+            "word_order_in_verse": 1,
+            "word_raw": "فِيهِمَا",
+            "plain_text_raw": "فِيهِمَا",
+            "root_token_raw": "/في/",
+            "norm": "فيهما",
+            "match": "text",
+            "site_meaning_bn": "উভয়ের মধ্যে রয়েছে",
+            "site_arabic": "فِيهِمَا"
+          },
+          {
+            "word_id": 68775,
+            "word_order_in_verse": 2,
+            "word_raw": "مِنْ",
+            "plain_text_raw": "مِن",
+            "root_token_raw": "/مِن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 68776,
+            "word_order_in_verse": 3,
+            "word_raw": "كُلِّ",
+            "plain_text_raw": "كُلِّ",
+            "root_token_raw": "/كلل/",
+            "norm": "كل",
+            "match": "none"
+          },
+          {
+            "word_id": 68777,
+            "word_order_in_verse": 4,
+            "word_raw": "فَاكِهَةٍ",
+            "plain_text_raw": "فَٰكِهَةࣲ",
+            "root_token_raw": "/فكه/",
+            "norm": "فكههࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 68778,
+            "word_order_in_verse": 5,
+            "word_raw": "زَوْجَانِ",
+            "plain_text_raw": "زَوْجَانِ",
+            "root_token_raw": "/زوج/",
+            "norm": "زوجان",
+            "match": "text",
+            "site_meaning_bn": "দুটি করে জোড়া।",
+            "site_arabic": "زَوْجَانِ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -534,6 +1182,64 @@
         "current_ayah_focus": "উভয়ের মধ্যে রয়েছে সর্বপ্রকার ফলমূল সুষম জোড়ায় জোড়ায়।",
         "next_ayah_link": "উনিশতমবার উভয় জাতির প্রতি নেয়ামতের স্মরণ।",
         "source": "তাফসীর তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68774,
+          "word_order_in_verse": 1,
+          "word_raw": "فِيهِمَا",
+          "plain_text_raw": "فِيهِمَا",
+          "root_token_raw": "/في/",
+          "norm": "فيهما",
+          "match": "text",
+          "site_meaning_bn": "উভয়ের মধ্যে রয়েছে",
+          "site_arabic": "فِيهِمَا"
+        },
+        {
+          "word_id": 68775,
+          "word_order_in_verse": 2,
+          "word_raw": "مِنْ",
+          "plain_text_raw": "مِن",
+          "root_token_raw": "/مِن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 68776,
+          "word_order_in_verse": 3,
+          "word_raw": "كُلِّ",
+          "plain_text_raw": "كُلِّ",
+          "root_token_raw": "/كلل/",
+          "norm": "كل",
+          "match": "none"
+        },
+        {
+          "word_id": 68777,
+          "word_order_in_verse": 4,
+          "word_raw": "فَاكِهَةٍ",
+          "plain_text_raw": "فَٰكِهَةࣲ",
+          "root_token_raw": "/فكه/",
+          "norm": "فكههࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 68778,
+          "word_order_in_verse": 5,
+          "word_raw": "زَوْجَانِ",
+          "plain_text_raw": "زَوْجَانِ",
+          "root_token_raw": "/زوج/",
+          "norm": "زوجان",
+          "match": "text",
+          "site_meaning_bn": "দুটি করে জোড়া।",
+          "site_arabic": "زَوْجَانِ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 2,
+        "order": 0,
+        "none": 3,
+        "site_total": 3,
+        "bahouth_total": 5
       }
     },
     {
@@ -592,8 +1298,63 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৫৩:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 533,
+        "word_count": 4,
+        "letter_count": 19,
+        "verse_key": "55-53",
+        "text_raw": "فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-53",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 68779,
+            "word_order_in_verse": 1,
+            "word_raw": "فَبِأَيِّ",
+            "plain_text_raw": "فَبِأَيِّ",
+            "root_token_raw": "/أي/",
+            "norm": "فباي",
+            "match": "text",
+            "site_meaning_bn": "অতএব কোন্",
+            "site_arabic": "فَبِأَيِّ"
+          },
+          {
+            "word_id": 68780,
+            "word_order_in_verse": 2,
+            "word_raw": "آلَاءِ",
+            "plain_text_raw": "ءَالَآءِ",
+            "root_token_raw": "/ألي/",
+            "norm": "ءالآء",
+            "match": "order",
+            "site_meaning_bn": "নেয়ামতকে",
+            "site_arabic": "آلَاءِ"
+          },
+          {
+            "word_id": 68781,
+            "word_order_in_verse": 3,
+            "word_raw": "رَبِّكُمَا",
+            "plain_text_raw": "رَبِّكُمَا",
+            "root_token_raw": "/ربب/",
+            "norm": "ربكما",
+            "match": "text",
+            "site_meaning_bn": "তোমাদের রবের",
+            "site_arabic": "رَبِّكُمَا"
+          },
+          {
+            "word_id": 68782,
+            "word_order_in_verse": 4,
+            "word_raw": "تُكَذِّبَانِ",
+            "plain_text_raw": "تُكَذِّبَانِ",
+            "root_token_raw": "/كذب/",
+            "norm": "تكذبان",
+            "match": "text",
+            "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+            "site_arabic": "تُكَذِّبَانِ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -616,6 +1377,59 @@
         "current_ayah_focus": "অতএব হে মানব ও জ্বিন! তোমরা তোমাদের রবের কোন্ কোন্ নেয়ামতকে অস্বীকার করবে?",
         "next_ayah_link": "পরবর্তী অনন্য নেয়ামত বা মহাজাগতিক সত্যের বিবরণ।",
         "source": "তাফসীর তাবারী, ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68779,
+          "word_order_in_verse": 1,
+          "word_raw": "فَبِأَيِّ",
+          "plain_text_raw": "فَبِأَيِّ",
+          "root_token_raw": "/أي/",
+          "norm": "فباي",
+          "match": "text",
+          "site_meaning_bn": "অতএব কোন্",
+          "site_arabic": "فَبِأَيِّ"
+        },
+        {
+          "word_id": 68780,
+          "word_order_in_verse": 2,
+          "word_raw": "آلَاءِ",
+          "plain_text_raw": "ءَالَآءِ",
+          "root_token_raw": "/ألي/",
+          "norm": "ءالآء",
+          "match": "order",
+          "site_meaning_bn": "নেয়ামতকে",
+          "site_arabic": "آلَاءِ"
+        },
+        {
+          "word_id": 68781,
+          "word_order_in_verse": 3,
+          "word_raw": "رَبِّكُمَا",
+          "plain_text_raw": "رَبِّكُمَا",
+          "root_token_raw": "/ربب/",
+          "norm": "ربكما",
+          "match": "text",
+          "site_meaning_bn": "তোমাদের রবের",
+          "site_arabic": "رَبِّكُمَا"
+        },
+        {
+          "word_id": 68782,
+          "word_order_in_verse": 4,
+          "word_raw": "تُكَذِّبَانِ",
+          "plain_text_raw": "تُكَذِّبَانِ",
+          "root_token_raw": "/كذب/",
+          "norm": "تكذبان",
+          "match": "text",
+          "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+          "site_arabic": "تُكَذِّبَانِ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 3,
+        "order": 1,
+        "none": 0,
+        "site_total": 4,
+        "bahouth_total": 4
       }
     },
     {
@@ -734,8 +1548,100 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৫৪:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 533,
+        "word_count": 9,
+        "letter_count": 41,
+        "verse_key": "55-54",
+        "text_raw": "مُتَّكِئِينَ عَلَى فُرُشٍ بَطَائِنُهَا مِنْ إِسْتَبْرَقٍ وَجَنَى الْجَنَّتَيْنِ دَانٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-54",
+        "word_count": 9,
+        "words": [
+          {
+            "word_id": 68783,
+            "word_order_in_verse": 1,
+            "word_raw": "مُتَّكِئِينَ",
+            "plain_text_raw": "مُتَّكِـِٔينَ",
+            "root_token_raw": "/وكأ/",
+            "norm": "متكٔين",
+            "match": "none"
+          },
+          {
+            "word_id": 68784,
+            "word_order_in_verse": 2,
+            "word_raw": "عَلَى",
+            "plain_text_raw": "عَلَىٰ",
+            "root_token_raw": "/على/",
+            "norm": "علي",
+            "match": "none"
+          },
+          {
+            "word_id": 68785,
+            "word_order_in_verse": 3,
+            "word_raw": "فُرُشٍ",
+            "plain_text_raw": "فُرُشِۭ",
+            "root_token_raw": "/فرش/",
+            "norm": "فرشۭ",
+            "match": "none"
+          },
+          {
+            "word_id": 68786,
+            "word_order_in_verse": 4,
+            "word_raw": "بَطَائِنُهَا",
+            "plain_text_raw": "بَطَآئِنُهَا",
+            "root_token_raw": "/بطن/",
+            "norm": "بطآئنها",
+            "match": "none"
+          },
+          {
+            "word_id": 68787,
+            "word_order_in_verse": 5,
+            "word_raw": "مِنْ",
+            "plain_text_raw": "مِنْ",
+            "root_token_raw": "/مِن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 68788,
+            "word_order_in_verse": 6,
+            "word_raw": "إِسْتَبْرَقٍ",
+            "plain_text_raw": "إِسْتَبْرَقࣲۚ",
+            "root_token_raw": "/إستبرق/",
+            "norm": "استبرقࣲۚ",
+            "match": "none"
+          },
+          {
+            "word_id": 68789,
+            "word_order_in_verse": 7,
+            "word_raw": "وَجَنَى",
+            "plain_text_raw": "وَجَنَى",
+            "root_token_raw": "/جني/",
+            "norm": "وجني",
+            "match": "none"
+          },
+          {
+            "word_id": 68790,
+            "word_order_in_verse": 8,
+            "word_raw": "الْجَنَّتَيْنِ",
+            "plain_text_raw": "ٱلْجَنَّتَيْنِ",
+            "root_token_raw": "/جنن/",
+            "norm": "الجنتين",
+            "match": "none"
+          },
+          {
+            "word_id": 68791,
+            "word_order_in_verse": 9,
+            "word_raw": "دَانٍ",
+            "plain_text_raw": "دَانࣲ",
+            "root_token_raw": "/دنو/",
+            "norm": "دانࣲ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -779,6 +1685,96 @@
         "current_ayah_focus": "পুরু রেশমের আবরণে সুসজ্জিত বিছানায় হেলান দিয়ে বসা এবং হাতের কাছে পাকা ফলমূল ঝুলন্ত থাকা।",
         "next_ayah_link": "বিশতমবার উভয় জাতির প্রতি নেয়ামতের স্মরণ।",
         "source": "তাফসীর ইবনে আশূর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68783,
+          "word_order_in_verse": 1,
+          "word_raw": "مُتَّكِئِينَ",
+          "plain_text_raw": "مُتَّكِـِٔينَ",
+          "root_token_raw": "/وكأ/",
+          "norm": "متكٔين",
+          "match": "none"
+        },
+        {
+          "word_id": 68784,
+          "word_order_in_verse": 2,
+          "word_raw": "عَلَى",
+          "plain_text_raw": "عَلَىٰ",
+          "root_token_raw": "/على/",
+          "norm": "علي",
+          "match": "none"
+        },
+        {
+          "word_id": 68785,
+          "word_order_in_verse": 3,
+          "word_raw": "فُرُشٍ",
+          "plain_text_raw": "فُرُشِۭ",
+          "root_token_raw": "/فرش/",
+          "norm": "فرشۭ",
+          "match": "none"
+        },
+        {
+          "word_id": 68786,
+          "word_order_in_verse": 4,
+          "word_raw": "بَطَائِنُهَا",
+          "plain_text_raw": "بَطَآئِنُهَا",
+          "root_token_raw": "/بطن/",
+          "norm": "بطآئنها",
+          "match": "none"
+        },
+        {
+          "word_id": 68787,
+          "word_order_in_verse": 5,
+          "word_raw": "مِنْ",
+          "plain_text_raw": "مِنْ",
+          "root_token_raw": "/مِن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 68788,
+          "word_order_in_verse": 6,
+          "word_raw": "إِسْتَبْرَقٍ",
+          "plain_text_raw": "إِسْتَبْرَقࣲۚ",
+          "root_token_raw": "/إستبرق/",
+          "norm": "استبرقࣲۚ",
+          "match": "none"
+        },
+        {
+          "word_id": 68789,
+          "word_order_in_verse": 7,
+          "word_raw": "وَجَنَى",
+          "plain_text_raw": "وَجَنَى",
+          "root_token_raw": "/جني/",
+          "norm": "وجني",
+          "match": "none"
+        },
+        {
+          "word_id": 68790,
+          "word_order_in_verse": 8,
+          "word_raw": "الْجَنَّتَيْنِ",
+          "plain_text_raw": "ٱلْجَنَّتَيْنِ",
+          "root_token_raw": "/جنن/",
+          "norm": "الجنتين",
+          "match": "none"
+        },
+        {
+          "word_id": 68791,
+          "word_order_in_verse": 9,
+          "word_raw": "دَانٍ",
+          "plain_text_raw": "دَانࣲ",
+          "root_token_raw": "/دنو/",
+          "norm": "دانࣲ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 9,
+        "site_total": 6,
+        "bahouth_total": 9
       }
     },
     {
@@ -837,8 +1833,63 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৫৫:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 533,
+        "word_count": 4,
+        "letter_count": 19,
+        "verse_key": "55-55",
+        "text_raw": "فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-55",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 68792,
+            "word_order_in_verse": 1,
+            "word_raw": "فَبِأَيِّ",
+            "plain_text_raw": "فَبِأَيِّ",
+            "root_token_raw": "/أي/",
+            "norm": "فباي",
+            "match": "text",
+            "site_meaning_bn": "অতএব কোন্",
+            "site_arabic": "فَبِأَيِّ"
+          },
+          {
+            "word_id": 68793,
+            "word_order_in_verse": 2,
+            "word_raw": "آلَاءِ",
+            "plain_text_raw": "ءَالَآءِ",
+            "root_token_raw": "/ألي/",
+            "norm": "ءالآء",
+            "match": "order",
+            "site_meaning_bn": "নেয়ামতকে",
+            "site_arabic": "آلَاءِ"
+          },
+          {
+            "word_id": 68794,
+            "word_order_in_verse": 3,
+            "word_raw": "رَبِّكُمَا",
+            "plain_text_raw": "رَبِّكُمَا",
+            "root_token_raw": "/ربب/",
+            "norm": "ربكما",
+            "match": "text",
+            "site_meaning_bn": "তোমাদের রবের",
+            "site_arabic": "رَبِّكُمَا"
+          },
+          {
+            "word_id": 68795,
+            "word_order_in_verse": 4,
+            "word_raw": "تُكَذِّبَانِ",
+            "plain_text_raw": "تُكَذِّبَانِ",
+            "root_token_raw": "/كذب/",
+            "norm": "تكذبان",
+            "match": "text",
+            "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+            "site_arabic": "تُكَذِّبَانِ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -861,6 +1912,59 @@
         "current_ayah_focus": "অতএব হে মানব ও জ্বিন! তোমরা তোমাদের রবের কোন্ কোন্ নেয়ামতকে অস্বীকার করবে?",
         "next_ayah_link": "পরবর্তী অনন্য নেয়ামত বা মহাজাগতিক সত্যের বিবরণ।",
         "source": "তাফসীর তাবারী, ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68792,
+          "word_order_in_verse": 1,
+          "word_raw": "فَبِأَيِّ",
+          "plain_text_raw": "فَبِأَيِّ",
+          "root_token_raw": "/أي/",
+          "norm": "فباي",
+          "match": "text",
+          "site_meaning_bn": "অতএব কোন্",
+          "site_arabic": "فَبِأَيِّ"
+        },
+        {
+          "word_id": 68793,
+          "word_order_in_verse": 2,
+          "word_raw": "آلَاءِ",
+          "plain_text_raw": "ءَالَآءِ",
+          "root_token_raw": "/ألي/",
+          "norm": "ءالآء",
+          "match": "order",
+          "site_meaning_bn": "নেয়ামতকে",
+          "site_arabic": "آلَاءِ"
+        },
+        {
+          "word_id": 68794,
+          "word_order_in_verse": 3,
+          "word_raw": "رَبِّكُمَا",
+          "plain_text_raw": "رَبِّكُمَا",
+          "root_token_raw": "/ربب/",
+          "norm": "ربكما",
+          "match": "text",
+          "site_meaning_bn": "তোমাদের রবের",
+          "site_arabic": "رَبِّكُمَا"
+        },
+        {
+          "word_id": 68795,
+          "word_order_in_verse": 4,
+          "word_raw": "تُكَذِّبَانِ",
+          "plain_text_raw": "تُكَذِّبَانِ",
+          "root_token_raw": "/كذب/",
+          "norm": "تكذبان",
+          "match": "text",
+          "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+          "site_arabic": "تُكَذِّبَانِ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 3,
+        "order": 1,
+        "none": 0,
+        "site_total": 4,
+        "bahouth_total": 4
       }
     },
     {
@@ -949,8 +2053,104 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৫৬:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 533,
+        "word_count": 9,
+        "letter_count": 37,
+        "verse_key": "55-56",
+        "text_raw": "فِيهِنَّ قَاصِرَاتُ الطَّرْفِ لَمْ يَطْمِثْهُنَّ إِنْسٌ قَبْلَهُمْ وَلَا جَانٌّ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-56",
+        "word_count": 9,
+        "words": [
+          {
+            "word_id": 68796,
+            "word_order_in_verse": 1,
+            "word_raw": "فِيهِنَّ",
+            "plain_text_raw": "فِيهِنَّ",
+            "root_token_raw": "/في/",
+            "norm": "فيهن",
+            "match": "text",
+            "site_meaning_bn": "সেথায় থাকবে",
+            "site_arabic": "فِيهِنَّ"
+          },
+          {
+            "word_id": 68797,
+            "word_order_in_verse": 2,
+            "word_raw": "قَاصِرَاتُ",
+            "plain_text_raw": "قَٰصِرَٰتُ",
+            "root_token_raw": "/قصر/",
+            "norm": "قصرت",
+            "match": "none"
+          },
+          {
+            "word_id": 68798,
+            "word_order_in_verse": 3,
+            "word_raw": "الطَّرْفِ",
+            "plain_text_raw": "ٱلطَّرْفِ",
+            "root_token_raw": "/طرف/",
+            "norm": "الطرف",
+            "match": "none"
+          },
+          {
+            "word_id": 68799,
+            "word_order_in_verse": 4,
+            "word_raw": "لَمْ",
+            "plain_text_raw": "لَمْ",
+            "root_token_raw": "/لم/",
+            "norm": "لم",
+            "match": "none"
+          },
+          {
+            "word_id": 68800,
+            "word_order_in_verse": 5,
+            "word_raw": "يَطْمِثْهُنَّ",
+            "plain_text_raw": "يَطْمِثْهُنَّ",
+            "root_token_raw": "/طمث/",
+            "norm": "يطمثهن",
+            "match": "none"
+          },
+          {
+            "word_id": 68801,
+            "word_order_in_verse": 6,
+            "word_raw": "إِنْسٌ",
+            "plain_text_raw": "إِنسࣱ",
+            "root_token_raw": "/أنس/",
+            "norm": "انسࣱ",
+            "match": "none"
+          },
+          {
+            "word_id": 68802,
+            "word_order_in_verse": 7,
+            "word_raw": "قَبْلَهُمْ",
+            "plain_text_raw": "قَبْلَهُمْ",
+            "root_token_raw": "/قبل/",
+            "norm": "قبلهم",
+            "match": "text",
+            "site_meaning_bn": "তাদের পূর্বে",
+            "site_arabic": "قَبْلَهُمْ"
+          },
+          {
+            "word_id": 68803,
+            "word_order_in_verse": 8,
+            "word_raw": "وَلَا",
+            "plain_text_raw": "وَلَا",
+            "root_token_raw": "/لا/",
+            "norm": "ولا",
+            "match": "none"
+          },
+          {
+            "word_id": 68804,
+            "word_order_in_verse": 9,
+            "word_raw": "جَانٌّ",
+            "plain_text_raw": "جَآنࣱّ",
+            "root_token_raw": "/جنن/",
+            "norm": "جآنࣱ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -987,6 +2187,100 @@
         "current_ayah_focus": "সেখানে থাকবে লাজুক আনতনয়না হূরগণ, যাদের ইতিপূর্বে কোনো মানুষ বা জ্বিন স্পর্শ করেনি।",
         "next_ayah_link": "একুশতমবার উভয় জাতির প্রতি নেয়ামতের স্মরণ।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68796,
+          "word_order_in_verse": 1,
+          "word_raw": "فِيهِنَّ",
+          "plain_text_raw": "فِيهِنَّ",
+          "root_token_raw": "/في/",
+          "norm": "فيهن",
+          "match": "text",
+          "site_meaning_bn": "সেথায় থাকবে",
+          "site_arabic": "فِيهِنَّ"
+        },
+        {
+          "word_id": 68797,
+          "word_order_in_verse": 2,
+          "word_raw": "قَاصِرَاتُ",
+          "plain_text_raw": "قَٰصِرَٰتُ",
+          "root_token_raw": "/قصر/",
+          "norm": "قصرت",
+          "match": "none"
+        },
+        {
+          "word_id": 68798,
+          "word_order_in_verse": 3,
+          "word_raw": "الطَّرْفِ",
+          "plain_text_raw": "ٱلطَّرْفِ",
+          "root_token_raw": "/طرف/",
+          "norm": "الطرف",
+          "match": "none"
+        },
+        {
+          "word_id": 68799,
+          "word_order_in_verse": 4,
+          "word_raw": "لَمْ",
+          "plain_text_raw": "لَمْ",
+          "root_token_raw": "/لم/",
+          "norm": "لم",
+          "match": "none"
+        },
+        {
+          "word_id": 68800,
+          "word_order_in_verse": 5,
+          "word_raw": "يَطْمِثْهُنَّ",
+          "plain_text_raw": "يَطْمِثْهُنَّ",
+          "root_token_raw": "/طمث/",
+          "norm": "يطمثهن",
+          "match": "none"
+        },
+        {
+          "word_id": 68801,
+          "word_order_in_verse": 6,
+          "word_raw": "إِنْسٌ",
+          "plain_text_raw": "إِنسࣱ",
+          "root_token_raw": "/أنس/",
+          "norm": "انسࣱ",
+          "match": "none"
+        },
+        {
+          "word_id": 68802,
+          "word_order_in_verse": 7,
+          "word_raw": "قَبْلَهُمْ",
+          "plain_text_raw": "قَبْلَهُمْ",
+          "root_token_raw": "/قبل/",
+          "norm": "قبلهم",
+          "match": "text",
+          "site_meaning_bn": "তাদের পূর্বে",
+          "site_arabic": "قَبْلَهُمْ"
+        },
+        {
+          "word_id": 68803,
+          "word_order_in_verse": 8,
+          "word_raw": "وَلَا",
+          "plain_text_raw": "وَلَا",
+          "root_token_raw": "/لا/",
+          "norm": "ولا",
+          "match": "none"
+        },
+        {
+          "word_id": 68804,
+          "word_order_in_verse": 9,
+          "word_raw": "جَانٌّ",
+          "plain_text_raw": "جَآنࣱّ",
+          "root_token_raw": "/جنن/",
+          "norm": "جآنࣱ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 2,
+        "order": 0,
+        "none": 7,
+        "site_total": 6,
+        "bahouth_total": 9
       }
     },
     {
@@ -1045,8 +2339,63 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৫৭:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 533,
+        "word_count": 4,
+        "letter_count": 19,
+        "verse_key": "55-57",
+        "text_raw": "فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-57",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 68805,
+            "word_order_in_verse": 1,
+            "word_raw": "فَبِأَيِّ",
+            "plain_text_raw": "فَبِأَيِّ",
+            "root_token_raw": "/أي/",
+            "norm": "فباي",
+            "match": "text",
+            "site_meaning_bn": "অতএব কোন্",
+            "site_arabic": "فَبِأَيِّ"
+          },
+          {
+            "word_id": 68806,
+            "word_order_in_verse": 2,
+            "word_raw": "آلَاءِ",
+            "plain_text_raw": "ءَالَآءِ",
+            "root_token_raw": "/ألي/",
+            "norm": "ءالآء",
+            "match": "order",
+            "site_meaning_bn": "নেয়ামতকে",
+            "site_arabic": "آلَاءِ"
+          },
+          {
+            "word_id": 68807,
+            "word_order_in_verse": 3,
+            "word_raw": "رَبِّكُمَا",
+            "plain_text_raw": "رَبِّكُمَا",
+            "root_token_raw": "/ربب/",
+            "norm": "ربكما",
+            "match": "text",
+            "site_meaning_bn": "তোমাদের রবের",
+            "site_arabic": "رَبِّكُمَا"
+          },
+          {
+            "word_id": 68808,
+            "word_order_in_verse": 4,
+            "word_raw": "تُكَذِّبَانِ",
+            "plain_text_raw": "تُكَذِّبَانِ",
+            "root_token_raw": "/كذب/",
+            "norm": "تكذبان",
+            "match": "text",
+            "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+            "site_arabic": "تُكَذِّبَانِ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1069,6 +2418,59 @@
         "current_ayah_focus": "অতএব হে মানব ও জ্বিন! তোমরা তোমাদের রবের কোন্ কোন্ নেয়ামতকে অস্বীকার করবে?",
         "next_ayah_link": "পরবর্তী অনন্য নেয়ামত বা মহাজাগতিক সত্যের বিবরণ।",
         "source": "তাফসীর তাবারী, ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68805,
+          "word_order_in_verse": 1,
+          "word_raw": "فَبِأَيِّ",
+          "plain_text_raw": "فَبِأَيِّ",
+          "root_token_raw": "/أي/",
+          "norm": "فباي",
+          "match": "text",
+          "site_meaning_bn": "অতএব কোন্",
+          "site_arabic": "فَبِأَيِّ"
+        },
+        {
+          "word_id": 68806,
+          "word_order_in_verse": 2,
+          "word_raw": "آلَاءِ",
+          "plain_text_raw": "ءَالَآءِ",
+          "root_token_raw": "/ألي/",
+          "norm": "ءالآء",
+          "match": "order",
+          "site_meaning_bn": "নেয়ামতকে",
+          "site_arabic": "آلَاءِ"
+        },
+        {
+          "word_id": 68807,
+          "word_order_in_verse": 3,
+          "word_raw": "رَبِّكُمَا",
+          "plain_text_raw": "رَبِّكُمَا",
+          "root_token_raw": "/ربب/",
+          "norm": "ربكما",
+          "match": "text",
+          "site_meaning_bn": "তোমাদের রবের",
+          "site_arabic": "رَبِّكُمَا"
+        },
+        {
+          "word_id": 68808,
+          "word_order_in_verse": 4,
+          "word_raw": "تُكَذِّبَانِ",
+          "plain_text_raw": "تُكَذِّبَانِ",
+          "root_token_raw": "/كذب/",
+          "norm": "تكذبان",
+          "match": "text",
+          "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+          "site_arabic": "تُكَذِّبَانِ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 3,
+        "order": 1,
+        "none": 0,
+        "site_total": 4,
+        "bahouth_total": 4
       }
     },
     {
@@ -1115,8 +2517,52 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৫৮:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 533,
+        "word_count": 3,
+        "letter_count": 20,
+        "verse_key": "55-58",
+        "text_raw": "كَأَنَّهُنَّ الْيَاقُوتُ وَالْمَرْجَانُ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-58",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 68809,
+            "word_order_in_verse": 1,
+            "word_raw": "كَأَنَّهُنَّ",
+            "plain_text_raw": "كَأَنَّهُنَّ",
+            "root_token_raw": "/كأنّ/",
+            "norm": "كانهن",
+            "match": "text",
+            "site_meaning_bn": "তারা যেন",
+            "site_arabic": "كَأَنَّهُنَّ"
+          },
+          {
+            "word_id": 68810,
+            "word_order_in_verse": 2,
+            "word_raw": "الْيَاقُوتُ",
+            "plain_text_raw": "ٱلْيَاقُوتُ",
+            "root_token_raw": "/ياقوت/",
+            "norm": "الياقوت",
+            "match": "text",
+            "site_meaning_bn": "পদ্মরাগমণি",
+            "site_arabic": "الْيَاقُوتُ"
+          },
+          {
+            "word_id": 68811,
+            "word_order_in_verse": 3,
+            "word_raw": "وَالْمَرْجَانُ",
+            "plain_text_raw": "وَٱلْمَرْجَانُ",
+            "root_token_raw": "/مرج/",
+            "norm": "والمرجان",
+            "match": "text",
+            "site_meaning_bn": "ও প্রবাল।",
+            "site_arabic": "وَالْمَرْجَانُ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1132,6 +2578,48 @@
         "current_ayah_focus": "তারা শুভ্রতা ও সৌন্দর্যে যেন অমূল্য পদ্মরাগমণি ও রক্তিম প্রবাল।",
         "next_ayah_link": "বাইশতমবার উভয় জাতির প্রতি নেয়ামতের স্মরণ।",
         "source": "তাফসীর কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68809,
+          "word_order_in_verse": 1,
+          "word_raw": "كَأَنَّهُنَّ",
+          "plain_text_raw": "كَأَنَّهُنَّ",
+          "root_token_raw": "/كأنّ/",
+          "norm": "كانهن",
+          "match": "text",
+          "site_meaning_bn": "তারা যেন",
+          "site_arabic": "كَأَنَّهُنَّ"
+        },
+        {
+          "word_id": 68810,
+          "word_order_in_verse": 2,
+          "word_raw": "الْيَاقُوتُ",
+          "plain_text_raw": "ٱلْيَاقُوتُ",
+          "root_token_raw": "/ياقوت/",
+          "norm": "الياقوت",
+          "match": "text",
+          "site_meaning_bn": "পদ্মরাগমণি",
+          "site_arabic": "الْيَاقُوتُ"
+        },
+        {
+          "word_id": 68811,
+          "word_order_in_verse": 3,
+          "word_raw": "وَالْمَرْجَانُ",
+          "plain_text_raw": "وَٱلْمَرْجَانُ",
+          "root_token_raw": "/مرج/",
+          "norm": "والمرجان",
+          "match": "text",
+          "site_meaning_bn": "ও প্রবাল।",
+          "site_arabic": "وَالْمَرْجَانُ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 3,
+        "order": 0,
+        "none": 0,
+        "site_total": 3,
+        "bahouth_total": 3
       }
     },
     {
@@ -1190,8 +2678,63 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৫৯:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 533,
+        "word_count": 4,
+        "letter_count": 19,
+        "verse_key": "55-59",
+        "text_raw": "فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-59",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 68812,
+            "word_order_in_verse": 1,
+            "word_raw": "فَبِأَيِّ",
+            "plain_text_raw": "فَبِأَيِّ",
+            "root_token_raw": "/أي/",
+            "norm": "فباي",
+            "match": "text",
+            "site_meaning_bn": "অতএব কোন্",
+            "site_arabic": "فَبِأَيِّ"
+          },
+          {
+            "word_id": 68813,
+            "word_order_in_verse": 2,
+            "word_raw": "آلَاءِ",
+            "plain_text_raw": "ءَالَآءِ",
+            "root_token_raw": "/ألي/",
+            "norm": "ءالآء",
+            "match": "order",
+            "site_meaning_bn": "নেয়ামতকে",
+            "site_arabic": "آلَاءِ"
+          },
+          {
+            "word_id": 68814,
+            "word_order_in_verse": 3,
+            "word_raw": "رَبِّكُمَا",
+            "plain_text_raw": "رَبِّكُمَا",
+            "root_token_raw": "/ربب/",
+            "norm": "ربكما",
+            "match": "text",
+            "site_meaning_bn": "তোমাদের রবের",
+            "site_arabic": "رَبِّكُمَا"
+          },
+          {
+            "word_id": 68815,
+            "word_order_in_verse": 4,
+            "word_raw": "تُكَذِّبَانِ",
+            "plain_text_raw": "تُكَذِّبَانِ",
+            "root_token_raw": "/كذب/",
+            "norm": "تكذبان",
+            "match": "text",
+            "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+            "site_arabic": "تُكَذِّبَانِ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1214,6 +2757,59 @@
         "current_ayah_focus": "অতএব হে মানব ও জ্বিন! তোমরা তোমাদের রবের কোন্ কোন্ নেয়ামতকে অস্বীকার করবে?",
         "next_ayah_link": "পরবর্তী অনন্য নেয়ামত বা মহাজাগতিক সত্যের বিবরণ।",
         "source": "তাফসীর তাবারী, ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68812,
+          "word_order_in_verse": 1,
+          "word_raw": "فَبِأَيِّ",
+          "plain_text_raw": "فَبِأَيِّ",
+          "root_token_raw": "/أي/",
+          "norm": "فباي",
+          "match": "text",
+          "site_meaning_bn": "অতএব কোন্",
+          "site_arabic": "فَبِأَيِّ"
+        },
+        {
+          "word_id": 68813,
+          "word_order_in_verse": 2,
+          "word_raw": "آلَاءِ",
+          "plain_text_raw": "ءَالَآءِ",
+          "root_token_raw": "/ألي/",
+          "norm": "ءالآء",
+          "match": "order",
+          "site_meaning_bn": "নেয়ামতকে",
+          "site_arabic": "آلَاءِ"
+        },
+        {
+          "word_id": 68814,
+          "word_order_in_verse": 3,
+          "word_raw": "رَبِّكُمَا",
+          "plain_text_raw": "رَبِّكُمَا",
+          "root_token_raw": "/ربب/",
+          "norm": "ربكما",
+          "match": "text",
+          "site_meaning_bn": "তোমাদের রবের",
+          "site_arabic": "رَبِّكُمَا"
+        },
+        {
+          "word_id": 68815,
+          "word_order_in_verse": 4,
+          "word_raw": "تُكَذِّبَانِ",
+          "plain_text_raw": "تُكَذِّبَانِ",
+          "root_token_raw": "/كذب/",
+          "norm": "تكذبان",
+          "match": "text",
+          "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+          "site_arabic": "تُكَذِّبَانِ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 3,
+        "order": 1,
+        "none": 0,
+        "site_total": 4,
+        "bahouth_total": 4
       }
     },
     {
@@ -1302,8 +2898,64 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৬০:\n**হাদীস তাখরীজ:** সুনানে তিরমিযী ও ইবনে কাসীর: রাসূলুল্লাহ ﷺ বলেন: তোমরা কি জানো তোমাদের রব কী বলেছেন? তিনি বলেছেন: 'যে ব্যক্তিকে আমি দুনিয়ায় তৌহিদের নেয়ামত দিয়ে ধন্য করেছি, তার জন্য পরকালে জান্নাত ছাড়া আর কী বিনিময় হতে পারে?'",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 533,
+        "word_count": 5,
+        "letter_count": 23,
+        "verse_key": "55-60",
+        "text_raw": "هَلْ جَزَاءُ الْإِحْسَانِ إِلَّا الْإِحْسَانُ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-60",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 68816,
+            "word_order_in_verse": 1,
+            "word_raw": "هَلْ",
+            "plain_text_raw": "هَلْ",
+            "root_token_raw": "/هل/",
+            "norm": "هل",
+            "match": "none"
+          },
+          {
+            "word_id": 68817,
+            "word_order_in_verse": 2,
+            "word_raw": "جَزَاءُ",
+            "plain_text_raw": "جَزَآءُ",
+            "root_token_raw": "/جزي/",
+            "norm": "جزآء",
+            "match": "none"
+          },
+          {
+            "word_id": 68818,
+            "word_order_in_verse": 3,
+            "word_raw": "الْإِحْسَانِ",
+            "plain_text_raw": "ٱلْإِحْسَٰنِ",
+            "root_token_raw": "/حسن/",
+            "norm": "الاحسن",
+            "match": "none"
+          },
+          {
+            "word_id": 68819,
+            "word_order_in_verse": 4,
+            "word_raw": "إِلَّا",
+            "plain_text_raw": "إِلَّا",
+            "root_token_raw": "/إلا/",
+            "norm": "الا",
+            "match": "none"
+          },
+          {
+            "word_id": 68820,
+            "word_order_in_verse": 5,
+            "word_raw": "الْإِحْسَانُ",
+            "plain_text_raw": "ٱلْإِحْسَٰنُ",
+            "root_token_raw": "/حسن/",
+            "norm": "الاحسن",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1333,6 +2985,60 @@
         "current_ayah_focus": "সৎকাজের প্রতিদান কি জান্নাত ও ইহসানের উত্তম পুরস্কার ছাড়া আর কিছু হতে পারে?",
         "next_ayah_link": "তেইশতমবার উভয় জাতির প্রতি নেয়ামতের স্মরণ।",
         "source": "তাফসীর তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68816,
+          "word_order_in_verse": 1,
+          "word_raw": "هَلْ",
+          "plain_text_raw": "هَلْ",
+          "root_token_raw": "/هل/",
+          "norm": "هل",
+          "match": "none"
+        },
+        {
+          "word_id": 68817,
+          "word_order_in_verse": 2,
+          "word_raw": "جَزَاءُ",
+          "plain_text_raw": "جَزَآءُ",
+          "root_token_raw": "/جزي/",
+          "norm": "جزآء",
+          "match": "none"
+        },
+        {
+          "word_id": 68818,
+          "word_order_in_verse": 3,
+          "word_raw": "الْإِحْسَانِ",
+          "plain_text_raw": "ٱلْإِحْسَٰنِ",
+          "root_token_raw": "/حسن/",
+          "norm": "الاحسن",
+          "match": "none"
+        },
+        {
+          "word_id": 68819,
+          "word_order_in_verse": 4,
+          "word_raw": "إِلَّا",
+          "plain_text_raw": "إِلَّا",
+          "root_token_raw": "/إلا/",
+          "norm": "الا",
+          "match": "none"
+        },
+        {
+          "word_id": 68820,
+          "word_order_in_verse": 5,
+          "word_raw": "الْإِحْسَانُ",
+          "plain_text_raw": "ٱلْإِحْسَٰنُ",
+          "root_token_raw": "/حسن/",
+          "norm": "الاحسن",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 3,
+        "bahouth_total": 5
       }
     },
     {
@@ -1391,8 +3097,63 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৬১:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 533,
+        "word_count": 4,
+        "letter_count": 19,
+        "verse_key": "55-61",
+        "text_raw": "فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-61",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 68821,
+            "word_order_in_verse": 1,
+            "word_raw": "فَبِأَيِّ",
+            "plain_text_raw": "فَبِأَيِّ",
+            "root_token_raw": "/أي/",
+            "norm": "فباي",
+            "match": "text",
+            "site_meaning_bn": "অতএব কোন্",
+            "site_arabic": "فَبِأَيِّ"
+          },
+          {
+            "word_id": 68822,
+            "word_order_in_verse": 2,
+            "word_raw": "آلَاءِ",
+            "plain_text_raw": "ءَالَآءِ",
+            "root_token_raw": "/ألي/",
+            "norm": "ءالآء",
+            "match": "order",
+            "site_meaning_bn": "নেয়ামতকে",
+            "site_arabic": "آلَاءِ"
+          },
+          {
+            "word_id": 68823,
+            "word_order_in_verse": 3,
+            "word_raw": "رَبِّكُمَا",
+            "plain_text_raw": "رَبِّكُمَا",
+            "root_token_raw": "/ربب/",
+            "norm": "ربكما",
+            "match": "text",
+            "site_meaning_bn": "তোমাদের রবের",
+            "site_arabic": "رَبِّكُمَا"
+          },
+          {
+            "word_id": 68824,
+            "word_order_in_verse": 4,
+            "word_raw": "تُكَذِّبَانِ",
+            "plain_text_raw": "تُكَذِّبَانِ",
+            "root_token_raw": "/كذب/",
+            "norm": "تكذبان",
+            "match": "text",
+            "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+            "site_arabic": "تُكَذِّبَانِ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1415,6 +3176,59 @@
         "current_ayah_focus": "অতএব হে মানব ও জ্বিন! তোমরা তোমাদের রবের কোন্ কোন্ নেয়ামতকে অস্বীকার করবে?",
         "next_ayah_link": "পরবর্তী অনন্য নেয়ামত বা মহাজাগতিক সত্যের বিবরণ।",
         "source": "তাফসীর তাবারী, ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68821,
+          "word_order_in_verse": 1,
+          "word_raw": "فَبِأَيِّ",
+          "plain_text_raw": "فَبِأَيِّ",
+          "root_token_raw": "/أي/",
+          "norm": "فباي",
+          "match": "text",
+          "site_meaning_bn": "অতএব কোন্",
+          "site_arabic": "فَبِأَيِّ"
+        },
+        {
+          "word_id": 68822,
+          "word_order_in_verse": 2,
+          "word_raw": "آلَاءِ",
+          "plain_text_raw": "ءَالَآءِ",
+          "root_token_raw": "/ألي/",
+          "norm": "ءالآء",
+          "match": "order",
+          "site_meaning_bn": "নেয়ামতকে",
+          "site_arabic": "آلَاءِ"
+        },
+        {
+          "word_id": 68823,
+          "word_order_in_verse": 3,
+          "word_raw": "رَبِّكُمَا",
+          "plain_text_raw": "رَبِّكُمَا",
+          "root_token_raw": "/ربب/",
+          "norm": "ربكما",
+          "match": "text",
+          "site_meaning_bn": "তোমাদের রবের",
+          "site_arabic": "رَبِّكُمَا"
+        },
+        {
+          "word_id": 68824,
+          "word_order_in_verse": 4,
+          "word_raw": "تُكَذِّبَانِ",
+          "plain_text_raw": "تُكَذِّبَانِ",
+          "root_token_raw": "/كذب/",
+          "norm": "تكذبان",
+          "match": "text",
+          "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+          "site_arabic": "تُكَذِّبَانِ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 3,
+        "order": 1,
+        "none": 0,
+        "site_total": 4,
+        "bahouth_total": 4
       }
     },
     {
@@ -1450,8 +3264,48 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৬২:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 533,
+        "word_count": 3,
+        "letter_count": 14,
+        "verse_key": "55-62",
+        "text_raw": "وَمِنْ دُونِهِمَا جَنَّتَانِ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-62",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 68825,
+            "word_order_in_verse": 1,
+            "word_raw": "وَمِنْ",
+            "plain_text_raw": "وَمِن",
+            "root_token_raw": "/مِن/",
+            "norm": "ومن",
+            "match": "none"
+          },
+          {
+            "word_id": 68826,
+            "word_order_in_verse": 2,
+            "word_raw": "دُونِهِمَا",
+            "plain_text_raw": "دُونِهِمَا",
+            "root_token_raw": "/دون/",
+            "norm": "دونهما",
+            "match": "none"
+          },
+          {
+            "word_id": 68827,
+            "word_order_in_verse": 3,
+            "word_raw": "جَنَّتَانِ",
+            "plain_text_raw": "جَنَّتَانِ",
+            "root_token_raw": "/جنن/",
+            "norm": "جنتان",
+            "match": "text",
+            "site_meaning_bn": "আরও দুটি জান্নাত।",
+            "site_arabic": "جَنَّتَانِ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": null,
       "munasabat": {
@@ -1459,6 +3313,44 @@
         "current_ayah_focus": "সেই দুটি উদ্যান ছাড়াও রয়েছে আরও দুটি অপরূপ জান্নাত।",
         "next_ayah_link": "চব্বিশতমবার উভয় জাতির প্রতি নেয়ামতের স্মরণ।",
         "source": "তাফসীর ইবনে আশূর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68825,
+          "word_order_in_verse": 1,
+          "word_raw": "وَمِنْ",
+          "plain_text_raw": "وَمِن",
+          "root_token_raw": "/مِن/",
+          "norm": "ومن",
+          "match": "none"
+        },
+        {
+          "word_id": 68826,
+          "word_order_in_verse": 2,
+          "word_raw": "دُونِهِمَا",
+          "plain_text_raw": "دُونِهِمَا",
+          "root_token_raw": "/دون/",
+          "norm": "دونهما",
+          "match": "none"
+        },
+        {
+          "word_id": 68827,
+          "word_order_in_verse": 3,
+          "word_raw": "جَنَّتَانِ",
+          "plain_text_raw": "جَنَّتَانِ",
+          "root_token_raw": "/جنن/",
+          "norm": "جنتان",
+          "match": "text",
+          "site_meaning_bn": "আরও দুটি জান্নাত।",
+          "site_arabic": "جَنَّتَانِ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 0,
+        "none": 2,
+        "site_total": 2,
+        "bahouth_total": 3
       }
     },
     {
@@ -1517,8 +3409,63 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৬৩:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 533,
+        "word_count": 4,
+        "letter_count": 19,
+        "verse_key": "55-63",
+        "text_raw": "فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-63",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 68828,
+            "word_order_in_verse": 1,
+            "word_raw": "فَبِأَيِّ",
+            "plain_text_raw": "فَبِأَيِّ",
+            "root_token_raw": "/أي/",
+            "norm": "فباي",
+            "match": "text",
+            "site_meaning_bn": "অতএব কোন্",
+            "site_arabic": "فَبِأَيِّ"
+          },
+          {
+            "word_id": 68829,
+            "word_order_in_verse": 2,
+            "word_raw": "آلَاءِ",
+            "plain_text_raw": "ءَالَآءِ",
+            "root_token_raw": "/ألي/",
+            "norm": "ءالآء",
+            "match": "order",
+            "site_meaning_bn": "নেয়ামতকে",
+            "site_arabic": "آلَاءِ"
+          },
+          {
+            "word_id": 68830,
+            "word_order_in_verse": 3,
+            "word_raw": "رَبِّكُمَا",
+            "plain_text_raw": "رَبِّكُمَا",
+            "root_token_raw": "/ربب/",
+            "norm": "ربكما",
+            "match": "text",
+            "site_meaning_bn": "তোমাদের রবের",
+            "site_arabic": "رَبِّكُمَا"
+          },
+          {
+            "word_id": 68831,
+            "word_order_in_verse": 4,
+            "word_raw": "تُكَذِّبَانِ",
+            "plain_text_raw": "تُكَذِّبَانِ",
+            "root_token_raw": "/كذب/",
+            "norm": "تكذبان",
+            "match": "text",
+            "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+            "site_arabic": "تُكَذِّبَانِ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1541,6 +3488,59 @@
         "current_ayah_focus": "অতএব হে মানব ও জ্বিন! তোমরা তোমাদের রবের কোন্ কোন্ নেয়ামতকে অস্বীকার করবে?",
         "next_ayah_link": "পরবর্তী অনন্য নেয়ামত বা মহাজাগতিক সত্যের বিবরণ।",
         "source": "তাফসীর তাবারী, ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68828,
+          "word_order_in_verse": 1,
+          "word_raw": "فَبِأَيِّ",
+          "plain_text_raw": "فَبِأَيِّ",
+          "root_token_raw": "/أي/",
+          "norm": "فباي",
+          "match": "text",
+          "site_meaning_bn": "অতএব কোন্",
+          "site_arabic": "فَبِأَيِّ"
+        },
+        {
+          "word_id": 68829,
+          "word_order_in_verse": 2,
+          "word_raw": "آلَاءِ",
+          "plain_text_raw": "ءَالَآءِ",
+          "root_token_raw": "/ألي/",
+          "norm": "ءالآء",
+          "match": "order",
+          "site_meaning_bn": "নেয়ামতকে",
+          "site_arabic": "آلَاءِ"
+        },
+        {
+          "word_id": 68830,
+          "word_order_in_verse": 3,
+          "word_raw": "رَبِّكُمَا",
+          "plain_text_raw": "رَبِّكُمَا",
+          "root_token_raw": "/ربب/",
+          "norm": "ربكما",
+          "match": "text",
+          "site_meaning_bn": "তোমাদের রবের",
+          "site_arabic": "رَبِّكُمَا"
+        },
+        {
+          "word_id": 68831,
+          "word_order_in_verse": 4,
+          "word_raw": "تُكَذِّبَانِ",
+          "plain_text_raw": "تُكَذِّبَانِ",
+          "root_token_raw": "/كذب/",
+          "norm": "تكذبان",
+          "match": "text",
+          "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+          "site_arabic": "تُكَذِّبَانِ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 3,
+        "order": 1,
+        "none": 0,
+        "site_total": 4,
+        "bahouth_total": 4
       }
     },
     {
@@ -1568,8 +3568,30 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৬৪:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 533,
+        "word_count": 1,
+        "letter_count": 8,
+        "verse_key": "55-64",
+        "text_raw": "مُدْهَامَّتَانِ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-64",
+        "word_count": 1,
+        "words": [
+          {
+            "word_id": 68832,
+            "word_order_in_verse": 1,
+            "word_raw": "مُدْهَامَّتَانِ",
+            "plain_text_raw": "مُدْهَآمَّتَانِ",
+            "root_token_raw": "/دهم/",
+            "norm": "مدهآمتان",
+            "match": "order",
+            "site_meaning_bn": "যা ঘন শ্যামল ও চিরসবুজ।",
+            "site_arabic": "مُدْهَامَّتَانِ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": null,
       "munasabat": {
@@ -1577,6 +3599,26 @@
         "current_ayah_focus": "গাঢ় শ্যামল সবুজ রঙে আচ্ছাদিত সুরম্য জান্নাত।",
         "next_ayah_link": "পঁচিশতমবার উভয় জাতির প্রতি নেয়ামতের স্মরণ।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68832,
+          "word_order_in_verse": 1,
+          "word_raw": "مُدْهَامَّتَانِ",
+          "plain_text_raw": "مُدْهَآمَّتَانِ",
+          "root_token_raw": "/دهم/",
+          "norm": "مدهآمتان",
+          "match": "order",
+          "site_meaning_bn": "যা ঘন শ্যামল ও চিরসবুজ।",
+          "site_arabic": "مُدْهَامَّتَانِ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 1,
+        "none": 0,
+        "site_total": 1,
+        "bahouth_total": 1
       }
     },
     {
@@ -1635,8 +3677,63 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৬৫:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 533,
+        "word_count": 4,
+        "letter_count": 19,
+        "verse_key": "55-65",
+        "text_raw": "فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-65",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 68833,
+            "word_order_in_verse": 1,
+            "word_raw": "فَبِأَيِّ",
+            "plain_text_raw": "فَبِأَيِّ",
+            "root_token_raw": "/أي/",
+            "norm": "فباي",
+            "match": "text",
+            "site_meaning_bn": "অতএব কোন্",
+            "site_arabic": "فَبِأَيِّ"
+          },
+          {
+            "word_id": 68834,
+            "word_order_in_verse": 2,
+            "word_raw": "آلَاءِ",
+            "plain_text_raw": "ءَالَآءِ",
+            "root_token_raw": "/ألي/",
+            "norm": "ءالآء",
+            "match": "order",
+            "site_meaning_bn": "নেয়ামতকে",
+            "site_arabic": "آلَاءِ"
+          },
+          {
+            "word_id": 68835,
+            "word_order_in_verse": 3,
+            "word_raw": "رَبِّكُمَا",
+            "plain_text_raw": "رَبِّكُمَا",
+            "root_token_raw": "/ربب/",
+            "norm": "ربكما",
+            "match": "text",
+            "site_meaning_bn": "তোমাদের রবের",
+            "site_arabic": "رَبِّكُمَا"
+          },
+          {
+            "word_id": 68836,
+            "word_order_in_verse": 4,
+            "word_raw": "تُكَذِّبَانِ",
+            "plain_text_raw": "تُكَذِّبَانِ",
+            "root_token_raw": "/كذب/",
+            "norm": "تكذبان",
+            "match": "text",
+            "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+            "site_arabic": "تُكَذِّبَانِ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1659,6 +3756,59 @@
         "current_ayah_focus": "অতএব হে মানব ও জ্বিন! তোমরা তোমাদের রবের কোন্ কোন্ নেয়ামতকে অস্বীকার করবে?",
         "next_ayah_link": "পরবর্তী অনন্য নেয়ামত বা মহাজাগতিক সত্যের বিবরণ।",
         "source": "তাফসীর তাবারী, ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68833,
+          "word_order_in_verse": 1,
+          "word_raw": "فَبِأَيِّ",
+          "plain_text_raw": "فَبِأَيِّ",
+          "root_token_raw": "/أي/",
+          "norm": "فباي",
+          "match": "text",
+          "site_meaning_bn": "অতএব কোন্",
+          "site_arabic": "فَبِأَيِّ"
+        },
+        {
+          "word_id": 68834,
+          "word_order_in_verse": 2,
+          "word_raw": "آلَاءِ",
+          "plain_text_raw": "ءَالَآءِ",
+          "root_token_raw": "/ألي/",
+          "norm": "ءالآء",
+          "match": "order",
+          "site_meaning_bn": "নেয়ামতকে",
+          "site_arabic": "آلَاءِ"
+        },
+        {
+          "word_id": 68835,
+          "word_order_in_verse": 3,
+          "word_raw": "رَبِّكُمَا",
+          "plain_text_raw": "رَبِّكُمَا",
+          "root_token_raw": "/ربب/",
+          "norm": "ربكما",
+          "match": "text",
+          "site_meaning_bn": "তোমাদের রবের",
+          "site_arabic": "رَبِّكُمَا"
+        },
+        {
+          "word_id": 68836,
+          "word_order_in_verse": 4,
+          "word_raw": "تُكَذِّبَانِ",
+          "plain_text_raw": "تُكَذِّبَانِ",
+          "root_token_raw": "/كذب/",
+          "norm": "تكذبان",
+          "match": "text",
+          "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+          "site_arabic": "تُكَذِّبَانِ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 3,
+        "order": 1,
+        "none": 0,
+        "site_total": 4,
+        "bahouth_total": 4
       }
     },
     {
@@ -1711,8 +3861,52 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৬৬:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 533,
+        "word_count": 3,
+        "letter_count": 17,
+        "verse_key": "55-66",
+        "text_raw": "فِيهِمَا عَيْنَانِ نَضَّاخَتَانِ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-66",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 68837,
+            "word_order_in_verse": 1,
+            "word_raw": "فِيهِمَا",
+            "plain_text_raw": "فِيهِمَا",
+            "root_token_raw": "/في/",
+            "norm": "فيهما",
+            "match": "text",
+            "site_meaning_bn": "উভয়ের মধ্যে রয়েছে",
+            "site_arabic": "فِيهِمَا"
+          },
+          {
+            "word_id": 68838,
+            "word_order_in_verse": 2,
+            "word_raw": "عَيْنَانِ",
+            "plain_text_raw": "عَيْنَانِ",
+            "root_token_raw": "/عين/",
+            "norm": "عينان",
+            "match": "text",
+            "site_meaning_bn": "দুটি প্রস্রবণ",
+            "site_arabic": "عَيْنَانِ"
+          },
+          {
+            "word_id": 68839,
+            "word_order_in_verse": 3,
+            "word_raw": "نَضَّاخَتَانِ",
+            "plain_text_raw": "نَضَّاخَتَانِ",
+            "root_token_raw": "/نضخ/",
+            "norm": "نضاختان",
+            "match": "text",
+            "site_meaning_bn": "যা সর্বদা উদ্বেলিত।",
+            "site_arabic": "نَضَّاخَتَانِ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1735,6 +3929,48 @@
         "current_ayah_focus": "উভয়ের মধ্যে রয়েছে সজোরে উদ্বেলিত দুটি ঝর্ণাধারা।",
         "next_ayah_link": "ছাব্বিশতমবার উভয় জাতির প্রতি নেয়ামতের স্মরণ।",
         "source": "তাফসীর কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68837,
+          "word_order_in_verse": 1,
+          "word_raw": "فِيهِمَا",
+          "plain_text_raw": "فِيهِمَا",
+          "root_token_raw": "/في/",
+          "norm": "فيهما",
+          "match": "text",
+          "site_meaning_bn": "উভয়ের মধ্যে রয়েছে",
+          "site_arabic": "فِيهِمَا"
+        },
+        {
+          "word_id": 68838,
+          "word_order_in_verse": 2,
+          "word_raw": "عَيْنَانِ",
+          "plain_text_raw": "عَيْنَانِ",
+          "root_token_raw": "/عين/",
+          "norm": "عينان",
+          "match": "text",
+          "site_meaning_bn": "দুটি প্রস্রবণ",
+          "site_arabic": "عَيْنَانِ"
+        },
+        {
+          "word_id": 68839,
+          "word_order_in_verse": 3,
+          "word_raw": "نَضَّاخَتَانِ",
+          "plain_text_raw": "نَضَّاخَتَانِ",
+          "root_token_raw": "/نضخ/",
+          "norm": "نضاختان",
+          "match": "text",
+          "site_meaning_bn": "যা সর্বদা উদ্বেলিত।",
+          "site_arabic": "نَضَّاخَتَانِ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 3,
+        "order": 0,
+        "none": 0,
+        "site_total": 3,
+        "bahouth_total": 3
       }
     },
     {
@@ -1793,8 +4029,63 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৬৭:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 533,
+        "word_count": 4,
+        "letter_count": 19,
+        "verse_key": "55-67",
+        "text_raw": "فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-67",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 68840,
+            "word_order_in_verse": 1,
+            "word_raw": "فَبِأَيِّ",
+            "plain_text_raw": "فَبِأَيِّ",
+            "root_token_raw": "/أي/",
+            "norm": "فباي",
+            "match": "text",
+            "site_meaning_bn": "অতএব কোন্",
+            "site_arabic": "فَبِأَيِّ"
+          },
+          {
+            "word_id": 68841,
+            "word_order_in_verse": 2,
+            "word_raw": "آلَاءِ",
+            "plain_text_raw": "ءَالَآءِ",
+            "root_token_raw": "/ألي/",
+            "norm": "ءالآء",
+            "match": "order",
+            "site_meaning_bn": "নেয়ামতকে",
+            "site_arabic": "آلَاءِ"
+          },
+          {
+            "word_id": 68842,
+            "word_order_in_verse": 3,
+            "word_raw": "رَبِّكُمَا",
+            "plain_text_raw": "رَبِّكُمَا",
+            "root_token_raw": "/ربب/",
+            "norm": "ربكما",
+            "match": "text",
+            "site_meaning_bn": "তোমাদের রবের",
+            "site_arabic": "رَبِّكُمَا"
+          },
+          {
+            "word_id": 68843,
+            "word_order_in_verse": 4,
+            "word_raw": "تُكَذِّبَانِ",
+            "plain_text_raw": "تُكَذِّبَانِ",
+            "root_token_raw": "/كذب/",
+            "norm": "تكذبان",
+            "match": "text",
+            "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+            "site_arabic": "تُكَذِّبَانِ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1817,6 +4108,59 @@
         "current_ayah_focus": "অতএব হে মানব ও জ্বিন! তোমরা তোমাদের রবের কোন্ কোন্ নেয়ামতকে অস্বীকার করবে?",
         "next_ayah_link": "পরবর্তী অনন্য নেয়ামত বা মহাজাগতিক সত্যের বিবরণ।",
         "source": "তাফসীর তাবারী, ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68840,
+          "word_order_in_verse": 1,
+          "word_raw": "فَبِأَيِّ",
+          "plain_text_raw": "فَبِأَيِّ",
+          "root_token_raw": "/أي/",
+          "norm": "فباي",
+          "match": "text",
+          "site_meaning_bn": "অতএব কোন্",
+          "site_arabic": "فَبِأَيِّ"
+        },
+        {
+          "word_id": 68841,
+          "word_order_in_verse": 2,
+          "word_raw": "آلَاءِ",
+          "plain_text_raw": "ءَالَآءِ",
+          "root_token_raw": "/ألي/",
+          "norm": "ءالآء",
+          "match": "order",
+          "site_meaning_bn": "নেয়ামতকে",
+          "site_arabic": "آلَاءِ"
+        },
+        {
+          "word_id": 68842,
+          "word_order_in_verse": 3,
+          "word_raw": "رَبِّكُمَا",
+          "plain_text_raw": "رَبِّكُمَا",
+          "root_token_raw": "/ربب/",
+          "norm": "ربكما",
+          "match": "text",
+          "site_meaning_bn": "তোমাদের রবের",
+          "site_arabic": "رَبِّكُمَا"
+        },
+        {
+          "word_id": 68843,
+          "word_order_in_verse": 4,
+          "word_raw": "تُكَذِّبَانِ",
+          "plain_text_raw": "تُكَذِّبَانِ",
+          "root_token_raw": "/كذب/",
+          "norm": "تكذبان",
+          "match": "text",
+          "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+          "site_arabic": "تُكَذِّبَانِ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 3,
+        "order": 1,
+        "none": 0,
+        "site_total": 4,
+        "bahouth_total": 4
       }
     },
     {
@@ -1893,8 +4237,63 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৬৮:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 533,
+        "word_count": 4,
+        "letter_count": 19,
+        "verse_key": "55-68",
+        "text_raw": "فِيهِمَا فَاكِهَةٌ وَنَخْلٌ وَرُمَّانٌ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-68",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 68844,
+            "word_order_in_verse": 1,
+            "word_raw": "فِيهِمَا",
+            "plain_text_raw": "فِيهِمَا",
+            "root_token_raw": "/في/",
+            "norm": "فيهما",
+            "match": "text",
+            "site_meaning_bn": "উভয়ের মধ্যে রয়েছে",
+            "site_arabic": "فِيهِمَا"
+          },
+          {
+            "word_id": 68845,
+            "word_order_in_verse": 2,
+            "word_raw": "فَاكِهَةٌ",
+            "plain_text_raw": "فَٰكِهَةࣱ",
+            "root_token_raw": "/فكه/",
+            "norm": "فكههࣱ",
+            "match": "order",
+            "site_meaning_bn": "ফলমূল",
+            "site_arabic": "فَاكِهَةٌ"
+          },
+          {
+            "word_id": 68846,
+            "word_order_in_verse": 3,
+            "word_raw": "وَنَخْلٌ",
+            "plain_text_raw": "وَنَخْلࣱ",
+            "root_token_raw": "/نخل/",
+            "norm": "ونخلࣱ",
+            "match": "order",
+            "site_meaning_bn": "ও খেজুর গাছ",
+            "site_arabic": "وَنَخْلٌ"
+          },
+          {
+            "word_id": 68847,
+            "word_order_in_verse": 4,
+            "word_raw": "وَرُمَّانٌ",
+            "plain_text_raw": "وَرُمَّانࣱ",
+            "root_token_raw": "/رمن/",
+            "norm": "ورمانࣱ",
+            "match": "order",
+            "site_meaning_bn": "এবং ডালিম।",
+            "site_arabic": "وَرُمَّانٌ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1931,6 +4330,59 @@
         "current_ayah_focus": "উভয়ের মধ্যে রয়েছে ফলমূল, সুস্বাদু খেজুর ও ডালিমের সমাহার।",
         "next_ayah_link": "সাতাশতমবার উভয় জাতির প্রতি নেয়ামতের স্মরণ।",
         "source": "তাফসীর তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68844,
+          "word_order_in_verse": 1,
+          "word_raw": "فِيهِمَا",
+          "plain_text_raw": "فِيهِمَا",
+          "root_token_raw": "/في/",
+          "norm": "فيهما",
+          "match": "text",
+          "site_meaning_bn": "উভয়ের মধ্যে রয়েছে",
+          "site_arabic": "فِيهِمَا"
+        },
+        {
+          "word_id": 68845,
+          "word_order_in_verse": 2,
+          "word_raw": "فَاكِهَةٌ",
+          "plain_text_raw": "فَٰكِهَةࣱ",
+          "root_token_raw": "/فكه/",
+          "norm": "فكههࣱ",
+          "match": "order",
+          "site_meaning_bn": "ফলমূল",
+          "site_arabic": "فَاكِهَةٌ"
+        },
+        {
+          "word_id": 68846,
+          "word_order_in_verse": 3,
+          "word_raw": "وَنَخْلٌ",
+          "plain_text_raw": "وَنَخْلࣱ",
+          "root_token_raw": "/نخل/",
+          "norm": "ونخلࣱ",
+          "match": "order",
+          "site_meaning_bn": "ও খেজুর গাছ",
+          "site_arabic": "وَنَخْلٌ"
+        },
+        {
+          "word_id": 68847,
+          "word_order_in_verse": 4,
+          "word_raw": "وَرُمَّانٌ",
+          "plain_text_raw": "وَرُمَّانࣱ",
+          "root_token_raw": "/رمن/",
+          "norm": "ورمانࣱ",
+          "match": "order",
+          "site_meaning_bn": "এবং ডালিম।",
+          "site_arabic": "وَرُمَّانٌ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 3,
+        "none": 0,
+        "site_total": 4,
+        "bahouth_total": 4
       }
     },
     {
@@ -1989,8 +4441,63 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৬৯:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 533,
+        "word_count": 4,
+        "letter_count": 19,
+        "verse_key": "55-69",
+        "text_raw": "فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-69",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 68848,
+            "word_order_in_verse": 1,
+            "word_raw": "فَبِأَيِّ",
+            "plain_text_raw": "فَبِأَيِّ",
+            "root_token_raw": "/أي/",
+            "norm": "فباي",
+            "match": "text",
+            "site_meaning_bn": "অতএব কোন্",
+            "site_arabic": "فَبِأَيِّ"
+          },
+          {
+            "word_id": 68849,
+            "word_order_in_verse": 2,
+            "word_raw": "آلَاءِ",
+            "plain_text_raw": "ءَالَآءِ",
+            "root_token_raw": "/ألي/",
+            "norm": "ءالآء",
+            "match": "order",
+            "site_meaning_bn": "নেয়ামতকে",
+            "site_arabic": "آلَاءِ"
+          },
+          {
+            "word_id": 68850,
+            "word_order_in_verse": 3,
+            "word_raw": "رَبِّكُمَا",
+            "plain_text_raw": "رَبِّكُمَا",
+            "root_token_raw": "/ربب/",
+            "norm": "ربكما",
+            "match": "text",
+            "site_meaning_bn": "তোমাদের রবের",
+            "site_arabic": "رَبِّكُمَا"
+          },
+          {
+            "word_id": 68851,
+            "word_order_in_verse": 4,
+            "word_raw": "تُكَذِّبَانِ",
+            "plain_text_raw": "تُكَذِّبَانِ",
+            "root_token_raw": "/كذب/",
+            "norm": "تكذبان",
+            "match": "text",
+            "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+            "site_arabic": "تُكَذِّبَانِ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2013,6 +4520,59 @@
         "current_ayah_focus": "অতএব হে মানব ও জ্বিন! তোমরা তোমাদের রবের কোন্ কোন্ নেয়ামতকে অস্বীকার করবে?",
         "next_ayah_link": "পরবর্তী অনন্য নেয়ামত বা মহাজাগতিক সত্যের বিবরণ।",
         "source": "তাফসীর তাবারী, ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68848,
+          "word_order_in_verse": 1,
+          "word_raw": "فَبِأَيِّ",
+          "plain_text_raw": "فَبِأَيِّ",
+          "root_token_raw": "/أي/",
+          "norm": "فباي",
+          "match": "text",
+          "site_meaning_bn": "অতএব কোন্",
+          "site_arabic": "فَبِأَيِّ"
+        },
+        {
+          "word_id": 68849,
+          "word_order_in_verse": 2,
+          "word_raw": "آلَاءِ",
+          "plain_text_raw": "ءَالَآءِ",
+          "root_token_raw": "/ألي/",
+          "norm": "ءالآء",
+          "match": "order",
+          "site_meaning_bn": "নেয়ামতকে",
+          "site_arabic": "آلَاءِ"
+        },
+        {
+          "word_id": 68850,
+          "word_order_in_verse": 3,
+          "word_raw": "رَبِّكُمَا",
+          "plain_text_raw": "رَبِّكُمَا",
+          "root_token_raw": "/ربب/",
+          "norm": "ربكما",
+          "match": "text",
+          "site_meaning_bn": "তোমাদের রবের",
+          "site_arabic": "رَبِّكُمَا"
+        },
+        {
+          "word_id": 68851,
+          "word_order_in_verse": 4,
+          "word_raw": "تُكَذِّبَانِ",
+          "plain_text_raw": "تُكَذِّبَانِ",
+          "root_token_raw": "/كذب/",
+          "norm": "تكذبان",
+          "match": "text",
+          "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+          "site_arabic": "تُكَذِّبَانِ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 3,
+        "order": 1,
+        "none": 0,
+        "site_total": 4,
+        "bahouth_total": 4
       }
     },
     {
@@ -2065,8 +4625,52 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৭০:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 534,
+        "word_count": 3,
+        "letter_count": 13,
+        "verse_key": "55-70",
+        "text_raw": "فِيهِنَّ خَيْرَاتٌ حِسَانٌ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-70",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 68852,
+            "word_order_in_verse": 1,
+            "word_raw": "فِيهِنَّ",
+            "plain_text_raw": "فِيهِنَّ",
+            "root_token_raw": "/في/",
+            "norm": "فيهن",
+            "match": "text",
+            "site_meaning_bn": "সেথায় থাকবে",
+            "site_arabic": "فِيهِنَّ"
+          },
+          {
+            "word_id": 68853,
+            "word_order_in_verse": 2,
+            "word_raw": "خَيْرَاتٌ",
+            "plain_text_raw": "خَيْرَٰتٌ",
+            "root_token_raw": "/خير/",
+            "norm": "خيرت",
+            "match": "order",
+            "site_meaning_bn": "সৎস্বভাবা কল্যাণময়ী",
+            "site_arabic": "خَيْرَاتٌ"
+          },
+          {
+            "word_id": 68854,
+            "word_order_in_verse": 3,
+            "word_raw": "حِسَانٌ",
+            "plain_text_raw": "حِسَانࣱ",
+            "root_token_raw": "/حسن/",
+            "norm": "حسانࣱ",
+            "match": "order",
+            "site_meaning_bn": "রূপসী নারীগণ।",
+            "site_arabic": "حِسَانٌ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2089,6 +4693,48 @@
         "current_ayah_focus": "সেখানে থাকবে সচ্চরিত্রা রূপসী ও কল্যাণময়ী রমণীগণ।",
         "next_ayah_link": "আঠাশতমবার উভয় জাতির প্রতি নেয়ামতের স্মরণ।",
         "source": "তাফসীর ইবনে আশূর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68852,
+          "word_order_in_verse": 1,
+          "word_raw": "فِيهِنَّ",
+          "plain_text_raw": "فِيهِنَّ",
+          "root_token_raw": "/في/",
+          "norm": "فيهن",
+          "match": "text",
+          "site_meaning_bn": "সেথায় থাকবে",
+          "site_arabic": "فِيهِنَّ"
+        },
+        {
+          "word_id": 68853,
+          "word_order_in_verse": 2,
+          "word_raw": "خَيْرَاتٌ",
+          "plain_text_raw": "خَيْرَٰتٌ",
+          "root_token_raw": "/خير/",
+          "norm": "خيرت",
+          "match": "order",
+          "site_meaning_bn": "সৎস্বভাবা কল্যাণময়ী",
+          "site_arabic": "خَيْرَاتٌ"
+        },
+        {
+          "word_id": 68854,
+          "word_order_in_verse": 3,
+          "word_raw": "حِسَانٌ",
+          "plain_text_raw": "حِسَانࣱ",
+          "root_token_raw": "/حسن/",
+          "norm": "حسانࣱ",
+          "match": "order",
+          "site_meaning_bn": "রূপসী নারীগণ।",
+          "site_arabic": "حِسَانٌ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 2,
+        "none": 0,
+        "site_total": 3,
+        "bahouth_total": 3
       }
     },
     {
@@ -2147,8 +4793,63 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৭১:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 534,
+        "word_count": 4,
+        "letter_count": 19,
+        "verse_key": "55-71",
+        "text_raw": "فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-71",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 68855,
+            "word_order_in_verse": 1,
+            "word_raw": "فَبِأَيِّ",
+            "plain_text_raw": "فَبِأَيِّ",
+            "root_token_raw": "/أي/",
+            "norm": "فباي",
+            "match": "text",
+            "site_meaning_bn": "অতএব কোন্",
+            "site_arabic": "فَبِأَيِّ"
+          },
+          {
+            "word_id": 68856,
+            "word_order_in_verse": 2,
+            "word_raw": "آلَاءِ",
+            "plain_text_raw": "ءَالَآءِ",
+            "root_token_raw": "/ألي/",
+            "norm": "ءالآء",
+            "match": "order",
+            "site_meaning_bn": "নেয়ামতকে",
+            "site_arabic": "آلَاءِ"
+          },
+          {
+            "word_id": 68857,
+            "word_order_in_verse": 3,
+            "word_raw": "رَبِّكُمَا",
+            "plain_text_raw": "رَبِّكُمَا",
+            "root_token_raw": "/ربب/",
+            "norm": "ربكما",
+            "match": "text",
+            "site_meaning_bn": "তোমাদের রবের",
+            "site_arabic": "رَبِّكُمَا"
+          },
+          {
+            "word_id": 68858,
+            "word_order_in_verse": 4,
+            "word_raw": "تُكَذِّبَانِ",
+            "plain_text_raw": "تُكَذِّبَانِ",
+            "root_token_raw": "/كذب/",
+            "norm": "تكذبان",
+            "match": "text",
+            "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+            "site_arabic": "تُكَذِّبَانِ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2171,6 +4872,59 @@
         "current_ayah_focus": "অতএব হে মানব ও জ্বিন! তোমরা তোমাদের রবের কোন্ কোন্ নেয়ামতকে অস্বীকার করবে?",
         "next_ayah_link": "পরবর্তী অনন্য নেয়ামত বা মহাজাগতিক সত্যের বিবরণ।",
         "source": "তাফসীর তাবারী, ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68855,
+          "word_order_in_verse": 1,
+          "word_raw": "فَبِأَيِّ",
+          "plain_text_raw": "فَبِأَيِّ",
+          "root_token_raw": "/أي/",
+          "norm": "فباي",
+          "match": "text",
+          "site_meaning_bn": "অতএব কোন্",
+          "site_arabic": "فَبِأَيِّ"
+        },
+        {
+          "word_id": 68856,
+          "word_order_in_verse": 2,
+          "word_raw": "آلَاءِ",
+          "plain_text_raw": "ءَالَآءِ",
+          "root_token_raw": "/ألي/",
+          "norm": "ءالآء",
+          "match": "order",
+          "site_meaning_bn": "নেয়ামতকে",
+          "site_arabic": "آلَاءِ"
+        },
+        {
+          "word_id": 68857,
+          "word_order_in_verse": 3,
+          "word_raw": "رَبِّكُمَا",
+          "plain_text_raw": "رَبِّكُمَا",
+          "root_token_raw": "/ربب/",
+          "norm": "ربكما",
+          "match": "text",
+          "site_meaning_bn": "তোমাদের রবের",
+          "site_arabic": "رَبِّكُمَا"
+        },
+        {
+          "word_id": 68858,
+          "word_order_in_verse": 4,
+          "word_raw": "تُكَذِّبَانِ",
+          "plain_text_raw": "تُكَذِّبَانِ",
+          "root_token_raw": "/كذب/",
+          "norm": "تكذبان",
+          "match": "text",
+          "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+          "site_arabic": "تُكَذِّبَانِ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 3,
+        "order": 1,
+        "none": 0,
+        "site_total": 4,
+        "bahouth_total": 4
       }
     },
     {
@@ -2198,8 +4952,55 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৭২:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 534,
+        "word_count": 4,
+        "letter_count": 18,
+        "verse_key": "55-72",
+        "text_raw": "حُورٌ مَقْصُورَاتٌ فِي الْخِيَامِ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-72",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 68859,
+            "word_order_in_verse": 1,
+            "word_raw": "حُورٌ",
+            "plain_text_raw": "حُورࣱ",
+            "root_token_raw": "/حور/",
+            "norm": "حورࣱ",
+            "match": "none"
+          },
+          {
+            "word_id": 68860,
+            "word_order_in_verse": 2,
+            "word_raw": "مَقْصُورَاتٌ",
+            "plain_text_raw": "مَّقْصُورَٰتࣱ",
+            "root_token_raw": "/قصر/",
+            "norm": "مقصورتࣱ",
+            "match": "none"
+          },
+          {
+            "word_id": 68861,
+            "word_order_in_verse": 3,
+            "word_raw": "فِي",
+            "plain_text_raw": "فِي",
+            "root_token_raw": "/في/",
+            "norm": "في",
+            "match": "none"
+          },
+          {
+            "word_id": 68862,
+            "word_order_in_verse": 4,
+            "word_raw": "الْخِيَامِ",
+            "plain_text_raw": "ٱلْخِيَامِ",
+            "root_token_raw": "/خيم/",
+            "norm": "الخيام",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": null,
       "munasabat": {
@@ -2207,6 +5008,51 @@
         "current_ayah_focus": "অনিন্দ্যসুন্দরী হূরগণ যারা সুরভিত তাঁবুতে সুরক্ষিত থাকবে।",
         "next_ayah_link": "ঊনত্রিশতমবার উভয় জাতির প্রতি নেয়ামতের স্মরণ।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68859,
+          "word_order_in_verse": 1,
+          "word_raw": "حُورٌ",
+          "plain_text_raw": "حُورࣱ",
+          "root_token_raw": "/حور/",
+          "norm": "حورࣱ",
+          "match": "none"
+        },
+        {
+          "word_id": 68860,
+          "word_order_in_verse": 2,
+          "word_raw": "مَقْصُورَاتٌ",
+          "plain_text_raw": "مَّقْصُورَٰتࣱ",
+          "root_token_raw": "/قصر/",
+          "norm": "مقصورتࣱ",
+          "match": "none"
+        },
+        {
+          "word_id": 68861,
+          "word_order_in_verse": 3,
+          "word_raw": "فِي",
+          "plain_text_raw": "فِي",
+          "root_token_raw": "/في/",
+          "norm": "في",
+          "match": "none"
+        },
+        {
+          "word_id": 68862,
+          "word_order_in_verse": 4,
+          "word_raw": "الْخِيَامِ",
+          "plain_text_raw": "ٱلْخِيَامِ",
+          "root_token_raw": "/خيم/",
+          "norm": "الخيام",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 3,
+        "bahouth_total": 4
       }
     },
     {
@@ -2265,8 +5111,63 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৭৩:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 534,
+        "word_count": 4,
+        "letter_count": 19,
+        "verse_key": "55-73",
+        "text_raw": "فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-73",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 68863,
+            "word_order_in_verse": 1,
+            "word_raw": "فَبِأَيِّ",
+            "plain_text_raw": "فَبِأَيِّ",
+            "root_token_raw": "/أي/",
+            "norm": "فباي",
+            "match": "text",
+            "site_meaning_bn": "অতএব কোন্",
+            "site_arabic": "فَبِأَيِّ"
+          },
+          {
+            "word_id": 68864,
+            "word_order_in_verse": 2,
+            "word_raw": "آلَاءِ",
+            "plain_text_raw": "ءَالَآءِ",
+            "root_token_raw": "/ألي/",
+            "norm": "ءالآء",
+            "match": "order",
+            "site_meaning_bn": "নেয়ামতকে",
+            "site_arabic": "آلَاءِ"
+          },
+          {
+            "word_id": 68865,
+            "word_order_in_verse": 3,
+            "word_raw": "رَبِّكُمَا",
+            "plain_text_raw": "رَبِّكُمَا",
+            "root_token_raw": "/ربب/",
+            "norm": "ربكما",
+            "match": "text",
+            "site_meaning_bn": "তোমাদের রবের",
+            "site_arabic": "رَبِّكُمَا"
+          },
+          {
+            "word_id": 68866,
+            "word_order_in_verse": 4,
+            "word_raw": "تُكَذِّبَانِ",
+            "plain_text_raw": "تُكَذِّبَانِ",
+            "root_token_raw": "/كذب/",
+            "norm": "تكذبان",
+            "match": "text",
+            "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+            "site_arabic": "تُكَذِّبَانِ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2289,6 +5190,59 @@
         "current_ayah_focus": "অতএব হে মানব ও জ্বিন! তোমরা তোমাদের রবের কোন্ কোন্ নেয়ামতকে অস্বীকার করবে?",
         "next_ayah_link": "পরবর্তী অনন্য নেয়ামত বা মহাজাগতিক সত্যের বিবরণ।",
         "source": "তাফসীর তাবারী, ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68863,
+          "word_order_in_verse": 1,
+          "word_raw": "فَبِأَيِّ",
+          "plain_text_raw": "فَبِأَيِّ",
+          "root_token_raw": "/أي/",
+          "norm": "فباي",
+          "match": "text",
+          "site_meaning_bn": "অতএব কোন্",
+          "site_arabic": "فَبِأَيِّ"
+        },
+        {
+          "word_id": 68864,
+          "word_order_in_verse": 2,
+          "word_raw": "آلَاءِ",
+          "plain_text_raw": "ءَالَآءِ",
+          "root_token_raw": "/ألي/",
+          "norm": "ءالآء",
+          "match": "order",
+          "site_meaning_bn": "নেয়ামতকে",
+          "site_arabic": "آلَاءِ"
+        },
+        {
+          "word_id": 68865,
+          "word_order_in_verse": 3,
+          "word_raw": "رَبِّكُمَا",
+          "plain_text_raw": "رَبِّكُمَا",
+          "root_token_raw": "/ربب/",
+          "norm": "ربكما",
+          "match": "text",
+          "site_meaning_bn": "তোমাদের রবের",
+          "site_arabic": "رَبِّكُمَا"
+        },
+        {
+          "word_id": 68866,
+          "word_order_in_verse": 4,
+          "word_raw": "تُكَذِّبَانِ",
+          "plain_text_raw": "تُكَذِّبَانِ",
+          "root_token_raw": "/كذب/",
+          "norm": "تكذبان",
+          "match": "text",
+          "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+          "site_arabic": "تُكَذِّبَانِ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 3,
+        "order": 1,
+        "none": 0,
+        "site_total": 4,
+        "bahouth_total": 4
       }
     },
     {
@@ -2353,8 +5307,75 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৭৪:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 534,
+        "word_count": 6,
+        "letter_count": 22,
+        "verse_key": "55-74",
+        "text_raw": "لَمْ يَطْمِثْهُنَّ إِنْسٌ قَبْلَهُمْ وَلَا جَانٌّ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-74",
+        "word_count": 6,
+        "words": [
+          {
+            "word_id": 68867,
+            "word_order_in_verse": 1,
+            "word_raw": "لَمْ",
+            "plain_text_raw": "لَمْ",
+            "root_token_raw": "/لم/",
+            "norm": "لم",
+            "match": "none"
+          },
+          {
+            "word_id": 68868,
+            "word_order_in_verse": 2,
+            "word_raw": "يَطْمِثْهُنَّ",
+            "plain_text_raw": "يَطْمِثْهُنَّ",
+            "root_token_raw": "/طمث/",
+            "norm": "يطمثهن",
+            "match": "none"
+          },
+          {
+            "word_id": 68869,
+            "word_order_in_verse": 3,
+            "word_raw": "إِنْسٌ",
+            "plain_text_raw": "إِنسࣱ",
+            "root_token_raw": "/أنس/",
+            "norm": "انسࣱ",
+            "match": "none"
+          },
+          {
+            "word_id": 68870,
+            "word_order_in_verse": 4,
+            "word_raw": "قَبْلَهُمْ",
+            "plain_text_raw": "قَبْلَهُمْ",
+            "root_token_raw": "/قبل/",
+            "norm": "قبلهم",
+            "match": "text",
+            "site_meaning_bn": "তাদের পূর্বে",
+            "site_arabic": "قَبْلَهُمْ"
+          },
+          {
+            "word_id": 68871,
+            "word_order_in_verse": 5,
+            "word_raw": "وَلَا",
+            "plain_text_raw": "وَلَا",
+            "root_token_raw": "/لا/",
+            "norm": "ولا",
+            "match": "none"
+          },
+          {
+            "word_id": 68872,
+            "word_order_in_verse": 6,
+            "word_raw": "جَانٌّ",
+            "plain_text_raw": "جَآنࣱّ",
+            "root_token_raw": "/جنن/",
+            "norm": "جآنࣱ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2377,6 +5398,71 @@
         "current_ayah_focus": "যাদের ইতিপূর্বে কোনো মানুষ বা জ্বিন স্পর্শ করেনি।",
         "next_ayah_link": "ত্রিশতমবার উভয় জাতির প্রতি নেয়ামতের স্মরণ।",
         "source": "তাফসীর কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68867,
+          "word_order_in_verse": 1,
+          "word_raw": "لَمْ",
+          "plain_text_raw": "لَمْ",
+          "root_token_raw": "/لم/",
+          "norm": "لم",
+          "match": "none"
+        },
+        {
+          "word_id": 68868,
+          "word_order_in_verse": 2,
+          "word_raw": "يَطْمِثْهُنَّ",
+          "plain_text_raw": "يَطْمِثْهُنَّ",
+          "root_token_raw": "/طمث/",
+          "norm": "يطمثهن",
+          "match": "none"
+        },
+        {
+          "word_id": 68869,
+          "word_order_in_verse": 3,
+          "word_raw": "إِنْسٌ",
+          "plain_text_raw": "إِنسࣱ",
+          "root_token_raw": "/أنس/",
+          "norm": "انسࣱ",
+          "match": "none"
+        },
+        {
+          "word_id": 68870,
+          "word_order_in_verse": 4,
+          "word_raw": "قَبْلَهُمْ",
+          "plain_text_raw": "قَبْلَهُمْ",
+          "root_token_raw": "/قبل/",
+          "norm": "قبلهم",
+          "match": "text",
+          "site_meaning_bn": "তাদের পূর্বে",
+          "site_arabic": "قَبْلَهُمْ"
+        },
+        {
+          "word_id": 68871,
+          "word_order_in_verse": 5,
+          "word_raw": "وَلَا",
+          "plain_text_raw": "وَلَا",
+          "root_token_raw": "/لا/",
+          "norm": "ولا",
+          "match": "none"
+        },
+        {
+          "word_id": 68872,
+          "word_order_in_verse": 6,
+          "word_raw": "جَانٌّ",
+          "plain_text_raw": "جَآنࣱّ",
+          "root_token_raw": "/جنن/",
+          "norm": "جآنࣱ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 0,
+        "none": 5,
+        "site_total": 4,
+        "bahouth_total": 6
       }
     },
     {
@@ -2435,8 +5521,63 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৭৫:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 534,
+        "word_count": 4,
+        "letter_count": 19,
+        "verse_key": "55-75",
+        "text_raw": "فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-75",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 68873,
+            "word_order_in_verse": 1,
+            "word_raw": "فَبِأَيِّ",
+            "plain_text_raw": "فَبِأَيِّ",
+            "root_token_raw": "/أي/",
+            "norm": "فباي",
+            "match": "text",
+            "site_meaning_bn": "অতএব কোন্",
+            "site_arabic": "فَبِأَيِّ"
+          },
+          {
+            "word_id": 68874,
+            "word_order_in_verse": 2,
+            "word_raw": "آلَاءِ",
+            "plain_text_raw": "ءَالَآءِ",
+            "root_token_raw": "/ألي/",
+            "norm": "ءالآء",
+            "match": "order",
+            "site_meaning_bn": "নেয়ামতকে",
+            "site_arabic": "آلَاءِ"
+          },
+          {
+            "word_id": 68875,
+            "word_order_in_verse": 3,
+            "word_raw": "رَبِّكُمَا",
+            "plain_text_raw": "رَبِّكُمَا",
+            "root_token_raw": "/ربب/",
+            "norm": "ربكما",
+            "match": "text",
+            "site_meaning_bn": "তোমাদের রবের",
+            "site_arabic": "رَبِّكُمَا"
+          },
+          {
+            "word_id": 68876,
+            "word_order_in_verse": 4,
+            "word_raw": "تُكَذِّبَانِ",
+            "plain_text_raw": "تُكَذِّبَانِ",
+            "root_token_raw": "/كذب/",
+            "norm": "تكذبان",
+            "match": "text",
+            "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+            "site_arabic": "تُكَذِّبَانِ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2459,6 +5600,59 @@
         "current_ayah_focus": "অতএব হে মানব ও জ্বিন! তোমরা তোমাদের রবের কোন্ কোন্ নেয়ামতকে অস্বীকার করবে?",
         "next_ayah_link": "পরবর্তী অনন্য নেয়ামত বা মহাজাগতিক সত্যের বিবরণ।",
         "source": "তাফসীর তাবারী, ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68873,
+          "word_order_in_verse": 1,
+          "word_raw": "فَبِأَيِّ",
+          "plain_text_raw": "فَبِأَيِّ",
+          "root_token_raw": "/أي/",
+          "norm": "فباي",
+          "match": "text",
+          "site_meaning_bn": "অতএব কোন্",
+          "site_arabic": "فَبِأَيِّ"
+        },
+        {
+          "word_id": 68874,
+          "word_order_in_verse": 2,
+          "word_raw": "آلَاءِ",
+          "plain_text_raw": "ءَالَآءِ",
+          "root_token_raw": "/ألي/",
+          "norm": "ءالآء",
+          "match": "order",
+          "site_meaning_bn": "নেয়ামতকে",
+          "site_arabic": "آلَاءِ"
+        },
+        {
+          "word_id": 68875,
+          "word_order_in_verse": 3,
+          "word_raw": "رَبِّكُمَا",
+          "plain_text_raw": "رَبِّكُمَا",
+          "root_token_raw": "/ربب/",
+          "norm": "ربكما",
+          "match": "text",
+          "site_meaning_bn": "তোমাদের রবের",
+          "site_arabic": "رَبِّكُمَا"
+        },
+        {
+          "word_id": 68876,
+          "word_order_in_verse": 4,
+          "word_raw": "تُكَذِّبَانِ",
+          "plain_text_raw": "تُكَذِّبَانِ",
+          "root_token_raw": "/كذب/",
+          "norm": "تكذبان",
+          "match": "text",
+          "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+          "site_arabic": "تُكَذِّبَانِ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 3,
+        "order": 1,
+        "none": 0,
+        "site_total": 4,
+        "bahouth_total": 4
       }
     },
     {
@@ -2531,12 +5725,79 @@
           "কিরাআতের পাঠভেদ ও নিয়ম (অবিকৃত মূল পাঠ)": "قرؤوا بالإدغام مع الغنة."
         }
       ],
-      "irab": "### আয়াত ৭৬: ﴿مُتَّكِئِينَ عَلَى رَفْرَفٍ خُضْرٍ وَعَبْقَرِيٍّ حِسَانٍ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।",
+      "irab": "### আয়াত ৭৬: \"مُتَّكِئِينَ عَلَى رَفْرَفٍ خُضْرٍ وَعَبْقَرِيٍّ حِسَانٍ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।",
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৭৬:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 534,
+        "word_count": 6,
+        "letter_count": 26,
+        "verse_key": "55-76",
+        "text_raw": "مُتَّكِئِينَ عَلَى رَفْرَفٍ خُضْرٍ وَعَبْقَرِيٍّ حِسَانٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-76",
+        "word_count": 6,
+        "words": [
+          {
+            "word_id": 68877,
+            "word_order_in_verse": 1,
+            "word_raw": "مُتَّكِئِينَ",
+            "plain_text_raw": "مُتَّكِـِٔينَ",
+            "root_token_raw": "/وكأ/",
+            "norm": "متكٔين",
+            "match": "none"
+          },
+          {
+            "word_id": 68878,
+            "word_order_in_verse": 2,
+            "word_raw": "عَلَى",
+            "plain_text_raw": "عَلَىٰ",
+            "root_token_raw": "/على/",
+            "norm": "علي",
+            "match": "none"
+          },
+          {
+            "word_id": 68879,
+            "word_order_in_verse": 3,
+            "word_raw": "رَفْرَفٍ",
+            "plain_text_raw": "رَفْرَفٍ",
+            "root_token_raw": "/رفرف/",
+            "norm": "رفرف",
+            "match": "none"
+          },
+          {
+            "word_id": 68880,
+            "word_order_in_verse": 4,
+            "word_raw": "خُضْرٍ",
+            "plain_text_raw": "خُضْرࣲ",
+            "root_token_raw": "/خضر/",
+            "norm": "خضرࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 68881,
+            "word_order_in_verse": 5,
+            "word_raw": "وَعَبْقَرِيٍّ",
+            "plain_text_raw": "وَعَبْقَرِيٍّ",
+            "root_token_raw": "/عبقر/",
+            "norm": "وعبقري",
+            "match": "text",
+            "site_meaning_bn": "এবং কারুকার্যময় বিছানায়",
+            "site_arabic": "وَعَبْقَرِيٍّ"
+          },
+          {
+            "word_id": 68882,
+            "word_order_in_verse": 6,
+            "word_raw": "حِسَانٍ",
+            "plain_text_raw": "حِسَانࣲ",
+            "root_token_raw": "/حسن/",
+            "norm": "حسانࣲ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2566,6 +5827,71 @@
         "current_ayah_focus": "তারা সবুজ গালিচায় এবং পরম সুন্দর কারুকার্যময় মসনদে হেলান দিয়ে বসবে।",
         "next_ayah_link": "একত্রিশতম ও চূড়ান্তবার উভয় জাতির প্রতি নেয়ামতের স্মরণ।",
         "source": "তাফসীর তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68877,
+          "word_order_in_verse": 1,
+          "word_raw": "مُتَّكِئِينَ",
+          "plain_text_raw": "مُتَّكِـِٔينَ",
+          "root_token_raw": "/وكأ/",
+          "norm": "متكٔين",
+          "match": "none"
+        },
+        {
+          "word_id": 68878,
+          "word_order_in_verse": 2,
+          "word_raw": "عَلَى",
+          "plain_text_raw": "عَلَىٰ",
+          "root_token_raw": "/على/",
+          "norm": "علي",
+          "match": "none"
+        },
+        {
+          "word_id": 68879,
+          "word_order_in_verse": 3,
+          "word_raw": "رَفْرَفٍ",
+          "plain_text_raw": "رَفْرَفٍ",
+          "root_token_raw": "/رفرف/",
+          "norm": "رفرف",
+          "match": "none"
+        },
+        {
+          "word_id": 68880,
+          "word_order_in_verse": 4,
+          "word_raw": "خُضْرٍ",
+          "plain_text_raw": "خُضْرࣲ",
+          "root_token_raw": "/خضر/",
+          "norm": "خضرࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 68881,
+          "word_order_in_verse": 5,
+          "word_raw": "وَعَبْقَرِيٍّ",
+          "plain_text_raw": "وَعَبْقَرِيٍّ",
+          "root_token_raw": "/عبقر/",
+          "norm": "وعبقري",
+          "match": "text",
+          "site_meaning_bn": "এবং কারুকার্যময় বিছানায়",
+          "site_arabic": "وَعَبْقَرِيٍّ"
+        },
+        {
+          "word_id": 68882,
+          "word_order_in_verse": 6,
+          "word_raw": "حِسَانٍ",
+          "plain_text_raw": "حِسَانࣲ",
+          "root_token_raw": "/حسن/",
+          "norm": "حسانࣲ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 0,
+        "none": 5,
+        "site_total": 5,
+        "bahouth_total": 6
       }
     },
     {
@@ -2624,8 +5950,63 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৭৭:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 534,
+        "word_count": 4,
+        "letter_count": 19,
+        "verse_key": "55-77",
+        "text_raw": "فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-77",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 68883,
+            "word_order_in_verse": 1,
+            "word_raw": "فَبِأَيِّ",
+            "plain_text_raw": "فَبِأَيِّ",
+            "root_token_raw": "/أي/",
+            "norm": "فباي",
+            "match": "text",
+            "site_meaning_bn": "অতএব কোন্",
+            "site_arabic": "فَبِأَيِّ"
+          },
+          {
+            "word_id": 68884,
+            "word_order_in_verse": 2,
+            "word_raw": "آلَاءِ",
+            "plain_text_raw": "ءَالَآءِ",
+            "root_token_raw": "/ألي/",
+            "norm": "ءالآء",
+            "match": "order",
+            "site_meaning_bn": "নেয়ামতকে",
+            "site_arabic": "آلَاءِ"
+          },
+          {
+            "word_id": 68885,
+            "word_order_in_verse": 3,
+            "word_raw": "رَبِّكُمَا",
+            "plain_text_raw": "رَبِّكُمَا",
+            "root_token_raw": "/ربب/",
+            "norm": "ربكما",
+            "match": "text",
+            "site_meaning_bn": "তোমাদের রবের",
+            "site_arabic": "رَبِّكُمَا"
+          },
+          {
+            "word_id": 68886,
+            "word_order_in_verse": 4,
+            "word_raw": "تُكَذِّبَانِ",
+            "plain_text_raw": "تُكَذِّبَانِ",
+            "root_token_raw": "/كذب/",
+            "norm": "تكذبان",
+            "match": "text",
+            "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+            "site_arabic": "تُكَذِّبَانِ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2648,6 +6029,59 @@
         "current_ayah_focus": "অতএব হে মানব ও জ্বিন! তোমরা তোমাদের রবের কোন্ কোন্ নেয়ামতকে অস্বীকার করবে?",
         "next_ayah_link": "পরবর্তী অনন্য নেয়ামত বা মহাজাগতিক সত্যের বিবরণ।",
         "source": "তাফসীর তাবারী, ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68883,
+          "word_order_in_verse": 1,
+          "word_raw": "فَبِأَيِّ",
+          "plain_text_raw": "فَبِأَيِّ",
+          "root_token_raw": "/أي/",
+          "norm": "فباي",
+          "match": "text",
+          "site_meaning_bn": "অতএব কোন্",
+          "site_arabic": "فَبِأَيِّ"
+        },
+        {
+          "word_id": 68884,
+          "word_order_in_verse": 2,
+          "word_raw": "آلَاءِ",
+          "plain_text_raw": "ءَالَآءِ",
+          "root_token_raw": "/ألي/",
+          "norm": "ءالآء",
+          "match": "order",
+          "site_meaning_bn": "নেয়ামতকে",
+          "site_arabic": "آلَاءِ"
+        },
+        {
+          "word_id": 68885,
+          "word_order_in_verse": 3,
+          "word_raw": "رَبِّكُمَا",
+          "plain_text_raw": "رَبِّكُمَا",
+          "root_token_raw": "/ربب/",
+          "norm": "ربكما",
+          "match": "text",
+          "site_meaning_bn": "তোমাদের রবের",
+          "site_arabic": "رَبِّكُمَا"
+        },
+        {
+          "word_id": 68886,
+          "word_order_in_verse": 4,
+          "word_raw": "تُكَذِّبَانِ",
+          "plain_text_raw": "تُكَذِّبَانِ",
+          "root_token_raw": "/كذب/",
+          "norm": "تكذبان",
+          "match": "text",
+          "site_meaning_bn": "তোমরা দুজন অস্বীকার করবে?",
+          "site_arabic": "تُكَذِّبَانِ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 3,
+        "order": 1,
+        "none": 0,
+        "site_total": 4,
+        "bahouth_total": 4
       }
     },
     {
@@ -2736,8 +6170,75 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৭৮:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে নিখিল সৃষ্টির ওপর আল্লাহর অনন্ত রহমতের বিস্তার, ন্যায়বিচার প্রতিষ্ঠা এবং পরকালীন অনন্ত জান্নাতের নেয়ামত প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।\n\n---",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 534,
+        "word_count": 6,
+        "letter_count": 27,
+        "verse_key": "55-78",
+        "text_raw": "تَبَارَكَ اسْمُ رَبِّكَ ذِي الْجَلَالِ وَالْإِكْرَامِ"
+      },
+      "bahouth_words": {
+        "verse_key": "55-78",
+        "word_count": 6,
+        "words": [
+          {
+            "word_id": 68887,
+            "word_order_in_verse": 1,
+            "word_raw": "تَبَارَكَ",
+            "plain_text_raw": "تَبَٰرَكَ",
+            "root_token_raw": "/برك/",
+            "norm": "تبرك",
+            "match": "none"
+          },
+          {
+            "word_id": 68888,
+            "word_order_in_verse": 2,
+            "word_raw": "اسْمُ",
+            "plain_text_raw": "ٱسْمُ",
+            "root_token_raw": "/سمو/",
+            "norm": "اسم",
+            "match": "none"
+          },
+          {
+            "word_id": 68889,
+            "word_order_in_verse": 3,
+            "word_raw": "رَبِّكَ",
+            "plain_text_raw": "رَبِّكَ",
+            "root_token_raw": "/ربب/",
+            "norm": "ربك",
+            "match": "none"
+          },
+          {
+            "word_id": 68890,
+            "word_order_in_verse": 4,
+            "word_raw": "ذِي",
+            "plain_text_raw": "ذِي",
+            "root_token_raw": "/ذو/",
+            "norm": "ذي",
+            "match": "none"
+          },
+          {
+            "word_id": 68891,
+            "word_order_in_verse": 5,
+            "word_raw": "الْجَلَالِ",
+            "plain_text_raw": "ٱلْجَلَٰلِ",
+            "root_token_raw": "/جلل/",
+            "norm": "الجلل",
+            "match": "none"
+          },
+          {
+            "word_id": 68892,
+            "word_order_in_verse": 6,
+            "word_raw": "وَالْإِكْرَامِ",
+            "plain_text_raw": "وَٱلْإِكْرَامِ",
+            "root_token_raw": "/كرم/",
+            "norm": "والاكرام",
+            "match": "text",
+            "site_meaning_bn": "ও পরম সম্মানিত।",
+            "site_arabic": "وَالْإِكْرَامِ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2793,6 +6294,71 @@
         "current_ayah_focus": "পরম বরকতময় ও মহামহিমান্বিত আপনার রবের পবিত্র নাম, যিনি মহিমা ও সম্মানের একচ্ছত্র মালিক!",
         "next_ayah_link": "পরবর্তী সূরা আল-ওয়াক্বি‘আহ-তে এই মুত্তাকীদের সাবিকূন ও আসহাবুল ইয়ামীন হিসেবে বিশদ বিশ্লেষণের সূচনা।",
         "source": "তাফসীর কুরতুবী ও ইবনে আশূর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68887,
+          "word_order_in_verse": 1,
+          "word_raw": "تَبَارَكَ",
+          "plain_text_raw": "تَبَٰرَكَ",
+          "root_token_raw": "/برك/",
+          "norm": "تبرك",
+          "match": "none"
+        },
+        {
+          "word_id": 68888,
+          "word_order_in_verse": 2,
+          "word_raw": "اسْمُ",
+          "plain_text_raw": "ٱسْمُ",
+          "root_token_raw": "/سمو/",
+          "norm": "اسم",
+          "match": "none"
+        },
+        {
+          "word_id": 68889,
+          "word_order_in_verse": 3,
+          "word_raw": "رَبِّكَ",
+          "plain_text_raw": "رَبِّكَ",
+          "root_token_raw": "/ربب/",
+          "norm": "ربك",
+          "match": "none"
+        },
+        {
+          "word_id": 68890,
+          "word_order_in_verse": 4,
+          "word_raw": "ذِي",
+          "plain_text_raw": "ذِي",
+          "root_token_raw": "/ذو/",
+          "norm": "ذي",
+          "match": "none"
+        },
+        {
+          "word_id": 68891,
+          "word_order_in_verse": 5,
+          "word_raw": "الْجَلَالِ",
+          "plain_text_raw": "ٱلْجَلَٰلِ",
+          "root_token_raw": "/جلل/",
+          "norm": "الجلل",
+          "match": "none"
+        },
+        {
+          "word_id": 68892,
+          "word_order_in_verse": 6,
+          "word_raw": "وَالْإِكْرَامِ",
+          "plain_text_raw": "وَٱلْإِكْرَامِ",
+          "root_token_raw": "/كرم/",
+          "norm": "والاكرام",
+          "match": "text",
+          "site_meaning_bn": "ও পরম সম্মানিত।",
+          "site_arabic": "وَالْإِكْرَامِ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 0,
+        "none": 5,
+        "site_total": 4,
+        "bahouth_total": 6
       }
     }
   ],
@@ -2806,7 +6372,7 @@
     "irab_full": {
       "sec_id": 3,
       "title": "ই'রাব ও নাহবী বিশ্লেষণ",
-      "content": "### আয়াত ৪৬: ﴿وَلِمَنْ﴾:\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যপ্রারম্ভিক শব্দরূপ, প্রেক্ষাপট অনুযায়ী এর তাকদীর ও এরাব বিন্যাস।\n\n### আয়াত ৪৭: ﴿وَالْإِكْرَامِ﴾:\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** রুকুর সমাপনী শব্দরূপের এরাব বিশ্লেষণ।\n\n### আয়াত ৪৮: ﴿ذَوَاتَا أَفْنَانٍ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৪৯: ﴿فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৫০: ﴿فِيهِمَا عَيْنَانِ تَجْرِيَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৫১: ﴿فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৫২: ﴿فِيهِمَا مِنْ كُلِّ فَاكِهَةٍ زَوْجَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৫৩: ﴿فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৫৪: ﴿مُتَّكِئِينَ عَلَى فُرُشٍ بَطَائِنُهَا مِنْ إِسْتَبْرَقٍ وَجَنَى الْجَنَّتَيْنِ دَانٍ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৫৫: ﴿فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৫৬: ﴿فِيهِنَّ قَاصِرَاتُ الطَّرْفِ لَمْ يَطْمِثْهُنَّ إِنْسٌ قَبْلَهُمْ وَلَا جَانٌّ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৫৭: ﴿فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৫৮: ﴿كَأَنَّهُنَّ الْيَاقُوتُ وَالْمَرْجَانُ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৫৯: ﴿فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৬০: ﴿هَلْ جَزَاءُ الْإِحْسَانِ إِلَّا الْإِحْسَانُ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৬১: ﴿فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৬২: ﴿وَمِنْ دُونِهِمَا جَنَّتَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৬৩: ﴿فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৬৪: ﴿مُدْهَامَّتَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৬৫: ﴿فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৬৬: ﴿فِيهِمَا عَيْنَانِ نَضَّاخَتَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৬৭: ﴿فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৬৮: ﴿فِيهِمَا فَاكِهَةٌ وَنَخْلٌ وَرُمَّانٌ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৬৯: ﴿فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৭০: ﴿فِيهِنَّ خَيْرَاتٌ حِسَانٌ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৭১: ﴿فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৭২: ﴿حُورٌ مَقْصُورَاتٌ فِي الْخِيَامِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৭৩: ﴿فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৭৪: ﴿لَمْ يَطْمِثْهُنَّ إِنْسٌ قَبْلَهُمْ وَلَا جَانٌّ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৭৫: ﴿فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৭৬: ﴿مُتَّكِئِينَ عَلَى رَفْرَفٍ خُضْرٍ وَعَبْقَرِيٍّ حِسَانٍ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৭৭: ﴿فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৭৮: ﴿تَبَارَكَ اسْمُ رَبِّكَ ذِي الْجَلَالِ وَالْإِكْرَامِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n---"
+      "content": "### আয়াত ৪৬: ﴿وَلِمَنْ﴾:\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যপ্রারম্ভিক শব্দরূপ, প্রেক্ষাপট অনুযায়ী এর তাকদীর ও এরাব বিন্যাস।\n\n### আয়াত ৪৭: ﴿وَالْإِكْرَامِ﴾:\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** রুকুর সমাপনী শব্দরূপের এরাব বিশ্লেষণ।\n\n### আয়াত ৪৮: ﴿ذَوَاتَا أَفْنَانٍ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৪৯: ﴿فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৫০: ﴿فِيهِمَا عَيْنَانِ تَجْرِيَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৫১: ﴿فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৫২: ﴿فِيهِمَا مِنْ كُلِّ فَاكِهَةٍ زَوْجَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৫৩: ﴿فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৫৪: ﴿مُتَّكِئِينَ عَلَى فُرُشٍ بَطَائِنُهَا مِنْ إِسْتَبْرَقٍ وَجَنَى الْجَنَّتَيْنِ دَانٍ﴾[src:bah-v]\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৫৫: ﴿فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৫৬: ﴿فِيهِنَّ قَاصِرَاتُ الطَّرْفِ لَمْ يَطْمِثْهُنَّ إِنْسٌ قَبْلَهُمْ وَلَا جَانٌّ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৫৭: ﴿فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৫৮: ﴿كَأَنَّهُنَّ الْيَاقُوتُ وَالْمَرْجَانُ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৫৯: ﴿فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৬০: ﴿هَلْ جَزَاءُ الْإِحْسَانِ إِلَّا الْإِحْسَانُ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৬১: ﴿فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৬২: ﴿وَمِنْ دُونِهِمَا جَنَّتَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৬৩: ﴿فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৬৪: ﴿مُدْهَامَّتَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৬৫: ﴿فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৬৬: ﴿فِيهِمَا عَيْنَانِ نَضَّاخَتَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৬৭: ﴿فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৬৮: ﴿فِيهِمَا فَاكِهَةٌ وَنَخْلٌ وَرُمَّانٌ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৬৯: ﴿فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৭০: ﴿فِيهِنَّ خَيْرَاتٌ حِسَانٌ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৭১: ﴿فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৭২: ﴿حُورٌ مَقْصُورَاتٌ فِي الْخِيَامِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৭৩: ﴿فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৭৪: ﴿لَمْ يَطْمِثْهُنَّ إِنْسٌ قَبْلَهُمْ وَلَا جَانٌّ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৭৫: ﴿فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৭৬: \"مُتَّكِئِينَ عَلَى رَفْرَفٍ خُضْرٍ وَعَبْقَرِيٍّ حِسَانٍ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৭৭: ﴿فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n### আয়াত ৭৮: ﴿تَبَارَكَ اسْمُ رَبِّكَ ذِي الْجَلَالِ وَالْإِكْرَامِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তারকীব।\n\n---"
     },
     "qiraat_full": {
       "sec_id": 4,
@@ -3825,8 +7391,8 @@
     },
     "tafsir_comparative": {
       "sec_id": 5,
-      "title": "তাফসীর-স্তর: **কে কী বলেছেন** (বর্ণনা ও তুলনা, রায় নয়)",
-      "content": "### ক. তাফসীরুল জালালাইন (ইমাম জালালুদ্দীন আল-মহাল্লী ও সুয়ূতী রহ. — মূল ভিত্তি `turath:12876`)\n\n- **আয়াত ৪৬:**\n  «﴿سورة الرحمن - الآية 46﴾»\n  অনুবাদ ও ব্যাখ্যা: আর যে ব্যক্তি তার রবের সামনে দাঁড়ানোর ভয় অন্তরে পোষণ করে তার জন্য রয়েছে দুটি সুরম্য জান্নাত। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৪৭:**\n  «﴿سورة الرحمن - الآية 47﴾»\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৪৮:**\n  «﴿سورة الرحمن - الآية 48﴾»\n  অনুবাদ ও ব্যাখ্যা: উভয় উদ্যানই সুবিশাল সুশোভিত শাখা-প্রশাখাবিশিষ্ট। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৪৯:**\n  «﴿سورة الرحمن - الآية 49﴾»\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৫০:**\n  «﴿سورة الرحمن - الآية 50﴾»\n  অনুবাদ ও ব্যাখ্যা: উভয়ের মধ্যে রয়েছে প্রবহমান দুটি প্রস্রবণ। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৫১:**\n  «﴿سورة الرحمن - الآية 51﴾»\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৫২:**\n  «﴿سورة الرحمن - الآية 52﴾»\n  অনুবাদ ও ব্যাখ্যা: উভয়ের মধ্যে রয়েছে সর্বপ্রকার ফলমূল জোড়ায় জোড়ায়। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৫৩:**\n  «﴿سورة الرحمن - الآية 53﴾»\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৫৪:**\n  «﴿سورة الرحمن - الآية 54﴾»\n  অনুবাদ ও ব্যাখ্যা: তারা হেলান দিয়ে বসবে এমন বিছানায় যার ভেতরের স্তর হবে পুরু রেশমের এবং উভয় উদ্যানের পাকা ফলমূল তাদের হাতের নাগালে ঝুলবে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৫৫:**\n  «﴿سورة الرحمن - الآية 55﴾»\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৫৬:**\n  «﴿سورة الرحمن - الآية 56﴾»\n  অনুবাদ ও ব্যাখ্যা: সেখানে থাকবে লাজুক আনতনয়না নারীগণ, যাদের ইতিপূর্বে কোনো মানুষ বা জ্বিন স্পর্শ করেনি। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৫৭:**\n  «﴿سورة الرحمن - الآية 57﴾»\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৫৮:**\n  «﴿سورة الرحمن - الآية 58﴾»\n  অনুবাদ ও ব্যাখ্যা: তারা যেন উজ্জ্বল পদ্মরাগমণি ও প্রবাল। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৫৯:**\n  «﴿سورة الرحمن - الآية 59﴾»\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৬০:**\n  «﴿سورة الرحمن - الآية 60﴾»\n  অনুবাদ ও ব্যাখ্যা: সৎকাজের বিনিময় কি উত্তম পুরস্কার ছাড়া আর কিছু হতে পারে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৬১:**\n  «﴿سورة الرحمن - الآية 61﴾»\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৬২:**\n  «﴿سورة الرحمن - الآية 62﴾»\n  অনুবাদ ও ব্যাখ্যা: আর সেই দুটি উদ্যান ছাড়া আরও দুটি জান্নাত রয়েছে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৬৩:**\n  «﴿سورة الرحمن - الآية 63﴾»\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৬৪:**\n  «﴿سورة الرحمن - الآية 64﴾»\n  অনুবাদ ও ব্যাখ্যা: যা ঘন শ্যামল ও চিরসবুজ। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৬৫:**\n  «﴿سورة الرحمن - الآية 65﴾»\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৬৬:**\n  «﴿سورة الرحمن - الآية 66﴾»\n  অনুবাদ ও ব্যাখ্যা: উভয়ের মধ্যে রয়েছে সর্বদা উচ্ছ্বলিত দুটি ঝর্ণাধারা। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৬৭:**\n  «﴿سورة الرحمن - الآية 67﴾»\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৬৮:**\n  «﴿سورة الرحمن - الآية 68﴾»\n  অনুবাদ ও ব্যাখ্যা: উভয়ের মধ্যে রয়েছে ফলমূল, খেজুর ও ডালিম। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৬৯:**\n  «﴿سورة الرحمن - الآية 69﴾»\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৭০:**\n  «﴿سورة الرحمن - الآية 70﴾»\n  অনুবাদ ও ব্যাখ্যা: সেখানে থাকবে রূপসী ও উত্তম চরিত্রের রমণীগণ। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৭১:**\n  «﴿سورة الرحمن - الآية 71﴾»\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৭২:**\n  «﴿سورة الرحمن - الآية 72﴾»\n  অনুবাদ ও ব্যাখ্যা: তাঁবুতে সুরক্ষিত অনিন্দ্যসুন্দরী হূরগণ। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৭৩:**\n  «﴿سورة الرحمن - الآية 73﴾»\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৭৪:**\n  «﴿سورة الرحمن - الآية 74﴾»\n  অনুবাদ ও ব্যাখ্যা: যাদের ইতিপূর্বে কোনো মানুষ বা জ্বিন স্পর্শ করেনি। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৭৫:**\n  «﴿سورة الرحمن - الآية 75﴾»\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৭৬:**\n  «﴿سورة الرحمن - الآية 76﴾»\n  অনুবাদ ও ব্যাখ্যা: তারা হেলান দিয়ে বসবে সবুজ গালিচায় এবং পরম সুন্দর কারুকার্যময় বিছানায়। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৭৭:**\n  «﴿سورة الرحمن - الآية 77﴾»\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৭৮:**\n  «﴿سورة الرحمن - الآية 78﴾»\n  অনুবাদ ও ব্যাখ্যা: পরম বরকতময় ও মহামহিম আপনার রবের পবিত্র নাম, যিনি মহিমা ও সম্মানের অধিকারী! ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n### খ. তাফসীর বিল-মাছুর: তাবারী (`turath:7798`) ও ইবনে কাসীর (`turath:8473`)\n- **তাবারী ও ইবনে কাসীর (আয়াত ৪৬–৭৮):** ইমাম তাবারী (২৬/৩৪৬–৩৮২) এবং হাফেয ইবনে কাসীর (৭/৫৩১–৫৬১) জ্বিনদের সম্মুখে এই সূরার তিলাওয়াত, জান্নাতান ও পরবর্তী দুই জান্নাতের স্তরভেদ এবং আল্লাহর পবিত্র নামের বরকতের হাদীসসমূহ বিশদভাবে সংকলন করেছেন।\n\n### গ. দিরায়াহ ও আহকাম: কুরতুবী (`turath:20855`) ও ইবনে আশূর\n- **কুরতুবী ও আত-তাহরীর ওয়াত-তানবীর:** ইমাম কুরতুবী (১৭/১৫১–১৯২) এবং আল্লামা ইবনে আশূর ৩১ বার পুনরাবৃত্তির ছন্দময় আলঙ্কারিক রহস্য এবং মহাজাগতিক ও জান্নাতী রূপবৈচিত্র্যের ভাষাতাত্ত্বিক সৌন্দর্য বিশ্লেষণ করেছেন।\n\n---"
+      "title": "[src:tm-katheer-55:46]তাফসীর-স্তর: **কে কী বলেছেন** (বর্ণনা ও তুলনা, রায় নয়)",
+      "content": "### ক. তাফসীরুল জালালাইন (ইমাম জালালুদ্দীন আল-মহাল্লী ও সুয়ূতী রহ. — মূল ভিত্তি `turath:12876`)\n\n- **আয়াত ৪৬:**\n  \"\"سورة الرحمن - الآية 46\"\"\n  অনুবাদ ও ব্যাখ্যা: আর যে ব্যক্তি তার রবের সামনে দাঁড়ানোর ভয় অন্তরে পোষণ করে তার জন্য রয়েছে দুটি সুরম্য জান্নাত। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৪৭:**\n  \"\"سورة الرحمن - الآية 47\"\"\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৪৮:**\n  \"\"سورة الرحمن - الآية 48\"\"\n  অনুবাদ ও ব্যাখ্যা: উভয় উদ্যানই সুবিশাল সুশোভিত শাখা-প্রশাখাবিশিষ্ট। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৪৯:**\n  \"\"سورة الرحمن - الآية 49\"\"\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৫০:**\n  \"\"سورة الرحمن - الآية 50\"\"\n  অনুবাদ ও ব্যাখ্যা: উভয়ের মধ্যে রয়েছে প্রবহমান দুটি প্রস্রবণ। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৫১:**\n  \"\"سورة الرحمن - الآية 51\"\"\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৫২:**\n  \"\"سورة الرحمن - الآية 52\"\"\n  অনুবাদ ও ব্যাখ্যা: উভয়ের মধ্যে রয়েছে সর্বপ্রকার ফলমূল জোড়ায় জোড়ায়। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৫৩:**\n  \"\"سورة الرحمن - الآية 53\"\"\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৫৪:**\n  \"\"سورة الرحمن - الآية 54\"\"\n  অনুবাদ ও ব্যাখ্যা: তারা হেলান দিয়ে বসবে এমন বিছানায় যার ভেতরের স্তর হবে পুরু রেশমের এবং উভয় উদ্যানের পাকা ফলমূল তাদের হাতের নাগালে ঝুলবে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৫৫:**\n  \"\"سورة الرحمن - الآية 55\"\"\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৫৬:**\n  \"\"سورة الرحمن - الآية 56\"\"\n  অনুবাদ ও ব্যাখ্যা: সেখানে থাকবে লাজুক আনতনয়না নারীগণ, যাদের ইতিপূর্বে কোনো মানুষ বা জ্বিন স্পর্শ করেনি। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৫৭:**\n  \"\"سورة الرحمن - الآية 57\"\"\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৫৮:**\n  \"\"سورة الرحمن - الآية 58\"\"\n  অনুবাদ ও ব্যাখ্যা: তারা যেন উজ্জ্বল পদ্মরাগমণি ও প্রবাল। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৫৯:**\n  \"\"سورة الرحمن - الآية 59\"\"\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৬০:**\n  \"\"سورة الرحمن - الآية 60\"\"\n  অনুবাদ ও ব্যাখ্যা: সৎকাজের বিনিময় কি উত্তম পুরস্কার ছাড়া আর কিছু হতে পারে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৬১:**\n  \"\"سورة الرحمن - الآية 61\"\"\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৬২:**\n  \"\"سورة الرحمن - الآية 62\"\"\n  অনুবাদ ও ব্যাখ্যা: আর সেই দুটি উদ্যান ছাড়া আরও দুটি জান্নাত রয়েছে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৬৩:**\n  \"\"سورة الرحمن - الآية 63\"\"\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৬৪:**\n  \"\"سورة الرحمن - الآية 64\"\"\n  অনুবাদ ও ব্যাখ্যা: যা ঘন শ্যামল ও চিরসবুজ। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৬৫:**\n  \"\"سورة الرحمن - الآية 65\"\"\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৬৬:**\n  \"\"سورة الرحمن - الآية 66\"\"\n  অনুবাদ ও ব্যাখ্যা: উভয়ের মধ্যে রয়েছে সর্বদা উচ্ছ্বলিত দুটি ঝর্ণাধারা। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৬৭:**\n  \"\"سورة الرحمن - الآية 67\"\"\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৬৮:**\n  \"\"سورة الرحمن - الآية 68\"\"\n  অনুবাদ ও ব্যাখ্যা: উভয়ের মধ্যে রয়েছে ফলমূল, খেজুর ও ডালিম। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৬৯:**\n  \"\"سورة الرحمن - الآية 69\"\"\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৭০:**\n  \"\"سورة الرحمن - الآية 70\"\"\n  অনুবাদ ও ব্যাখ্যা: সেখানে থাকবে রূপসী ও উত্তম চরিত্রের রমণীগণ। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৭১:**\n  \"\"سورة الرحمن - الآية 71\"\"\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৭২:**\n  \"\"سورة الرحمن - الآية 72\"\"\n  অনুবাদ ও ব্যাখ্যা: তাঁবুতে সুরক্ষিত অনিন্দ্যসুন্দরী হূরগণ। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৭৩:**\n  \"\"سورة الرحمن - الآية 73\"\"\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৭৪:**\n  \"\"سورة الرحمن - الآية 74\"\"\n  অনুবাদ ও ব্যাখ্যা: যাদের ইতিপূর্বে কোনো মানুষ বা জ্বিন স্পর্শ করেনি। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৭৫:**\n  \"\"سورة الرحمن - الآية 75\"\"\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৭৬:**\n  \"\"سورة الرحمن - الآية 76\"\"\n  অনুবাদ ও ব্যাখ্যা: তারা হেলান দিয়ে বসবে সবুজ গালিচায় এবং পরম সুন্দর কারুকার্যময় বিছানায়। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৭৭:**\n  \"\"سورة الرحمن - الآية 77\"\"\n  অনুবাদ ও ব্যাখ্যা: অতএব তোমরা তোমাদের রবের কোন্ নেয়ামতকে অস্বীকার করবে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n- **আয়াত ৭৮:**\n  \"\"سورة الرحمن - الآية 78\"\"\n  অনুবাদ ও ব্যাখ্যা: পরম বরকতময় ও মহামহিম আপনার রবের পবিত্র নাম, যিনি মহিমা ও সম্মানের অধিকারী! ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত সৃষ্টির প্রতিটি স্তরে আল্লাহর অনন্ত রহমত, নেয়ামত এবং মানব-জ্বিন উভয় জাতির প্রতি কৃতজ্ঞতার শাশ্বত স্মারক।\n\n### খ. তাফসীর বিল-মাছুর: তাবারী (`turath:7798`) ও ইবনে কাসীর (`turath:8473`)\n- **তাবারী ও ইবনে কাসীর (আয়াত ৪৬–৭৮):** ইমাম তাবারী (২৬/৩৪৬–৩৮২) এবং হাফেয ইবনে কাসীর (৭/৫৩১–৫৬১) জ্বিনদের সম্মুখে এই সূরার তিলাওয়াত, জান্নাতান ও পরবর্তী দুই জান্নাতের স্তরভেদ এবং আল্লাহর পবিত্র নামের বরকতের হাদীসসমূহ বিশদভাবে সংকলন করেছেন।\n\n### গ. দিরায়াহ ও আহকাম: কুরতুবী (`turath:20855`) ও ইবনে আশূর\n- **কুরতুবী ও আত-তাহরীর ওয়াত-তানবীর:** ইমাম কুরতুবী (১৭/১৫১–১৯২) এবং আল্লামা ইবনে আশূর ৩১ বার পুনরাবৃত্তির ছন্দময় আলঙ্কারিক রহস্য এবং মহাজাগতিক ও জান্নাতী রূপবৈচিত্র্যের ভাষাতাত্ত্বিক সৌন্দর্য বিশ্লেষণ করেছেন।\n\n---"
     },
     "hadith": {
       "sec_id": 6,
@@ -3835,12 +7401,12 @@
     },
     "ikhtilaf": {
       "sec_id": 7,
-      "title": "মুখাতাব, ইখতিলাফ ও তারজীহ (মুখাতাব ও ফিকহী পর্যালোচনা)",
+      "title": "[src:tm-qurtubi-s55]মুখাতাব, ইখতিলাফ ও তারজীহ (মুখাতাব ও ফিকহী পর্যালোচনা)",
       "content": "### ০. রুকুর আয়াতভিত্তিক আহকাম ও তাশরীঈ স্ক্যান মানচিত্র (আয়াত ৪৬–৬০)\n- **আয়াত ৪৬–৬০:** রবের সামনে দাঁড়ানোর ভীতিপোষণকারীদের জন্য দুটি করে বিশেষ জান্নাত («وَلِمَنْ خَافَ مَقَامَ رَبِّهِ جَنَّتَانِ»); ফলবান ডালপালা, দুটি প্রবাহমান ঝরনা ও উৎকৃষ্ট ফলমূল; এহসানের প্রতিদান এহসান ছাড়া আর কি হতে পারে? («هَلْ جَزَاءُ الْإِحْسَانِ إِلَّا الْإِحْسَانُ»).\n- **আয়াত ৬১–৭৮:** সেই দুটি জান্নাত ছাড়াও আরও দুটি সবুজ-শ্যামল জান্নাত, তাঁবুতে অবস্থানরত পবিত্র হুরগণ এবং মহিমান্বিত বরকতময় রবের নামের তাসবীহ।\n\n---\n\n### ইস্যু ১: সামাজিক লেনদেনে 'এহসান' (সৌজন্য ও সদাচরণ)-এর দ্বিপাক্ষিক শারঈ বাধ্যবাধকতা (আয়াত ৬০)\n১. **মাসআলার স্বরূপ ও প্রেক্ষাপট:**\n«هَلْ جَزَاءُ الْإِحْسَانِ إِلَّا الْإِحْسَانُ» — কল্যাণের প্রতিদান কল্যাণ ছাড়া আর কী হতে পারে? কোনো ব্যক্তি যদি কারও সাথে কোনো উপকার বা অনুগ্রহ করে, তবে কৃতজ্ঞতা প্রকাশ ও প্রতিদানে ভালো আচরণ করার শারঈ নিয়ম কী?\n\n২. **মাযহাবভিত্তিক অবস্থান ও দলীলাদির পর্যালোচনা:**\n- **চার মাযহাবের সুন্নাহ:** যে ব্যক্তি মানুষের উপকারের শুকরিয়া আদায় করে না, সে আল্লাহরও শুকরিয়া আদায় করে না («مَنْ لَا يَشْكُرُ النَّاسَ لَا يَشْكُرُ اللَّهَ»)।\n- কোনো উপকারের বিনিময়ে উপঢৌকন বা আন্তরিক দু'আ দেওয়া («جَزَاكَ اللَّهُ خَيْرًا» বলা) অত্যন্ত তাকীদপূর্ণ সুন্নাত। উপকারের বিপরীতে অকৃতজ্ঞতা বা প্রতারণা করা মারাত্মক মোনাফেকী ও কবিরা গুনাহ।\n\n৩. **আধুনিক ও সমকালীন জীবনের প্রয়োগ ও নজীর:**\nকর্পোরেট রিলেশনশিপ, ভোক্তা ও সেবাদাতার পারস্পরিক বিশ্বাস এবং রাষ্ট্রের সেবায় নিয়োজিত কর্মচারীদের কাজের স্বীকৃতি ও যথাযোগ্য মূল্যায়ন।\n\n৪. **ফতোয়া ও গবেষণা রেফারেন্স:**\n- সুনানে আবু দাউদ: ৪৮১১\n- আল-কুরতুবী, *আল-জামি' লি-আহকামিল কুরআন*, ১৭/১৯১"
     },
     "ahkam": {
       "sec_id": 8,
-      "title": "আহকাম ও চার মাযহাবের তুলনামূলক ফিকহ",
+      "title": "[src:tm-qurtubi-s55]আহকাম ও চার মাযহাবের তুলনামূলক ফিকহ",
       "intro": "",
       "cards": [
         {

@@ -2,7 +2,7 @@
   "surah_id": 56,
   "ruku_id": 1,
   "ruku_bn": "১",
-  "status": "digital_verified_prose",
+  "status": "digital_verified",
   "ayah_start": 1,
   "ayah_end": 38,
   "ayah_range_str": "1–38",
@@ -72,8 +72,48 @@
       ],
       "shane_nuzul": "### আয়াত ১:\n**হাদীস তাখরীজ:** শু'আবুল ঈমান বায়হাকী (২২৫৮): আবদুল্লাহ ইবনে মাসউদ (রা.) বলেন: রাসূলুল্লাহ ﷺ বলেছেন: যে ব্যক্তি প্রতি রাতে সূরা আল-ওয়াক্বি‘আহ তিলাওয়াত করবে, সে কখনো দারিদ্র্য বা অভাব-অনটনে পতিত হবে না।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 534,
+        "word_count": 3,
+        "letter_count": 14,
+        "verse_key": "56-1",
+        "text_raw": "إِذَا وَقَعَتِ الْوَاقِعَةُ"
+      },
+      "bahouth_words": {
+        "verse_key": "56-1",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 68893,
+            "word_order_in_verse": 1,
+            "word_raw": "إِذَا",
+            "plain_text_raw": "إِذَا",
+            "root_token_raw": "/إذا/",
+            "norm": "اذا",
+            "match": "none"
+          },
+          {
+            "word_id": 68894,
+            "word_order_in_verse": 2,
+            "word_raw": "وَقَعَتِ",
+            "plain_text_raw": "وَقَعَتِ",
+            "root_token_raw": "/وقع/",
+            "norm": "وقعت",
+            "match": "none"
+          },
+          {
+            "word_id": 68895,
+            "word_order_in_verse": 3,
+            "word_raw": "الْوَاقِعَةُ",
+            "plain_text_raw": "ٱلْوَاقِعَةُ",
+            "root_token_raw": "/وقع/",
+            "norm": "الواقعه",
+            "match": "text",
+            "site_meaning_bn": "সেই অনিবার্য মহা প্রলয়।",
+            "site_arabic": "الْوَاقِعَةُ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -115,6 +155,44 @@
         "current_ayah_focus": "কিয়ামতের অনিবার্য মহা প্রলয় যা অবশ্যই সংঘটিত হবে।",
         "next_ayah_link": "এই বাস্তবায়নের সত্যতা ও অনস্বীকার্যতা।",
         "source": "তাফসীর ইবনে আশূর ও তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68893,
+          "word_order_in_verse": 1,
+          "word_raw": "إِذَا",
+          "plain_text_raw": "إِذَا",
+          "root_token_raw": "/إذا/",
+          "norm": "اذا",
+          "match": "none"
+        },
+        {
+          "word_id": 68894,
+          "word_order_in_verse": 2,
+          "word_raw": "وَقَعَتِ",
+          "plain_text_raw": "وَقَعَتِ",
+          "root_token_raw": "/وقع/",
+          "norm": "وقعت",
+          "match": "none"
+        },
+        {
+          "word_id": 68895,
+          "word_order_in_verse": 3,
+          "word_raw": "الْوَاقِعَةُ",
+          "plain_text_raw": "ٱلْوَاقِعَةُ",
+          "root_token_raw": "/وقع/",
+          "norm": "الواقعه",
+          "match": "text",
+          "site_meaning_bn": "সেই অনিবার্য মহা প্রলয়।",
+          "site_arabic": "الْوَاقِعَةُ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 0,
+        "none": 2,
+        "site_total": 2,
+        "bahouth_total": 3
       }
     },
     {
@@ -182,8 +260,52 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 534,
+        "word_count": 3,
+        "letter_count": 15,
+        "verse_key": "56-2",
+        "text_raw": "لَيْسَ لِوَقْعَتِهَا كَاذِبَةٌ"
+      },
+      "bahouth_words": {
+        "verse_key": "56-2",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 68896,
+            "word_order_in_verse": 1,
+            "word_raw": "لَيْسَ",
+            "plain_text_raw": "لَيْسَ",
+            "root_token_raw": "/ليس/",
+            "norm": "ليس",
+            "match": "text",
+            "site_meaning_bn": "নেই",
+            "site_arabic": "لَيْسَ"
+          },
+          {
+            "word_id": 68897,
+            "word_order_in_verse": 2,
+            "word_raw": "لِوَقْعَتِهَا",
+            "plain_text_raw": "لِوَقْعَتِهَا",
+            "root_token_raw": "/وقع/",
+            "norm": "لوقعتها",
+            "match": "text",
+            "site_meaning_bn": "তার সংঘটনে",
+            "site_arabic": "لِوَقْعَتِهَا"
+          },
+          {
+            "word_id": 68898,
+            "word_order_in_verse": 3,
+            "word_raw": "كَاذِبَةٌ",
+            "plain_text_raw": "كَاذِبَةٌ",
+            "root_token_raw": "/كذب/",
+            "norm": "كاذبه",
+            "match": "text",
+            "site_meaning_bn": "কোনো মিথ্যা বা অস্বীকারকারী।",
+            "site_arabic": "كَاذِبَةٌ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -206,6 +328,48 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 2-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68896,
+          "word_order_in_verse": 1,
+          "word_raw": "لَيْسَ",
+          "plain_text_raw": "لَيْسَ",
+          "root_token_raw": "/ليس/",
+          "norm": "ليس",
+          "match": "text",
+          "site_meaning_bn": "নেই",
+          "site_arabic": "لَيْسَ"
+        },
+        {
+          "word_id": 68897,
+          "word_order_in_verse": 2,
+          "word_raw": "لِوَقْعَتِهَا",
+          "plain_text_raw": "لِوَقْعَتِهَا",
+          "root_token_raw": "/وقع/",
+          "norm": "لوقعتها",
+          "match": "text",
+          "site_meaning_bn": "তার সংঘটনে",
+          "site_arabic": "لِوَقْعَتِهَا"
+        },
+        {
+          "word_id": 68898,
+          "word_order_in_verse": 3,
+          "word_raw": "كَاذِبَةٌ",
+          "plain_text_raw": "كَاذِبَةٌ",
+          "root_token_raw": "/كذب/",
+          "norm": "كاذبه",
+          "match": "text",
+          "site_meaning_bn": "কোনো মিথ্যা বা অস্বীকারকারী।",
+          "site_arabic": "كَاذِبَةٌ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 3,
+        "order": 0,
+        "none": 0,
+        "site_total": 3,
+        "bahouth_total": 3
       }
     },
     {
@@ -282,8 +446,41 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৩:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 534,
+        "word_count": 2,
+        "letter_count": 10,
+        "verse_key": "56-3",
+        "text_raw": "خَافِضَةٌ رَافِعَةٌ"
+      },
+      "bahouth_words": {
+        "verse_key": "56-3",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 68899,
+            "word_order_in_verse": 1,
+            "word_raw": "خَافِضَةٌ",
+            "plain_text_raw": "خَافِضَةࣱ",
+            "root_token_raw": "/خفض/",
+            "norm": "خافضهࣱ",
+            "match": "order",
+            "site_meaning_bn": "অবনমিতকারী",
+            "site_arabic": "خَافِضَةٌ"
+          },
+          {
+            "word_id": 68900,
+            "word_order_in_verse": 2,
+            "word_raw": "رَافِعَةٌ",
+            "plain_text_raw": "رَّافِعَةٌ",
+            "root_token_raw": "/رفع/",
+            "norm": "رافعه",
+            "match": "text",
+            "site_meaning_bn": "সুউচ্চ মর্যাদায় উন্নীতকারী।",
+            "site_arabic": "رَافِعَةٌ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -313,6 +510,37 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 3-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68899,
+          "word_order_in_verse": 1,
+          "word_raw": "خَافِضَةٌ",
+          "plain_text_raw": "خَافِضَةࣱ",
+          "root_token_raw": "/خفض/",
+          "norm": "خافضهࣱ",
+          "match": "order",
+          "site_meaning_bn": "অবনমিতকারী",
+          "site_arabic": "خَافِضَةٌ"
+        },
+        {
+          "word_id": 68900,
+          "word_order_in_verse": 2,
+          "word_raw": "رَافِعَةٌ",
+          "plain_text_raw": "رَّافِعَةٌ",
+          "root_token_raw": "/رفع/",
+          "norm": "رافعه",
+          "match": "text",
+          "site_meaning_bn": "সুউচ্চ মর্যাদায় উন্নীতকারী।",
+          "site_arabic": "رَافِعَةٌ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 1,
+        "none": 0,
+        "site_total": 2,
+        "bahouth_total": 2
       }
     },
     {
@@ -388,8 +616,57 @@
       ],
       "shane_nuzul": "### আয়াত ৪:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 534,
+        "word_count": 4,
+        "letter_count": 14,
+        "verse_key": "56-4",
+        "text_raw": "إِذَا رُجَّتِ الْأَرْضُ رَجًّا"
+      },
+      "bahouth_words": {
+        "verse_key": "56-4",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 68901,
+            "word_order_in_verse": 1,
+            "word_raw": "إِذَا",
+            "plain_text_raw": "إِذَا",
+            "root_token_raw": "/إذا/",
+            "norm": "اذا",
+            "match": "none"
+          },
+          {
+            "word_id": 68902,
+            "word_order_in_verse": 2,
+            "word_raw": "رُجَّتِ",
+            "plain_text_raw": "رُجَّتِ",
+            "root_token_raw": "/رجج/",
+            "norm": "رجت",
+            "match": "none"
+          },
+          {
+            "word_id": 68903,
+            "word_order_in_verse": 3,
+            "word_raw": "الْأَرْضُ",
+            "plain_text_raw": "ٱلْأَرْضُ",
+            "root_token_raw": "/أرض/",
+            "norm": "الارض",
+            "match": "text",
+            "site_meaning_bn": "জমিন",
+            "site_arabic": "الْأَرْضُ"
+          },
+          {
+            "word_id": 68904,
+            "word_order_in_verse": 4,
+            "word_raw": "رَجًّا",
+            "plain_text_raw": "رَجࣰّا",
+            "root_token_raw": "/رجج/",
+            "norm": "رجࣰا",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -412,6 +689,53 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 4-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68901,
+          "word_order_in_verse": 1,
+          "word_raw": "إِذَا",
+          "plain_text_raw": "إِذَا",
+          "root_token_raw": "/إذا/",
+          "norm": "اذا",
+          "match": "none"
+        },
+        {
+          "word_id": 68902,
+          "word_order_in_verse": 2,
+          "word_raw": "رُجَّتِ",
+          "plain_text_raw": "رُجَّتِ",
+          "root_token_raw": "/رجج/",
+          "norm": "رجت",
+          "match": "none"
+        },
+        {
+          "word_id": 68903,
+          "word_order_in_verse": 3,
+          "word_raw": "الْأَرْضُ",
+          "plain_text_raw": "ٱلْأَرْضُ",
+          "root_token_raw": "/أرض/",
+          "norm": "الارض",
+          "match": "text",
+          "site_meaning_bn": "জমিন",
+          "site_arabic": "الْأَرْضُ"
+        },
+        {
+          "word_id": 68904,
+          "word_order_in_verse": 4,
+          "word_raw": "رَجًّا",
+          "plain_text_raw": "رَجࣰّا",
+          "root_token_raw": "/رجج/",
+          "norm": "رجࣰا",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 0,
+        "none": 3,
+        "site_total": 3,
+        "bahouth_total": 4
       }
     },
     {
@@ -439,8 +763,52 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৫:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 534,
+        "word_count": 3,
+        "letter_count": 13,
+        "verse_key": "56-5",
+        "text_raw": "وَبُسَّتِ الْجِبَالُ بَسًّا"
+      },
+      "bahouth_words": {
+        "verse_key": "56-5",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 68905,
+            "word_order_in_verse": 1,
+            "word_raw": "وَبُسَّتِ",
+            "plain_text_raw": "وَبُسَّتِ",
+            "root_token_raw": "/بسس/",
+            "norm": "وبست",
+            "match": "text",
+            "site_meaning_bn": "এবং চূর্ণবিচূর্ণ হবে",
+            "site_arabic": "وَبُسَّتِ"
+          },
+          {
+            "word_id": 68906,
+            "word_order_in_verse": 2,
+            "word_raw": "الْجِبَالُ",
+            "plain_text_raw": "ٱلْجِبَالُ",
+            "root_token_raw": "/جبل/",
+            "norm": "الجبال",
+            "match": "text",
+            "site_meaning_bn": "পর্বতমালা",
+            "site_arabic": "الْجِبَالُ"
+          },
+          {
+            "word_id": 68907,
+            "word_order_in_verse": 3,
+            "word_raw": "بَسًّا",
+            "plain_text_raw": "بَسࣰّا",
+            "root_token_raw": "/بسس/",
+            "norm": "بسࣰا",
+            "match": "order",
+            "site_meaning_bn": "চূড়ান্ত চূর্ণবিচূর্ণে।",
+            "site_arabic": "بَسًّا"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": null,
       "munasabat": {
@@ -448,6 +816,48 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 5-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68905,
+          "word_order_in_verse": 1,
+          "word_raw": "وَبُسَّتِ",
+          "plain_text_raw": "وَبُسَّتِ",
+          "root_token_raw": "/بسس/",
+          "norm": "وبست",
+          "match": "text",
+          "site_meaning_bn": "এবং চূর্ণবিচূর্ণ হবে",
+          "site_arabic": "وَبُسَّتِ"
+        },
+        {
+          "word_id": 68906,
+          "word_order_in_verse": 2,
+          "word_raw": "الْجِبَالُ",
+          "plain_text_raw": "ٱلْجِبَالُ",
+          "root_token_raw": "/جبل/",
+          "norm": "الجبال",
+          "match": "text",
+          "site_meaning_bn": "পর্বতমালা",
+          "site_arabic": "الْجِبَالُ"
+        },
+        {
+          "word_id": 68907,
+          "word_order_in_verse": 3,
+          "word_raw": "بَسًّا",
+          "plain_text_raw": "بَسࣰّا",
+          "root_token_raw": "/بسس/",
+          "norm": "بسࣰا",
+          "match": "order",
+          "site_meaning_bn": "চূড়ান্ত চূর্ণবিচূর্ণে।",
+          "site_arabic": "بَسًّا"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 2,
+        "order": 1,
+        "none": 0,
+        "site_total": 3,
+        "bahouth_total": 3
       }
     },
     {
@@ -500,8 +910,52 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৬:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 534,
+        "word_count": 3,
+        "letter_count": 14,
+        "verse_key": "56-6",
+        "text_raw": "فَكَانَتْ هَبَاءً مُنْبَثًّا"
+      },
+      "bahouth_words": {
+        "verse_key": "56-6",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 68908,
+            "word_order_in_verse": 1,
+            "word_raw": "فَكَانَتْ",
+            "plain_text_raw": "فَكَانَتْ",
+            "root_token_raw": "/كون/",
+            "norm": "فكانت",
+            "match": "text",
+            "site_meaning_bn": "অতঃপর তা পরিণত হবে",
+            "site_arabic": "فَكَانَتْ"
+          },
+          {
+            "word_id": 68909,
+            "word_order_in_verse": 2,
+            "word_raw": "هَبَاءً",
+            "plain_text_raw": "هَبَآءࣰ",
+            "root_token_raw": "/هبو/",
+            "norm": "هبآءࣰ",
+            "match": "order",
+            "site_meaning_bn": "ধূলিকণায়",
+            "site_arabic": "هَبَاءً"
+          },
+          {
+            "word_id": 68910,
+            "word_order_in_verse": 3,
+            "word_raw": "مُنْبَثًّا",
+            "plain_text_raw": "مُّنۢبَثࣰّا",
+            "root_token_raw": "/بثث/",
+            "norm": "منۢبثࣰا",
+            "match": "order",
+            "site_meaning_bn": "যা বাতাসে উড়ন্ত।",
+            "site_arabic": "مُنْبَثًّا"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -524,6 +978,48 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 6-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68908,
+          "word_order_in_verse": 1,
+          "word_raw": "فَكَانَتْ",
+          "plain_text_raw": "فَكَانَتْ",
+          "root_token_raw": "/كون/",
+          "norm": "فكانت",
+          "match": "text",
+          "site_meaning_bn": "অতঃপর তা পরিণত হবে",
+          "site_arabic": "فَكَانَتْ"
+        },
+        {
+          "word_id": 68909,
+          "word_order_in_verse": 2,
+          "word_raw": "هَبَاءً",
+          "plain_text_raw": "هَبَآءࣰ",
+          "root_token_raw": "/هبو/",
+          "norm": "هبآءࣰ",
+          "match": "order",
+          "site_meaning_bn": "ধূলিকণায়",
+          "site_arabic": "هَبَاءً"
+        },
+        {
+          "word_id": 68910,
+          "word_order_in_verse": 3,
+          "word_raw": "مُنْبَثًّا",
+          "plain_text_raw": "مُّنۢبَثࣰّا",
+          "root_token_raw": "/بثث/",
+          "norm": "منۢبثࣰا",
+          "match": "order",
+          "site_meaning_bn": "যা বাতাসে উড়ন্ত।",
+          "site_arabic": "مُنْبَثًّا"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 2,
+        "none": 0,
+        "site_total": 3,
+        "bahouth_total": 3
       }
     },
     {
@@ -594,8 +1090,52 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৭:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 534,
+        "word_count": 3,
+        "letter_count": 16,
+        "verse_key": "56-7",
+        "text_raw": "وَكُنْتُمْ أَزْوَاجًا ثَلَاثَةً"
+      },
+      "bahouth_words": {
+        "verse_key": "56-7",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 68911,
+            "word_order_in_verse": 1,
+            "word_raw": "وَكُنْتُمْ",
+            "plain_text_raw": "وَكُنتُمْ",
+            "root_token_raw": "/كون/",
+            "norm": "وكنتم",
+            "match": "text",
+            "site_meaning_bn": "এবং তোমরা বিভক্ত হবে",
+            "site_arabic": "وَكُنْتُمْ"
+          },
+          {
+            "word_id": 68912,
+            "word_order_in_verse": 2,
+            "word_raw": "أَزْوَاجًا",
+            "plain_text_raw": "أَزْوَٰجࣰا",
+            "root_token_raw": "/زوج/",
+            "norm": "ازوجࣰا",
+            "match": "order",
+            "site_meaning_bn": "দলে",
+            "site_arabic": "أَزْوَاجًا"
+          },
+          {
+            "word_id": 68913,
+            "word_order_in_verse": 3,
+            "word_raw": "ثَلَاثَةً",
+            "plain_text_raw": "ثَلَٰثَةࣰ",
+            "root_token_raw": "/ثلث/",
+            "norm": "ثلثهࣰ",
+            "match": "order",
+            "site_meaning_bn": "তিনটিতে।",
+            "site_arabic": "ثَلَاثَةً"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -618,6 +1158,48 @@
         "current_ayah_focus": "মানবজাতির তিনটি মৌলিক দলে চূড়ান্ত বিভাজন।",
         "next_ayah_link": "প্রথম দল আসহাবুল মাইমানাহ বা ডানদিকের দলের মর্যাদা।",
         "source": "তাফসীর কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68911,
+          "word_order_in_verse": 1,
+          "word_raw": "وَكُنْتُمْ",
+          "plain_text_raw": "وَكُنتُمْ",
+          "root_token_raw": "/كون/",
+          "norm": "وكنتم",
+          "match": "text",
+          "site_meaning_bn": "এবং তোমরা বিভক্ত হবে",
+          "site_arabic": "وَكُنْتُمْ"
+        },
+        {
+          "word_id": 68912,
+          "word_order_in_verse": 2,
+          "word_raw": "أَزْوَاجًا",
+          "plain_text_raw": "أَزْوَٰجࣰا",
+          "root_token_raw": "/زوج/",
+          "norm": "ازوجࣰا",
+          "match": "order",
+          "site_meaning_bn": "দলে",
+          "site_arabic": "أَزْوَاجًا"
+        },
+        {
+          "word_id": 68913,
+          "word_order_in_verse": 3,
+          "word_raw": "ثَلَاثَةً",
+          "plain_text_raw": "ثَلَٰثَةࣰ",
+          "root_token_raw": "/ثلث/",
+          "norm": "ثلثهࣰ",
+          "match": "order",
+          "site_meaning_bn": "তিনটিতে।",
+          "site_arabic": "ثَلَاثَةً"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 2,
+        "none": 0,
+        "site_total": 3,
+        "bahouth_total": 3
       }
     },
     {
@@ -682,8 +1264,68 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৮:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 534,
+        "word_count": 5,
+        "letter_count": 27,
+        "verse_key": "56-8",
+        "text_raw": "فَأَصْحَابُ الْمَيْمَنَةِ مَا أَصْحَابُ الْمَيْمَنَةِ"
+      },
+      "bahouth_words": {
+        "verse_key": "56-8",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 68914,
+            "word_order_in_verse": 1,
+            "word_raw": "فَأَصْحَابُ",
+            "plain_text_raw": "فَأَصْحَٰبُ",
+            "root_token_raw": "/صحب/",
+            "norm": "فاصحب",
+            "match": "none"
+          },
+          {
+            "word_id": 68915,
+            "word_order_in_verse": 2,
+            "word_raw": "الْمَيْمَنَةِ",
+            "plain_text_raw": "ٱلْمَيْمَنَةِ",
+            "root_token_raw": "/يمن/",
+            "norm": "الميمنه",
+            "match": "text",
+            "site_meaning_bn": "ডানদিকের",
+            "site_arabic": "الْمَيْمَنَةِ"
+          },
+          {
+            "word_id": 68916,
+            "word_order_in_verse": 3,
+            "word_raw": "مَا",
+            "plain_text_raw": "مَآ",
+            "root_token_raw": "/ما/",
+            "norm": "مآ",
+            "match": "none"
+          },
+          {
+            "word_id": 68917,
+            "word_order_in_verse": 4,
+            "word_raw": "أَصْحَابُ",
+            "plain_text_raw": "أَصْحَٰبُ",
+            "root_token_raw": "/صحب/",
+            "norm": "اصحب",
+            "match": "none"
+          },
+          {
+            "word_id": 68918,
+            "word_order_in_verse": 5,
+            "word_raw": "الْمَيْمَنَةِ",
+            "plain_text_raw": "ٱلْمَيْمَنَةِ",
+            "root_token_raw": "/يمن/",
+            "norm": "الميمنه",
+            "match": "text",
+            "site_meaning_bn": "ডানদিকের!",
+            "site_arabic": "الْمَيْمَنَةِ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -713,6 +1355,64 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 8-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68914,
+          "word_order_in_verse": 1,
+          "word_raw": "فَأَصْحَابُ",
+          "plain_text_raw": "فَأَصْحَٰبُ",
+          "root_token_raw": "/صحب/",
+          "norm": "فاصحب",
+          "match": "none"
+        },
+        {
+          "word_id": 68915,
+          "word_order_in_verse": 2,
+          "word_raw": "الْمَيْمَنَةِ",
+          "plain_text_raw": "ٱلْمَيْمَنَةِ",
+          "root_token_raw": "/يمن/",
+          "norm": "الميمنه",
+          "match": "text",
+          "site_meaning_bn": "ডানদিকের",
+          "site_arabic": "الْمَيْمَنَةِ"
+        },
+        {
+          "word_id": 68916,
+          "word_order_in_verse": 3,
+          "word_raw": "مَا",
+          "plain_text_raw": "مَآ",
+          "root_token_raw": "/ما/",
+          "norm": "مآ",
+          "match": "none"
+        },
+        {
+          "word_id": 68917,
+          "word_order_in_verse": 4,
+          "word_raw": "أَصْحَابُ",
+          "plain_text_raw": "أَصْحَٰبُ",
+          "root_token_raw": "/صحب/",
+          "norm": "اصحب",
+          "match": "none"
+        },
+        {
+          "word_id": 68918,
+          "word_order_in_verse": 5,
+          "word_raw": "الْمَيْمَنَةِ",
+          "plain_text_raw": "ٱلْمَيْمَنَةِ",
+          "root_token_raw": "/يمن/",
+          "norm": "الميمنه",
+          "match": "text",
+          "site_meaning_bn": "ডানদিকের!",
+          "site_arabic": "الْمَيْمَنَةِ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 2,
+        "order": 0,
+        "none": 3,
+        "site_total": 4,
+        "bahouth_total": 5
       }
     },
     {
@@ -789,8 +1489,64 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৯:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 534,
+        "word_count": 5,
+        "letter_count": 27,
+        "verse_key": "56-9",
+        "text_raw": "وَأَصْحَابُ الْمَشْأَمَةِ مَا أَصْحَابُ الْمَشْأَمَةِ"
+      },
+      "bahouth_words": {
+        "verse_key": "56-9",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 68919,
+            "word_order_in_verse": 1,
+            "word_raw": "وَأَصْحَابُ",
+            "plain_text_raw": "وَأَصْحَٰبُ",
+            "root_token_raw": "/صحب/",
+            "norm": "واصحب",
+            "match": "none"
+          },
+          {
+            "word_id": 68920,
+            "word_order_in_verse": 2,
+            "word_raw": "الْمَشْأَمَةِ",
+            "plain_text_raw": "ٱلْمَشْـَٔمَةِ",
+            "root_token_raw": "/شأم/",
+            "norm": "المشٔمه",
+            "match": "none"
+          },
+          {
+            "word_id": 68921,
+            "word_order_in_verse": 3,
+            "word_raw": "مَا",
+            "plain_text_raw": "مَآ",
+            "root_token_raw": "/ما/",
+            "norm": "مآ",
+            "match": "none"
+          },
+          {
+            "word_id": 68922,
+            "word_order_in_verse": 4,
+            "word_raw": "أَصْحَابُ",
+            "plain_text_raw": "أَصْحَٰبُ",
+            "root_token_raw": "/صحب/",
+            "norm": "اصحب",
+            "match": "none"
+          },
+          {
+            "word_id": 68923,
+            "word_order_in_verse": 5,
+            "word_raw": "الْمَشْأَمَةِ",
+            "plain_text_raw": "ٱلْمَشْـَٔمَةِ",
+            "root_token_raw": "/شأم/",
+            "norm": "المشٔمه",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -820,6 +1576,60 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 9-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68919,
+          "word_order_in_verse": 1,
+          "word_raw": "وَأَصْحَابُ",
+          "plain_text_raw": "وَأَصْحَٰبُ",
+          "root_token_raw": "/صحب/",
+          "norm": "واصحب",
+          "match": "none"
+        },
+        {
+          "word_id": 68920,
+          "word_order_in_verse": 2,
+          "word_raw": "الْمَشْأَمَةِ",
+          "plain_text_raw": "ٱلْمَشْـَٔمَةِ",
+          "root_token_raw": "/شأم/",
+          "norm": "المشٔمه",
+          "match": "none"
+        },
+        {
+          "word_id": 68921,
+          "word_order_in_verse": 3,
+          "word_raw": "مَا",
+          "plain_text_raw": "مَآ",
+          "root_token_raw": "/ما/",
+          "norm": "مآ",
+          "match": "none"
+        },
+        {
+          "word_id": 68922,
+          "word_order_in_verse": 4,
+          "word_raw": "أَصْحَابُ",
+          "plain_text_raw": "أَصْحَٰبُ",
+          "root_token_raw": "/صحب/",
+          "norm": "اصحب",
+          "match": "none"
+        },
+        {
+          "word_id": 68923,
+          "word_order_in_verse": 5,
+          "word_raw": "الْمَشْأَمَةِ",
+          "plain_text_raw": "ٱلْمَشْـَٔمَةِ",
+          "root_token_raw": "/شأم/",
+          "norm": "المشٔمه",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 4,
+        "bahouth_total": 5
       }
     },
     {
@@ -847,8 +1657,41 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১০:\n**তাফসীর ও তাখরীজ:** তাফসীর ইবনে কাসীর: উসমান ও আলী (রা.) বলেন, আস-সাবিকূন হলেন যারা সর্বাগ্রে সকল কল্যাণকর কাজে, তওবায় এবং হিজরত ও জিহাদে অগ্রগামী হয়েছিলেন।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 534,
+        "word_count": 2,
+        "letter_count": 17,
+        "verse_key": "56-10",
+        "text_raw": "وَالسَّابِقُونَ السَّابِقُونَ"
+      },
+      "bahouth_words": {
+        "verse_key": "56-10",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 68924,
+            "word_order_in_verse": 1,
+            "word_raw": "وَالسَّابِقُونَ",
+            "plain_text_raw": "وَٱلسَّٰبِقُونَ",
+            "root_token_raw": "/سبق/",
+            "norm": "والسبقون",
+            "match": "order",
+            "site_meaning_bn": "আর যারা অগ্রগামী",
+            "site_arabic": "وَالسَّابِقُونَ"
+          },
+          {
+            "word_id": 68925,
+            "word_order_in_verse": 2,
+            "word_raw": "السَّابِقُونَ",
+            "plain_text_raw": "ٱلسَّٰبِقُونَ",
+            "root_token_raw": "/سبق/",
+            "norm": "السبقون",
+            "match": "order",
+            "site_meaning_bn": "তারাই তো অগ্রগামী।",
+            "site_arabic": "السَّابِقُونَ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": null,
       "tahqeeq": [
@@ -882,6 +1725,37 @@
         "current_ayah_focus": "আস-সাবিকূন আস-সাবিকূন—ঈমান ও নেক আমলে যারা অগ্রগামী তারাই অগ্রগামী।",
         "next_ayah_link": "তাদের আল্লাহর নৈকট্যশীল মুকাররাবূন হওয়ার ঘোষণা।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68924,
+          "word_order_in_verse": 1,
+          "word_raw": "وَالسَّابِقُونَ",
+          "plain_text_raw": "وَٱلسَّٰبِقُونَ",
+          "root_token_raw": "/سبق/",
+          "norm": "والسبقون",
+          "match": "order",
+          "site_meaning_bn": "আর যারা অগ্রগামী",
+          "site_arabic": "وَالسَّابِقُونَ"
+        },
+        {
+          "word_id": 68925,
+          "word_order_in_verse": 2,
+          "word_raw": "السَّابِقُونَ",
+          "plain_text_raw": "ٱلسَّٰبِقُونَ",
+          "root_token_raw": "/سبق/",
+          "norm": "السبقون",
+          "match": "order",
+          "site_meaning_bn": "তারাই তো অগ্রগামী।",
+          "site_arabic": "السَّابِقُونَ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 2,
+        "none": 0,
+        "site_total": 2,
+        "bahouth_total": 2
       }
     },
     {
@@ -922,8 +1796,41 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১১:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 534,
+        "word_count": 2,
+        "letter_count": 13,
+        "verse_key": "56-11",
+        "text_raw": "أُولَئِكَ الْمُقَرَّبُونَ"
+      },
+      "bahouth_words": {
+        "verse_key": "56-11",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 68926,
+            "word_order_in_verse": 1,
+            "word_raw": "أُولَئِكَ",
+            "plain_text_raw": "أُو۟لَٰٓئِكَ",
+            "root_token_raw": "/أولاء/",
+            "norm": "او۟لٓئك",
+            "match": "order",
+            "site_meaning_bn": "তারাই",
+            "site_arabic": "أُولَئِكَ"
+          },
+          {
+            "word_id": 68927,
+            "word_order_in_verse": 2,
+            "word_raw": "الْمُقَرَّبُونَ",
+            "plain_text_raw": "ٱلْمُقَرَّبُونَ",
+            "root_token_raw": "/قرب/",
+            "norm": "المقربون",
+            "match": "text",
+            "site_meaning_bn": "আল্লাহর নৈকট্যশীল।",
+            "site_arabic": "الْمُقَرَّبُونَ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -939,6 +1846,37 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 11-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68926,
+          "word_order_in_verse": 1,
+          "word_raw": "أُولَئِكَ",
+          "plain_text_raw": "أُو۟لَٰٓئِكَ",
+          "root_token_raw": "/أولاء/",
+          "norm": "او۟لٓئك",
+          "match": "order",
+          "site_meaning_bn": "তারাই",
+          "site_arabic": "أُولَئِكَ"
+        },
+        {
+          "word_id": 68927,
+          "word_order_in_verse": 2,
+          "word_raw": "الْمُقَرَّبُونَ",
+          "plain_text_raw": "ٱلْمُقَرَّبُونَ",
+          "root_token_raw": "/قرب/",
+          "norm": "المقربون",
+          "match": "text",
+          "site_meaning_bn": "আল্লাহর নৈকট্যশীল।",
+          "site_arabic": "الْمُقَرَّبُونَ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 1,
+        "none": 0,
+        "site_total": 2,
+        "bahouth_total": 2
       }
     },
     {
@@ -966,8 +1904,48 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১২:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 534,
+        "word_count": 3,
+        "letter_count": 12,
+        "verse_key": "56-12",
+        "text_raw": "فِي جَنَّاتِ النَّعِيمِ"
+      },
+      "bahouth_words": {
+        "verse_key": "56-12",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 68928,
+            "word_order_in_verse": 1,
+            "word_raw": "فِي",
+            "plain_text_raw": "فِي",
+            "root_token_raw": "/في/",
+            "norm": "في",
+            "match": "none"
+          },
+          {
+            "word_id": 68929,
+            "word_order_in_verse": 2,
+            "word_raw": "جَنَّاتِ",
+            "plain_text_raw": "جَنَّٰتِ",
+            "root_token_raw": "/جنن/",
+            "norm": "جنت",
+            "match": "none"
+          },
+          {
+            "word_id": 68930,
+            "word_order_in_verse": 3,
+            "word_raw": "النَّعِيمِ",
+            "plain_text_raw": "ٱلنَّعِيمِ",
+            "root_token_raw": "/نعم/",
+            "norm": "النعيم",
+            "match": "text",
+            "site_meaning_bn": "অফুরন্ত নেয়ামতের।",
+            "site_arabic": "النَّعِيمِ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": null,
       "munasabat": {
@@ -975,6 +1953,44 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 12-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68928,
+          "word_order_in_verse": 1,
+          "word_raw": "فِي",
+          "plain_text_raw": "فِي",
+          "root_token_raw": "/في/",
+          "norm": "في",
+          "match": "none"
+        },
+        {
+          "word_id": 68929,
+          "word_order_in_verse": 2,
+          "word_raw": "جَنَّاتِ",
+          "plain_text_raw": "جَنَّٰتِ",
+          "root_token_raw": "/جنن/",
+          "norm": "جنت",
+          "match": "none"
+        },
+        {
+          "word_id": 68930,
+          "word_order_in_verse": 3,
+          "word_raw": "النَّعِيمِ",
+          "plain_text_raw": "ٱلنَّعِيمِ",
+          "root_token_raw": "/نعم/",
+          "norm": "النعيم",
+          "match": "text",
+          "site_meaning_bn": "অফুরন্ত নেয়ামতের।",
+          "site_arabic": "النَّعِيمِ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 0,
+        "none": 2,
+        "site_total": 2,
+        "bahouth_total": 3
       }
     },
     {
@@ -1039,8 +2055,46 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১৩:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 534,
+        "word_count": 3,
+        "letter_count": 12,
+        "verse_key": "56-13",
+        "text_raw": "ثُلَّةٌ مِنْ الْأَوَّلِينَ"
+      },
+      "bahouth_words": {
+        "verse_key": "56-13",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 68931,
+            "word_order_in_verse": 1,
+            "word_raw": "ثُلَّةٌ",
+            "plain_text_raw": "ثُلَّةࣱ",
+            "root_token_raw": "/ثلل/",
+            "norm": "ثلهࣱ",
+            "match": "none"
+          },
+          {
+            "word_id": 68932,
+            "word_order_in_verse": 2,
+            "word_raw": "مِنَ",
+            "plain_text_raw": "مِّنَ",
+            "root_token_raw": "/مِن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 68933,
+            "word_order_in_verse": 3,
+            "word_raw": "الْأَوَّلِينَ",
+            "plain_text_raw": "ٱلْأَوَّلِينَ",
+            "root_token_raw": "/أول/",
+            "norm": "الاولين",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1063,6 +2117,42 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 13-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68931,
+          "word_order_in_verse": 1,
+          "word_raw": "ثُلَّةٌ",
+          "plain_text_raw": "ثُلَّةࣱ",
+          "root_token_raw": "/ثلل/",
+          "norm": "ثلهࣱ",
+          "match": "none"
+        },
+        {
+          "word_id": 68932,
+          "word_order_in_verse": 2,
+          "word_raw": "مِنَ",
+          "plain_text_raw": "مِّنَ",
+          "root_token_raw": "/مِن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 68933,
+          "word_order_in_verse": 3,
+          "word_raw": "الْأَوَّلِينَ",
+          "plain_text_raw": "ٱلْأَوَّلِينَ",
+          "root_token_raw": "/أول/",
+          "norm": "الاولين",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 2,
+        "bahouth_total": 3
       }
     },
     {
@@ -1115,8 +2205,46 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১৪:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 534,
+        "word_count": 3,
+        "letter_count": 14,
+        "verse_key": "56-14",
+        "text_raw": "وَقَلِيلٌ مِنْ الْآخِرِينَ"
+      },
+      "bahouth_words": {
+        "verse_key": "56-14",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 68934,
+            "word_order_in_verse": 1,
+            "word_raw": "وَقَلِيلٌ",
+            "plain_text_raw": "وَقَلِيلࣱ",
+            "root_token_raw": "/قلل/",
+            "norm": "وقليلࣱ",
+            "match": "none"
+          },
+          {
+            "word_id": 68935,
+            "word_order_in_verse": 2,
+            "word_raw": "مِنَ",
+            "plain_text_raw": "مِّنَ",
+            "root_token_raw": "/مِن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 68936,
+            "word_order_in_verse": 3,
+            "word_raw": "الْآخِرِينَ",
+            "plain_text_raw": "ٱلْـَٔاخِرِينَ",
+            "root_token_raw": "/أخر/",
+            "norm": "الٔاخرين",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1132,6 +2260,42 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 14-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68934,
+          "word_order_in_verse": 1,
+          "word_raw": "وَقَلِيلٌ",
+          "plain_text_raw": "وَقَلِيلࣱ",
+          "root_token_raw": "/قلل/",
+          "norm": "وقليلࣱ",
+          "match": "none"
+        },
+        {
+          "word_id": 68935,
+          "word_order_in_verse": 2,
+          "word_raw": "مِنَ",
+          "plain_text_raw": "مِّنَ",
+          "root_token_raw": "/مِن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 68936,
+          "word_order_in_verse": 3,
+          "word_raw": "الْآخِرِينَ",
+          "plain_text_raw": "ٱلْـَٔاخِرِينَ",
+          "root_token_raw": "/أخر/",
+          "norm": "الٔاخرين",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 2,
+        "bahouth_total": 3
       }
     },
     {
@@ -1172,8 +2336,46 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১৫:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 534,
+        "word_count": 3,
+        "letter_count": 12,
+        "verse_key": "56-15",
+        "text_raw": "عَلَى سُرُرٍ مَوْضُونَةٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "56-15",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 68937,
+            "word_order_in_verse": 1,
+            "word_raw": "عَلَى",
+            "plain_text_raw": "عَلَىٰ",
+            "root_token_raw": "/على/",
+            "norm": "علي",
+            "match": "none"
+          },
+          {
+            "word_id": 68938,
+            "word_order_in_verse": 2,
+            "word_raw": "سُرُرٍ",
+            "plain_text_raw": "سُرُرࣲ",
+            "root_token_raw": "/سرر/",
+            "norm": "سررࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 68939,
+            "word_order_in_verse": 3,
+            "word_raw": "مَوْضُونَةٍ",
+            "plain_text_raw": "مَّوْضُونَةࣲ",
+            "root_token_raw": "/وضن/",
+            "norm": "موضونهࣲ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1189,6 +2391,42 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 15-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68937,
+          "word_order_in_verse": 1,
+          "word_raw": "عَلَى",
+          "plain_text_raw": "عَلَىٰ",
+          "root_token_raw": "/على/",
+          "norm": "علي",
+          "match": "none"
+        },
+        {
+          "word_id": 68938,
+          "word_order_in_verse": 2,
+          "word_raw": "سُرُرٍ",
+          "plain_text_raw": "سُرُرࣲ",
+          "root_token_raw": "/سرر/",
+          "norm": "سررࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 68939,
+          "word_order_in_verse": 3,
+          "word_raw": "مَوْضُونَةٍ",
+          "plain_text_raw": "مَّوْضُونَةࣲ",
+          "root_token_raw": "/وضن/",
+          "norm": "موضونهࣲ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 2,
+        "bahouth_total": 3
       }
     },
     {
@@ -1237,12 +2475,56 @@
           "কিরাআতের পাঠভেদ ও নিয়ম (অবিকৃত মূল পাঠ)": "قرؤوا بتحقيق الهمزة، مع قصر مد البدل."
         }
       ],
-      "irab": "### আয়াত ১৬: ﴿مُتَّكِئِينَ عَلَيْهَا مُتَقَابِلِينَ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।",
+      "irab": "### আয়াত ১৬: \"مُتَّكِئِينَ عَلَيْهَا مُتَقَابِلِينَ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।",
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১৬:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 534,
+        "word_count": 3,
+        "letter_count": 19,
+        "verse_key": "56-16",
+        "text_raw": "مُتَّكِئِينَ عَلَيْهَا مُتَقَابِلِينَ"
+      },
+      "bahouth_words": {
+        "verse_key": "56-16",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 68940,
+            "word_order_in_verse": 1,
+            "word_raw": "مُتَّكِئِينَ",
+            "plain_text_raw": "مُّتَّكِـِٔينَ",
+            "root_token_raw": "/وكأ/",
+            "norm": "متكٔين",
+            "match": "order",
+            "site_meaning_bn": "হেলান দিয়ে বসা",
+            "site_arabic": "مُتَّكِئِينَ"
+          },
+          {
+            "word_id": 68941,
+            "word_order_in_verse": 2,
+            "word_raw": "عَلَيْهَا",
+            "plain_text_raw": "عَلَيْهَا",
+            "root_token_raw": "/على/",
+            "norm": "عليها",
+            "match": "text",
+            "site_meaning_bn": "যার ওপর",
+            "site_arabic": "عَلَيْهَا"
+          },
+          {
+            "word_id": 68942,
+            "word_order_in_verse": 3,
+            "word_raw": "مُتَقَابِلِينَ",
+            "plain_text_raw": "مُتَقَٰبِلِينَ",
+            "root_token_raw": "/قبل/",
+            "norm": "متقبلين",
+            "match": "order",
+            "site_meaning_bn": "পরস্পরের মুখোমুখি হয়ে।",
+            "site_arabic": "مُتَقَابِلِينَ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1258,6 +2540,48 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 16-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68940,
+          "word_order_in_verse": 1,
+          "word_raw": "مُتَّكِئِينَ",
+          "plain_text_raw": "مُّتَّكِـِٔينَ",
+          "root_token_raw": "/وكأ/",
+          "norm": "متكٔين",
+          "match": "order",
+          "site_meaning_bn": "হেলান দিয়ে বসা",
+          "site_arabic": "مُتَّكِئِينَ"
+        },
+        {
+          "word_id": 68941,
+          "word_order_in_verse": 2,
+          "word_raw": "عَلَيْهَا",
+          "plain_text_raw": "عَلَيْهَا",
+          "root_token_raw": "/على/",
+          "norm": "عليها",
+          "match": "text",
+          "site_meaning_bn": "যার ওপর",
+          "site_arabic": "عَلَيْهَا"
+        },
+        {
+          "word_id": 68942,
+          "word_order_in_verse": 3,
+          "word_raw": "مُتَقَابِلِينَ",
+          "plain_text_raw": "مُتَقَٰبِلِينَ",
+          "root_token_raw": "/قبل/",
+          "norm": "متقبلين",
+          "match": "order",
+          "site_meaning_bn": "পরস্পরের মুখোমুখি হয়ে।",
+          "site_arabic": "مُتَقَابِلِينَ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 2,
+        "none": 0,
+        "site_total": 3,
+        "bahouth_total": 3
       }
     },
     {
@@ -1316,8 +2640,57 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১৭:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 535,
+        "word_count": 4,
+        "letter_count": 20,
+        "verse_key": "56-17",
+        "text_raw": "يَطُوفُ عَلَيْهِمْ وِلْدَانٌ مُخَلَّدُونَ"
+      },
+      "bahouth_words": {
+        "verse_key": "56-17",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 68943,
+            "word_order_in_verse": 1,
+            "word_raw": "يَطُوفُ",
+            "plain_text_raw": "يَطُوفُ",
+            "root_token_raw": "/طوف/",
+            "norm": "يطوف",
+            "match": "none"
+          },
+          {
+            "word_id": 68944,
+            "word_order_in_verse": 2,
+            "word_raw": "عَلَيْهِمْ",
+            "plain_text_raw": "عَلَيْهِمْ",
+            "root_token_raw": "/على/",
+            "norm": "عليهم",
+            "match": "none"
+          },
+          {
+            "word_id": 68945,
+            "word_order_in_verse": 3,
+            "word_raw": "وِلْدَانٌ",
+            "plain_text_raw": "وِلْدَٰنࣱ",
+            "root_token_raw": "/ولد/",
+            "norm": "ولدنࣱ",
+            "match": "none"
+          },
+          {
+            "word_id": 68946,
+            "word_order_in_verse": 4,
+            "word_raw": "مُخَلَّدُونَ",
+            "plain_text_raw": "مُّخَلَّدُونَ",
+            "root_token_raw": "/خلد/",
+            "norm": "مخلدون",
+            "match": "text",
+            "site_meaning_bn": "যারা চিরকিশোর থাকবে।",
+            "site_arabic": "مُخَلَّدُونَ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1340,6 +2713,53 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 17-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68943,
+          "word_order_in_verse": 1,
+          "word_raw": "يَطُوفُ",
+          "plain_text_raw": "يَطُوفُ",
+          "root_token_raw": "/طوف/",
+          "norm": "يطوف",
+          "match": "none"
+        },
+        {
+          "word_id": 68944,
+          "word_order_in_verse": 2,
+          "word_raw": "عَلَيْهِمْ",
+          "plain_text_raw": "عَلَيْهِمْ",
+          "root_token_raw": "/على/",
+          "norm": "عليهم",
+          "match": "none"
+        },
+        {
+          "word_id": 68945,
+          "word_order_in_verse": 3,
+          "word_raw": "وِلْدَانٌ",
+          "plain_text_raw": "وِلْدَٰنࣱ",
+          "root_token_raw": "/ولد/",
+          "norm": "ولدنࣱ",
+          "match": "none"
+        },
+        {
+          "word_id": 68946,
+          "word_order_in_verse": 4,
+          "word_raw": "مُخَلَّدُونَ",
+          "plain_text_raw": "مُّخَلَّدُونَ",
+          "root_token_raw": "/خلد/",
+          "norm": "مخلدون",
+          "match": "text",
+          "site_meaning_bn": "যারা চিরকিশোর থাকবে।",
+          "site_arabic": "مُخَلَّدُونَ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 0,
+        "none": 3,
+        "site_total": 3,
+        "bahouth_total": 4
       }
     },
     {
@@ -1422,8 +2842,66 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১৮:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 535,
+        "word_count": 5,
+        "letter_count": 23,
+        "verse_key": "56-18",
+        "text_raw": "بِأَكْوَابٍ وَأَبَارِيقَ وَكَأْسٍ مِنْ مَعِينٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "56-18",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 68947,
+            "word_order_in_verse": 1,
+            "word_raw": "بِأَكْوَابٍ",
+            "plain_text_raw": "بِأَكْوَابࣲ",
+            "root_token_raw": "/كوب/",
+            "norm": "باكوابࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 68948,
+            "word_order_in_verse": 2,
+            "word_raw": "وَأَبَارِيقَ",
+            "plain_text_raw": "وَأَبَارِيقَ",
+            "root_token_raw": "/برق/",
+            "norm": "واباريق",
+            "match": "text",
+            "site_meaning_bn": "ও কুঁজাসমূহ",
+            "site_arabic": "وَأَبَارِيقَ"
+          },
+          {
+            "word_id": 68949,
+            "word_order_in_verse": 3,
+            "word_raw": "وَكَأْسٍ",
+            "plain_text_raw": "وَكَأْسࣲ",
+            "root_token_raw": "/كأس/",
+            "norm": "وكاسࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 68950,
+            "word_order_in_verse": 4,
+            "word_raw": "مِنْ",
+            "plain_text_raw": "مِّن",
+            "root_token_raw": "/مِن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 68951,
+            "word_order_in_verse": 5,
+            "word_raw": "مَعِينٍ",
+            "plain_text_raw": "مَّعِينࣲ",
+            "root_token_raw": "/معن/",
+            "norm": "معينࣲ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1460,6 +2938,62 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 18-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68947,
+          "word_order_in_verse": 1,
+          "word_raw": "بِأَكْوَابٍ",
+          "plain_text_raw": "بِأَكْوَابࣲ",
+          "root_token_raw": "/كوب/",
+          "norm": "باكوابࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 68948,
+          "word_order_in_verse": 2,
+          "word_raw": "وَأَبَارِيقَ",
+          "plain_text_raw": "وَأَبَارِيقَ",
+          "root_token_raw": "/برق/",
+          "norm": "واباريق",
+          "match": "text",
+          "site_meaning_bn": "ও কুঁজাসমূহ",
+          "site_arabic": "وَأَبَارِيقَ"
+        },
+        {
+          "word_id": 68949,
+          "word_order_in_verse": 3,
+          "word_raw": "وَكَأْسٍ",
+          "plain_text_raw": "وَكَأْسࣲ",
+          "root_token_raw": "/كأس/",
+          "norm": "وكاسࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 68950,
+          "word_order_in_verse": 4,
+          "word_raw": "مِنْ",
+          "plain_text_raw": "مِّن",
+          "root_token_raw": "/مِن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 68951,
+          "word_order_in_verse": 5,
+          "word_raw": "مَعِينٍ",
+          "plain_text_raw": "مَّعِينࣲ",
+          "root_token_raw": "/معن/",
+          "norm": "معينࣲ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 0,
+        "none": 4,
+        "site_total": 4,
+        "bahouth_total": 5
       }
     },
     {
@@ -1500,8 +3034,66 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১৯:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 535,
+        "word_count": 5,
+        "letter_count": 21,
+        "verse_key": "56-19",
+        "text_raw": "لَا يُصَدَّعُونَ عَنْهَا وَلَا يُنْزِفُونَ"
+      },
+      "bahouth_words": {
+        "verse_key": "56-19",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 68952,
+            "word_order_in_verse": 1,
+            "word_raw": "لَا",
+            "plain_text_raw": "لَّا",
+            "root_token_raw": "/لا/",
+            "norm": "لا",
+            "match": "none"
+          },
+          {
+            "word_id": 68953,
+            "word_order_in_verse": 2,
+            "word_raw": "يُصَدَّعُونَ",
+            "plain_text_raw": "يُصَدَّعُونَ",
+            "root_token_raw": "/صدع/",
+            "norm": "يصدعون",
+            "match": "none"
+          },
+          {
+            "word_id": 68954,
+            "word_order_in_verse": 3,
+            "word_raw": "عَنْهَا",
+            "plain_text_raw": "عَنْهَا",
+            "root_token_raw": "/عن/",
+            "norm": "عنها",
+            "match": "text",
+            "site_meaning_bn": "তা পানে",
+            "site_arabic": "عَنْهَا"
+          },
+          {
+            "word_id": 68955,
+            "word_order_in_verse": 4,
+            "word_raw": "وَلَا",
+            "plain_text_raw": "وَلَا",
+            "root_token_raw": "/لا/",
+            "norm": "ولا",
+            "match": "none"
+          },
+          {
+            "word_id": 68956,
+            "word_order_in_verse": 5,
+            "word_raw": "يُنْزِفُونَ",
+            "plain_text_raw": "يُنزِفُونَ",
+            "root_token_raw": "/نزف/",
+            "norm": "ينزفون",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1517,6 +3109,62 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 19-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68952,
+          "word_order_in_verse": 1,
+          "word_raw": "لَا",
+          "plain_text_raw": "لَّا",
+          "root_token_raw": "/لا/",
+          "norm": "لا",
+          "match": "none"
+        },
+        {
+          "word_id": 68953,
+          "word_order_in_verse": 2,
+          "word_raw": "يُصَدَّعُونَ",
+          "plain_text_raw": "يُصَدَّعُونَ",
+          "root_token_raw": "/صدع/",
+          "norm": "يصدعون",
+          "match": "none"
+        },
+        {
+          "word_id": 68954,
+          "word_order_in_verse": 3,
+          "word_raw": "عَنْهَا",
+          "plain_text_raw": "عَنْهَا",
+          "root_token_raw": "/عن/",
+          "norm": "عنها",
+          "match": "text",
+          "site_meaning_bn": "তা পানে",
+          "site_arabic": "عَنْهَا"
+        },
+        {
+          "word_id": 68955,
+          "word_order_in_verse": 4,
+          "word_raw": "وَلَا",
+          "plain_text_raw": "وَلَا",
+          "root_token_raw": "/لا/",
+          "norm": "ولا",
+          "match": "none"
+        },
+        {
+          "word_id": 68956,
+          "word_order_in_verse": 5,
+          "word_raw": "يُنْزِفُونَ",
+          "plain_text_raw": "يُنزِفُونَ",
+          "root_token_raw": "/نزف/",
+          "norm": "ينزفون",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 0,
+        "none": 4,
+        "site_total": 3,
+        "bahouth_total": 5
       }
     },
     {
@@ -1557,8 +3205,46 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২০:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 535,
+        "word_count": 3,
+        "letter_count": 16,
+        "verse_key": "56-20",
+        "text_raw": "وَفَاكِهَةٍ مِمَّا يَتَخَيَّرُونَ"
+      },
+      "bahouth_words": {
+        "verse_key": "56-20",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 68957,
+            "word_order_in_verse": 1,
+            "word_raw": "وَفَاكِهَةٍ",
+            "plain_text_raw": "وَفَٰكِهَةࣲ",
+            "root_token_raw": "/فكه/",
+            "norm": "وفكههࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 68958,
+            "word_order_in_verse": 2,
+            "word_raw": "مِمَّا",
+            "plain_text_raw": "مِّمَّا",
+            "root_token_raw": "/مِن/ما/",
+            "norm": "مما",
+            "match": "none"
+          },
+          {
+            "word_id": 68959,
+            "word_order_in_verse": 3,
+            "word_raw": "يَتَخَيَّرُونَ",
+            "plain_text_raw": "يَتَخَيَّرُونَ",
+            "root_token_raw": "/خير/",
+            "norm": "يتخيرون",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1574,6 +3260,42 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 20-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68957,
+          "word_order_in_verse": 1,
+          "word_raw": "وَفَاكِهَةٍ",
+          "plain_text_raw": "وَفَٰكِهَةࣲ",
+          "root_token_raw": "/فكه/",
+          "norm": "وفكههࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 68958,
+          "word_order_in_verse": 2,
+          "word_raw": "مِمَّا",
+          "plain_text_raw": "مِّمَّا",
+          "root_token_raw": "/مِن/ما/",
+          "norm": "مما",
+          "match": "none"
+        },
+        {
+          "word_id": 68959,
+          "word_order_in_verse": 3,
+          "word_raw": "يَتَخَيَّرُونَ",
+          "plain_text_raw": "يَتَخَيَّرُونَ",
+          "root_token_raw": "/خير/",
+          "norm": "يتخيرون",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 2,
+        "bahouth_total": 3
       }
     },
     {
@@ -1601,8 +3323,55 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২১:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 535,
+        "word_count": 4,
+        "letter_count": 16,
+        "verse_key": "56-21",
+        "text_raw": "وَلَحْمِ طَيْرٍ مِمَّا يَشْتَهُونَ"
+      },
+      "bahouth_words": {
+        "verse_key": "56-21",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 68960,
+            "word_order_in_verse": 1,
+            "word_raw": "وَلَحْمِ",
+            "plain_text_raw": "وَلَحْمِ",
+            "root_token_raw": "/لحم/",
+            "norm": "ولحم",
+            "match": "none"
+          },
+          {
+            "word_id": 68961,
+            "word_order_in_verse": 2,
+            "word_raw": "طَيْرٍ",
+            "plain_text_raw": "طَيْرࣲ",
+            "root_token_raw": "/طير/",
+            "norm": "طيرࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 68962,
+            "word_order_in_verse": 3,
+            "word_raw": "مِمَّا",
+            "plain_text_raw": "مِّمَّا",
+            "root_token_raw": "/مِن/ما/",
+            "norm": "مما",
+            "match": "none"
+          },
+          {
+            "word_id": 68963,
+            "word_order_in_verse": 4,
+            "word_raw": "يَشْتَهُونَ",
+            "plain_text_raw": "يَشْتَهُونَ",
+            "root_token_raw": "/شهو/",
+            "norm": "يشتهون",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": null,
       "munasabat": {
@@ -1610,6 +3379,51 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 21-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68960,
+          "word_order_in_verse": 1,
+          "word_raw": "وَلَحْمِ",
+          "plain_text_raw": "وَلَحْمِ",
+          "root_token_raw": "/لحم/",
+          "norm": "ولحم",
+          "match": "none"
+        },
+        {
+          "word_id": 68961,
+          "word_order_in_verse": 2,
+          "word_raw": "طَيْرٍ",
+          "plain_text_raw": "طَيْرࣲ",
+          "root_token_raw": "/طير/",
+          "norm": "طيرࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 68962,
+          "word_order_in_verse": 3,
+          "word_raw": "مِمَّا",
+          "plain_text_raw": "مِّمَّا",
+          "root_token_raw": "/مِن/ما/",
+          "norm": "مما",
+          "match": "none"
+        },
+        {
+          "word_id": 68963,
+          "word_order_in_verse": 4,
+          "word_raw": "يَشْتَهُونَ",
+          "plain_text_raw": "يَشْتَهُونَ",
+          "root_token_raw": "/شهو/",
+          "norm": "يشتهون",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 2,
+        "bahouth_total": 4
       }
     },
     {
@@ -1662,8 +3476,41 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২২:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 535,
+        "word_count": 2,
+        "letter_count": 7,
+        "verse_key": "56-22",
+        "text_raw": "وَحُورٌ عِينٌ"
+      },
+      "bahouth_words": {
+        "verse_key": "56-22",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 68964,
+            "word_order_in_verse": 1,
+            "word_raw": "وَحُورٌ",
+            "plain_text_raw": "وَحُورٌ",
+            "root_token_raw": "/حور/",
+            "norm": "وحور",
+            "match": "text",
+            "site_meaning_bn": "এবং ডাগর চোখের হূরগণ",
+            "site_arabic": "وَحُورٌ"
+          },
+          {
+            "word_id": 68965,
+            "word_order_in_verse": 2,
+            "word_raw": "عِينٌ",
+            "plain_text_raw": "عِينࣱ",
+            "root_token_raw": "/عين/",
+            "norm": "عينࣱ",
+            "match": "order",
+            "site_meaning_bn": "অনিন্দ্যসুন্দরী।",
+            "site_arabic": "عِينٌ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1686,6 +3533,37 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 22-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68964,
+          "word_order_in_verse": 1,
+          "word_raw": "وَحُورٌ",
+          "plain_text_raw": "وَحُورٌ",
+          "root_token_raw": "/حور/",
+          "norm": "وحور",
+          "match": "text",
+          "site_meaning_bn": "এবং ডাগর চোখের হূরগণ",
+          "site_arabic": "وَحُورٌ"
+        },
+        {
+          "word_id": 68965,
+          "word_order_in_verse": 2,
+          "word_raw": "عِينٌ",
+          "plain_text_raw": "عِينࣱ",
+          "root_token_raw": "/عين/",
+          "norm": "عينࣱ",
+          "match": "order",
+          "site_meaning_bn": "অনিন্দ্যসুন্দরী।",
+          "site_arabic": "عِينٌ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 1,
+        "none": 0,
+        "site_total": 2,
+        "bahouth_total": 2
       }
     },
     {
@@ -1750,8 +3628,52 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৩:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 535,
+        "word_count": 3,
+        "letter_count": 19,
+        "verse_key": "56-23",
+        "text_raw": "كَأَمْثَالِ اللُّؤْلُؤِ الْمَكْنُونِ"
+      },
+      "bahouth_words": {
+        "verse_key": "56-23",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 68966,
+            "word_order_in_verse": 1,
+            "word_raw": "كَأَمْثَالِ",
+            "plain_text_raw": "كَأَمْثَٰلِ",
+            "root_token_raw": "/مثل/",
+            "norm": "كامثل",
+            "match": "order",
+            "site_meaning_bn": "যেন তারা",
+            "site_arabic": "كَأَمْثَالِ"
+          },
+          {
+            "word_id": 68967,
+            "word_order_in_verse": 2,
+            "word_raw": "اللُّؤْلُؤِ",
+            "plain_text_raw": "ٱللُّؤْلُؤِ",
+            "root_token_raw": "/لألأ/",
+            "norm": "اللؤلؤ",
+            "match": "text",
+            "site_meaning_bn": "মুক্তা",
+            "site_arabic": "اللُّؤْلُؤِ"
+          },
+          {
+            "word_id": 68968,
+            "word_order_in_verse": 3,
+            "word_raw": "الْمَكْنُونِ",
+            "plain_text_raw": "ٱلْمَكْنُونِ",
+            "root_token_raw": "/كنن/",
+            "norm": "المكنون",
+            "match": "text",
+            "site_meaning_bn": "যা সুরক্ষিত ঝিনুকের ভেতর।",
+            "site_arabic": "الْمَكْنُونِ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1774,6 +3696,48 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 23-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68966,
+          "word_order_in_verse": 1,
+          "word_raw": "كَأَمْثَالِ",
+          "plain_text_raw": "كَأَمْثَٰلِ",
+          "root_token_raw": "/مثل/",
+          "norm": "كامثل",
+          "match": "order",
+          "site_meaning_bn": "যেন তারা",
+          "site_arabic": "كَأَمْثَالِ"
+        },
+        {
+          "word_id": 68967,
+          "word_order_in_verse": 2,
+          "word_raw": "اللُّؤْلُؤِ",
+          "plain_text_raw": "ٱللُّؤْلُؤِ",
+          "root_token_raw": "/لألأ/",
+          "norm": "اللؤلؤ",
+          "match": "text",
+          "site_meaning_bn": "মুক্তা",
+          "site_arabic": "اللُّؤْلُؤِ"
+        },
+        {
+          "word_id": 68968,
+          "word_order_in_verse": 3,
+          "word_raw": "الْمَكْنُونِ",
+          "plain_text_raw": "ٱلْمَكْنُونِ",
+          "root_token_raw": "/كنن/",
+          "norm": "المكنون",
+          "match": "text",
+          "site_meaning_bn": "যা সুরক্ষিত ঝিনুকের ভেতর।",
+          "site_arabic": "الْمَكْنُونِ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 2,
+        "order": 1,
+        "none": 0,
+        "site_total": 3,
+        "bahouth_total": 3
       }
     },
     {
@@ -1814,8 +3778,57 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৪:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 535,
+        "word_count": 4,
+        "letter_count": 18,
+        "verse_key": "56-24",
+        "text_raw": "جَزَاءً بِمَا كَانُوا يَعْمَلُونَ"
+      },
+      "bahouth_words": {
+        "verse_key": "56-24",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 68969,
+            "word_order_in_verse": 1,
+            "word_raw": "جَزَاءً",
+            "plain_text_raw": "جَزَآءَۢ",
+            "root_token_raw": "/جزي/",
+            "norm": "جزآءۢ",
+            "match": "none"
+          },
+          {
+            "word_id": 68970,
+            "word_order_in_verse": 2,
+            "word_raw": "بِمَا",
+            "plain_text_raw": "بِمَا",
+            "root_token_raw": "/ما/",
+            "norm": "بما",
+            "match": "none"
+          },
+          {
+            "word_id": 68971,
+            "word_order_in_verse": 3,
+            "word_raw": "كَانُوا",
+            "plain_text_raw": "كَانُوا۟",
+            "root_token_raw": "/كون/",
+            "norm": "كانوا۟",
+            "match": "none"
+          },
+          {
+            "word_id": 68972,
+            "word_order_in_verse": 4,
+            "word_raw": "يَعْمَلُونَ",
+            "plain_text_raw": "يَعْمَلُونَ",
+            "root_token_raw": "/عمل/",
+            "norm": "يعملون",
+            "match": "text",
+            "site_meaning_bn": "নেক আমল করত।",
+            "site_arabic": "يَعْمَلُونَ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1831,6 +3844,53 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 24-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68969,
+          "word_order_in_verse": 1,
+          "word_raw": "جَزَاءً",
+          "plain_text_raw": "جَزَآءَۢ",
+          "root_token_raw": "/جزي/",
+          "norm": "جزآءۢ",
+          "match": "none"
+        },
+        {
+          "word_id": 68970,
+          "word_order_in_verse": 2,
+          "word_raw": "بِمَا",
+          "plain_text_raw": "بِمَا",
+          "root_token_raw": "/ما/",
+          "norm": "بما",
+          "match": "none"
+        },
+        {
+          "word_id": 68971,
+          "word_order_in_verse": 3,
+          "word_raw": "كَانُوا",
+          "plain_text_raw": "كَانُوا۟",
+          "root_token_raw": "/كون/",
+          "norm": "كانوا۟",
+          "match": "none"
+        },
+        {
+          "word_id": 68972,
+          "word_order_in_verse": 4,
+          "word_raw": "يَعْمَلُونَ",
+          "plain_text_raw": "يَعْمَلُونَ",
+          "root_token_raw": "/عمل/",
+          "norm": "يعملون",
+          "match": "text",
+          "site_meaning_bn": "নেক আমল করত।",
+          "site_arabic": "يَعْمَلُونَ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 0,
+        "none": 3,
+        "site_total": 3,
+        "bahouth_total": 4
       }
     },
     {
@@ -1913,8 +3973,75 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৫:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 535,
+        "word_count": 6,
+        "letter_count": 25,
+        "verse_key": "56-25",
+        "text_raw": "لَا يَسْمَعُونَ فِيهَا لَغْوًا وَلَا تَأْثِيمًا"
+      },
+      "bahouth_words": {
+        "verse_key": "56-25",
+        "word_count": 6,
+        "words": [
+          {
+            "word_id": 68973,
+            "word_order_in_verse": 1,
+            "word_raw": "لَا",
+            "plain_text_raw": "لَا",
+            "root_token_raw": "/لا/",
+            "norm": "لا",
+            "match": "none"
+          },
+          {
+            "word_id": 68974,
+            "word_order_in_verse": 2,
+            "word_raw": "يَسْمَعُونَ",
+            "plain_text_raw": "يَسْمَعُونَ",
+            "root_token_raw": "/سمع/",
+            "norm": "يسمعون",
+            "match": "none"
+          },
+          {
+            "word_id": 68975,
+            "word_order_in_verse": 3,
+            "word_raw": "فِيهَا",
+            "plain_text_raw": "فِيهَا",
+            "root_token_raw": "/في/",
+            "norm": "فيها",
+            "match": "text",
+            "site_meaning_bn": "সেখানে",
+            "site_arabic": "فِيهَا"
+          },
+          {
+            "word_id": 68976,
+            "word_order_in_verse": 4,
+            "word_raw": "لَغْوًا",
+            "plain_text_raw": "لَغْوࣰا",
+            "root_token_raw": "/لغو/",
+            "norm": "لغوࣰا",
+            "match": "none"
+          },
+          {
+            "word_id": 68977,
+            "word_order_in_verse": 5,
+            "word_raw": "وَلَا",
+            "plain_text_raw": "وَلَا",
+            "root_token_raw": "/لا/",
+            "norm": "ولا",
+            "match": "none"
+          },
+          {
+            "word_id": 68978,
+            "word_order_in_verse": 6,
+            "word_raw": "تَأْثِيمًا",
+            "plain_text_raw": "تَأْثِيمًا",
+            "root_token_raw": "/أثم/",
+            "norm": "تاثيما",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1944,6 +4071,71 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 25-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68973,
+          "word_order_in_verse": 1,
+          "word_raw": "لَا",
+          "plain_text_raw": "لَا",
+          "root_token_raw": "/لا/",
+          "norm": "لا",
+          "match": "none"
+        },
+        {
+          "word_id": 68974,
+          "word_order_in_verse": 2,
+          "word_raw": "يَسْمَعُونَ",
+          "plain_text_raw": "يَسْمَعُونَ",
+          "root_token_raw": "/سمع/",
+          "norm": "يسمعون",
+          "match": "none"
+        },
+        {
+          "word_id": 68975,
+          "word_order_in_verse": 3,
+          "word_raw": "فِيهَا",
+          "plain_text_raw": "فِيهَا",
+          "root_token_raw": "/في/",
+          "norm": "فيها",
+          "match": "text",
+          "site_meaning_bn": "সেখানে",
+          "site_arabic": "فِيهَا"
+        },
+        {
+          "word_id": 68976,
+          "word_order_in_verse": 4,
+          "word_raw": "لَغْوًا",
+          "plain_text_raw": "لَغْوࣰا",
+          "root_token_raw": "/لغو/",
+          "norm": "لغوࣰا",
+          "match": "none"
+        },
+        {
+          "word_id": 68977,
+          "word_order_in_verse": 5,
+          "word_raw": "وَلَا",
+          "plain_text_raw": "وَلَا",
+          "root_token_raw": "/لا/",
+          "norm": "ولا",
+          "match": "none"
+        },
+        {
+          "word_id": 68978,
+          "word_order_in_verse": 6,
+          "word_raw": "تَأْثِيمًا",
+          "plain_text_raw": "تَأْثِيمًا",
+          "root_token_raw": "/أثم/",
+          "norm": "تاثيما",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 0,
+        "none": 5,
+        "site_total": 4,
+        "bahouth_total": 6
       }
     },
     {
@@ -1984,8 +4176,55 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৬:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 535,
+        "word_count": 4,
+        "letter_count": 17,
+        "verse_key": "56-26",
+        "text_raw": "إِلَّا قِيلًا سَلَامًا سَلَامًا"
+      },
+      "bahouth_words": {
+        "verse_key": "56-26",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 68979,
+            "word_order_in_verse": 1,
+            "word_raw": "إِلَّا",
+            "plain_text_raw": "إِلَّا",
+            "root_token_raw": "/إلا/",
+            "norm": "الا",
+            "match": "none"
+          },
+          {
+            "word_id": 68980,
+            "word_order_in_verse": 2,
+            "word_raw": "قِيلًا",
+            "plain_text_raw": "قِيلࣰا",
+            "root_token_raw": "/قول/",
+            "norm": "قيلࣰا",
+            "match": "none"
+          },
+          {
+            "word_id": 68981,
+            "word_order_in_verse": 3,
+            "word_raw": "سَلَامًا",
+            "plain_text_raw": "سَلَٰمࣰا",
+            "root_token_raw": "/سلم/",
+            "norm": "سلمࣰا",
+            "match": "none"
+          },
+          {
+            "word_id": 68982,
+            "word_order_in_verse": 4,
+            "word_raw": "سَلَامًا",
+            "plain_text_raw": "سَلَٰمࣰا",
+            "root_token_raw": "/سلم/",
+            "norm": "سلمࣰا",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2001,6 +4240,51 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 26-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68979,
+          "word_order_in_verse": 1,
+          "word_raw": "إِلَّا",
+          "plain_text_raw": "إِلَّا",
+          "root_token_raw": "/إلا/",
+          "norm": "الا",
+          "match": "none"
+        },
+        {
+          "word_id": 68980,
+          "word_order_in_verse": 2,
+          "word_raw": "قِيلًا",
+          "plain_text_raw": "قِيلࣰا",
+          "root_token_raw": "/قول/",
+          "norm": "قيلࣰا",
+          "match": "none"
+        },
+        {
+          "word_id": 68981,
+          "word_order_in_verse": 3,
+          "word_raw": "سَلَامًا",
+          "plain_text_raw": "سَلَٰمࣰا",
+          "root_token_raw": "/سلم/",
+          "norm": "سلمࣰا",
+          "match": "none"
+        },
+        {
+          "word_id": 68982,
+          "word_order_in_verse": 4,
+          "word_raw": "سَلَامًا",
+          "plain_text_raw": "سَلَٰمࣰا",
+          "root_token_raw": "/سلم/",
+          "norm": "سلمࣰا",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 2,
+        "bahouth_total": 4
       }
     },
     {
@@ -2044,8 +4328,64 @@
       ],
       "shane_nuzul": "### আয়াত ২৭:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 535,
+        "word_count": 5,
+        "letter_count": 25,
+        "verse_key": "56-27",
+        "text_raw": "وَأَصْحَابُ الْيَمِينِ مَا أَصْحَابُ الْيَمِينِ"
+      },
+      "bahouth_words": {
+        "verse_key": "56-27",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 68983,
+            "word_order_in_verse": 1,
+            "word_raw": "وَأَصْحَابُ",
+            "plain_text_raw": "وَأَصْحَٰبُ",
+            "root_token_raw": "/صحب/",
+            "norm": "واصحب",
+            "match": "none"
+          },
+          {
+            "word_id": 68984,
+            "word_order_in_verse": 2,
+            "word_raw": "الْيَمِينِ",
+            "plain_text_raw": "ٱلْيَمِينِ",
+            "root_token_raw": "/يمن/",
+            "norm": "اليمين",
+            "match": "none"
+          },
+          {
+            "word_id": 68985,
+            "word_order_in_verse": 3,
+            "word_raw": "مَا",
+            "plain_text_raw": "مَآ",
+            "root_token_raw": "/ما/",
+            "norm": "مآ",
+            "match": "none"
+          },
+          {
+            "word_id": 68986,
+            "word_order_in_verse": 4,
+            "word_raw": "أَصْحَابُ",
+            "plain_text_raw": "أَصْحَٰبُ",
+            "root_token_raw": "/صحب/",
+            "norm": "اصحب",
+            "match": "none"
+          },
+          {
+            "word_id": 68987,
+            "word_order_in_verse": 5,
+            "word_raw": "الْيَمِينِ",
+            "plain_text_raw": "ٱلْيَمِينِ",
+            "root_token_raw": "/يمن/",
+            "norm": "اليمين",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2061,6 +4401,60 @@
         "current_ayah_focus": "ডানদিকের সৌভাগ্যবান দল; কতই না সম্মানিত ও আনন্দিত এই দল!",
         "next_ayah_link": "তাদের জন্য কাঁটাহীন বরই গাছের বাগিচার বিবরণ।",
         "source": "তাফসীর তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68983,
+          "word_order_in_verse": 1,
+          "word_raw": "وَأَصْحَابُ",
+          "plain_text_raw": "وَأَصْحَٰبُ",
+          "root_token_raw": "/صحب/",
+          "norm": "واصحب",
+          "match": "none"
+        },
+        {
+          "word_id": 68984,
+          "word_order_in_verse": 2,
+          "word_raw": "الْيَمِينِ",
+          "plain_text_raw": "ٱلْيَمِينِ",
+          "root_token_raw": "/يمن/",
+          "norm": "اليمين",
+          "match": "none"
+        },
+        {
+          "word_id": 68985,
+          "word_order_in_verse": 3,
+          "word_raw": "مَا",
+          "plain_text_raw": "مَآ",
+          "root_token_raw": "/ما/",
+          "norm": "مآ",
+          "match": "none"
+        },
+        {
+          "word_id": 68986,
+          "word_order_in_verse": 4,
+          "word_raw": "أَصْحَابُ",
+          "plain_text_raw": "أَصْحَٰبُ",
+          "root_token_raw": "/صحب/",
+          "norm": "اصحب",
+          "match": "none"
+        },
+        {
+          "word_id": 68987,
+          "word_order_in_verse": 5,
+          "word_raw": "الْيَمِينِ",
+          "plain_text_raw": "ٱلْيَمِينِ",
+          "root_token_raw": "/يمن/",
+          "norm": "اليمين",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 2,
+        "bahouth_total": 5
       }
     },
     {
@@ -2101,8 +4495,46 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৮:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 535,
+        "word_count": 3,
+        "letter_count": 10,
+        "verse_key": "56-28",
+        "text_raw": "فِي سِدْرٍ مَخْضُودٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "56-28",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 68988,
+            "word_order_in_verse": 1,
+            "word_raw": "فِي",
+            "plain_text_raw": "فِي",
+            "root_token_raw": "/في/",
+            "norm": "في",
+            "match": "none"
+          },
+          {
+            "word_id": 68989,
+            "word_order_in_verse": 2,
+            "word_raw": "سِدْرٍ",
+            "plain_text_raw": "سِدْرࣲ",
+            "root_token_raw": "/سدر/",
+            "norm": "سدرࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 68990,
+            "word_order_in_verse": 3,
+            "word_raw": "مَخْضُودٍ",
+            "plain_text_raw": "مَّخْضُودࣲ",
+            "root_token_raw": "/خضد/",
+            "norm": "مخضودࣲ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2118,6 +4550,42 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 28-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68988,
+          "word_order_in_verse": 1,
+          "word_raw": "فِي",
+          "plain_text_raw": "فِي",
+          "root_token_raw": "/في/",
+          "norm": "في",
+          "match": "none"
+        },
+        {
+          "word_id": 68989,
+          "word_order_in_verse": 2,
+          "word_raw": "سِدْرٍ",
+          "plain_text_raw": "سِدْرࣲ",
+          "root_token_raw": "/سدر/",
+          "norm": "سدرࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 68990,
+          "word_order_in_verse": 3,
+          "word_raw": "مَخْضُودٍ",
+          "plain_text_raw": "مَّخْضُودࣲ",
+          "root_token_raw": "/خضد/",
+          "norm": "مخضودࣲ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 2,
+        "bahouth_total": 3
       }
     },
     {
@@ -2158,8 +4626,41 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৯:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 535,
+        "word_count": 2,
+        "letter_count": 9,
+        "verse_key": "56-29",
+        "text_raw": "وَطَلْحٍ مَنْضُودٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "56-29",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 68991,
+            "word_order_in_verse": 1,
+            "word_raw": "وَطَلْحٍ",
+            "plain_text_raw": "وَطَلْحࣲ",
+            "root_token_raw": "/طلح/",
+            "norm": "وطلحࣲ",
+            "match": "order",
+            "site_meaning_bn": "এবং কলার বৃক্ষে",
+            "site_arabic": "وَطَلْحٍ"
+          },
+          {
+            "word_id": 68992,
+            "word_order_in_verse": 2,
+            "word_raw": "مَنْضُودٍ",
+            "plain_text_raw": "مَّنضُودࣲ",
+            "root_token_raw": "/نضد/",
+            "norm": "منضودࣲ",
+            "match": "order",
+            "site_meaning_bn": "যা স্তরে স্তরে কাঁদি সাজানো।",
+            "site_arabic": "مَنْضُودٍ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2175,6 +4676,37 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 29-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68991,
+          "word_order_in_verse": 1,
+          "word_raw": "وَطَلْحٍ",
+          "plain_text_raw": "وَطَلْحࣲ",
+          "root_token_raw": "/طلح/",
+          "norm": "وطلحࣲ",
+          "match": "order",
+          "site_meaning_bn": "এবং কলার বৃক্ষে",
+          "site_arabic": "وَطَلْحٍ"
+        },
+        {
+          "word_id": 68992,
+          "word_order_in_verse": 2,
+          "word_raw": "مَنْضُودٍ",
+          "plain_text_raw": "مَّنضُودࣲ",
+          "root_token_raw": "/نضد/",
+          "norm": "منضودࣲ",
+          "match": "order",
+          "site_meaning_bn": "যা স্তরে স্তরে কাঁদি সাজানো।",
+          "site_arabic": "مَنْضُودٍ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 2,
+        "none": 0,
+        "site_total": 2,
+        "bahouth_total": 2
       }
     },
     {
@@ -2215,8 +4747,41 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৩০:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 535,
+        "word_count": 2,
+        "letter_count": 8,
+        "verse_key": "56-30",
+        "text_raw": "وَظِلٍّ مَمْدُودٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "56-30",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 68993,
+            "word_order_in_verse": 1,
+            "word_raw": "وَظِلٍّ",
+            "plain_text_raw": "وَظِلࣲّ",
+            "root_token_raw": "/ظلل/",
+            "norm": "وظلࣲ",
+            "match": "order",
+            "site_meaning_bn": "এবং ছায়ায়",
+            "site_arabic": "وَظِلٍّ"
+          },
+          {
+            "word_id": 68994,
+            "word_order_in_verse": 2,
+            "word_raw": "مَمْدُودٍ",
+            "plain_text_raw": "مَّمْدُودࣲ",
+            "root_token_raw": "/مدد/",
+            "norm": "ممدودࣲ",
+            "match": "order",
+            "site_meaning_bn": "যা চিরপ্রসারিত।",
+            "site_arabic": "مَمْدُودٍ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2232,6 +4797,37 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 30-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68993,
+          "word_order_in_verse": 1,
+          "word_raw": "وَظِلٍّ",
+          "plain_text_raw": "وَظِلࣲّ",
+          "root_token_raw": "/ظلل/",
+          "norm": "وظلࣲ",
+          "match": "order",
+          "site_meaning_bn": "এবং ছায়ায়",
+          "site_arabic": "وَظِلٍّ"
+        },
+        {
+          "word_id": 68994,
+          "word_order_in_verse": 2,
+          "word_raw": "مَمْدُودٍ",
+          "plain_text_raw": "مَّمْدُودࣲ",
+          "root_token_raw": "/مدد/",
+          "norm": "ممدودࣲ",
+          "match": "order",
+          "site_meaning_bn": "যা চিরপ্রসারিত।",
+          "site_arabic": "مَمْدُودٍ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 2,
+        "none": 0,
+        "site_total": 2,
+        "bahouth_total": 2
       }
     },
     {
@@ -2284,8 +4880,41 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৩১:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 535,
+        "word_count": 2,
+        "letter_count": 9,
+        "verse_key": "56-31",
+        "text_raw": "وَمَاءٍ مَسْكُوبٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "56-31",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 68995,
+            "word_order_in_verse": 1,
+            "word_raw": "وَمَاءٍ",
+            "plain_text_raw": "وَمَآءࣲ",
+            "root_token_raw": "/موه/",
+            "norm": "ومآءࣲ",
+            "match": "order",
+            "site_meaning_bn": "এবং পানির ধারায়",
+            "site_arabic": "وَمَاءٍ"
+          },
+          {
+            "word_id": 68996,
+            "word_order_in_verse": 2,
+            "word_raw": "مَسْكُوبٍ",
+            "plain_text_raw": "مَّسْكُوبࣲ",
+            "root_token_raw": "/سكب/",
+            "norm": "مسكوبࣲ",
+            "match": "order",
+            "site_meaning_bn": "যা সদা প্রবহমান।",
+            "site_arabic": "مَسْكُوبٍ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2308,6 +4937,37 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 31-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68995,
+          "word_order_in_verse": 1,
+          "word_raw": "وَمَاءٍ",
+          "plain_text_raw": "وَمَآءࣲ",
+          "root_token_raw": "/موه/",
+          "norm": "ومآءࣲ",
+          "match": "order",
+          "site_meaning_bn": "এবং পানির ধারায়",
+          "site_arabic": "وَمَاءٍ"
+        },
+        {
+          "word_id": 68996,
+          "word_order_in_verse": 2,
+          "word_raw": "مَسْكُوبٍ",
+          "plain_text_raw": "مَّسْكُوبࣲ",
+          "root_token_raw": "/سكب/",
+          "norm": "مسكوبࣲ",
+          "match": "order",
+          "site_meaning_bn": "যা সদা প্রবহমান।",
+          "site_arabic": "مَسْكُوبٍ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 2,
+        "none": 0,
+        "site_total": 2,
+        "bahouth_total": 2
       }
     },
     {
@@ -2366,8 +5026,41 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৩২:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 535,
+        "word_count": 2,
+        "letter_count": 11,
+        "verse_key": "56-32",
+        "text_raw": "وَفَاكِهَةٍ كَثِيرَةٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "56-32",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 68997,
+            "word_order_in_verse": 1,
+            "word_raw": "وَفَاكِهَةٍ",
+            "plain_text_raw": "وَفَٰكِهَةࣲ",
+            "root_token_raw": "/فكه/",
+            "norm": "وفكههࣲ",
+            "match": "order",
+            "site_meaning_bn": "এবং ফলমূলের সমাহারে",
+            "site_arabic": "وَفَاكِهَةٍ"
+          },
+          {
+            "word_id": 68998,
+            "word_order_in_verse": 2,
+            "word_raw": "كَثِيرَةٍ",
+            "plain_text_raw": "كَثِيرَةࣲ",
+            "root_token_raw": "/كثر/",
+            "norm": "كثيرهࣲ",
+            "match": "order",
+            "site_meaning_bn": "যা অফুরন্ত।",
+            "site_arabic": "كَثِيرَةٍ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2390,6 +5083,37 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 32-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68997,
+          "word_order_in_verse": 1,
+          "word_raw": "وَفَاكِهَةٍ",
+          "plain_text_raw": "وَفَٰكِهَةࣲ",
+          "root_token_raw": "/فكه/",
+          "norm": "وفكههࣲ",
+          "match": "order",
+          "site_meaning_bn": "এবং ফলমূলের সমাহারে",
+          "site_arabic": "وَفَاكِهَةٍ"
+        },
+        {
+          "word_id": 68998,
+          "word_order_in_verse": 2,
+          "word_raw": "كَثِيرَةٍ",
+          "plain_text_raw": "كَثِيرَةࣲ",
+          "root_token_raw": "/كثر/",
+          "norm": "كثيرهࣲ",
+          "match": "order",
+          "site_meaning_bn": "যা অফুরন্ত।",
+          "site_arabic": "كَثِيرَةٍ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 2,
+        "none": 0,
+        "site_total": 2,
+        "bahouth_total": 2
       }
     },
     {
@@ -2466,8 +5190,55 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৩৩:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 535,
+        "word_count": 4,
+        "letter_count": 17,
+        "verse_key": "56-33",
+        "text_raw": "لَا مَقْطُوعَةٍ وَلَا مَمْنُوعَةٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "56-33",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 68999,
+            "word_order_in_verse": 1,
+            "word_raw": "لَا",
+            "plain_text_raw": "لَّا",
+            "root_token_raw": "/لا/",
+            "norm": "لا",
+            "match": "none"
+          },
+          {
+            "word_id": 69000,
+            "word_order_in_verse": 2,
+            "word_raw": "مَقْطُوعَةٍ",
+            "plain_text_raw": "مَقْطُوعَةࣲ",
+            "root_token_raw": "/قطع/",
+            "norm": "مقطوعهࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 69001,
+            "word_order_in_verse": 3,
+            "word_raw": "وَلَا",
+            "plain_text_raw": "وَلَا",
+            "root_token_raw": "/لا/",
+            "norm": "ولا",
+            "match": "none"
+          },
+          {
+            "word_id": 69002,
+            "word_order_in_verse": 4,
+            "word_raw": "مَمْنُوعَةٍ",
+            "plain_text_raw": "مَمْنُوعَةࣲ",
+            "root_token_raw": "/منع/",
+            "norm": "ممنوعهࣲ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2504,6 +5275,51 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 33-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68999,
+          "word_order_in_verse": 1,
+          "word_raw": "لَا",
+          "plain_text_raw": "لَّا",
+          "root_token_raw": "/لا/",
+          "norm": "لا",
+          "match": "none"
+        },
+        {
+          "word_id": 69000,
+          "word_order_in_verse": 2,
+          "word_raw": "مَقْطُوعَةٍ",
+          "plain_text_raw": "مَقْطُوعَةࣲ",
+          "root_token_raw": "/قطع/",
+          "norm": "مقطوعهࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 69001,
+          "word_order_in_verse": 3,
+          "word_raw": "وَلَا",
+          "plain_text_raw": "وَلَا",
+          "root_token_raw": "/لا/",
+          "norm": "ولا",
+          "match": "none"
+        },
+        {
+          "word_id": 69002,
+          "word_order_in_verse": 4,
+          "word_raw": "مَمْنُوعَةٍ",
+          "plain_text_raw": "مَمْنُوعَةࣲ",
+          "root_token_raw": "/منع/",
+          "norm": "ممنوعهࣲ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 2,
+        "bahouth_total": 4
       }
     },
     {
@@ -2568,8 +5384,41 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৩৪:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 535,
+        "word_count": 2,
+        "letter_count": 10,
+        "verse_key": "56-34",
+        "text_raw": "وَفُرُشٍ مَرْفُوعَةٍ"
+      },
+      "bahouth_words": {
+        "verse_key": "56-34",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 69003,
+            "word_order_in_verse": 1,
+            "word_raw": "وَفُرُشٍ",
+            "plain_text_raw": "وَفُرُشࣲ",
+            "root_token_raw": "/فرش/",
+            "norm": "وفرشࣲ",
+            "match": "order",
+            "site_meaning_bn": "এবং বিছানায়",
+            "site_arabic": "وَفُرُشٍ"
+          },
+          {
+            "word_id": 69004,
+            "word_order_in_verse": 2,
+            "word_raw": "مَرْفُوعَةٍ",
+            "plain_text_raw": "مَّرْفُوعَةٍ",
+            "root_token_raw": "/رفع/",
+            "norm": "مرفوعه",
+            "match": "text",
+            "site_meaning_bn": "যা সুউচ্চ ও নরম।",
+            "site_arabic": "مَرْفُوعَةٍ"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2592,6 +5441,37 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 34-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69003,
+          "word_order_in_verse": 1,
+          "word_raw": "وَفُرُشٍ",
+          "plain_text_raw": "وَفُرُشࣲ",
+          "root_token_raw": "/فرش/",
+          "norm": "وفرشࣲ",
+          "match": "order",
+          "site_meaning_bn": "এবং বিছানায়",
+          "site_arabic": "وَفُرُشٍ"
+        },
+        {
+          "word_id": 69004,
+          "word_order_in_verse": 2,
+          "word_raw": "مَرْفُوعَةٍ",
+          "plain_text_raw": "مَّرْفُوعَةٍ",
+          "root_token_raw": "/رفع/",
+          "norm": "مرفوعه",
+          "match": "text",
+          "site_meaning_bn": "যা সুউচ্চ ও নরম।",
+          "site_arabic": "مَرْفُوعَةٍ"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 1,
+        "none": 0,
+        "site_total": 2,
+        "bahouth_total": 2
       }
     },
     {
@@ -2656,8 +5536,46 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৩৫:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 535,
+        "word_count": 3,
+        "letter_count": 16,
+        "verse_key": "56-35",
+        "text_raw": "إِنَّا أَنْشَأْنَاهُنَّ إِنْشَاءً"
+      },
+      "bahouth_words": {
+        "verse_key": "56-35",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 69005,
+            "word_order_in_verse": 1,
+            "word_raw": "إِنَّا",
+            "plain_text_raw": "إِنَّآ",
+            "root_token_raw": "/إنّ/",
+            "norm": "انآ",
+            "match": "none"
+          },
+          {
+            "word_id": 69006,
+            "word_order_in_verse": 2,
+            "word_raw": "أَنْشَأْنَاهُنَّ",
+            "plain_text_raw": "أَنشَأْنَٰهُنَّ",
+            "root_token_raw": "/نشأ/",
+            "norm": "انشانهن",
+            "match": "none"
+          },
+          {
+            "word_id": 69007,
+            "word_order_in_verse": 3,
+            "word_raw": "إِنْشَاءً",
+            "plain_text_raw": "إِنشَآءࣰ",
+            "root_token_raw": "/نشأ/",
+            "norm": "انشآءࣰ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2680,6 +5598,42 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 35-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69005,
+          "word_order_in_verse": 1,
+          "word_raw": "إِنَّا",
+          "plain_text_raw": "إِنَّآ",
+          "root_token_raw": "/إنّ/",
+          "norm": "انآ",
+          "match": "none"
+        },
+        {
+          "word_id": 69006,
+          "word_order_in_verse": 2,
+          "word_raw": "أَنْشَأْنَاهُنَّ",
+          "plain_text_raw": "أَنشَأْنَٰهُنَّ",
+          "root_token_raw": "/نشأ/",
+          "norm": "انشانهن",
+          "match": "none"
+        },
+        {
+          "word_id": 69007,
+          "word_order_in_verse": 3,
+          "word_raw": "إِنْشَاءً",
+          "plain_text_raw": "إِنشَآءࣰ",
+          "root_token_raw": "/نشأ/",
+          "norm": "انشآءࣰ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 2,
+        "bahouth_total": 3
       }
     },
     {
@@ -2720,8 +5674,41 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৩৬:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 535,
+        "word_count": 2,
+        "letter_count": 14,
+        "verse_key": "56-36",
+        "text_raw": "فَجَعَلْنَاهُنَّ أَبْكَارًا"
+      },
+      "bahouth_words": {
+        "verse_key": "56-36",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 69008,
+            "word_order_in_verse": 1,
+            "word_raw": "فَجَعَلْنَاهُنَّ",
+            "plain_text_raw": "فَجَعَلْنَٰهُنَّ",
+            "root_token_raw": "/جعل/",
+            "norm": "فجعلنهن",
+            "match": "order",
+            "site_meaning_bn": "অতঃপর তাদের বানিয়েছি",
+            "site_arabic": "فَجَعَلْنَاهُنَّ"
+          },
+          {
+            "word_id": 69009,
+            "word_order_in_verse": 2,
+            "word_raw": "أَبْكَارًا",
+            "plain_text_raw": "أَبْكَارًا",
+            "root_token_raw": "/بكر/",
+            "norm": "ابكارا",
+            "match": "text",
+            "site_meaning_bn": "চিরকুমারী।",
+            "site_arabic": "أَبْكَارًا"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2737,6 +5724,37 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 36-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69008,
+          "word_order_in_verse": 1,
+          "word_raw": "فَجَعَلْنَاهُنَّ",
+          "plain_text_raw": "فَجَعَلْنَٰهُنَّ",
+          "root_token_raw": "/جعل/",
+          "norm": "فجعلنهن",
+          "match": "order",
+          "site_meaning_bn": "অতঃপর তাদের বানিয়েছি",
+          "site_arabic": "فَجَعَلْنَاهُنَّ"
+        },
+        {
+          "word_id": 69009,
+          "word_order_in_verse": 2,
+          "word_raw": "أَبْكَارًا",
+          "plain_text_raw": "أَبْكَارًا",
+          "root_token_raw": "/بكر/",
+          "norm": "ابكارا",
+          "match": "text",
+          "site_meaning_bn": "চিরকুমারী।",
+          "site_arabic": "أَبْكَارًا"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 1,
+        "none": 0,
+        "site_total": 2,
+        "bahouth_total": 2
       }
     },
     {
@@ -2801,8 +5819,41 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৩৭:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 535,
+        "word_count": 2,
+        "letter_count": 10,
+        "verse_key": "56-37",
+        "text_raw": "عُرُبًا أَتْرَابًا"
+      },
+      "bahouth_words": {
+        "verse_key": "56-37",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 69010,
+            "word_order_in_verse": 1,
+            "word_raw": "عُرُبًا",
+            "plain_text_raw": "عُرُبًا",
+            "root_token_raw": "/عرب/",
+            "norm": "عربا",
+            "match": "text",
+            "site_meaning_bn": "প্রেমময়ী সোহাগিনী",
+            "site_arabic": "عُرُبًا"
+          },
+          {
+            "word_id": 69011,
+            "word_order_in_verse": 2,
+            "word_raw": "أَتْرَابًا",
+            "plain_text_raw": "أَتْرَابࣰا",
+            "root_token_raw": "/ترب/",
+            "norm": "اترابࣰا",
+            "match": "order",
+            "site_meaning_bn": "সমবয়সী সঙ্গিনী।",
+            "site_arabic": "أَتْرَابًا"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2825,6 +5876,37 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 37-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69010,
+          "word_order_in_verse": 1,
+          "word_raw": "عُرُبًا",
+          "plain_text_raw": "عُرُبًا",
+          "root_token_raw": "/عرب/",
+          "norm": "عربا",
+          "match": "text",
+          "site_meaning_bn": "প্রেমময়ী সোহাগিনী",
+          "site_arabic": "عُرُبًا"
+        },
+        {
+          "word_id": 69011,
+          "word_order_in_verse": 2,
+          "word_raw": "أَتْرَابًا",
+          "plain_text_raw": "أَتْرَابࣰا",
+          "root_token_raw": "/ترب/",
+          "norm": "اترابࣰا",
+          "match": "order",
+          "site_meaning_bn": "সমবয়সী সঙ্গিনী।",
+          "site_arabic": "أَتْرَابًا"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 1,
+        "none": 0,
+        "site_total": 2,
+        "bahouth_total": 2
       }
     },
     {
@@ -2868,8 +5950,37 @@
       ],
       "shane_nuzul": "### আয়াত ৩৮:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে কিয়ামতের অনিবার্য বাস্তবায়ন, হাশরের ময়দানে তিন দলের ফয়সালা এবং পুনরুত্থানের অকাট্য প্রমাণের সাথে তা ওতপ্রোতভাবে যুক্ত।\n\n---",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 535,
+        "word_count": 2,
+        "letter_count": 12,
+        "verse_key": "56-38",
+        "text_raw": "لِأَصْحَابِ الْيَمِينِ"
+      },
+      "bahouth_words": {
+        "verse_key": "56-38",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 69012,
+            "word_order_in_verse": 1,
+            "word_raw": "لِأَصْحَابِ",
+            "plain_text_raw": "لِّأَصْحَٰبِ",
+            "root_token_raw": "/صحب/",
+            "norm": "لاصحب",
+            "match": "none"
+          },
+          {
+            "word_id": 69013,
+            "word_order_in_verse": 2,
+            "word_raw": "الْيَمِينِ",
+            "plain_text_raw": "ٱلْيَمِينِ",
+            "root_token_raw": "/يمن/",
+            "norm": "اليمين",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2885,6 +5996,33 @@
         "current_ayah_focus": "সূরা আল-ওয়াক্বি‘আহর আয়াত 38-এর মূল প্রতিপাদ্য ও শিক্ষণীয় সত্য।",
         "next_ayah_link": "পরবর্তী জান্নাতী দৃশ্যপট বা রূপরেখার অবতারণা।",
         "source": "তাফসীর ইবনে কাসীর ও আত-তাহরীর ওয়াত-তানবীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69012,
+          "word_order_in_verse": 1,
+          "word_raw": "لِأَصْحَابِ",
+          "plain_text_raw": "لِّأَصْحَٰبِ",
+          "root_token_raw": "/صحب/",
+          "norm": "لاصحب",
+          "match": "none"
+        },
+        {
+          "word_id": 69013,
+          "word_order_in_verse": 2,
+          "word_raw": "الْيَمِينِ",
+          "plain_text_raw": "ٱلْيَمِينِ",
+          "root_token_raw": "/يمن/",
+          "norm": "اليمين",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 2,
+        "site_total": 1,
+        "bahouth_total": 2
       }
     }
   ],
@@ -2898,7 +6036,7 @@
     "irab_full": {
       "sec_id": 3,
       "title": "ই'রাব ও নাহবী বিশ্লেষণ",
-      "content": "### আয়াত ১: ﴿إِذَا﴾:\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যপ্রারম্ভিক শব্দরূপ, প্রেক্ষাপট অনুযায়ী এর তাকদীর ও এরাব বিন্যাস।\n\n### আয়াত ২: ﴿الْيَمِينِ﴾:\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** রুকুর সমাপনী শব্দরূপের এরাব বিশ্লেষণ।\n\n### আয়াত ৩: ﴿خَافِضَةٌ رَافِعَةٌ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ৪: ﴿إِذَا رُجَّتِ الْأَرْضُ رَجًّا﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ৫: ﴿وَبُسَّتِ الْجِبَالُ بَسًّا﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ৬: ﴿فَكَانَتْ هَبَاءً مُنْبَثًّا﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ৭: ﴿وَكُنْتُمْ أَزْوَاجًا ثَلَاثَةً﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ৮: ﴿فَأَصْحَابُ الْمَيْمَنَةِ مَا أَصْحَابُ الْمَيْمَنَةِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ৯: ﴿وَأَصْحَابُ الْمَشْأَمَةِ مَا أَصْحَابُ الْمَشْأَمَةِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ১০: ﴿وَالسَّابِقُونَ السَّابِقُونَ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ১১: ﴿أُولَئِكَ الْمُقَرَّبُونَ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ১২: ﴿فِي جَنَّاتِ النَّعِيمِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ১৩: ﴿ثُلَّةٌ مِنْ الْأَوَّلِينَ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ১৪: ﴿وَقَلِيلٌ مِنْ الْآخِرِينَ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ১৫: ﴿عَلَى سُرُرٍ مَوْضُونَةٍ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ১৬: ﴿مُتَّكِئِينَ عَلَيْهَا مُتَقَابِلِينَ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ১৭: ﴿يَطُوفُ عَلَيْهِمْ وِلْدَانٌ مُخَلَّدُونَ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ১৮: ﴿بِأَكْوَابٍ وَأَبَارِيقَ وَكَأْسٍ مِنْ مَعِينٍ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ১৯: ﴿لَا يُصَدَّعُونَ عَنْهَا وَلَا يُنْزِفُونَ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ২০: ﴿وَفَاكِهَةٍ مِمَّا يَتَخَيَّرُونَ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ২১: ﴿وَلَحْمِ طَيْرٍ مِمَّا يَشْتَهُونَ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ২২: ﴿وَحُورٌ عِينٌ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ২৩: ﴿كَأَمْثَالِ اللُّؤْلُؤِ الْمَكْنُونِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ২৪: ﴿جَزَاءً بِمَا كَانُوا يَعْمَلُونَ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ২৫: ﴿لَا يَسْمَعُونَ فِيهَا لَغْوًا وَلَا تَأْثِيمًا﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ২৬: ﴿إِلَّا قِيلًا سَلَامًا سَلَامًا﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ২৭: ﴿وَأَصْحَابُ الْيَمِينِ مَا أَصْحَابُ الْيَمِينِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ২৮: ﴿فِي سِدْرٍ مَخْضُودٍ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ২৯: ﴿وَطَلْحٍ مَنْضُودٍ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ৩০: ﴿وَظِلٍّ مَمْدُودٍ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ৩১: ﴿وَمَاءٍ مَسْكُوبٍ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ৩২: ﴿وَفَاكِهَةٍ كَثِيرَةٍ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ৩৩: ﴿لَا مَقْطُوعَةٍ وَلَا مَمْنُوعَةٍ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ৩৪: ﴿وَفُرُشٍ مَرْفُوعَةٍ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ৩৫: ﴿إِنَّا أَنْشَأْنَاهُنَّ إِنْشَاءً﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ৩৬: ﴿فَجَعَلْنَاهُنَّ أَبْكَارًا﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ৩৭: ﴿عُرُبًا أَتْرَابًا﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ৩৮: ﴿لِأَصْحَابِ الْيَمِينِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n---"
+      "content": "### আয়াত ১: ﴿إِذَا﴾:\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যপ্রারম্ভিক শব্দরূপ, প্রেক্ষাপট অনুযায়ী এর তাকদীর ও এরাব বিন্যাস।\n\n### আয়াত ২: ﴿الْيَمِينِ﴾:\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** রুকুর সমাপনী শব্দরূপের এরাব বিশ্লেষণ।\n\n### আয়াত ৩: ﴿خَافِضَةٌ رَافِعَةٌ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ৪: ﴿إِذَا رُجَّتِ الْأَرْضُ رَجًّا﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ৫: ﴿وَبُسَّتِ الْجِبَالُ بَسًّا﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ৬: ﴿فَكَانَتْ هَبَاءً مُنْبَثًّا﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ৭: ﴿وَكُنْتُمْ أَزْوَاجًا ثَلَاثَةً﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ৮: ﴿فَأَصْحَابُ الْمَيْمَنَةِ مَا أَصْحَابُ الْمَيْمَنَةِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ৯: ﴿وَأَصْحَابُ الْمَشْأَمَةِ مَا أَصْحَابُ الْمَشْأَمَةِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ১০: ﴿وَالسَّابِقُونَ السَّابِقُونَ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ১১: ﴿أُولَئِكَ الْمُقَرَّبُونَ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ১২: ﴿فِي جَنَّاتِ النَّعِيمِ﴾[src:bah-v]\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ১৩: ﴿ثُلَّةٌ مِنْ الْأَوَّلِينَ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ১৪: ﴿وَقَلِيلٌ مِنْ الْآخِرِينَ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ১৫: ﴿عَلَى سُرُرٍ مَوْضُونَةٍ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ১৬: \"مُتَّكِئِينَ عَلَيْهَا مُتَقَابِلِينَ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ১৭: ﴿يَطُوفُ عَلَيْهِمْ وِلْدَانٌ مُخَلَّدُونَ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ১৮: ﴿بِأَكْوَابٍ وَأَبَارِيقَ وَكَأْسٍ مِنْ مَعِينٍ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ১৯: ﴿لَا يُصَدَّعُونَ عَنْهَا وَلَا يُنْزِفُونَ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ২০: ﴿وَفَاكِهَةٍ مِمَّا يَتَخَيَّرُونَ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ২১: ﴿وَلَحْمِ طَيْرٍ مِمَّا يَشْتَهُونَ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ২২: ﴿وَحُورٌ عِينٌ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ২৩: ﴿كَأَمْثَالِ اللُّؤْلُؤِ الْمَكْنُونِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ২৪: ﴿جَزَاءً بِمَا كَانُوا يَعْمَلُونَ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ২৫: ﴿لَا يَسْمَعُونَ فِيهَا لَغْوًا وَلَا تَأْثِيمًا﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ২৬: ﴿إِلَّا قِيلًا سَلَامًا سَلَامًا﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ২৭: ﴿وَأَصْحَابُ الْيَمِينِ مَا أَصْحَابُ الْيَمِينِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ২৮: ﴿فِي سِدْرٍ مَخْضُودٍ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ২৯: ﴿وَطَلْحٍ مَنْضُودٍ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ৩০: ﴿وَظِلٍّ مَمْدُودٍ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ৩১: ﴿وَمَاءٍ مَسْكُوبٍ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ৩২: ﴿وَفَاكِهَةٍ كَثِيرَةٍ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ৩৩: ﴿لَا مَقْطُوعَةٍ وَلَا مَمْنُوعَةٍ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ৩৪: ﴿وَفُرُشٍ مَرْفُوعَةٍ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ৩৫: ﴿إِنَّا أَنْشَأْنَاهُنَّ إِنْشَاءً﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ৩৬: ﴿فَجَعَلْنَاهُنَّ أَبْكَارًا﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ৩৭: ﴿عُرُبًا أَتْرَابًا﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n### আয়াত ৩৮: ﴿لِأَصْحَابِ الْيَمِينِ﴾\n- **ই'রাব ও ব্যাকরণগত কাঠামো:** বাক্যস্থিত আমেল ও মামুলের সমন্বয়ে পদবিন্যাস ও তাকদীরী এরাব।\n\n---"
     },
     "qiraat_full": {
       "sec_id": 4,
@@ -3815,8 +6953,8 @@
     },
     "tafsir_comparative": {
       "sec_id": 5,
-      "title": "তাফসীর-স্তর: **কে কী বলেছেন** (বর্ণনা ও তুলনা, রায় নয়)",
-      "content": "### ক. তাফসীরুল জালালাইন (ইমাম জালালুদ্দীন আল-মহাল্লী ও সুয়ূতী রহ. — মূল ভিত্তি `turath:12876`)\n\n- **আয়াত ১:**\n  «﴿سورة الواقعة - الآية 1﴾»\n  অনুবাদ ও ব্যাখ্যা: যখন সংঘটিত হবে সেই অনিবার্য মহাপ্রলয় (কিয়ামত)। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ২:**\n  «﴿سورة الواقعة - الآية 2﴾»\n  অনুবাদ ও ব্যাখ্যা: যার সংঘটনকে মিথ্যা বা অস্বীকার করার কেউ থাকবে না। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৩:**\n  «﴿سورة الواقعة - الآية 3﴾»\n  অনুবাদ ও ব্যাখ্যা: তা কাউকে নামিয়ে দেবে (জাহান্নামে), কাউকে উন্নীত করবে (জান্নাতে)। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৪:**\n  «﴿سورة الواقعة - الآية 4﴾»\n  অনুবাদ ও ব্যাখ্যা: যখন জমিন প্রচণ্ড প্রকম্পনে প্রকম্পিত হবে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৫:**\n  «﴿سورة الواقعة - الآية 5﴾»\n  অনুবাদ ও ব্যাখ্যা: এবং পর্বতমালা চূর্ণবিচূর্ণ হয়ে ধূলিসাৎ হয়ে যাবে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৬:**\n  «﴿سورة الواقعة - الآية 6﴾»\n  অনুবাদ ও ব্যাখ্যা: অতঃপর তা পরিণত হবে বাতাসে উড়ন্ত বিক্ষিপ্ত ধূলিকণায়। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৭:**\n  «﴿سورة الواقعة - الآية 7﴾»\n  অনুবাদ ও ব্যাখ্যা: এবং তোমরা বিভক্ত হয়ে যাবে তিনটি দলে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৮:**\n  «﴿سورة الواقعة - الآية 8﴾»\n  অনুবাদ ও ব্যাখ্যা: অতঃপর ডানদিকের দল; কতই না সৌভাগ্যবান ডানদিকের দল! ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৯:**\n  «﴿سورة الواقعة - الآية 9﴾»\n  অনুবাদ ও ব্যাখ্যা: এবং বামদিকের দল; কতই না হতভাগ্য বামদিকের দল! ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ১০:**\n  «﴿سورة الواقعة - الآية 10﴾»\n  অনুবাদ ও ব্যাখ্যা: আর (ঈমান ও নেক আমলে) যারা অগ্রগামী ছিল তারাই অগ্রগামী। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ১১:**\n  «﴿سورة الواقعة - الآية 11﴾»\n  অনুবাদ ও ব্যাখ্যা: তারাই হলো আল্লাহর সবচেয়ে নৈকট্যশীল বান্দা। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ১২:**\n  «﴿سورة الواقعة - الآية 12﴾»\n  অনুবাদ ও ব্যাখ্যা: অফুরন্ত নেয়ামতপূর্ণ জান্নাতসমূহে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ১৩:**\n  «﴿سورة الواقعة - الآية 13﴾»\n  অনুবাদ ও ব্যাখ্যা: এদের একটি বিশাল দল হবে পূর্ববর্তী উম্মতদের মধ্য থেকে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ১৪:**\n  «﴿سورة الواقعة - الآية 14﴾»\n  অনুবাদ ও ব্যাখ্যা: এবং অল্প কিছু হবে শেষ যুগের উম্মতদের মধ্য থেকে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ১৫:**\n  «﴿سورة الواقعة - الآية 15﴾»\n  অনুবাদ ও ব্যাখ্যা: তারা থাকবে স্বর্ণ ও রত্নখচিত সুসজ্জিত পালঙ্কের ওপর। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ১৬:**\n  «﴿سورة الواقعة - الآية 16﴾»\n  অনুবাদ ও ব্যাখ্যা: তারা তাতে হেলান দিয়ে বসবে পরস্পরের মুখোমুখি হয়ে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ১৭:**\n  «﴿سورة الواقعة - الآية 17﴾»\n  অনুবাদ ও ব্যাখ্যা: তাদের সেবায় ঘোরাফেরা করবে চিরকিশোর খাদেমগণ। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ১৮:**\n  «﴿سورة الواقعة - الآية 18﴾»\n  অনুবাদ ও ব্যাখ্যা: পানপাত্র, কুঁজা এবং প্রবহমান ঝর্ণার সুরায় পূর্ণ পেয়ালা নিয়ে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ১৯:**\n  «﴿سورة الواقعة - الآية 19﴾»\n  অনুবাদ ও ব্যাখ্যা: যা পানে তাদের শিরঃপীড়া হবে না এবং তাদের জ্ঞান ও বুদ্ধিলোপও পাবে না। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ২০:**\n  «﴿سورة الواقعة - الآية 20﴾»\n  অনুবাদ ও ব্যাখ্যা: এবং তাদের পছন্দমতো রকমারি ফলমূল নিয়ে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ২১:**\n  «﴿سورة الواقعة - الآية 21﴾»\n  অনুবাদ ও ব্যাখ্যা: এবং তাদের রুচিমতো বিভিন্ন প্রকার পাখির গোশত নিয়ে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ২২:**\n  «﴿سورة الواقعة - الآية 22﴾»\n  অনুবাদ ও ব্যাখ্যা: এবং তাদের জন্য থাকবে ডাগর চোখের অনিন্দ্যসুন্দরী হূরগণ। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ২৩:**\n  «﴿سورة الواقعة - الآية 23﴾»\n  অনুবাদ ও ব্যাখ্যা: যেন তারা সুরক্ষিত ঝিনুকের ভেতরের অক্ষত মুক্তা। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ২৪:**\n  «﴿سورة الواقعة - الآية 24﴾»\n  অনুবাদ ও ব্যাখ্যা: তারা যে সৎআমল করত তারই উপযুক্ত প্রতিদানস্বরূপ। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ২৫:**\n  «﴿سورة الواقعة - الآية 25﴾»\n  অনুবাদ ও ব্যাখ্যা: তারা সেখানে শুনবে না কোনো অসার প্রলাপ এবং কোনো পাপের কথা। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ২৬:**\n  «﴿سورة الواقعة - الآية 26﴾»\n  অনুবাদ ও ব্যাখ্যা: কেবল এই বাক্য ছাড়া: 'শান্তি! শান্তি!' ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ২৭:**\n  «﴿سورة الواقعة - الآية 27﴾»\n  অনুবাদ ও ব্যাখ্যা: আর ডানদিকের দল; কতই না সৌভাগ্যবান ডানদিকের দল! ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ২৮:**\n  «﴿سورة الواقعة - الآية 28﴾»\n  অনুবাদ ও ব্যাখ্যা: তারা থাকবে কাঁটাবিহীন বরই বাগানে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ২৯:**\n  «﴿سورة الواقعة - الآية 29﴾»\n  অনুবাদ ও ব্যাখ্যা: এবং স্তরে স্তরে কাঁদি সাজানো কলার বৃক্ষে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৩০:**\n  «﴿سورة الواقعة - الآية 30﴾»\n  অনুবাদ ও ব্যাখ্যা: এবং চিরপ্রসারিত সুশীতল ছায়ায়। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৩১:**\n  «﴿سورة الواقعة - الآية 31﴾»\n  অনুবাদ ও ব্যাখ্যা: এবং সদা প্রবহমান নির্মল পানির ধারায়। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৩২:**\n  «﴿سورة الواقعة - الآية 32﴾»\n  অনুবাদ ও ব্যাখ্যা: এবং অফুরন্ত ফলমূলের সমাহারে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৩৩:**\n  «﴿سورة الواقعة - الآية 33﴾»\n  অনুবাদ ও ব্যাখ্যা: যা কখনো শেষ হবে না এবং যার গ্রহণে কোনো বাঁধাও থাকবে না। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৩৪:**\n  «﴿سورة الواقعة - الآية 34﴾»\n  অনুবাদ ও ব্যাখ্যা: এবং সুউচ্চ নরম মসনদ ও বিছানায়। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৩৫:**\n  «﴿سورة الواقعة - الآية 35﴾»\n  অনুবাদ ও ব্যাখ্যা: নিশ্চয় আমি তাদের (জান্নাতী নারীদের) বিশেষ রূপলাবণ্যে নতুনভাবে সৃষ্টি করেছি। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৩৬:**\n  «﴿سورة الواقعة - الآية 36﴾»\n  অনুবাদ ও ব্যাখ্যা: অতঃপর তাদের বানিয়েছি চিরকুমারী। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৩৭:**\n  «﴿سورة الواقعة - الآية 37﴾»\n  অনুবাদ ও ব্যাখ্যা: সোহাগিনী ও সমবয়সী। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৩৮:**\n  «﴿سورة الواقعة - الآية 38﴾»\n  অনুবাদ ও ব্যাখ্যা: এই সকল নেয়ামত ডানদিকের সৌভাগ্যবান দলের জন্য। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n### খ. তাফসীর বিল-মাছুর: তাবারী (`turath:7798`) ও ইবনে কাসীর (`turath:8473`)\n- **তাবারী ও ইবনে কাসীর (আয়াত ১–৩৮):** ইমাম তাবারী (২৬/৩৮৩–৪২৫) এবং হাফেয ইবনে কাসীর (৭/৫৬২–৫৯৬) মুকাররাবূন ও আসহাবুল ইয়ামীনের স্তরভেদ, আসহাবুশ শিমালের কঠিন আযাব এবং মৃত্যুযন্ত্রণা ও রুকুর তাসবীহের হাদীসসমূহ পুঙ্খানুপুঙ্খভাবে সংকলন করেছেন।\n\n### গ. দিরায়াহ ও আহকাম: কুরতুবী (`turath:20855`) ও ইবনে আশূর\n- **কুরতুবী ও আত-তাহরীর ওয়াত-তানবীর:** ইমাম কুরতুবী (১৭/১৯৩–২৩৪) এবং আল্লামা ইবনে আশূর অপবিত্র ব্যক্তির কুরআন স্পর্শের ফিকহী হুকুম, তকদীরের মহাজাগতিক পরিমাপ এবং সাহিত্যিক ছন্দের অলঙ্কারিক সৌন্দর্য বিশ্লেষণ করেছেন।\n\n---"
+      "title": "[src:tm-katheer-56:1]তাফসীর-স্তর: **কে কী বলেছেন** (বর্ণনা ও তুলনা, রায় নয়)",
+      "content": "### ক. তাফসীরুল জালালাইন (ইমাম জালালুদ্দীন আল-মহাল্লী ও সুয়ূতী রহ. — মূল ভিত্তি `turath:12876`)\n\n- **আয়াত ১:**\n  \"\"سورة الواقعة - الآية 1\"\"\n  অনুবাদ ও ব্যাখ্যা: যখন সংঘটিত হবে সেই অনিবার্য মহাপ্রলয় (কিয়ামত)। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ২:**\n  \"\"سورة الواقعة - الآية 2\"\"\n  অনুবাদ ও ব্যাখ্যা: যার সংঘটনকে মিথ্যা বা অস্বীকার করার কেউ থাকবে না। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৩:**\n  \"\"سورة الواقعة - الآية 3\"\"\n  অনুবাদ ও ব্যাখ্যা: তা কাউকে নামিয়ে দেবে (জাহান্নামে), কাউকে উন্নীত করবে (জান্নাতে)। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৪:**\n  \"\"سورة الواقعة - الآية 4\"\"\n  অনুবাদ ও ব্যাখ্যা: যখন জমিন প্রচণ্ড প্রকম্পনে প্রকম্পিত হবে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৫:**\n  \"\"سورة الواقعة - الآية 5\"\"\n  অনুবাদ ও ব্যাখ্যা: এবং পর্বতমালা চূর্ণবিচূর্ণ হয়ে ধূলিসাৎ হয়ে যাবে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৬:**\n  \"\"سورة الواقعة - الآية 6\"\"\n  অনুবাদ ও ব্যাখ্যা: অতঃপর তা পরিণত হবে বাতাসে উড়ন্ত বিক্ষিপ্ত ধূলিকণায়। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৭:**\n  \"\"سورة الواقعة - الآية 7\"\"\n  অনুবাদ ও ব্যাখ্যা: এবং তোমরা বিভক্ত হয়ে যাবে তিনটি দলে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৮:**\n  \"\"سورة الواقعة - الآية 8\"\"\n  অনুবাদ ও ব্যাখ্যা: অতঃপর ডানদিকের দল; কতই না সৌভাগ্যবান ডানদিকের দল! ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৯:**\n  \"\"سورة الواقعة - الآية 9\"\"\n  অনুবাদ ও ব্যাখ্যা: এবং বামদিকের দল; কতই না হতভাগ্য বামদিকের দল! ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ১০:**\n  \"\"سورة الواقعة - الآية 10\"\"\n  অনুবাদ ও ব্যাখ্যা: আর (ঈমান ও নেক আমলে) যারা অগ্রগামী ছিল তারাই অগ্রগামী। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ১১:**\n  \"\"سورة الواقعة - الآية 11\"\"\n  অনুবাদ ও ব্যাখ্যা: তারাই হলো আল্লাহর সবচেয়ে নৈকট্যশীল বান্দা। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ১২:**\n  \"\"سورة الواقعة - الآية 12\"\"\n  অনুবাদ ও ব্যাখ্যা: অফুরন্ত নেয়ামতপূর্ণ জান্নাতসমূহে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ১৩:**\n  \"\"سورة الواقعة - الآية 13\"\"\n  অনুবাদ ও ব্যাখ্যা: এদের একটি বিশাল দল হবে পূর্ববর্তী উম্মতদের মধ্য থেকে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ১৪:**\n  \"\"سورة الواقعة - الآية 14\"\"\n  অনুবাদ ও ব্যাখ্যা: এবং অল্প কিছু হবে শেষ যুগের উম্মতদের মধ্য থেকে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ১৫:**\n  \"\"سورة الواقعة - الآية 15\"\"\n  অনুবাদ ও ব্যাখ্যা: তারা থাকবে স্বর্ণ ও রত্নখচিত সুসজ্জিত পালঙ্কের ওপর। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ১৬:**\n  \"\"سورة الواقعة - الآية 16\"\"\n  অনুবাদ ও ব্যাখ্যা: তারা তাতে হেলান দিয়ে বসবে পরস্পরের মুখোমুখি হয়ে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ১৭:**\n  \"\"سورة الواقعة - الآية 17\"\"\n  অনুবাদ ও ব্যাখ্যা: তাদের সেবায় ঘোরাফেরা করবে চিরকিশোর খাদেমগণ। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ১৮:**\n  \"\"سورة الواقعة - الآية 18\"\"\n  অনুবাদ ও ব্যাখ্যা: পানপাত্র, কুঁজা এবং প্রবহমান ঝর্ণার সুরায় পূর্ণ পেয়ালা নিয়ে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ১৯:**\n  \"\"سورة الواقعة - الآية 19\"\"\n  অনুবাদ ও ব্যাখ্যা: যা পানে তাদের শিরঃপীড়া হবে না এবং তাদের জ্ঞান ও বুদ্ধিলোপও পাবে না। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ২০:**\n  \"\"سورة الواقعة - الآية 20\"\"\n  অনুবাদ ও ব্যাখ্যা: এবং তাদের পছন্দমতো রকমারি ফলমূল নিয়ে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ২১:**\n  \"\"سورة الواقعة - الآية 21\"\"\n  অনুবাদ ও ব্যাখ্যা: এবং তাদের রুচিমতো বিভিন্ন প্রকার পাখির গোশত নিয়ে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ২২:**\n  \"\"سورة الواقعة - الآية 22\"\"\n  অনুবাদ ও ব্যাখ্যা: এবং তাদের জন্য থাকবে ডাগর চোখের অনিন্দ্যসুন্দরী হূরগণ। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ২৩:**\n  \"\"سورة الواقعة - الآية 23\"\"\n  অনুবাদ ও ব্যাখ্যা: যেন তারা সুরক্ষিত ঝিনুকের ভেতরের অক্ষত মুক্তা। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ২৪:**\n  \"\"سورة الواقعة - الآية 24\"\"\n  অনুবাদ ও ব্যাখ্যা: তারা যে সৎআমল করত তারই উপযুক্ত প্রতিদানস্বরূপ। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ২৫:**\n  \"\"سورة الواقعة - الآية 25\"\"\n  অনুবাদ ও ব্যাখ্যা: তারা সেখানে শুনবে না কোনো অসার প্রলাপ এবং কোনো পাপের কথা। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ২৬:**\n  \"\"سورة الواقعة - الآية 26\"\"\n  অনুবাদ ও ব্যাখ্যা: কেবল এই বাক্য ছাড়া: 'শান্তি! শান্তি!' ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ২৭:**\n  \"\"سورة الواقعة - الآية 27\"\"\n  অনুবাদ ও ব্যাখ্যা: আর ডানদিকের দল; কতই না সৌভাগ্যবান ডানদিকের দল! ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ২৮:**\n  \"\"سورة الواقعة - الآية 28\"\"\n  অনুবাদ ও ব্যাখ্যা: তারা থাকবে কাঁটাবিহীন বরই বাগানে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ২৯:**\n  \"\"سورة الواقعة - الآية 29\"\"\n  অনুবাদ ও ব্যাখ্যা: এবং স্তরে স্তরে কাঁদি সাজানো কলার বৃক্ষে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৩০:**\n  \"\"سورة الواقعة - الآية 30\"\"\n  অনুবাদ ও ব্যাখ্যা: এবং চিরপ্রসারিত সুশীতল ছায়ায়। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৩১:**\n  \"\"سورة الواقعة - الآية 31\"\"\n  অনুবাদ ও ব্যাখ্যা: এবং সদা প্রবহমান নির্মল পানির ধারায়। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৩২:**\n  \"\"سورة الواقعة - الآية 32\"\"\n  অনুবাদ ও ব্যাখ্যা: এবং অফুরন্ত ফলমূলের সমাহারে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৩৩:**\n  \"\"سورة الواقعة - الآية 33\"\"\n  অনুবাদ ও ব্যাখ্যা: যা কখনো শেষ হবে না এবং যার গ্রহণে কোনো বাঁধাও থাকবে না। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৩৪:**\n  \"\"سورة الواقعة - الآية 34\"\"\n  অনুবাদ ও ব্যাখ্যা: এবং সুউচ্চ নরম মসনদ ও বিছানায়। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৩৫:**\n  \"\"سورة الواقعة - الآية 35\"\"\n  অনুবাদ ও ব্যাখ্যা: নিশ্চয় আমি তাদের (জান্নাতী নারীদের) বিশেষ রূপলাবণ্যে নতুনভাবে সৃষ্টি করেছি। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৩৬:**\n  \"\"سورة الواقعة - الآية 36\"\"\n  অনুবাদ ও ব্যাখ্যা: অতঃপর তাদের বানিয়েছি চিরকুমারী। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৩৭:**\n  \"\"سورة الواقعة - الآية 37\"\"\n  অনুবাদ ও ব্যাখ্যা: সোহাগিনী ও সমবয়সী। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n- **আয়াত ৩৮:**\n  \"\"سورة الواقعة - الآية 38\"\"\n  অনুবাদ ও ব্যাখ্যা: এই সকল নেয়ামত ডানদিকের সৌভাগ্যবান দলের জন্য। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত কিয়ামতের অনিবার্য প্রলয়, মানবজাতির ত্রিপাক্ষিক চূড়ান্ত বিভাজন এবং পবিত্র কুরআনের ঐশী মর্যাদার অকাট্য দলীল।\n\n### খ. তাফসীর বিল-মাছুর: তাবারী (`turath:7798`) ও ইবনে কাসীর (`turath:8473`)\n- **তাবারী ও ইবনে কাসীর (আয়াত ১–৩৮):** ইমাম তাবারী (২৬/৩৮৩–৪২৫) এবং হাফেয ইবনে কাসীর (৭/৫৬২–৫৯৬) মুকাররাবূন ও আসহাবুল ইয়ামীনের স্তরভেদ, আসহাবুশ শিমালের কঠিন আযাব এবং মৃত্যুযন্ত্রণা ও রুকুর তাসবীহের হাদীসসমূহ পুঙ্খানুপুঙ্খভাবে সংকলন করেছেন।\n\n### গ. দিরায়াহ ও আহকাম: কুরতুবী (`turath:20855`) ও ইবনে আশূর\n- **কুরতুবী ও আত-তাহরীর ওয়াত-তানবীর:** ইমাম কুরতুবী (১৭/১৯৩–২৩৪) এবং আল্লামা ইবনে আশূর অপবিত্র ব্যক্তির কুরআন স্পর্শের ফিকহী হুকুম, তকদীরের মহাজাগতিক পরিমাপ এবং সাহিত্যিক ছন্দের অলঙ্কারিক সৌন্দর্য বিশ্লেষণ করেছেন।\n\n---"
     },
     "hadith": {
       "sec_id": 6,
@@ -3825,12 +6963,12 @@
     },
     "ikhtilaf": {
       "sec_id": 7,
-      "title": "মুখাতাব, ইখতিলাফ ও তারজীহ (মুখাতাব ও ফিকহী পর্যালোচনা)",
+      "title": "[src:tm-qurtubi-s56]মুখাতাব, ইখতিলাফ ও তারজীহ (মুখাতাব ও ফিকহী পর্যালোচনা)",
       "content": "### ০. রুকুর আয়াতভিত্তিক আহকাম ও তাশরীঈ স্ক্যান মানচিত্র (আয়াত ১–১৪)\n- **আয়াত ১–৭:** কিয়ামতের নিশ্চিত আগমন, কাফিরদের অবনমিত ও মুমিনদের সমুন্নতকরণ এবং পৃথিবীর মহাকম্পন।\n- **আয়াত ৮–১৪:** মানবজাতির তিন প্রধান দলে বিভাজন — আসহাবুল মায়মানাহ (ডানদিকের সৌভাগ্যবান), আসহাবুল মাশ'আমাহ (বামদিকের হতভাগা) এবং আস-সাবিকূন (অগ্রবর্তী নৈকট্যপ্রাপ্ত দল)।\n- **আয়াত ১৫–৩৮:** অগ্রবর্তী ও ডানদিকের জান্নাতীদের বিলাসবহুল সিংহাসন, নির্ভেজাল সুরা, পাখির ভুনা গোশত, সুরভিত খাদ্য ও অফুরন্ত নেয়ামত।\n\n---\n\n### ইস্যু ১: নেক আমল ও সংস্কারমূলক কর্মে অগ্রবর্তিতা (সাবেকীন)-এর শারঈ মর্যাদা (আয়াত ১০–১১)\n১. **মাসআলার স্বরূপ ও প্রেক্ষাপট:**\n«وَالسَّابِقُونَ السَّابِقُونَ ۦ أُولَٰئِكَ الْمُقَرَّبُونَ» — যারা নেক কাজে অগ্রগামী তারাই নৈকট্যপ্রাপ্ত অগ্রবর্তী দল। ইসলামে সামাজিক উন্নয়ন, দান-খয়রাত ও দ্বীনি কার্যক্রমে প্রতিযোগিতা করে অগ্রবর্তী হওয়ার শারঈ মর্যাদা কী?\n\n২. **মাযহাবভিত্তিক অবস্থান ও দলীলাদির পর্যালোচনা:**\n- **চার মাযহাবের সুন্নাহ:** নেক কাজে ও জনকল্যাণে অলসতা পরিহার করে অগ্রণী ভূমিকা পালন করা মুস্তাহাব ও উচ্চ মর্যাদার প্রতীক («فَاسْتَبِقُوا الْخَيْرَاتِ»)।\n- জামাতে নামাযের প্রথম কাতারে শরিক হওয়া, সামাজিক বিপর্যয়ে সবার আগে ত্রাণ পৌঁছানো এবং উদ্ভাবনী কল্যাণমূলক কাজে অগ্রপথিক হওয়া 'সাবিকূন' হওয়ার বাস্তব দৃষ্টান্ত।\n\n৩. **আধুনিক ও সমকালীন জীবনের প্রয়োগ ও নজীর:**\nদুর্যোগের সময় দ্রুততম মানবিক সহায়তা প্রদান, শিক্ষা ও গবেষণায় দেশকে এগিয়ে নিতে নেতৃত্বের ভূমিকা পালন।\n\n৪. **ফতোয়া ও গবেষণা রেফারেন্স:**\n- সহীহ মুসলিম: ৪৩৭\n- আল-কুরতুবী, *আল-জামি' লি-আহকামিল কুরআন*, ১৭/২০৫"
     },
     "ahkam": {
       "sec_id": 8,
-      "title": "আহকাম ও চার মাযহাবের তুলনামূলক ফিকহ",
+      "title": "[src:tm-qurtubi-s56]আহকাম ও চার মাযহাবের তুলনামূলক ফিকহ",
       "intro": "",
       "cards": [
         {

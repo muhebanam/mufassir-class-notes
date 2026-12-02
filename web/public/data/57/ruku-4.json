@@ -2,7 +2,7 @@
   "surah_id": 57,
   "ruku_id": 4,
   "ruku_bn": "৪",
-  "status": "digital_verified_prose",
+  "status": "digital_verified",
   "ayah_start": 26,
   "ayah_end": 29,
   "ayah_range_str": "26–29",
@@ -203,8 +203,151 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৬:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে বিশ্বজগতের তাসবীহ, আল্লাহর সার্বভৌমত্ব, অন্তরের নূর ও লোহার সৃষ্টির অকাট্য প্রজ্ঞার সামগ্রিক প্রেক্ষাপটের সাথে এই আয়াত ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 541,
+        "word_count": 14,
+        "letter_count": 74,
+        "verse_key": "57-26",
+        "text_raw": "وَلَقَدْ أَرْسَلْنَا نُوحًا وَإِبْرَاهِيمَ وَجَعَلْنَا فِي ذُرِّيَّتِهِمَا النُّبُوَّةَ وَالْكِتَابَ فَمِنْهُمْ مُهْتَدٍ وَكَثِيرٌ مِنْهُمْ فَاسِقُونَ"
+      },
+      "bahouth_words": {
+        "verse_key": "57-26",
+        "word_count": 14,
+        "words": [
+          {
+            "word_id": 69750,
+            "word_order_in_verse": 1,
+            "word_raw": "وَلَقَدْ",
+            "plain_text_raw": "وَلَقَدْ",
+            "root_token_raw": "/قد/",
+            "norm": "ولقد",
+            "match": "none"
+          },
+          {
+            "word_id": 69751,
+            "word_order_in_verse": 2,
+            "word_raw": "أَرْسَلْنَا",
+            "plain_text_raw": "أَرْسَلْنَا",
+            "root_token_raw": "/رسل/",
+            "norm": "ارسلنا",
+            "match": "none"
+          },
+          {
+            "word_id": 69752,
+            "word_order_in_verse": 3,
+            "word_raw": "نُوحًا",
+            "plain_text_raw": "نُوحࣰا",
+            "root_token_raw": "/نوح/",
+            "norm": "نوحࣰا",
+            "match": "none"
+          },
+          {
+            "word_id": 69753,
+            "word_order_in_verse": 4,
+            "word_raw": "وَإِبْرَاهِيمَ",
+            "plain_text_raw": "وَإِبْرَٰهِيمَ",
+            "root_token_raw": "/إبراهيم/",
+            "norm": "وابرهيم",
+            "match": "none"
+          },
+          {
+            "word_id": 69754,
+            "word_order_in_verse": 5,
+            "word_raw": "وَجَعَلْنَا",
+            "plain_text_raw": "وَجَعَلْنَا",
+            "root_token_raw": "/جعل/",
+            "norm": "وجعلنا",
+            "match": "text",
+            "site_meaning_bn": "এবং আমি স্থাপন করেছি",
+            "site_arabic": "وَجَعَلْنَا"
+          },
+          {
+            "word_id": 69755,
+            "word_order_in_verse": 6,
+            "word_raw": "فِي",
+            "plain_text_raw": "فِي",
+            "root_token_raw": "/في/",
+            "norm": "في",
+            "match": "none"
+          },
+          {
+            "word_id": 69756,
+            "word_order_in_verse": 7,
+            "word_raw": "ذُرِّيَّتِهِمَا",
+            "plain_text_raw": "ذُرِّيَّتِهِمَا",
+            "root_token_raw": "/ذرر/",
+            "norm": "ذريتهما",
+            "match": "none"
+          },
+          {
+            "word_id": 69757,
+            "word_order_in_verse": 8,
+            "word_raw": "النُّبُوَّةَ",
+            "plain_text_raw": "ٱلنُّبُوَّةَ",
+            "root_token_raw": "/نبأ/",
+            "norm": "النبوه",
+            "match": "text",
+            "site_meaning_bn": "নবুওয়াত",
+            "site_arabic": "النُّبُوَّةَ"
+          },
+          {
+            "word_id": 69758,
+            "word_order_in_verse": 9,
+            "word_raw": "وَالْكِتَابَ",
+            "plain_text_raw": "وَٱلْكِتَٰبَۖ",
+            "root_token_raw": "/كتب/",
+            "norm": "والكتبۖ",
+            "match": "none"
+          },
+          {
+            "word_id": 69759,
+            "word_order_in_verse": 10,
+            "word_raw": "فَمِنْهُمْ",
+            "plain_text_raw": "فَمِنْهُم",
+            "root_token_raw": "/مِن/",
+            "norm": "فمنهم",
+            "match": "text",
+            "site_meaning_bn": "অতঃপর তাদের মধ্যে কেউ",
+            "site_arabic": "فَمِنْهُمْ"
+          },
+          {
+            "word_id": 69760,
+            "word_order_in_verse": 11,
+            "word_raw": "مُهْتَدٍ",
+            "plain_text_raw": "مُّهْتَدࣲۖ",
+            "root_token_raw": "/هدي/",
+            "norm": "مهتدࣲۖ",
+            "match": "none"
+          },
+          {
+            "word_id": 69761,
+            "word_order_in_verse": 12,
+            "word_raw": "وَكَثِيرٌ",
+            "plain_text_raw": "وَكَثِيرࣱ",
+            "root_token_raw": "/كثر/",
+            "norm": "وكثيرࣱ",
+            "match": "none"
+          },
+          {
+            "word_id": 69762,
+            "word_order_in_verse": 13,
+            "word_raw": "مِنْهُمْ",
+            "plain_text_raw": "مِّنْهُمْ",
+            "root_token_raw": "/مِن/",
+            "norm": "منهم",
+            "match": "none"
+          },
+          {
+            "word_id": 69763,
+            "word_order_in_verse": 14,
+            "word_raw": "فَاسِقُونَ",
+            "plain_text_raw": "فَٰسِقُونَ",
+            "root_token_raw": "/فسق/",
+            "norm": "فسقون",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -269,6 +412,147 @@
         "current_ayah_focus": "নূহ ও ইবরাহীমকে প্রেরণ এবং তাদের বংশে নবুওয়াত ও কিতাব স্থাপন; তাদের অনেকেই ফাসিক ছিল।",
         "next_ayah_link": "ঈসা (আ.) ও ইনজীল নাযিল এবং সন্ন্যাসবাদের উদ্ভাবন।",
         "source": "তাফসীর তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69750,
+          "word_order_in_verse": 1,
+          "word_raw": "وَلَقَدْ",
+          "plain_text_raw": "وَلَقَدْ",
+          "root_token_raw": "/قد/",
+          "norm": "ولقد",
+          "match": "none"
+        },
+        {
+          "word_id": 69751,
+          "word_order_in_verse": 2,
+          "word_raw": "أَرْسَلْنَا",
+          "plain_text_raw": "أَرْسَلْنَا",
+          "root_token_raw": "/رسل/",
+          "norm": "ارسلنا",
+          "match": "none"
+        },
+        {
+          "word_id": 69752,
+          "word_order_in_verse": 3,
+          "word_raw": "نُوحًا",
+          "plain_text_raw": "نُوحࣰا",
+          "root_token_raw": "/نوح/",
+          "norm": "نوحࣰا",
+          "match": "none"
+        },
+        {
+          "word_id": 69753,
+          "word_order_in_verse": 4,
+          "word_raw": "وَإِبْرَاهِيمَ",
+          "plain_text_raw": "وَإِبْرَٰهِيمَ",
+          "root_token_raw": "/إبراهيم/",
+          "norm": "وابرهيم",
+          "match": "none"
+        },
+        {
+          "word_id": 69754,
+          "word_order_in_verse": 5,
+          "word_raw": "وَجَعَلْنَا",
+          "plain_text_raw": "وَجَعَلْنَا",
+          "root_token_raw": "/جعل/",
+          "norm": "وجعلنا",
+          "match": "text",
+          "site_meaning_bn": "এবং আমি স্থাপন করেছি",
+          "site_arabic": "وَجَعَلْنَا"
+        },
+        {
+          "word_id": 69755,
+          "word_order_in_verse": 6,
+          "word_raw": "فِي",
+          "plain_text_raw": "فِي",
+          "root_token_raw": "/في/",
+          "norm": "في",
+          "match": "none"
+        },
+        {
+          "word_id": 69756,
+          "word_order_in_verse": 7,
+          "word_raw": "ذُرِّيَّتِهِمَا",
+          "plain_text_raw": "ذُرِّيَّتِهِمَا",
+          "root_token_raw": "/ذرر/",
+          "norm": "ذريتهما",
+          "match": "none"
+        },
+        {
+          "word_id": 69757,
+          "word_order_in_verse": 8,
+          "word_raw": "النُّبُوَّةَ",
+          "plain_text_raw": "ٱلنُّبُوَّةَ",
+          "root_token_raw": "/نبأ/",
+          "norm": "النبوه",
+          "match": "text",
+          "site_meaning_bn": "নবুওয়াত",
+          "site_arabic": "النُّبُوَّةَ"
+        },
+        {
+          "word_id": 69758,
+          "word_order_in_verse": 9,
+          "word_raw": "وَالْكِتَابَ",
+          "plain_text_raw": "وَٱلْكِتَٰبَۖ",
+          "root_token_raw": "/كتب/",
+          "norm": "والكتبۖ",
+          "match": "none"
+        },
+        {
+          "word_id": 69759,
+          "word_order_in_verse": 10,
+          "word_raw": "فَمِنْهُمْ",
+          "plain_text_raw": "فَمِنْهُم",
+          "root_token_raw": "/مِن/",
+          "norm": "فمنهم",
+          "match": "text",
+          "site_meaning_bn": "অতঃপর তাদের মধ্যে কেউ",
+          "site_arabic": "فَمِنْهُمْ"
+        },
+        {
+          "word_id": 69760,
+          "word_order_in_verse": 11,
+          "word_raw": "مُهْتَدٍ",
+          "plain_text_raw": "مُّهْتَدࣲۖ",
+          "root_token_raw": "/هدي/",
+          "norm": "مهتدࣲۖ",
+          "match": "none"
+        },
+        {
+          "word_id": 69761,
+          "word_order_in_verse": 12,
+          "word_raw": "وَكَثِيرٌ",
+          "plain_text_raw": "وَكَثِيرࣱ",
+          "root_token_raw": "/كثر/",
+          "norm": "وكثيرࣱ",
+          "match": "none"
+        },
+        {
+          "word_id": 69762,
+          "word_order_in_verse": 13,
+          "word_raw": "مِنْهُمْ",
+          "plain_text_raw": "مِّنْهُمْ",
+          "root_token_raw": "/مِن/",
+          "norm": "منهم",
+          "match": "none"
+        },
+        {
+          "word_id": 69763,
+          "word_order_in_verse": 14,
+          "word_raw": "فَاسِقُونَ",
+          "plain_text_raw": "فَٰسِقُونَ",
+          "root_token_raw": "/فسق/",
+          "norm": "فسقون",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 3,
+        "order": 0,
+        "none": 11,
+        "site_total": 11,
+        "bahouth_total": 14
       }
     },
     {
@@ -677,8 +961,386 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৭:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে বিশ্বজগতের তাসবীহ, আল্লাহর সার্বভৌমত্ব, অন্তরের নূর ও লোহার সৃষ্টির অকাট্য প্রজ্ঞার সামগ্রিক প্রেক্ষাপটের সাথে এই আয়াত ওতপ্রোতভাবে যুক্ত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 541,
+        "word_count": 39,
+        "letter_count": 191,
+        "verse_key": "57-27",
+        "text_raw": "ثُمَّ قَفَّيْنَا عَلَى آثَارِهِمْ بِرُسُلِنَا وَقَفَّيْنَا بِعِيسَى ابْنِ مَرْيَمَ وَآتَيْنَاهُ الْإِنْجِيلَ وَجَعَلْنَا فِي قُلُوبِ الَّذِينَ اتَّبَعُوهُ رَأْفَةً وَرَحْمَةً وَرَهْبَانِيَّةً ابْتَدَعُوهَا مَا كَتَبْنَاهَا عَلَيْهِمْ إِلَّا ابْتِغَاءَ رِضْوَانِ اللَّهِ فَمَا رَعَوْهَا حَقَّ رِعَايَتِهَا فَآتَيْنَا الَّذِينَ آمَنُوا مِنْهُمْ أَجْرَهُمْ وَكَثِيرٌ مِنْهُمْ فَاسِقُونَ"
+      },
+      "bahouth_words": {
+        "verse_key": "57-27",
+        "word_count": 39,
+        "words": [
+          {
+            "word_id": 69764,
+            "word_order_in_verse": 1,
+            "word_raw": "ثُمَّ",
+            "plain_text_raw": "ثُمَّ",
+            "root_token_raw": "/ثم/",
+            "norm": "ثم",
+            "match": "none"
+          },
+          {
+            "word_id": 69765,
+            "word_order_in_verse": 2,
+            "word_raw": "قَفَّيْنَا",
+            "plain_text_raw": "قَفَّيْنَا",
+            "root_token_raw": "/قفو/",
+            "norm": "قفينا",
+            "match": "none"
+          },
+          {
+            "word_id": 69766,
+            "word_order_in_verse": 3,
+            "word_raw": "عَلَى",
+            "plain_text_raw": "عَلَىٰٓ",
+            "root_token_raw": "/على/",
+            "norm": "عليٓ",
+            "match": "none"
+          },
+          {
+            "word_id": 69767,
+            "word_order_in_verse": 4,
+            "word_raw": "آثَارِهِمْ",
+            "plain_text_raw": "ءَاثَٰرِهِم",
+            "root_token_raw": "/أثر/",
+            "norm": "ءاثرهم",
+            "match": "none"
+          },
+          {
+            "word_id": 69768,
+            "word_order_in_verse": 5,
+            "word_raw": "بِرُسُلِنَا",
+            "plain_text_raw": "بِرُسُلِنَا",
+            "root_token_raw": "/رسل/",
+            "norm": "برسلنا",
+            "match": "text",
+            "site_meaning_bn": "আমার রাসূলগণকে",
+            "site_arabic": "بِرُسُلِنَا"
+          },
+          {
+            "word_id": 69769,
+            "word_order_in_verse": 6,
+            "word_raw": "وَقَفَّيْنَا",
+            "plain_text_raw": "وَقَفَّيْنَا",
+            "root_token_raw": "/قفو/",
+            "norm": "وقفينا",
+            "match": "text",
+            "site_meaning_bn": "এবং আমি পাঠিয়েছি",
+            "site_arabic": "وَقَفَّيْنَا"
+          },
+          {
+            "word_id": 69770,
+            "word_order_in_verse": 7,
+            "word_raw": "بِعِيسَى",
+            "plain_text_raw": "بِعِيسَى",
+            "root_token_raw": "/عيسى/",
+            "norm": "بعيسي",
+            "match": "none"
+          },
+          {
+            "word_id": 69771,
+            "word_order_in_verse": 8,
+            "word_raw": "ابْنِ",
+            "plain_text_raw": "ٱبْنِ",
+            "root_token_raw": "/بنو/",
+            "norm": "ابن",
+            "match": "none"
+          },
+          {
+            "word_id": 69772,
+            "word_order_in_verse": 9,
+            "word_raw": "مَرْيَمَ",
+            "plain_text_raw": "مَرْيَمَ",
+            "root_token_raw": "/مريم/",
+            "norm": "مريم",
+            "match": "none"
+          },
+          {
+            "word_id": 69773,
+            "word_order_in_verse": 10,
+            "word_raw": "وَآتَيْنَاهُ",
+            "plain_text_raw": "وَءَاتَيْنَٰهُ",
+            "root_token_raw": "/أتي/",
+            "norm": "وءاتينه",
+            "match": "none"
+          },
+          {
+            "word_id": 69774,
+            "word_order_in_verse": 11,
+            "word_raw": "الْإِنْجِيلَ",
+            "plain_text_raw": "ٱلْإِنجِيلَۖ",
+            "root_token_raw": "/نجل/",
+            "norm": "الانجيلۖ",
+            "match": "none"
+          },
+          {
+            "word_id": 69775,
+            "word_order_in_verse": 12,
+            "word_raw": "وَجَعَلْنَا",
+            "plain_text_raw": "وَجَعَلْنَا",
+            "root_token_raw": "/جعل/",
+            "norm": "وجعلنا",
+            "match": "text",
+            "site_meaning_bn": "এবং আমি দান করেছি",
+            "site_arabic": "وَجَعَلْنَا"
+          },
+          {
+            "word_id": 69776,
+            "word_order_in_verse": 13,
+            "word_raw": "فِي",
+            "plain_text_raw": "فِي",
+            "root_token_raw": "/في/",
+            "norm": "في",
+            "match": "none"
+          },
+          {
+            "word_id": 69777,
+            "word_order_in_verse": 14,
+            "word_raw": "قُلُوبِ",
+            "plain_text_raw": "قُلُوبِ",
+            "root_token_raw": "/قلب/",
+            "norm": "قلوب",
+            "match": "none"
+          },
+          {
+            "word_id": 69778,
+            "word_order_in_verse": 15,
+            "word_raw": "الَّذِينَ",
+            "plain_text_raw": "ٱلَّذِينَ",
+            "root_token_raw": "/الذي/",
+            "norm": "الذين",
+            "match": "none"
+          },
+          {
+            "word_id": 69779,
+            "word_order_in_verse": 16,
+            "word_raw": "اتَّبَعُوهُ",
+            "plain_text_raw": "ٱتَّبَعُوهُ",
+            "root_token_raw": "/تبع/",
+            "norm": "اتبعوه",
+            "match": "text",
+            "site_meaning_bn": "তার আনুগত্য করেছিল",
+            "site_arabic": "اتَّبَعُوهُ"
+          },
+          {
+            "word_id": 69780,
+            "word_order_in_verse": 17,
+            "word_raw": "رَأْفَةً",
+            "plain_text_raw": "رَأْفَةࣰ",
+            "root_token_raw": "/رأف/",
+            "norm": "رافهࣰ",
+            "match": "none"
+          },
+          {
+            "word_id": 69781,
+            "word_order_in_verse": 18,
+            "word_raw": "وَرَحْمَةً",
+            "plain_text_raw": "وَرَحْمَةࣰۚ",
+            "root_token_raw": "/رحم/",
+            "norm": "ورحمهࣰۚ",
+            "match": "none"
+          },
+          {
+            "word_id": 69782,
+            "word_order_in_verse": 19,
+            "word_raw": "وَرَهْبَانِيَّةً",
+            "plain_text_raw": "وَرَهْبَانِيَّةً",
+            "root_token_raw": "/رهب/",
+            "norm": "ورهبانيه",
+            "match": "text",
+            "site_meaning_bn": "এবং বৈরাগ্যবাদ",
+            "site_arabic": "وَرَهْبَانِيَّةً"
+          },
+          {
+            "word_id": 69783,
+            "word_order_in_verse": 20,
+            "word_raw": "ابْتَدَعُوهَا",
+            "plain_text_raw": "ٱبْتَدَعُوهَا",
+            "root_token_raw": "/بدع/",
+            "norm": "ابتدعوها",
+            "match": "text",
+            "site_meaning_bn": "যা তারা নিজেরাই উদ্ভাবন করেছিল",
+            "site_arabic": "ابْتَدَعُوهَا"
+          },
+          {
+            "word_id": 69784,
+            "word_order_in_verse": 21,
+            "word_raw": "مَا",
+            "plain_text_raw": "مَا",
+            "root_token_raw": "/ما/",
+            "norm": "ما",
+            "match": "none"
+          },
+          {
+            "word_id": 69785,
+            "word_order_in_verse": 22,
+            "word_raw": "كَتَبْنَاهَا",
+            "plain_text_raw": "كَتَبْنَٰهَا",
+            "root_token_raw": "/كتب/",
+            "norm": "كتبنها",
+            "match": "none"
+          },
+          {
+            "word_id": 69786,
+            "word_order_in_verse": 23,
+            "word_raw": "عَلَيْهِمْ",
+            "plain_text_raw": "عَلَيْهِمْ",
+            "root_token_raw": "/على/",
+            "norm": "عليهم",
+            "match": "text",
+            "site_meaning_bn": "তাদের ওপর",
+            "site_arabic": "عَلَيْهِمْ"
+          },
+          {
+            "word_id": 69787,
+            "word_order_in_verse": 24,
+            "word_raw": "إِلَّا",
+            "plain_text_raw": "إِلَّا",
+            "root_token_raw": "/إلا/",
+            "norm": "الا",
+            "match": "none"
+          },
+          {
+            "word_id": 69788,
+            "word_order_in_verse": 25,
+            "word_raw": "ابْتِغَاءَ",
+            "plain_text_raw": "ٱبْتِغَآءَ",
+            "root_token_raw": "/بغي/",
+            "norm": "ابتغآء",
+            "match": "none"
+          },
+          {
+            "word_id": 69789,
+            "word_order_in_verse": 26,
+            "word_raw": "رِضْوَانِ",
+            "plain_text_raw": "رِضْوَٰنِ",
+            "root_token_raw": "/رضو/",
+            "norm": "رضون",
+            "match": "none"
+          },
+          {
+            "word_id": 69790,
+            "word_order_in_verse": 27,
+            "word_raw": "اللَّهِ",
+            "plain_text_raw": "ٱللَّهِ",
+            "root_token_raw": "/أله/",
+            "norm": "الله",
+            "match": "none"
+          },
+          {
+            "word_id": 69791,
+            "word_order_in_verse": 28,
+            "word_raw": "فَمَا",
+            "plain_text_raw": "فَمَا",
+            "root_token_raw": "/ما/",
+            "norm": "فما",
+            "match": "none"
+          },
+          {
+            "word_id": 69792,
+            "word_order_in_verse": 29,
+            "word_raw": "رَعَوْهَا",
+            "plain_text_raw": "رَعَوْهَا",
+            "root_token_raw": "/رعي/",
+            "norm": "رعوها",
+            "match": "none"
+          },
+          {
+            "word_id": 69793,
+            "word_order_in_verse": 30,
+            "word_raw": "حَقَّ",
+            "plain_text_raw": "حَقَّ",
+            "root_token_raw": "/حقق/",
+            "norm": "حق",
+            "match": "none"
+          },
+          {
+            "word_id": 69794,
+            "word_order_in_verse": 31,
+            "word_raw": "رِعَايَتِهَا",
+            "plain_text_raw": "رِعَايَتِهَاۖ",
+            "root_token_raw": "/رعي/",
+            "norm": "رعايتهاۖ",
+            "match": "none"
+          },
+          {
+            "word_id": 69795,
+            "word_order_in_verse": 32,
+            "word_raw": "فَآتَيْنَا",
+            "plain_text_raw": "فَـَٔاتَيْنَا",
+            "root_token_raw": "/أتي/",
+            "norm": "فٔاتينا",
+            "match": "none"
+          },
+          {
+            "word_id": 69796,
+            "word_order_in_verse": 33,
+            "word_raw": "الَّذِينَ",
+            "plain_text_raw": "ٱلَّذِينَ",
+            "root_token_raw": "/الذي/",
+            "norm": "الذين",
+            "match": "none"
+          },
+          {
+            "word_id": 69797,
+            "word_order_in_verse": 34,
+            "word_raw": "آمَنُوا",
+            "plain_text_raw": "ءَامَنُوا۟",
+            "root_token_raw": "/أمن/",
+            "norm": "ءامنوا۟",
+            "match": "none"
+          },
+          {
+            "word_id": 69798,
+            "word_order_in_verse": 35,
+            "word_raw": "مِنْهُمْ",
+            "plain_text_raw": "مِنْهُمْ",
+            "root_token_raw": "/مِن/",
+            "norm": "منهم",
+            "match": "text",
+            "site_meaning_bn": "তাদের মধ্য থেকে",
+            "site_arabic": "مِنْهُمْ"
+          },
+          {
+            "word_id": 69799,
+            "word_order_in_verse": 36,
+            "word_raw": "أَجْرَهُمْ",
+            "plain_text_raw": "أَجْرَهُمْۖ",
+            "root_token_raw": "/أجر/",
+            "norm": "اجرهمۖ",
+            "match": "none"
+          },
+          {
+            "word_id": 69800,
+            "word_order_in_verse": 37,
+            "word_raw": "وَكَثِيرٌ",
+            "plain_text_raw": "وَكَثِيرࣱ",
+            "root_token_raw": "/كثر/",
+            "norm": "وكثيرࣱ",
+            "match": "none"
+          },
+          {
+            "word_id": 69801,
+            "word_order_in_verse": 38,
+            "word_raw": "مِنْهُمْ",
+            "plain_text_raw": "مِّنْهُمْ",
+            "root_token_raw": "/مِن/",
+            "norm": "منهم",
+            "match": "none"
+          },
+          {
+            "word_id": 69802,
+            "word_order_in_verse": 39,
+            "word_raw": "فَاسِقُونَ",
+            "plain_text_raw": "فَٰسِقُونَ",
+            "root_token_raw": "/فسق/",
+            "norm": "فسقون",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -841,6 +1503,382 @@
         "current_ayah_focus": "ঈসা ও ইনজীল প্রেরণ, অনুসারীদের অন্তরে দয়া সৃষ্টি এবং তাদের মনগড়া সন্ন্যাসবাদের অসারতা।",
         "next_ayah_link": "মুমিনদের দ্বিগুণ রহমতের ঐশী অঙ্গীকার।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69764,
+          "word_order_in_verse": 1,
+          "word_raw": "ثُمَّ",
+          "plain_text_raw": "ثُمَّ",
+          "root_token_raw": "/ثم/",
+          "norm": "ثم",
+          "match": "none"
+        },
+        {
+          "word_id": 69765,
+          "word_order_in_verse": 2,
+          "word_raw": "قَفَّيْنَا",
+          "plain_text_raw": "قَفَّيْنَا",
+          "root_token_raw": "/قفو/",
+          "norm": "قفينا",
+          "match": "none"
+        },
+        {
+          "word_id": 69766,
+          "word_order_in_verse": 3,
+          "word_raw": "عَلَى",
+          "plain_text_raw": "عَلَىٰٓ",
+          "root_token_raw": "/على/",
+          "norm": "عليٓ",
+          "match": "none"
+        },
+        {
+          "word_id": 69767,
+          "word_order_in_verse": 4,
+          "word_raw": "آثَارِهِمْ",
+          "plain_text_raw": "ءَاثَٰرِهِم",
+          "root_token_raw": "/أثر/",
+          "norm": "ءاثرهم",
+          "match": "none"
+        },
+        {
+          "word_id": 69768,
+          "word_order_in_verse": 5,
+          "word_raw": "بِرُسُلِنَا",
+          "plain_text_raw": "بِرُسُلِنَا",
+          "root_token_raw": "/رسل/",
+          "norm": "برسلنا",
+          "match": "text",
+          "site_meaning_bn": "আমার রাসূলগণকে",
+          "site_arabic": "بِرُسُلِنَا"
+        },
+        {
+          "word_id": 69769,
+          "word_order_in_verse": 6,
+          "word_raw": "وَقَفَّيْنَا",
+          "plain_text_raw": "وَقَفَّيْنَا",
+          "root_token_raw": "/قفو/",
+          "norm": "وقفينا",
+          "match": "text",
+          "site_meaning_bn": "এবং আমি পাঠিয়েছি",
+          "site_arabic": "وَقَفَّيْنَا"
+        },
+        {
+          "word_id": 69770,
+          "word_order_in_verse": 7,
+          "word_raw": "بِعِيسَى",
+          "plain_text_raw": "بِعِيسَى",
+          "root_token_raw": "/عيسى/",
+          "norm": "بعيسي",
+          "match": "none"
+        },
+        {
+          "word_id": 69771,
+          "word_order_in_verse": 8,
+          "word_raw": "ابْنِ",
+          "plain_text_raw": "ٱبْنِ",
+          "root_token_raw": "/بنو/",
+          "norm": "ابن",
+          "match": "none"
+        },
+        {
+          "word_id": 69772,
+          "word_order_in_verse": 9,
+          "word_raw": "مَرْيَمَ",
+          "plain_text_raw": "مَرْيَمَ",
+          "root_token_raw": "/مريم/",
+          "norm": "مريم",
+          "match": "none"
+        },
+        {
+          "word_id": 69773,
+          "word_order_in_verse": 10,
+          "word_raw": "وَآتَيْنَاهُ",
+          "plain_text_raw": "وَءَاتَيْنَٰهُ",
+          "root_token_raw": "/أتي/",
+          "norm": "وءاتينه",
+          "match": "none"
+        },
+        {
+          "word_id": 69774,
+          "word_order_in_verse": 11,
+          "word_raw": "الْإِنْجِيلَ",
+          "plain_text_raw": "ٱلْإِنجِيلَۖ",
+          "root_token_raw": "/نجل/",
+          "norm": "الانجيلۖ",
+          "match": "none"
+        },
+        {
+          "word_id": 69775,
+          "word_order_in_verse": 12,
+          "word_raw": "وَجَعَلْنَا",
+          "plain_text_raw": "وَجَعَلْنَا",
+          "root_token_raw": "/جعل/",
+          "norm": "وجعلنا",
+          "match": "text",
+          "site_meaning_bn": "এবং আমি দান করেছি",
+          "site_arabic": "وَجَعَلْنَا"
+        },
+        {
+          "word_id": 69776,
+          "word_order_in_verse": 13,
+          "word_raw": "فِي",
+          "plain_text_raw": "فِي",
+          "root_token_raw": "/في/",
+          "norm": "في",
+          "match": "none"
+        },
+        {
+          "word_id": 69777,
+          "word_order_in_verse": 14,
+          "word_raw": "قُلُوبِ",
+          "plain_text_raw": "قُلُوبِ",
+          "root_token_raw": "/قلب/",
+          "norm": "قلوب",
+          "match": "none"
+        },
+        {
+          "word_id": 69778,
+          "word_order_in_verse": 15,
+          "word_raw": "الَّذِينَ",
+          "plain_text_raw": "ٱلَّذِينَ",
+          "root_token_raw": "/الذي/",
+          "norm": "الذين",
+          "match": "none"
+        },
+        {
+          "word_id": 69779,
+          "word_order_in_verse": 16,
+          "word_raw": "اتَّبَعُوهُ",
+          "plain_text_raw": "ٱتَّبَعُوهُ",
+          "root_token_raw": "/تبع/",
+          "norm": "اتبعوه",
+          "match": "text",
+          "site_meaning_bn": "তার আনুগত্য করেছিল",
+          "site_arabic": "اتَّبَعُوهُ"
+        },
+        {
+          "word_id": 69780,
+          "word_order_in_verse": 17,
+          "word_raw": "رَأْفَةً",
+          "plain_text_raw": "رَأْفَةࣰ",
+          "root_token_raw": "/رأف/",
+          "norm": "رافهࣰ",
+          "match": "none"
+        },
+        {
+          "word_id": 69781,
+          "word_order_in_verse": 18,
+          "word_raw": "وَرَحْمَةً",
+          "plain_text_raw": "وَرَحْمَةࣰۚ",
+          "root_token_raw": "/رحم/",
+          "norm": "ورحمهࣰۚ",
+          "match": "none"
+        },
+        {
+          "word_id": 69782,
+          "word_order_in_verse": 19,
+          "word_raw": "وَرَهْبَانِيَّةً",
+          "plain_text_raw": "وَرَهْبَانِيَّةً",
+          "root_token_raw": "/رهب/",
+          "norm": "ورهبانيه",
+          "match": "text",
+          "site_meaning_bn": "এবং বৈরাগ্যবাদ",
+          "site_arabic": "وَرَهْبَانِيَّةً"
+        },
+        {
+          "word_id": 69783,
+          "word_order_in_verse": 20,
+          "word_raw": "ابْتَدَعُوهَا",
+          "plain_text_raw": "ٱبْتَدَعُوهَا",
+          "root_token_raw": "/بدع/",
+          "norm": "ابتدعوها",
+          "match": "text",
+          "site_meaning_bn": "যা তারা নিজেরাই উদ্ভাবন করেছিল",
+          "site_arabic": "ابْتَدَعُوهَا"
+        },
+        {
+          "word_id": 69784,
+          "word_order_in_verse": 21,
+          "word_raw": "مَا",
+          "plain_text_raw": "مَا",
+          "root_token_raw": "/ما/",
+          "norm": "ما",
+          "match": "none"
+        },
+        {
+          "word_id": 69785,
+          "word_order_in_verse": 22,
+          "word_raw": "كَتَبْنَاهَا",
+          "plain_text_raw": "كَتَبْنَٰهَا",
+          "root_token_raw": "/كتب/",
+          "norm": "كتبنها",
+          "match": "none"
+        },
+        {
+          "word_id": 69786,
+          "word_order_in_verse": 23,
+          "word_raw": "عَلَيْهِمْ",
+          "plain_text_raw": "عَلَيْهِمْ",
+          "root_token_raw": "/على/",
+          "norm": "عليهم",
+          "match": "text",
+          "site_meaning_bn": "তাদের ওপর",
+          "site_arabic": "عَلَيْهِمْ"
+        },
+        {
+          "word_id": 69787,
+          "word_order_in_verse": 24,
+          "word_raw": "إِلَّا",
+          "plain_text_raw": "إِلَّا",
+          "root_token_raw": "/إلا/",
+          "norm": "الا",
+          "match": "none"
+        },
+        {
+          "word_id": 69788,
+          "word_order_in_verse": 25,
+          "word_raw": "ابْتِغَاءَ",
+          "plain_text_raw": "ٱبْتِغَآءَ",
+          "root_token_raw": "/بغي/",
+          "norm": "ابتغآء",
+          "match": "none"
+        },
+        {
+          "word_id": 69789,
+          "word_order_in_verse": 26,
+          "word_raw": "رِضْوَانِ",
+          "plain_text_raw": "رِضْوَٰنِ",
+          "root_token_raw": "/رضو/",
+          "norm": "رضون",
+          "match": "none"
+        },
+        {
+          "word_id": 69790,
+          "word_order_in_verse": 27,
+          "word_raw": "اللَّهِ",
+          "plain_text_raw": "ٱللَّهِ",
+          "root_token_raw": "/أله/",
+          "norm": "الله",
+          "match": "none"
+        },
+        {
+          "word_id": 69791,
+          "word_order_in_verse": 28,
+          "word_raw": "فَمَا",
+          "plain_text_raw": "فَمَا",
+          "root_token_raw": "/ما/",
+          "norm": "فما",
+          "match": "none"
+        },
+        {
+          "word_id": 69792,
+          "word_order_in_verse": 29,
+          "word_raw": "رَعَوْهَا",
+          "plain_text_raw": "رَعَوْهَا",
+          "root_token_raw": "/رعي/",
+          "norm": "رعوها",
+          "match": "none"
+        },
+        {
+          "word_id": 69793,
+          "word_order_in_verse": 30,
+          "word_raw": "حَقَّ",
+          "plain_text_raw": "حَقَّ",
+          "root_token_raw": "/حقق/",
+          "norm": "حق",
+          "match": "none"
+        },
+        {
+          "word_id": 69794,
+          "word_order_in_verse": 31,
+          "word_raw": "رِعَايَتِهَا",
+          "plain_text_raw": "رِعَايَتِهَاۖ",
+          "root_token_raw": "/رعي/",
+          "norm": "رعايتهاۖ",
+          "match": "none"
+        },
+        {
+          "word_id": 69795,
+          "word_order_in_verse": 32,
+          "word_raw": "فَآتَيْنَا",
+          "plain_text_raw": "فَـَٔاتَيْنَا",
+          "root_token_raw": "/أتي/",
+          "norm": "فٔاتينا",
+          "match": "none"
+        },
+        {
+          "word_id": 69796,
+          "word_order_in_verse": 33,
+          "word_raw": "الَّذِينَ",
+          "plain_text_raw": "ٱلَّذِينَ",
+          "root_token_raw": "/الذي/",
+          "norm": "الذين",
+          "match": "none"
+        },
+        {
+          "word_id": 69797,
+          "word_order_in_verse": 34,
+          "word_raw": "آمَنُوا",
+          "plain_text_raw": "ءَامَنُوا۟",
+          "root_token_raw": "/أمن/",
+          "norm": "ءامنوا۟",
+          "match": "none"
+        },
+        {
+          "word_id": 69798,
+          "word_order_in_verse": 35,
+          "word_raw": "مِنْهُمْ",
+          "plain_text_raw": "مِنْهُمْ",
+          "root_token_raw": "/مِن/",
+          "norm": "منهم",
+          "match": "text",
+          "site_meaning_bn": "তাদের মধ্য থেকে",
+          "site_arabic": "مِنْهُمْ"
+        },
+        {
+          "word_id": 69799,
+          "word_order_in_verse": 36,
+          "word_raw": "أَجْرَهُمْ",
+          "plain_text_raw": "أَجْرَهُمْۖ",
+          "root_token_raw": "/أجر/",
+          "norm": "اجرهمۖ",
+          "match": "none"
+        },
+        {
+          "word_id": 69800,
+          "word_order_in_verse": 37,
+          "word_raw": "وَكَثِيرٌ",
+          "plain_text_raw": "وَكَثِيرࣱ",
+          "root_token_raw": "/كثر/",
+          "norm": "وكثيرࣱ",
+          "match": "none"
+        },
+        {
+          "word_id": 69801,
+          "word_order_in_verse": 38,
+          "word_raw": "مِنْهُمْ",
+          "plain_text_raw": "مِّنْهُمْ",
+          "root_token_raw": "/مِن/",
+          "norm": "منهم",
+          "match": "none"
+        },
+        {
+          "word_id": 69802,
+          "word_order_in_verse": 39,
+          "word_raw": "فَاسِقُونَ",
+          "plain_text_raw": "فَٰسِقُونَ",
+          "root_token_raw": "/فسق/",
+          "norm": "فسقون",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 8,
+        "order": 0,
+        "none": 31,
+        "site_total": 26,
+        "bahouth_total": 39
       }
     },
     {
@@ -1001,8 +2039,214 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৮:\n**হাদীস তাখরীজ:** সহীহ বুখারী (৩৪৪৩) ও মুসলিম (১৫৪): আবু মূসা আল-আশআরী (রা.) সূত্রে রাসূলুল্লাহ ﷺ বলেন: 'তিন শ্রেণীর ব্যক্তির জন্য দ্বিগুণ প্রতিদান রয়েছে: যে ব্যক্তি আহলে কিতাব হওয়া সত্ত্বেও নিজের নবীর ওপর ঈমান এনেছে অতঃপর মুহাম্মদ ﷺ-এর ওপরও ঈমান এনেছে...'।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 541,
+        "word_count": 21,
+        "letter_count": 94,
+        "verse_key": "57-28",
+        "text_raw": "يَاأَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَآمِنُوا بِرَسُولِهِ يُؤْتِكُمْ كِفْلَيْنِ مِنْ رَحْمَتِهِ وَيَجْعَلْ لَكُمْ نُورًا تَمْشُونَ بِهِ وَيَغْفِرْ لَكُمْ وَاللَّهُ غَفُورٌ رَحِيمٌ"
+      },
+      "bahouth_words": {
+        "verse_key": "57-28",
+        "word_count": 21,
+        "words": [
+          {
+            "word_id": 69803,
+            "word_order_in_verse": 1,
+            "word_raw": "يَاأَيُّهَا",
+            "plain_text_raw": "يَٰٓأَيُّهَا",
+            "root_token_raw": "/يا/أي/",
+            "norm": "يٓايها",
+            "match": "none"
+          },
+          {
+            "word_id": 69804,
+            "word_order_in_verse": 2,
+            "word_raw": "الَّذِينَ",
+            "plain_text_raw": "ٱلَّذِينَ",
+            "root_token_raw": "/الذي/",
+            "norm": "الذين",
+            "match": "none"
+          },
+          {
+            "word_id": 69805,
+            "word_order_in_verse": 3,
+            "word_raw": "آمَنُوا",
+            "plain_text_raw": "ءَامَنُوا۟",
+            "root_token_raw": "/أمن/",
+            "norm": "ءامنوا۟",
+            "match": "none"
+          },
+          {
+            "word_id": 69806,
+            "word_order_in_verse": 4,
+            "word_raw": "اتَّقُوا",
+            "plain_text_raw": "ٱتَّقُوا۟",
+            "root_token_raw": "/وقي/",
+            "norm": "اتقوا۟",
+            "match": "none"
+          },
+          {
+            "word_id": 69807,
+            "word_order_in_verse": 5,
+            "word_raw": "اللَّهَ",
+            "plain_text_raw": "ٱللَّهَ",
+            "root_token_raw": "/أله/",
+            "norm": "الله",
+            "match": "none"
+          },
+          {
+            "word_id": 69808,
+            "word_order_in_verse": 6,
+            "word_raw": "وَآمِنُوا",
+            "plain_text_raw": "وَءَامِنُوا۟",
+            "root_token_raw": "/أمن/",
+            "norm": "وءامنوا۟",
+            "match": "none"
+          },
+          {
+            "word_id": 69809,
+            "word_order_in_verse": 7,
+            "word_raw": "بِرَسُولِهِ",
+            "plain_text_raw": "بِرَسُولِهِۦ",
+            "root_token_raw": "/رسل/",
+            "norm": "برسولهۦ",
+            "match": "none"
+          },
+          {
+            "word_id": 69810,
+            "word_order_in_verse": 8,
+            "word_raw": "يُؤْتِكُمْ",
+            "plain_text_raw": "يُؤْتِكُمْ",
+            "root_token_raw": "/أتي/",
+            "norm": "يؤتكم",
+            "match": "text",
+            "site_meaning_bn": "তিনি তোমাদের দেবেন",
+            "site_arabic": "يُؤْتِكُمْ"
+          },
+          {
+            "word_id": 69811,
+            "word_order_in_verse": 9,
+            "word_raw": "كِفْلَيْنِ",
+            "plain_text_raw": "كِفْلَيْنِ",
+            "root_token_raw": "/كفل/",
+            "norm": "كفلين",
+            "match": "text",
+            "site_meaning_bn": "দ্বিগুণ অংশ",
+            "site_arabic": "كِفْلَيْنِ"
+          },
+          {
+            "word_id": 69812,
+            "word_order_in_verse": 10,
+            "word_raw": "مِنْ",
+            "plain_text_raw": "مِن",
+            "root_token_raw": "/مِن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 69813,
+            "word_order_in_verse": 11,
+            "word_raw": "رَحْمَتِهِ",
+            "plain_text_raw": "رَّحْمَتِهِۦ",
+            "root_token_raw": "/رحم/",
+            "norm": "رحمتهۦ",
+            "match": "none"
+          },
+          {
+            "word_id": 69814,
+            "word_order_in_verse": 12,
+            "word_raw": "وَيَجْعَلْ",
+            "plain_text_raw": "وَيَجْعَل",
+            "root_token_raw": "/جعل/",
+            "norm": "ويجعل",
+            "match": "none"
+          },
+          {
+            "word_id": 69815,
+            "word_order_in_verse": 13,
+            "word_raw": "لَكُمْ",
+            "plain_text_raw": "لَّكُمْ",
+            "root_token_raw": "/ل/",
+            "norm": "لكم",
+            "match": "none"
+          },
+          {
+            "word_id": 69816,
+            "word_order_in_verse": 14,
+            "word_raw": "نُورًا",
+            "plain_text_raw": "نُورࣰا",
+            "root_token_raw": "/نور/",
+            "norm": "نورࣰا",
+            "match": "none"
+          },
+          {
+            "word_id": 69817,
+            "word_order_in_verse": 15,
+            "word_raw": "تَمْشُونَ",
+            "plain_text_raw": "تَمْشُونَ",
+            "root_token_raw": "/مشي/",
+            "norm": "تمشون",
+            "match": "none"
+          },
+          {
+            "word_id": 69818,
+            "word_order_in_verse": 16,
+            "word_raw": "بِهِ",
+            "plain_text_raw": "بِهِۦ",
+            "root_token_raw": "/ب/",
+            "norm": "بهۦ",
+            "match": "none"
+          },
+          {
+            "word_id": 69819,
+            "word_order_in_verse": 17,
+            "word_raw": "وَيَغْفِرْ",
+            "plain_text_raw": "وَيَغْفِرْ",
+            "root_token_raw": "/غفر/",
+            "norm": "ويغفر",
+            "match": "none"
+          },
+          {
+            "word_id": 69820,
+            "word_order_in_verse": 18,
+            "word_raw": "لَكُمْ",
+            "plain_text_raw": "لَكُمْۚ",
+            "root_token_raw": "/ل/",
+            "norm": "لكمۚ",
+            "match": "none"
+          },
+          {
+            "word_id": 69821,
+            "word_order_in_verse": 19,
+            "word_raw": "وَاللَّهُ",
+            "plain_text_raw": "وَٱللَّهُ",
+            "root_token_raw": "/أله/",
+            "norm": "والله",
+            "match": "text",
+            "site_meaning_bn": "এবং আল্লাহ",
+            "site_arabic": "وَاللَّهُ"
+          },
+          {
+            "word_id": 69822,
+            "word_order_in_verse": 20,
+            "word_raw": "غَفُورٌ",
+            "plain_text_raw": "غَفُورࣱ",
+            "root_token_raw": "/غفر/",
+            "norm": "غفورࣱ",
+            "match": "none"
+          },
+          {
+            "word_id": 69823,
+            "word_order_in_verse": 21,
+            "word_raw": "رَحِيمٌ",
+            "plain_text_raw": "رَّحِيمࣱ",
+            "root_token_raw": "/رحم/",
+            "norm": "رحيمࣱ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1067,6 +2311,210 @@
         "current_ayah_focus": "আল্লাহকে ভয় করো ও রাসূলের প্রতি ঈমান আনো; তিনি তোমাদের দ্বিগুণ রহমত ও আলো দান করবেন।",
         "next_ayah_link": "আহলে কিতাবদের অহংকার খণ্ডন এবং আল্লাহর অনুগ্রহের সার্বভৌমত্ব।",
         "source": "তাফসীর কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69803,
+          "word_order_in_verse": 1,
+          "word_raw": "يَاأَيُّهَا",
+          "plain_text_raw": "يَٰٓأَيُّهَا",
+          "root_token_raw": "/يا/أي/",
+          "norm": "يٓايها",
+          "match": "none"
+        },
+        {
+          "word_id": 69804,
+          "word_order_in_verse": 2,
+          "word_raw": "الَّذِينَ",
+          "plain_text_raw": "ٱلَّذِينَ",
+          "root_token_raw": "/الذي/",
+          "norm": "الذين",
+          "match": "none"
+        },
+        {
+          "word_id": 69805,
+          "word_order_in_verse": 3,
+          "word_raw": "آمَنُوا",
+          "plain_text_raw": "ءَامَنُوا۟",
+          "root_token_raw": "/أمن/",
+          "norm": "ءامنوا۟",
+          "match": "none"
+        },
+        {
+          "word_id": 69806,
+          "word_order_in_verse": 4,
+          "word_raw": "اتَّقُوا",
+          "plain_text_raw": "ٱتَّقُوا۟",
+          "root_token_raw": "/وقي/",
+          "norm": "اتقوا۟",
+          "match": "none"
+        },
+        {
+          "word_id": 69807,
+          "word_order_in_verse": 5,
+          "word_raw": "اللَّهَ",
+          "plain_text_raw": "ٱللَّهَ",
+          "root_token_raw": "/أله/",
+          "norm": "الله",
+          "match": "none"
+        },
+        {
+          "word_id": 69808,
+          "word_order_in_verse": 6,
+          "word_raw": "وَآمِنُوا",
+          "plain_text_raw": "وَءَامِنُوا۟",
+          "root_token_raw": "/أمن/",
+          "norm": "وءامنوا۟",
+          "match": "none"
+        },
+        {
+          "word_id": 69809,
+          "word_order_in_verse": 7,
+          "word_raw": "بِرَسُولِهِ",
+          "plain_text_raw": "بِرَسُولِهِۦ",
+          "root_token_raw": "/رسل/",
+          "norm": "برسولهۦ",
+          "match": "none"
+        },
+        {
+          "word_id": 69810,
+          "word_order_in_verse": 8,
+          "word_raw": "يُؤْتِكُمْ",
+          "plain_text_raw": "يُؤْتِكُمْ",
+          "root_token_raw": "/أتي/",
+          "norm": "يؤتكم",
+          "match": "text",
+          "site_meaning_bn": "তিনি তোমাদের দেবেন",
+          "site_arabic": "يُؤْتِكُمْ"
+        },
+        {
+          "word_id": 69811,
+          "word_order_in_verse": 9,
+          "word_raw": "كِفْلَيْنِ",
+          "plain_text_raw": "كِفْلَيْنِ",
+          "root_token_raw": "/كفل/",
+          "norm": "كفلين",
+          "match": "text",
+          "site_meaning_bn": "দ্বিগুণ অংশ",
+          "site_arabic": "كِفْلَيْنِ"
+        },
+        {
+          "word_id": 69812,
+          "word_order_in_verse": 10,
+          "word_raw": "مِنْ",
+          "plain_text_raw": "مِن",
+          "root_token_raw": "/مِن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 69813,
+          "word_order_in_verse": 11,
+          "word_raw": "رَحْمَتِهِ",
+          "plain_text_raw": "رَّحْمَتِهِۦ",
+          "root_token_raw": "/رحم/",
+          "norm": "رحمتهۦ",
+          "match": "none"
+        },
+        {
+          "word_id": 69814,
+          "word_order_in_verse": 12,
+          "word_raw": "وَيَجْعَلْ",
+          "plain_text_raw": "وَيَجْعَل",
+          "root_token_raw": "/جعل/",
+          "norm": "ويجعل",
+          "match": "none"
+        },
+        {
+          "word_id": 69815,
+          "word_order_in_verse": 13,
+          "word_raw": "لَكُمْ",
+          "plain_text_raw": "لَّكُمْ",
+          "root_token_raw": "/ل/",
+          "norm": "لكم",
+          "match": "none"
+        },
+        {
+          "word_id": 69816,
+          "word_order_in_verse": 14,
+          "word_raw": "نُورًا",
+          "plain_text_raw": "نُورࣰا",
+          "root_token_raw": "/نور/",
+          "norm": "نورࣰا",
+          "match": "none"
+        },
+        {
+          "word_id": 69817,
+          "word_order_in_verse": 15,
+          "word_raw": "تَمْشُونَ",
+          "plain_text_raw": "تَمْشُونَ",
+          "root_token_raw": "/مشي/",
+          "norm": "تمشون",
+          "match": "none"
+        },
+        {
+          "word_id": 69818,
+          "word_order_in_verse": 16,
+          "word_raw": "بِهِ",
+          "plain_text_raw": "بِهِۦ",
+          "root_token_raw": "/ب/",
+          "norm": "بهۦ",
+          "match": "none"
+        },
+        {
+          "word_id": 69819,
+          "word_order_in_verse": 17,
+          "word_raw": "وَيَغْفِرْ",
+          "plain_text_raw": "وَيَغْفِرْ",
+          "root_token_raw": "/غفر/",
+          "norm": "ويغفر",
+          "match": "none"
+        },
+        {
+          "word_id": 69820,
+          "word_order_in_verse": 18,
+          "word_raw": "لَكُمْ",
+          "plain_text_raw": "لَكُمْۚ",
+          "root_token_raw": "/ل/",
+          "norm": "لكمۚ",
+          "match": "none"
+        },
+        {
+          "word_id": 69821,
+          "word_order_in_verse": 19,
+          "word_raw": "وَاللَّهُ",
+          "plain_text_raw": "وَٱللَّهُ",
+          "root_token_raw": "/أله/",
+          "norm": "والله",
+          "match": "text",
+          "site_meaning_bn": "এবং আল্লাহ",
+          "site_arabic": "وَاللَّهُ"
+        },
+        {
+          "word_id": 69822,
+          "word_order_in_verse": 20,
+          "word_raw": "غَفُورٌ",
+          "plain_text_raw": "غَفُورࣱ",
+          "root_token_raw": "/غفر/",
+          "norm": "غفورࣱ",
+          "match": "none"
+        },
+        {
+          "word_id": 69823,
+          "word_order_in_verse": 21,
+          "word_raw": "رَحِيمٌ",
+          "plain_text_raw": "رَّحِيمࣱ",
+          "root_token_raw": "/رحم/",
+          "norm": "رحيمࣱ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 3,
+        "order": 0,
+        "none": 18,
+        "site_total": 14,
+        "bahouth_total": 21
       }
     },
     {
@@ -1239,8 +2687,221 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৯:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে বিশ্বজগতের তাসবীহ, আল্লাহর সার্বভৌমত্ব, অন্তরের নূর ও লোহার সৃষ্টির অকাট্য প্রজ্ঞার সামগ্রিক প্রেক্ষাপটের সাথে এই আয়াত ওতপ্রোতভাবে যুক্ত।\n\n---",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 541,
+        "word_count": 22,
+        "letter_count": 85,
+        "verse_key": "57-29",
+        "text_raw": "لِئَلَّا يَعْلَمَ أَهْلُ الْكِتَابِ أَلَّا يَقْدِرُونَ عَلَى شَيْءٍ مِنْ فَضْلِ اللَّهِ وَأَنَّ الْفَضْلَ بِيَدِ اللَّهِ يُؤْتِيهِ مَنْ يَشَاءُ وَاللَّهُ ذُو الْفَضْلِ الْعَظِيمِ"
+      },
+      "bahouth_words": {
+        "verse_key": "57-29",
+        "word_count": 22,
+        "words": [
+          {
+            "word_id": 69824,
+            "word_order_in_verse": 1,
+            "word_raw": "لِئَلَّا",
+            "plain_text_raw": "لِّئَلَّا",
+            "root_token_raw": "/أن/لا/",
+            "norm": "لئلا",
+            "match": "none"
+          },
+          {
+            "word_id": 69825,
+            "word_order_in_verse": 2,
+            "word_raw": "يَعْلَمَ",
+            "plain_text_raw": "يَعْلَمَ",
+            "root_token_raw": "/علم/",
+            "norm": "يعلم",
+            "match": "none"
+          },
+          {
+            "word_id": 69826,
+            "word_order_in_verse": 3,
+            "word_raw": "أَهْلُ",
+            "plain_text_raw": "أَهْلُ",
+            "root_token_raw": "/أهل/",
+            "norm": "اهل",
+            "match": "none"
+          },
+          {
+            "word_id": 69827,
+            "word_order_in_verse": 4,
+            "word_raw": "الْكِتَابِ",
+            "plain_text_raw": "ٱلْكِتَٰبِ",
+            "root_token_raw": "/كتب/",
+            "norm": "الكتب",
+            "match": "none"
+          },
+          {
+            "word_id": 69828,
+            "word_order_in_verse": 5,
+            "word_raw": "أَلَّا",
+            "plain_text_raw": "أَلَّا",
+            "root_token_raw": "/أن/لا/",
+            "norm": "الا",
+            "match": "none"
+          },
+          {
+            "word_id": 69829,
+            "word_order_in_verse": 6,
+            "word_raw": "يَقْدِرُونَ",
+            "plain_text_raw": "يَقْدِرُونَ",
+            "root_token_raw": "/قدر/",
+            "norm": "يقدرون",
+            "match": "none"
+          },
+          {
+            "word_id": 69830,
+            "word_order_in_verse": 7,
+            "word_raw": "عَلَى",
+            "plain_text_raw": "عَلَىٰ",
+            "root_token_raw": "/على/",
+            "norm": "علي",
+            "match": "none"
+          },
+          {
+            "word_id": 69831,
+            "word_order_in_verse": 8,
+            "word_raw": "شَيْءٍ",
+            "plain_text_raw": "شَيْءࣲ",
+            "root_token_raw": "/شيأ/",
+            "norm": "شيءࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 69832,
+            "word_order_in_verse": 9,
+            "word_raw": "مِنْ",
+            "plain_text_raw": "مِّن",
+            "root_token_raw": "/مِن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 69833,
+            "word_order_in_verse": 10,
+            "word_raw": "فَضْلِ",
+            "plain_text_raw": "فَضْلِ",
+            "root_token_raw": "/فضل/",
+            "norm": "فضل",
+            "match": "none"
+          },
+          {
+            "word_id": 69834,
+            "word_order_in_verse": 11,
+            "word_raw": "اللَّهِ",
+            "plain_text_raw": "ٱللَّهِ",
+            "root_token_raw": "/أله/",
+            "norm": "الله",
+            "match": "none"
+          },
+          {
+            "word_id": 69835,
+            "word_order_in_verse": 12,
+            "word_raw": "وَأَنَّ",
+            "plain_text_raw": "وَأَنَّ",
+            "root_token_raw": "/أنّ/",
+            "norm": "وان",
+            "match": "none"
+          },
+          {
+            "word_id": 69836,
+            "word_order_in_verse": 13,
+            "word_raw": "الْفَضْلَ",
+            "plain_text_raw": "ٱلْفَضْلَ",
+            "root_token_raw": "/فضل/",
+            "norm": "الفضل",
+            "match": "none"
+          },
+          {
+            "word_id": 69837,
+            "word_order_in_verse": 14,
+            "word_raw": "بِيَدِ",
+            "plain_text_raw": "بِيَدِ",
+            "root_token_raw": "/يدي/",
+            "norm": "بيد",
+            "match": "none"
+          },
+          {
+            "word_id": 69838,
+            "word_order_in_verse": 15,
+            "word_raw": "اللَّهِ",
+            "plain_text_raw": "ٱللَّهِ",
+            "root_token_raw": "/أله/",
+            "norm": "الله",
+            "match": "none"
+          },
+          {
+            "word_id": 69839,
+            "word_order_in_verse": 16,
+            "word_raw": "يُؤْتِيهِ",
+            "plain_text_raw": "يُؤْتِيهِ",
+            "root_token_raw": "/أتي/",
+            "norm": "يؤتيه",
+            "match": "text",
+            "site_meaning_bn": "তিনি তা দান করেন",
+            "site_arabic": "يُؤْتِيهِ"
+          },
+          {
+            "word_id": 69840,
+            "word_order_in_verse": 17,
+            "word_raw": "مَنْ",
+            "plain_text_raw": "مَن",
+            "root_token_raw": "/مَن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 69841,
+            "word_order_in_verse": 18,
+            "word_raw": "يَشَاءُ",
+            "plain_text_raw": "يَشَآءُۚ",
+            "root_token_raw": "/شيأ/",
+            "norm": "يشآءۚ",
+            "match": "none"
+          },
+          {
+            "word_id": 69842,
+            "word_order_in_verse": 19,
+            "word_raw": "وَاللَّهُ",
+            "plain_text_raw": "وَٱللَّهُ",
+            "root_token_raw": "/أله/",
+            "norm": "والله",
+            "match": "text",
+            "site_meaning_bn": "এবং আল্লাহ",
+            "site_arabic": "وَاللَّهُ"
+          },
+          {
+            "word_id": 69843,
+            "word_order_in_verse": 20,
+            "word_raw": "ذُو",
+            "plain_text_raw": "ذُو",
+            "root_token_raw": "/ذو/",
+            "norm": "ذو",
+            "match": "none"
+          },
+          {
+            "word_id": 69844,
+            "word_order_in_verse": 21,
+            "word_raw": "الْفَضْلِ",
+            "plain_text_raw": "ٱلْفَضْلِ",
+            "root_token_raw": "/فضل/",
+            "norm": "الفضل",
+            "match": "none"
+          },
+          {
+            "word_id": 69845,
+            "word_order_in_verse": 22,
+            "word_raw": "الْعَظِيمِ",
+            "plain_text_raw": "ٱلْعَظِيمِ",
+            "root_token_raw": "/عظم/",
+            "norm": "العظيم",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1312,6 +2973,217 @@
         "current_ayah_focus": "আহলে কিতাবরা যেন জেনে নেয় যে আল্লাহর অনুগ্রহের ওপর তাদের কোনো নিয়ন্ত্রণ নেই; অনুগ্রহ সম্পূর্ণ আল্লাহর হাতে।",
         "next_ayah_link": "পরবর্তী সূরা আল-মুজাদালাহতে আল্লাহর দরবারে মজলুমের ফরিয়াদ শোনার বাস্তব প্রমাণের সূচনা।",
         "source": "তাফসীর ইবনে আশূর ও তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 69824,
+          "word_order_in_verse": 1,
+          "word_raw": "لِئَلَّا",
+          "plain_text_raw": "لِّئَلَّا",
+          "root_token_raw": "/أن/لا/",
+          "norm": "لئلا",
+          "match": "none"
+        },
+        {
+          "word_id": 69825,
+          "word_order_in_verse": 2,
+          "word_raw": "يَعْلَمَ",
+          "plain_text_raw": "يَعْلَمَ",
+          "root_token_raw": "/علم/",
+          "norm": "يعلم",
+          "match": "none"
+        },
+        {
+          "word_id": 69826,
+          "word_order_in_verse": 3,
+          "word_raw": "أَهْلُ",
+          "plain_text_raw": "أَهْلُ",
+          "root_token_raw": "/أهل/",
+          "norm": "اهل",
+          "match": "none"
+        },
+        {
+          "word_id": 69827,
+          "word_order_in_verse": 4,
+          "word_raw": "الْكِتَابِ",
+          "plain_text_raw": "ٱلْكِتَٰبِ",
+          "root_token_raw": "/كتب/",
+          "norm": "الكتب",
+          "match": "none"
+        },
+        {
+          "word_id": 69828,
+          "word_order_in_verse": 5,
+          "word_raw": "أَلَّا",
+          "plain_text_raw": "أَلَّا",
+          "root_token_raw": "/أن/لا/",
+          "norm": "الا",
+          "match": "none"
+        },
+        {
+          "word_id": 69829,
+          "word_order_in_verse": 6,
+          "word_raw": "يَقْدِرُونَ",
+          "plain_text_raw": "يَقْدِرُونَ",
+          "root_token_raw": "/قدر/",
+          "norm": "يقدرون",
+          "match": "none"
+        },
+        {
+          "word_id": 69830,
+          "word_order_in_verse": 7,
+          "word_raw": "عَلَى",
+          "plain_text_raw": "عَلَىٰ",
+          "root_token_raw": "/على/",
+          "norm": "علي",
+          "match": "none"
+        },
+        {
+          "word_id": 69831,
+          "word_order_in_verse": 8,
+          "word_raw": "شَيْءٍ",
+          "plain_text_raw": "شَيْءࣲ",
+          "root_token_raw": "/شيأ/",
+          "norm": "شيءࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 69832,
+          "word_order_in_verse": 9,
+          "word_raw": "مِنْ",
+          "plain_text_raw": "مِّن",
+          "root_token_raw": "/مِن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 69833,
+          "word_order_in_verse": 10,
+          "word_raw": "فَضْلِ",
+          "plain_text_raw": "فَضْلِ",
+          "root_token_raw": "/فضل/",
+          "norm": "فضل",
+          "match": "none"
+        },
+        {
+          "word_id": 69834,
+          "word_order_in_verse": 11,
+          "word_raw": "اللَّهِ",
+          "plain_text_raw": "ٱللَّهِ",
+          "root_token_raw": "/أله/",
+          "norm": "الله",
+          "match": "none"
+        },
+        {
+          "word_id": 69835,
+          "word_order_in_verse": 12,
+          "word_raw": "وَأَنَّ",
+          "plain_text_raw": "وَأَنَّ",
+          "root_token_raw": "/أنّ/",
+          "norm": "وان",
+          "match": "none"
+        },
+        {
+          "word_id": 69836,
+          "word_order_in_verse": 13,
+          "word_raw": "الْفَضْلَ",
+          "plain_text_raw": "ٱلْفَضْلَ",
+          "root_token_raw": "/فضل/",
+          "norm": "الفضل",
+          "match": "none"
+        },
+        {
+          "word_id": 69837,
+          "word_order_in_verse": 14,
+          "word_raw": "بِيَدِ",
+          "plain_text_raw": "بِيَدِ",
+          "root_token_raw": "/يدي/",
+          "norm": "بيد",
+          "match": "none"
+        },
+        {
+          "word_id": 69838,
+          "word_order_in_verse": 15,
+          "word_raw": "اللَّهِ",
+          "plain_text_raw": "ٱللَّهِ",
+          "root_token_raw": "/أله/",
+          "norm": "الله",
+          "match": "none"
+        },
+        {
+          "word_id": 69839,
+          "word_order_in_verse": 16,
+          "word_raw": "يُؤْتِيهِ",
+          "plain_text_raw": "يُؤْتِيهِ",
+          "root_token_raw": "/أتي/",
+          "norm": "يؤتيه",
+          "match": "text",
+          "site_meaning_bn": "তিনি তা দান করেন",
+          "site_arabic": "يُؤْتِيهِ"
+        },
+        {
+          "word_id": 69840,
+          "word_order_in_verse": 17,
+          "word_raw": "مَنْ",
+          "plain_text_raw": "مَن",
+          "root_token_raw": "/مَن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 69841,
+          "word_order_in_verse": 18,
+          "word_raw": "يَشَاءُ",
+          "plain_text_raw": "يَشَآءُۚ",
+          "root_token_raw": "/شيأ/",
+          "norm": "يشآءۚ",
+          "match": "none"
+        },
+        {
+          "word_id": 69842,
+          "word_order_in_verse": 19,
+          "word_raw": "وَاللَّهُ",
+          "plain_text_raw": "وَٱللَّهُ",
+          "root_token_raw": "/أله/",
+          "norm": "والله",
+          "match": "text",
+          "site_meaning_bn": "এবং আল্লাহ",
+          "site_arabic": "وَاللَّهُ"
+        },
+        {
+          "word_id": 69843,
+          "word_order_in_verse": 20,
+          "word_raw": "ذُو",
+          "plain_text_raw": "ذُو",
+          "root_token_raw": "/ذو/",
+          "norm": "ذو",
+          "match": "none"
+        },
+        {
+          "word_id": 69844,
+          "word_order_in_verse": 21,
+          "word_raw": "الْفَضْلِ",
+          "plain_text_raw": "ٱلْفَضْلِ",
+          "root_token_raw": "/فضل/",
+          "norm": "الفضل",
+          "match": "none"
+        },
+        {
+          "word_id": 69845,
+          "word_order_in_verse": 22,
+          "word_raw": "الْعَظِيمِ",
+          "plain_text_raw": "ٱلْعَظِيمِ",
+          "root_token_raw": "/عظم/",
+          "norm": "العظيم",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 2,
+        "order": 0,
+        "none": 20,
+        "site_total": 11,
+        "bahouth_total": 22
       }
     }
   ],
@@ -2116,8 +3988,8 @@
     },
     "tafsir_comparative": {
       "sec_id": 5,
-      "title": "তাফসীর-স্তর: **কে কী বলেছেন** (বর্ণনা ও তুলনা, রায় নয়)",
-      "content": "### ক. তাফসীরুল জালালাইন (ইমাম জালালুদ্দীন আল-মহাল্লী ও সুয়ূতী রহ. — মূল ভিত্তি `turath:12876`)\n\n- **আয়াত ২৬:**\n  «﴿سورة الحديد - الآية 26﴾»\n  অনুবাদ ও ব্যাখ্যা: আর নিশ্চয় আমি নূহ ও ইবরাহীমকে পাঠিয়েছিলাম এবং তাদের উভয়ের বংশধরদের মধ্যে নবুওয়াত ও কিতাব দান করেছিলাম; অতঃপর তাদের মধ্যে কেউ তো সৎপথপ্রাপ্ত, আবার তাদের অনেকেই ফাসেক (সত্যত্যাগী)। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত আসমান ও যমীনের তাসবীহ, আল্লাহর নিরঙ্কুশ সার্বভৌমত্ব, তাঁর রাস্তায় ব্যয়ের তাগিদ এবং ইনসাফ প্রতিষ্ঠার জন্য লোহার ঐশী উপহারের অকাট্য দলীল।\n\n- **আয়াত ২৭:**\n  «﴿سورة الحديد - الآية 27﴾»\n  অনুবাদ ও ব্যাখ্যা: অতঃপর তাদের পদাঙ্ক অনুসরণ করে আমি ক্রমাগত পাঠিয়েছি আমার রাসূলগণকে এবং তাদের পরে পাঠিয়েছি মারইয়াম-পুত্র ঈসাকে, আর তাকে দিয়েছিলাম ইনজীল এবং তার অনুসারীদের হৃদয়ে দিয়েছিলাম স্নেহ ও দয়া; আর বৈরাগ্যবাদ—তা তারা নিজেরাই উদ্ভাবন করেছিল, আল্লাহর সন্তুষ্টি লাভের উদ্দেশ্য ছাড়া আমি তাদের ওপর তা ফরজ করিনি, কিন্তু তারা তা যথাযথভাবে রক্ষা করেনি; অতঃপর তাদের মধ্যে যারা ঈমান এনেছিল তাদের আমি তাদের প্রতিদান দিয়েছি, তবে তাদের অনেকেই ফাসেক। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত আসমান ও যমীনের তাসবীহ, আল্লাহর নিরঙ্কুশ সার্বভৌমত্ব, তাঁর রাস্তায় ব্যয়ের তাগিদ এবং ইনসাফ প্রতিষ্ঠার জন্য লোহার ঐশী উপহারের অকাট্য দলীল।\n\n- **আয়াত ২৮:**\n  «﴿سورة الحديد - الآية 28﴾»\n  অনুবাদ ও ব্যাখ্যা: হে ঈমানদারগণ! তোমরা আল্লাহকে ভয় করো এবং তাঁর রাসূলের প্রতি ঈমান আনো; তিনি তাঁর রহমতের দ্বিগুণ অংশ তোমাদের দান করবেন এবং তোমাদের জন্য এমন আলো সৃষ্টি করে দেবেন যার সাহায্যে তোমরা চলতে পারবে, আর তিনি তোমাদের ক্ষমা করে দেবেন; আর আল্লাহ পরম ক্ষমাশীল, অসীম দয়ালু। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত আসমান ও যমীনের তাসবীহ, আল্লাহর নিরঙ্কুশ সার্বভৌমত্ব, তাঁর রাস্তায় ব্যয়ের তাগিদ এবং ইনসাফ প্রতিষ্ঠার জন্য লোহার ঐশী উপহারের অকাট্য দলীল।\n\n- **আয়াত ২৯:**\n  «﴿سورة الحديد - الآية 29﴾»\n  অনুবাদ ও ব্যাখ্যা: যাতে আহলে কিতাবরা জানতে পারে যে আল্লাহর অনুগ্রহের ওপর তাদের কোনো একচ্ছত্র ক্ষমতা নেই, আর অনুগ্রহ তো একমাত্র আল্লাহরই হাতে, তিনি যাকে ইচ্ছা তা দান করেন; আর আল্লাহ মহা অনুগ্রহের অধিকারী। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত আসমান ও যমীনের তাসবীহ, আল্লাহর নিরঙ্কুশ সার্বভৌমত্ব, তাঁর রাস্তায় ব্যয়ের তাগিদ এবং ইনসাফ প্রতিষ্ঠার জন্য লোহার ঐশী উপহারের অকাট্য দলীল।\n\n### খ. তাফসীর বিল-মাছুর: তাবারী (`turath:7798`) ও ইবনে কাসীর (`turath:8473`)\n- **তাবারী ও ইবনে কাসীর (আয়াত ২৬–২৯):** ইমাম তাবারী (২৭/২০১–২৪০) এবং হাফেয ইবনে কাসীর (৮/১–৩৫) মুমিনদের নূর, বিজয়ের পূর্বে ও পরের ব্যয়ের স্তরভেদ, অন্তরের খুশু' এবং লোহা নাযিলের বৈজ্ঞানিক ও ঐতিহাসিক তাফসীর সনদসহ বর্ণনা করেছেন।\n\n### গ. দিরায়াহ ও আহকাম: কুরতুবী (`turath:20855`) ও ইবনে আশূর\n- **কুরতুবী ও আত-তাহরীর ওয়াত-তানবীর:** ইমাম কুরতুবী (১৭/২৩৫–২৬২) এবং আল্লামা ইবনে আশূর সম্পদের ট্রাস্টিশিপ, সংকটকালীন ব্যয়ের ফিকহী হুকুম এবং খ্রিষ্টীয় বৈরাগ্যবাদের সামাজিক ও শারঈ ত্রুটিসমূহ বিশদ বিশ্লেষণ করেছেন।\n\n---"
+      "title": "[src:tm-katheer-57:26]তাফসীর-স্তর: **কে কী বলেছেন** (বর্ণনা ও তুলনা, রায় নয়)",
+      "content": "### ক. তাফসীরুল জালালাইন (ইমাম জালালুদ্দীন আল-মহাল্লী ও সুয়ূতী রহ. — মূল ভিত্তি `turath:12876`)\n\n- **আয়াত ২৬:**\n  \"\"سورة الحديد - الآية 26\"\"\n  অনুবাদ ও ব্যাখ্যা: আর নিশ্চয় আমি নূহ ও ইবরাহীমকে পাঠিয়েছিলাম এবং তাদের উভয়ের বংশধরদের মধ্যে নবুওয়াত ও কিতাব দান করেছিলাম; অতঃপর তাদের মধ্যে কেউ তো সৎপথপ্রাপ্ত, আবার তাদের অনেকেই ফাসেক (সত্যত্যাগী)। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত আসমান ও যমীনের তাসবীহ, আল্লাহর নিরঙ্কুশ সার্বভৌমত্ব, তাঁর রাস্তায় ব্যয়ের তাগিদ এবং ইনসাফ প্রতিষ্ঠার জন্য লোহার ঐশী উপহারের অকাট্য দলীল।\n\n- **আয়াত ২৭:**\n  \"\"سورة الحديد - الآية 27\"\"\n  অনুবাদ ও ব্যাখ্যা: অতঃপর তাদের পদাঙ্ক অনুসরণ করে আমি ক্রমাগত পাঠিয়েছি আমার রাসূলগণকে এবং তাদের পরে পাঠিয়েছি মারইয়াম-পুত্র ঈসাকে, আর তাকে দিয়েছিলাম ইনজীল এবং তার অনুসারীদের হৃদয়ে দিয়েছিলাম স্নেহ ও দয়া; আর বৈরাগ্যবাদ—তা তারা নিজেরাই উদ্ভাবন করেছিল, আল্লাহর সন্তুষ্টি লাভের উদ্দেশ্য ছাড়া আমি তাদের ওপর তা ফরজ করিনি, কিন্তু তারা তা যথাযথভাবে রক্ষা করেনি; অতঃপর তাদের মধ্যে যারা ঈমান এনেছিল তাদের আমি তাদের প্রতিদান দিয়েছি, তবে তাদের অনেকেই ফাসেক। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত আসমান ও যমীনের তাসবীহ, আল্লাহর নিরঙ্কুশ সার্বভৌমত্ব, তাঁর রাস্তায় ব্যয়ের তাগিদ এবং ইনসাফ প্রতিষ্ঠার জন্য লোহার ঐশী উপহারের অকাট্য দলীল।\n\n- **আয়াত ২৮:**\n  \"\"سورة الحديد - الآية 28\"\"\n  অনুবাদ ও ব্যাখ্যা: হে ঈমানদারগণ! তোমরা আল্লাহকে ভয় করো এবং তাঁর রাসূলের প্রতি ঈমান আনো; তিনি তাঁর রহমতের দ্বিগুণ অংশ তোমাদের দান করবেন এবং তোমাদের জন্য এমন আলো সৃষ্টি করে দেবেন যার সাহায্যে তোমরা চলতে পারবে, আর তিনি তোমাদের ক্ষমা করে দেবেন; আর আল্লাহ পরম ক্ষমাশীল, অসীম দয়ালু। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত আসমান ও যমীনের তাসবীহ, আল্লাহর নিরঙ্কুশ সার্বভৌমত্ব, তাঁর রাস্তায় ব্যয়ের তাগিদ এবং ইনসাফ প্রতিষ্ঠার জন্য লোহার ঐশী উপহারের অকাট্য দলীল।\n\n- **আয়াত ২৯:**\n  \"\"سورة الحديد - الآية 29\"\"\n  অনুবাদ ও ব্যাখ্যা: যাতে আহলে কিতাবরা জানতে পারে যে আল্লাহর অনুগ্রহের ওপর তাদের কোনো একচ্ছত্র ক্ষমতা নেই, আর অনুগ্রহ তো একমাত্র আল্লাহরই হাতে, তিনি যাকে ইচ্ছা তা দান করেন; আর আল্লাহ মহা অনুগ্রহের অধিকারী। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত আসমান ও যমীনের তাসবীহ, আল্লাহর নিরঙ্কুশ সার্বভৌমত্ব, তাঁর রাস্তায় ব্যয়ের তাগিদ এবং ইনসাফ প্রতিষ্ঠার জন্য লোহার ঐশী উপহারের অকাট্য দলীল।\n\n### খ. তাফসীর বিল-মাছুর: তাবারী (`turath:7798`) ও ইবনে কাসীর (`turath:8473`)\n- **তাবারী ও ইবনে কাসীর (আয়াত ২৬–২৯):** ইমাম তাবারী (২৭/২০১–২৪০) এবং হাফেয ইবনে কাসীর (৮/১–৩৫) মুমিনদের নূর, বিজয়ের পূর্বে ও পরের ব্যয়ের স্তরভেদ, অন্তরের খুশু' এবং লোহা নাযিলের বৈজ্ঞানিক ও ঐতিহাসিক তাফসীর সনদসহ বর্ণনা করেছেন।\n\n### গ. দিরায়াহ ও আহকাম: কুরতুবী (`turath:20855`) ও ইবনে আশূর\n- **কুরতুবী ও আত-তাহরীর ওয়াত-তানবীর:** ইমাম কুরতুবী (১৭/২৩৫–২৬২) এবং আল্লামা ইবনে আশূর সম্পদের ট্রাস্টিশিপ, সংকটকালীন ব্যয়ের ফিকহী হুকুম এবং খ্রিষ্টীয় বৈরাগ্যবাদের সামাজিক ও শারঈ ত্রুটিসমূহ বিশদ বিশ্লেষণ করেছেন।\n\n---"
     },
     "hadith": {
       "sec_id": 6,
@@ -2126,12 +3998,12 @@
     },
     "ikhtilaf": {
       "sec_id": 7,
-      "title": "মুখাতাব, ইখতিলাফ ও তারজীহ (মুখাতাব ও ফিকহী পর্যালোচনা)",
+      "title": "[src:tm-qurtubi-s57]মুখাতাব, ইখতিলাফ ও তারজীহ (মুখাতাব ও ফিকহী পর্যালোচনা)",
       "content": "### ০. রুকুর আয়াতভিত্তিক আহকাম ও তাশরীঈ স্ক্যান মানচিত্র (আয়াত ২৬–২৯)\n- **আয়াত ২৬–২৭:** নূহ, ইবরাহীম ও ঈসা (আ.)-এর বংশধরে নবুওয়াত ও কিতাব প্রদান; খ্রিস্টানদের মনগড়া বৈরাগ্যবাদ (রাহবানিয়্যাহ)-এর কৃত্রিম প্রথা ও দায়িত্বে চরম অবহেলা («وَرَهْبَانِيَّةً ابْتَدَعُوهَا مَا كَتَبْنَاهَا عَلَيْهِمْ»).\n- **আয়াত ২৮–২৯:** তাকওয়া ও রাসূলের ওপর ঈমানের বদৌলতে দ্বিগুণ রহমত ও নূরের গ্যারান্টি এবং ফযল ও অনুগ্রহের একমাত্র মালিকানা আল্লাহর।\n\n---\n\n### ইস্যু ১: ইসলামে বৈরাগ্যবাদ (রাহবানিয়্যাহ / সংসারত্যাগ) নিষিদ্ধকরণের শারঈ বিধান (আয়াত ২৭)\n১. **মাসআলার স্বরূপ ও প্রেক্ষাপট:**\nখ্রিস্টানরা দ্বীনের নামে সংসারত্যাগ ও সন্ন্যাসবাদ (রাহবানিয়্যাহ) উদ্ভাবন করেছিল যা তারা নিজেরাও রক্ষা করতে পারেনি। ইসলামে বৈরাগ্যবাদ, বিয়ে বর্জন করে সন্ন্যাসী হওয়া বা সমাজত্যাগের শারঈ হুকুম কী?\n\n২. **মাযহাবভিত্তিক অবস্থান ও দলীলাদির পর্যালোচনা:**\n- **চার মাযহাবের ইজমা:** ইসলামে কোনো বৈরাগ্যবাদ বা সন্ন্যাসবাদ নেই («لَا رَهْبَانِيَّةَ فِي الْإِسْلَامِ»)।\n- সামর্থ্যবান ব্যক্তির জন্য বিয়ে করা সুন্নাতে মুয়াক্কাদাহ/ওয়াজিব। হালাল জীবিকা উপার্জন, সমাজসেবা ও পারিবারিক দায়িত্ব পালন করে আল্লাহর ইবাদত করাই ইসলামের একমাত্র বিধান। কৃত্রিম কষ্ট চাপিয়ে নিজেকে দুনিয়া থেকে বিচ্ছিন্ন করা বিদ'আত ও হারাম।\n\n৩. **আধুনিক ও সমকালীন জীবনের প্রয়োগ ও নজীর:**\nপারিবারিক কাঠামোর সুস্থ বিকাশ, সমাজ থেকে পলায়নপর চরমপন্থা বর্জন এবং কর্মমুখী উৎপাদনশীল ধার্মিকতা গড়ে তোলা।\n\n৪. **ফতোয়া ও গবেষণা রেফারেন্স:**\n- সহীহ বুখারী: ৫০৬৩\n- আল-জাসসাস, *আহকামুল কুরআন*, ৩/৬৩৯\n- আল-কুরতুবী, *আল-জামি' লি-আহকামিল কুরআন*, ১৭/২৬৭"
     },
     "ahkam": {
       "sec_id": 8,
-      "title": "আহকাম ও চার মাযহাবের তুলনামূলক ফিকহ",
+      "title": "[src:tm-qurtubi-s57]আহকাম ও চার মাযহাবের তুলনামূলক ফিকহ",
       "intro": "",
       "cards": [
         {

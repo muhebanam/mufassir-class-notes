@@ -2,7 +2,7 @@
   "surah_id": 79,
   "ruku_id": 2,
   "ruku_bn": "২",
-  "status": "digital_verified_prose",
+  "status": "digital_verified",
   "ayah_start": 27,
   "ayah_end": 46,
   "ayah_range_str": "27–46",
@@ -203,8 +203,73 @@
         27,
         46
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 584,
+        "word_count": 6,
+        "letter_count": 25,
+        "verse_key": "79-27",
+        "text_raw": "أَأَنْتُمْ أَشَدُّ خَلْقًا أَمْ السَّمَاءُ بَنَاهَا"
+      },
+      "bahouth_words": {
+        "verse_key": "79-27",
+        "word_count": 6,
+        "words": [
+          {
+            "word_id": 75389,
+            "word_order_in_verse": 1,
+            "word_raw": "أَأَنْتُمْ",
+            "plain_text_raw": "ءَأَنتُمْ",
+            "root_token_raw": "/أنتم/",
+            "norm": "ءانتم",
+            "match": "none"
+          },
+          {
+            "word_id": 75390,
+            "word_order_in_verse": 2,
+            "word_raw": "أَشَدُّ",
+            "plain_text_raw": "أَشَدُّ",
+            "root_token_raw": "/شدد/",
+            "norm": "اشد",
+            "match": "none"
+          },
+          {
+            "word_id": 75391,
+            "word_order_in_verse": 3,
+            "word_raw": "خَلْقًا",
+            "plain_text_raw": "خَلْقًا",
+            "root_token_raw": "/خلق/",
+            "norm": "خلقا",
+            "match": "none"
+          },
+          {
+            "word_id": 75392,
+            "word_order_in_verse": 4,
+            "word_raw": "أَمِ",
+            "plain_text_raw": "أَمِ",
+            "root_token_raw": "/أم/",
+            "norm": "ام",
+            "match": "none"
+          },
+          {
+            "word_id": 75393,
+            "word_order_in_verse": 5,
+            "word_raw": "السَّمَاءُ",
+            "plain_text_raw": "ٱلسَّمَآءُۚ",
+            "root_token_raw": "/سمو/",
+            "norm": "السمآءۚ",
+            "match": "none"
+          },
+          {
+            "word_id": 75394,
+            "word_order_in_verse": 6,
+            "word_raw": "بَنَاهَا",
+            "plain_text_raw": "بَنَىٰهَا",
+            "root_token_raw": "/بني/",
+            "norm": "بنيها",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -250,6 +315,69 @@
         "current_ayah_focus": "আকাশের সুউচ্চ ছাদ নির্মাণ, রাত ও দিনের পরিবর্তন, জমিনকে বিস্তৃত করা, পাহাড় স্থাপন ও খাদ্য-পানির সুষম বণ্টন (আয়াত 27)।",
         "next_ayah_link": "মহা সংকট (ত্বাম্মাতুল কুবরা)-র আগমন ও মানুষের কৃতকর্ম স্পষ্ট হওয়ার দৃশ্য।",
         "source": "তাফসীরে কাবীর ও তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75389,
+          "word_order_in_verse": 1,
+          "word_raw": "أَأَنْتُمْ",
+          "plain_text_raw": "ءَأَنتُمْ",
+          "root_token_raw": "/أنتم/",
+          "norm": "ءانتم",
+          "match": "none"
+        },
+        {
+          "word_id": 75390,
+          "word_order_in_verse": 2,
+          "word_raw": "أَشَدُّ",
+          "plain_text_raw": "أَشَدُّ",
+          "root_token_raw": "/شدد/",
+          "norm": "اشد",
+          "match": "none"
+        },
+        {
+          "word_id": 75391,
+          "word_order_in_verse": 3,
+          "word_raw": "خَلْقًا",
+          "plain_text_raw": "خَلْقًا",
+          "root_token_raw": "/خلق/",
+          "norm": "خلقا",
+          "match": "none"
+        },
+        {
+          "word_id": 75392,
+          "word_order_in_verse": 4,
+          "word_raw": "أَمِ",
+          "plain_text_raw": "أَمِ",
+          "root_token_raw": "/أم/",
+          "norm": "ام",
+          "match": "none"
+        },
+        {
+          "word_id": 75393,
+          "word_order_in_verse": 5,
+          "word_raw": "السَّمَاءُ",
+          "plain_text_raw": "ٱلسَّمَآءُۚ",
+          "root_token_raw": "/سمو/",
+          "norm": "السمآءۚ",
+          "match": "none"
+        },
+        {
+          "word_id": 75394,
+          "word_order_in_verse": 6,
+          "word_raw": "بَنَاهَا",
+          "plain_text_raw": "بَنَىٰهَا",
+          "root_token_raw": "/بني/",
+          "norm": "بنيها",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 6,
+        "site_total": 0,
+        "bahouth_total": 6
       }
     },
     {
@@ -305,8 +433,46 @@
         27,
         46
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 584,
+        "word_count": 3,
+        "letter_count": 14,
+        "verse_key": "79-28",
+        "text_raw": "رَفَعَ سَمْكَهَا فَسَوَّاهَا"
+      },
+      "bahouth_words": {
+        "verse_key": "79-28",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75395,
+            "word_order_in_verse": 1,
+            "word_raw": "رَفَعَ",
+            "plain_text_raw": "رَفَعَ",
+            "root_token_raw": "/رفع/",
+            "norm": "رفع",
+            "match": "none"
+          },
+          {
+            "word_id": 75396,
+            "word_order_in_verse": 2,
+            "word_raw": "سَمْكَهَا",
+            "plain_text_raw": "سَمْكَهَا",
+            "root_token_raw": "/سمك/",
+            "norm": "سمكها",
+            "match": "none"
+          },
+          {
+            "word_id": 75397,
+            "word_order_in_verse": 3,
+            "word_raw": "فَسَوَّاهَا",
+            "plain_text_raw": "فَسَوَّىٰهَا",
+            "root_token_raw": "/سوي/",
+            "norm": "فسويها",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -324,6 +490,42 @@
         "current_ayah_focus": "আকাশের সুউচ্চ ছাদ নির্মাণ, রাত ও দিনের পরিবর্তন, জমিনকে বিস্তৃত করা, পাহাড় স্থাপন ও খাদ্য-পানির সুষম বণ্টন (আয়াত 28)।",
         "next_ayah_link": "মহা সংকট (ত্বাম্মাতুল কুবরা)-র আগমন ও মানুষের কৃতকর্ম স্পষ্ট হওয়ার দৃশ্য।",
         "source": "তাফসীরে কাবীর ও তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75395,
+          "word_order_in_verse": 1,
+          "word_raw": "رَفَعَ",
+          "plain_text_raw": "رَفَعَ",
+          "root_token_raw": "/رفع/",
+          "norm": "رفع",
+          "match": "none"
+        },
+        {
+          "word_id": 75396,
+          "word_order_in_verse": 2,
+          "word_raw": "سَمْكَهَا",
+          "plain_text_raw": "سَمْكَهَا",
+          "root_token_raw": "/سمك/",
+          "norm": "سمكها",
+          "match": "none"
+        },
+        {
+          "word_id": 75397,
+          "word_order_in_verse": 3,
+          "word_raw": "فَسَوَّاهَا",
+          "plain_text_raw": "فَسَوَّىٰهَا",
+          "root_token_raw": "/سوي/",
+          "norm": "فسويها",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -403,8 +605,55 @@
         27,
         46
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 584,
+        "word_count": 4,
+        "letter_count": 20,
+        "verse_key": "79-29",
+        "text_raw": "وَأَغْطَشَ لَيْلَهَا وَأَخْرَجَ ضُحَاهَا"
+      },
+      "bahouth_words": {
+        "verse_key": "79-29",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 75398,
+            "word_order_in_verse": 1,
+            "word_raw": "وَأَغْطَشَ",
+            "plain_text_raw": "وَأَغْطَشَ",
+            "root_token_raw": "/غطش/",
+            "norm": "واغطش",
+            "match": "none"
+          },
+          {
+            "word_id": 75399,
+            "word_order_in_verse": 2,
+            "word_raw": "لَيْلَهَا",
+            "plain_text_raw": "لَيْلَهَا",
+            "root_token_raw": "/ليل/",
+            "norm": "ليلها",
+            "match": "none"
+          },
+          {
+            "word_id": 75400,
+            "word_order_in_verse": 3,
+            "word_raw": "وَأَخْرَجَ",
+            "plain_text_raw": "وَأَخْرَجَ",
+            "root_token_raw": "/خرج/",
+            "norm": "واخرج",
+            "match": "none"
+          },
+          {
+            "word_id": 75401,
+            "word_order_in_verse": 4,
+            "word_raw": "ضُحَاهَا",
+            "plain_text_raw": "ضُحَىٰهَا",
+            "root_token_raw": "/ضحو/",
+            "norm": "ضحيها",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -436,6 +685,51 @@
         "current_ayah_focus": "আকাশের সুউচ্চ ছাদ নির্মাণ, রাত ও দিনের পরিবর্তন, জমিনকে বিস্তৃত করা, পাহাড় স্থাপন ও খাদ্য-পানির সুষম বণ্টন (আয়াত 29)।",
         "next_ayah_link": "মহা সংকট (ত্বাম্মাতুল কুবরা)-র আগমন ও মানুষের কৃতকর্ম স্পষ্ট হওয়ার দৃশ্য।",
         "source": "তাফসীরে কাবীর ও তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75398,
+          "word_order_in_verse": 1,
+          "word_raw": "وَأَغْطَشَ",
+          "plain_text_raw": "وَأَغْطَشَ",
+          "root_token_raw": "/غطش/",
+          "norm": "واغطش",
+          "match": "none"
+        },
+        {
+          "word_id": 75399,
+          "word_order_in_verse": 2,
+          "word_raw": "لَيْلَهَا",
+          "plain_text_raw": "لَيْلَهَا",
+          "root_token_raw": "/ليل/",
+          "norm": "ليلها",
+          "match": "none"
+        },
+        {
+          "word_id": 75400,
+          "word_order_in_verse": 3,
+          "word_raw": "وَأَخْرَجَ",
+          "plain_text_raw": "وَأَخْرَجَ",
+          "root_token_raw": "/خرج/",
+          "norm": "واخرج",
+          "match": "none"
+        },
+        {
+          "word_id": 75401,
+          "word_order_in_verse": 4,
+          "word_raw": "ضُحَاهَا",
+          "plain_text_raw": "ضُحَىٰهَا",
+          "root_token_raw": "/ضحو/",
+          "norm": "ضحيها",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -515,8 +809,55 @@
         27,
         46
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 584,
+        "word_count": 4,
+        "letter_count": 17,
+        "verse_key": "79-30",
+        "text_raw": "وَالْأَرْضَ بَعْدَ ذَلِكَ دَحَاهَا"
+      },
+      "bahouth_words": {
+        "verse_key": "79-30",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 75402,
+            "word_order_in_verse": 1,
+            "word_raw": "وَالْأَرْضَ",
+            "plain_text_raw": "وَٱلْأَرْضَ",
+            "root_token_raw": "/أرض/",
+            "norm": "والارض",
+            "match": "none"
+          },
+          {
+            "word_id": 75403,
+            "word_order_in_verse": 2,
+            "word_raw": "بَعْدَ",
+            "plain_text_raw": "بَعْدَ",
+            "root_token_raw": "/بعد/",
+            "norm": "بعد",
+            "match": "none"
+          },
+          {
+            "word_id": 75404,
+            "word_order_in_verse": 3,
+            "word_raw": "ذَلِكَ",
+            "plain_text_raw": "ذَٰلِكَ",
+            "root_token_raw": "/ذا/",
+            "norm": "ذلك",
+            "match": "none"
+          },
+          {
+            "word_id": 75405,
+            "word_order_in_verse": 4,
+            "word_raw": "دَحَاهَا",
+            "plain_text_raw": "دَحَىٰهَآ",
+            "root_token_raw": "/دحو/",
+            "norm": "دحيهآ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -567,6 +908,51 @@
         "current_ayah_focus": "আকাশের সুউচ্চ ছাদ নির্মাণ, রাত ও দিনের পরিবর্তন, জমিনকে বিস্তৃত করা, পাহাড় স্থাপন ও খাদ্য-পানির সুষম বণ্টন (আয়াত 30)।",
         "next_ayah_link": "মহা সংকট (ত্বাম্মাতুল কুবরা)-র আগমন ও মানুষের কৃতকর্ম স্পষ্ট হওয়ার দৃশ্য।",
         "source": "তাফসীরে কাবীর ও তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75402,
+          "word_order_in_verse": 1,
+          "word_raw": "وَالْأَرْضَ",
+          "plain_text_raw": "وَٱلْأَرْضَ",
+          "root_token_raw": "/أرض/",
+          "norm": "والارض",
+          "match": "none"
+        },
+        {
+          "word_id": 75403,
+          "word_order_in_verse": 2,
+          "word_raw": "بَعْدَ",
+          "plain_text_raw": "بَعْدَ",
+          "root_token_raw": "/بعد/",
+          "norm": "بعد",
+          "match": "none"
+        },
+        {
+          "word_id": 75404,
+          "word_order_in_verse": 3,
+          "word_raw": "ذَلِكَ",
+          "plain_text_raw": "ذَٰلِكَ",
+          "root_token_raw": "/ذا/",
+          "norm": "ذلك",
+          "match": "none"
+        },
+        {
+          "word_id": 75405,
+          "word_order_in_verse": 4,
+          "word_raw": "دَحَاهَا",
+          "plain_text_raw": "دَحَىٰهَآ",
+          "root_token_raw": "/دحو/",
+          "norm": "دحيهآ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -634,8 +1020,55 @@
         27,
         46
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 584,
+        "word_count": 4,
+        "letter_count": 20,
+        "verse_key": "79-31",
+        "text_raw": "أَخْرَجَ مِنْهَا مَاءَهَا وَمَرْعَاهَا"
+      },
+      "bahouth_words": {
+        "verse_key": "79-31",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 75406,
+            "word_order_in_verse": 1,
+            "word_raw": "أَخْرَجَ",
+            "plain_text_raw": "أَخْرَجَ",
+            "root_token_raw": "/خرج/",
+            "norm": "اخرج",
+            "match": "none"
+          },
+          {
+            "word_id": 75407,
+            "word_order_in_verse": 2,
+            "word_raw": "مِنْهَا",
+            "plain_text_raw": "مِنْهَا",
+            "root_token_raw": "/مِن/",
+            "norm": "منها",
+            "match": "none"
+          },
+          {
+            "word_id": 75408,
+            "word_order_in_verse": 3,
+            "word_raw": "مَاءَهَا",
+            "plain_text_raw": "مَآءَهَا",
+            "root_token_raw": "/موه/",
+            "norm": "مآءها",
+            "match": "none"
+          },
+          {
+            "word_id": 75409,
+            "word_order_in_verse": 4,
+            "word_raw": "وَمَرْعَاهَا",
+            "plain_text_raw": "وَمَرْعَىٰهَا",
+            "root_token_raw": "/رعي/",
+            "norm": "ومرعيها",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -660,6 +1093,51 @@
         "current_ayah_focus": "আকাশের সুউচ্চ ছাদ নির্মাণ, রাত ও দিনের পরিবর্তন, জমিনকে বিস্তৃত করা, পাহাড় স্থাপন ও খাদ্য-পানির সুষম বণ্টন (আয়াত 31)।",
         "next_ayah_link": "মহা সংকট (ত্বাম্মাতুল কুবরা)-র আগমন ও মানুষের কৃতকর্ম স্পষ্ট হওয়ার দৃশ্য।",
         "source": "তাফসীরে কাবীর ও তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75406,
+          "word_order_in_verse": 1,
+          "word_raw": "أَخْرَجَ",
+          "plain_text_raw": "أَخْرَجَ",
+          "root_token_raw": "/خرج/",
+          "norm": "اخرج",
+          "match": "none"
+        },
+        {
+          "word_id": 75407,
+          "word_order_in_verse": 2,
+          "word_raw": "مِنْهَا",
+          "plain_text_raw": "مِنْهَا",
+          "root_token_raw": "/مِن/",
+          "norm": "منها",
+          "match": "none"
+        },
+        {
+          "word_id": 75408,
+          "word_order_in_verse": 3,
+          "word_raw": "مَاءَهَا",
+          "plain_text_raw": "مَآءَهَا",
+          "root_token_raw": "/موه/",
+          "norm": "مآءها",
+          "match": "none"
+        },
+        {
+          "word_id": 75409,
+          "word_order_in_verse": 4,
+          "word_raw": "وَمَرْعَاهَا",
+          "plain_text_raw": "وَمَرْعَىٰهَا",
+          "root_token_raw": "/رعي/",
+          "norm": "ومرعيها",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -715,8 +1193,37 @@
         27,
         46
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 584,
+        "word_count": 2,
+        "letter_count": 13,
+        "verse_key": "79-32",
+        "text_raw": "وَالْجِبَالَ أَرْسَاهَا"
+      },
+      "bahouth_words": {
+        "verse_key": "79-32",
+        "word_count": 2,
+        "words": [
+          {
+            "word_id": 75410,
+            "word_order_in_verse": 1,
+            "word_raw": "وَالْجِبَالَ",
+            "plain_text_raw": "وَٱلْجِبَالَ",
+            "root_token_raw": "/جبل/",
+            "norm": "والجبال",
+            "match": "none"
+          },
+          {
+            "word_id": 75411,
+            "word_order_in_verse": 2,
+            "word_raw": "أَرْسَاهَا",
+            "plain_text_raw": "أَرْسَىٰهَا",
+            "root_token_raw": "/رسو/",
+            "norm": "ارسيها",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -734,6 +1241,33 @@
         "current_ayah_focus": "আকাশের সুউচ্চ ছাদ নির্মাণ, রাত ও দিনের পরিবর্তন, জমিনকে বিস্তৃত করা, পাহাড় স্থাপন ও খাদ্য-পানির সুষম বণ্টন (আয়াত 32)।",
         "next_ayah_link": "মহা সংকট (ত্বাম্মাতুল কুবরা)-র আগমন ও মানুষের কৃতকর্ম স্পষ্ট হওয়ার দৃশ্য।",
         "source": "তাফসীরে কাবীর ও তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75410,
+          "word_order_in_verse": 1,
+          "word_raw": "وَالْجِبَالَ",
+          "plain_text_raw": "وَٱلْجِبَالَ",
+          "root_token_raw": "/جبل/",
+          "norm": "والجبال",
+          "match": "none"
+        },
+        {
+          "word_id": 75411,
+          "word_order_in_verse": 2,
+          "word_raw": "أَرْسَاهَا",
+          "plain_text_raw": "أَرْسَىٰهَا",
+          "root_token_raw": "/رسو/",
+          "norm": "ارسيها",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 2,
+        "site_total": 0,
+        "bahouth_total": 2
       }
     },
     {
@@ -813,8 +1347,46 @@
         27,
         46
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 584,
+        "word_count": 3,
+        "letter_count": 17,
+        "verse_key": "79-33",
+        "text_raw": "مَتَاعًا لَكُمْ وَلِأَنْعَامِكُمْ"
+      },
+      "bahouth_words": {
+        "verse_key": "79-33",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75412,
+            "word_order_in_verse": 1,
+            "word_raw": "مَتَاعًا",
+            "plain_text_raw": "مَتَٰعࣰا",
+            "root_token_raw": "/متع/",
+            "norm": "متعࣰا",
+            "match": "none"
+          },
+          {
+            "word_id": 75413,
+            "word_order_in_verse": 2,
+            "word_raw": "لَكُمْ",
+            "plain_text_raw": "لَّكُمْ",
+            "root_token_raw": "/ل/",
+            "norm": "لكم",
+            "match": "none"
+          },
+          {
+            "word_id": 75414,
+            "word_order_in_verse": 3,
+            "word_raw": "وَلِأَنْعَامِكُمْ",
+            "plain_text_raw": "وَلِأَنْعَٰمِكُمْ",
+            "root_token_raw": "/نعم/",
+            "norm": "ولانعمكم",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -846,6 +1418,42 @@
         "current_ayah_focus": "আকাশের সুউচ্চ ছাদ নির্মাণ, রাত ও দিনের পরিবর্তন, জমিনকে বিস্তৃত করা, পাহাড় স্থাপন ও খাদ্য-পানির সুষম বণ্টন (আয়াত 33)।",
         "next_ayah_link": "মহা সংকট (ত্বাম্মাতুল কুবরা)-র আগমন ও মানুষের কৃতকর্ম স্পষ্ট হওয়ার দৃশ্য।",
         "source": "তাফসীরে কাবীর ও তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75412,
+          "word_order_in_verse": 1,
+          "word_raw": "مَتَاعًا",
+          "plain_text_raw": "مَتَٰعࣰا",
+          "root_token_raw": "/متع/",
+          "norm": "متعࣰا",
+          "match": "none"
+        },
+        {
+          "word_id": 75413,
+          "word_order_in_verse": 2,
+          "word_raw": "لَكُمْ",
+          "plain_text_raw": "لَّكُمْ",
+          "root_token_raw": "/ل/",
+          "norm": "لكم",
+          "match": "none"
+        },
+        {
+          "word_id": 75414,
+          "word_order_in_verse": 3,
+          "word_raw": "وَلِأَنْعَامِكُمْ",
+          "plain_text_raw": "وَلِأَنْعَٰمِكُمْ",
+          "root_token_raw": "/نعم/",
+          "norm": "ولانعمكم",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -937,8 +1545,55 @@
         27,
         46
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 584,
+        "word_count": 4,
+        "letter_count": 20,
+        "verse_key": "79-34",
+        "text_raw": "فَإِذَا جَاءَتْ الطَّامَّةُ الْكُبْرَى"
+      },
+      "bahouth_words": {
+        "verse_key": "79-34",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 75415,
+            "word_order_in_verse": 1,
+            "word_raw": "فَإِذَا",
+            "plain_text_raw": "فَإِذَا",
+            "root_token_raw": "/إذا/",
+            "norm": "فاذا",
+            "match": "none"
+          },
+          {
+            "word_id": 75416,
+            "word_order_in_verse": 2,
+            "word_raw": "جَاءَتِ",
+            "plain_text_raw": "جَآءَتِ",
+            "root_token_raw": "/جيأ/",
+            "norm": "جآءت",
+            "match": "none"
+          },
+          {
+            "word_id": 75417,
+            "word_order_in_verse": 3,
+            "word_raw": "الطَّامَّةُ",
+            "plain_text_raw": "ٱلطَّآمَّةُ",
+            "root_token_raw": "/طمم/",
+            "norm": "الطآمه",
+            "match": "none"
+          },
+          {
+            "word_id": 75418,
+            "word_order_in_verse": 4,
+            "word_raw": "الْكُبْرَى",
+            "plain_text_raw": "ٱلْكُبْرَىٰ",
+            "root_token_raw": "/كبر/",
+            "norm": "الكبري",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1003,6 +1658,51 @@
         "current_ayah_focus": "আত-ত্বাম্মাতুল কুবরা, সীমালঙ্ঘনকারীদের জন্য জাহান্নাম এবং রবের ভয়ে নফস দমনকারীদের জন্য জান্নাতুল মা'ওয়া (আয়াত 34)।",
         "next_ayah_link": "কিয়ামতের দিনক্ষণ জানার কাফিরদের ব্যগ্রতার জবাব।",
         "source": "তাফসীরে ইবনে কাসীর ও কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75415,
+          "word_order_in_verse": 1,
+          "word_raw": "فَإِذَا",
+          "plain_text_raw": "فَإِذَا",
+          "root_token_raw": "/إذا/",
+          "norm": "فاذا",
+          "match": "none"
+        },
+        {
+          "word_id": 75416,
+          "word_order_in_verse": 2,
+          "word_raw": "جَاءَتِ",
+          "plain_text_raw": "جَآءَتِ",
+          "root_token_raw": "/جيأ/",
+          "norm": "جآءت",
+          "match": "none"
+        },
+        {
+          "word_id": 75417,
+          "word_order_in_verse": 3,
+          "word_raw": "الطَّامَّةُ",
+          "plain_text_raw": "ٱلطَّآمَّةُ",
+          "root_token_raw": "/طمم/",
+          "norm": "الطآمه",
+          "match": "none"
+        },
+        {
+          "word_id": 75418,
+          "word_order_in_verse": 4,
+          "word_raw": "الْكُبْرَى",
+          "plain_text_raw": "ٱلْكُبْرَىٰ",
+          "root_token_raw": "/كبر/",
+          "norm": "الكبري",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -1076,8 +1776,64 @@
         27,
         46
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 584,
+        "word_count": 5,
+        "letter_count": 20,
+        "verse_key": "79-35",
+        "text_raw": "يَوْمَ يَتَذَكَّرُ الْإِنْسَانُ مَا سَعَى"
+      },
+      "bahouth_words": {
+        "verse_key": "79-35",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 75419,
+            "word_order_in_verse": 1,
+            "word_raw": "يَوْمَ",
+            "plain_text_raw": "يَوْمَ",
+            "root_token_raw": "/يوم/",
+            "norm": "يوم",
+            "match": "none"
+          },
+          {
+            "word_id": 75420,
+            "word_order_in_verse": 2,
+            "word_raw": "يَتَذَكَّرُ",
+            "plain_text_raw": "يَتَذَكَّرُ",
+            "root_token_raw": "/ذكر/",
+            "norm": "يتذكر",
+            "match": "none"
+          },
+          {
+            "word_id": 75421,
+            "word_order_in_verse": 3,
+            "word_raw": "الْإِنْسَانُ",
+            "plain_text_raw": "ٱلْإِنسَٰنُ",
+            "root_token_raw": "/أنس/",
+            "norm": "الانسن",
+            "match": "none"
+          },
+          {
+            "word_id": 75422,
+            "word_order_in_verse": 4,
+            "word_raw": "مَا",
+            "plain_text_raw": "مَا",
+            "root_token_raw": "/ما/",
+            "norm": "ما",
+            "match": "none"
+          },
+          {
+            "word_id": 75423,
+            "word_order_in_verse": 5,
+            "word_raw": "سَعَى",
+            "plain_text_raw": "سَعَىٰ",
+            "root_token_raw": "/سعي/",
+            "norm": "سعي",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1102,6 +1858,60 @@
         "current_ayah_focus": "আত-ত্বাম্মাতুল কুবরা, সীমালঙ্ঘনকারীদের জন্য জাহান্নাম এবং রবের ভয়ে নফস দমনকারীদের জন্য জান্নাতুল মা'ওয়া (আয়াত 35)।",
         "next_ayah_link": "কিয়ামতের দিনক্ষণ জানার কাফিরদের ব্যগ্রতার জবাব।",
         "source": "তাফসীরে ইবনে কাসীর ও কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75419,
+          "word_order_in_verse": 1,
+          "word_raw": "يَوْمَ",
+          "plain_text_raw": "يَوْمَ",
+          "root_token_raw": "/يوم/",
+          "norm": "يوم",
+          "match": "none"
+        },
+        {
+          "word_id": 75420,
+          "word_order_in_verse": 2,
+          "word_raw": "يَتَذَكَّرُ",
+          "plain_text_raw": "يَتَذَكَّرُ",
+          "root_token_raw": "/ذكر/",
+          "norm": "يتذكر",
+          "match": "none"
+        },
+        {
+          "word_id": 75421,
+          "word_order_in_verse": 3,
+          "word_raw": "الْإِنْسَانُ",
+          "plain_text_raw": "ٱلْإِنسَٰنُ",
+          "root_token_raw": "/أنس/",
+          "norm": "الانسن",
+          "match": "none"
+        },
+        {
+          "word_id": 75422,
+          "word_order_in_verse": 4,
+          "word_raw": "مَا",
+          "plain_text_raw": "مَا",
+          "root_token_raw": "/ما/",
+          "norm": "ما",
+          "match": "none"
+        },
+        {
+          "word_id": 75423,
+          "word_order_in_verse": 5,
+          "word_raw": "سَعَى",
+          "plain_text_raw": "سَعَىٰ",
+          "root_token_raw": "/سعي/",
+          "norm": "سعي",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 0,
+        "bahouth_total": 5
       }
     },
     {
@@ -1163,8 +1973,55 @@
         27,
         46
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 584,
+        "word_count": 4,
+        "letter_count": 17,
+        "verse_key": "79-36",
+        "text_raw": "وَبُرِّزَتِ الْجَحِيمُ لِمَنْ يَرَى"
+      },
+      "bahouth_words": {
+        "verse_key": "79-36",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 75424,
+            "word_order_in_verse": 1,
+            "word_raw": "وَبُرِّزَتِ",
+            "plain_text_raw": "وَبُرِّزَتِ",
+            "root_token_raw": "/برز/",
+            "norm": "وبرزت",
+            "match": "none"
+          },
+          {
+            "word_id": 75425,
+            "word_order_in_verse": 2,
+            "word_raw": "الْجَحِيمُ",
+            "plain_text_raw": "ٱلْجَحِيمُ",
+            "root_token_raw": "/جحم/",
+            "norm": "الجحيم",
+            "match": "none"
+          },
+          {
+            "word_id": 75426,
+            "word_order_in_verse": 3,
+            "word_raw": "لِمَنْ",
+            "plain_text_raw": "لِمَن",
+            "root_token_raw": "/مَن/",
+            "norm": "لمن",
+            "match": "none"
+          },
+          {
+            "word_id": 75427,
+            "word_order_in_verse": 4,
+            "word_raw": "يَرَى",
+            "plain_text_raw": "يَرَىٰ",
+            "root_token_raw": "/رأي/",
+            "norm": "يري",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1189,6 +2046,51 @@
         "current_ayah_focus": "আত-ত্বাম্মাতুল কুবরা, সীমালঙ্ঘনকারীদের জন্য জাহান্নাম এবং রবের ভয়ে নফস দমনকারীদের জন্য জান্নাতুল মা'ওয়া (আয়াত 36)।",
         "next_ayah_link": "কিয়ামতের দিনক্ষণ জানার কাফিরদের ব্যগ্রতার জবাব।",
         "source": "তাফসীরে ইবনে কাসীর ও কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75424,
+          "word_order_in_verse": 1,
+          "word_raw": "وَبُرِّزَتِ",
+          "plain_text_raw": "وَبُرِّزَتِ",
+          "root_token_raw": "/برز/",
+          "norm": "وبرزت",
+          "match": "none"
+        },
+        {
+          "word_id": 75425,
+          "word_order_in_verse": 2,
+          "word_raw": "الْجَحِيمُ",
+          "plain_text_raw": "ٱلْجَحِيمُ",
+          "root_token_raw": "/جحم/",
+          "norm": "الجحيم",
+          "match": "none"
+        },
+        {
+          "word_id": 75426,
+          "word_order_in_verse": 3,
+          "word_raw": "لِمَنْ",
+          "plain_text_raw": "لِمَن",
+          "root_token_raw": "/مَن/",
+          "norm": "لمن",
+          "match": "none"
+        },
+        {
+          "word_id": 75427,
+          "word_order_in_verse": 4,
+          "word_raw": "يَرَى",
+          "plain_text_raw": "يَرَىٰ",
+          "root_token_raw": "/رأي/",
+          "norm": "يري",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -1256,8 +2158,46 @@
         27,
         46
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 584,
+        "word_count": 3,
+        "letter_count": 9,
+        "verse_key": "79-37",
+        "text_raw": "فَأَمَّا مَنْ طَغَى"
+      },
+      "bahouth_words": {
+        "verse_key": "79-37",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75428,
+            "word_order_in_verse": 1,
+            "word_raw": "فَأَمَّا",
+            "plain_text_raw": "فَأَمَّا",
+            "root_token_raw": "/أما/",
+            "norm": "فاما",
+            "match": "none"
+          },
+          {
+            "word_id": 75429,
+            "word_order_in_verse": 2,
+            "word_raw": "مَنْ",
+            "plain_text_raw": "مَن",
+            "root_token_raw": "/مَن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 75430,
+            "word_order_in_verse": 3,
+            "word_raw": "طَغَى",
+            "plain_text_raw": "طَغَىٰ",
+            "root_token_raw": "/طغو/",
+            "norm": "طغي",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1282,6 +2222,42 @@
         "current_ayah_focus": "আত-ত্বাম্মাতুল কুবরা, সীমালঙ্ঘনকারীদের জন্য জাহান্নাম এবং রবের ভয়ে নফস দমনকারীদের জন্য জান্নাতুল মা'ওয়া (আয়াত 37)।",
         "next_ayah_link": "কিয়ামতের দিনক্ষণ জানার কাফিরদের ব্যগ্রতার জবাব।",
         "source": "তাফসীরে ইবনে কাসীর ও কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75428,
+          "word_order_in_verse": 1,
+          "word_raw": "فَأَمَّا",
+          "plain_text_raw": "فَأَمَّا",
+          "root_token_raw": "/أما/",
+          "norm": "فاما",
+          "match": "none"
+        },
+        {
+          "word_id": 75429,
+          "word_order_in_verse": 2,
+          "word_raw": "مَنْ",
+          "plain_text_raw": "مَن",
+          "root_token_raw": "/مَن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 75430,
+          "word_order_in_verse": 3,
+          "word_raw": "طَغَى",
+          "plain_text_raw": "طَغَىٰ",
+          "root_token_raw": "/طغو/",
+          "norm": "طغي",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -1349,8 +2325,46 @@
         27,
         46
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 584,
+        "word_count": 3,
+        "letter_count": 16,
+        "verse_key": "79-38",
+        "text_raw": "وَآثَرَ الْحَيَاةَ الدُّنْيَا"
+      },
+      "bahouth_words": {
+        "verse_key": "79-38",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75431,
+            "word_order_in_verse": 1,
+            "word_raw": "وَآثَرَ",
+            "plain_text_raw": "وَءَاثَرَ",
+            "root_token_raw": "/أثر/",
+            "norm": "وءاثر",
+            "match": "none"
+          },
+          {
+            "word_id": 75432,
+            "word_order_in_verse": 2,
+            "word_raw": "الْحَيَاةَ",
+            "plain_text_raw": "ٱلْحَيَوٰةَ",
+            "root_token_raw": "/حيي/",
+            "norm": "الحيوه",
+            "match": "none"
+          },
+          {
+            "word_id": 75433,
+            "word_order_in_verse": 3,
+            "word_raw": "الدُّنْيَا",
+            "plain_text_raw": "ٱلدُّنْيَا",
+            "root_token_raw": "/دنو/",
+            "norm": "الدنيا",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1375,6 +2389,42 @@
         "current_ayah_focus": "আত-ত্বাম্মাতুল কুবরা, সীমালঙ্ঘনকারীদের জন্য জাহান্নাম এবং রবের ভয়ে নফস দমনকারীদের জন্য জান্নাতুল মা'ওয়া (আয়াত 38)।",
         "next_ayah_link": "কিয়ামতের দিনক্ষণ জানার কাফিরদের ব্যগ্রতার জবাব।",
         "source": "তাফসীরে ইবনে কাসীর ও কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75431,
+          "word_order_in_verse": 1,
+          "word_raw": "وَآثَرَ",
+          "plain_text_raw": "وَءَاثَرَ",
+          "root_token_raw": "/أثر/",
+          "norm": "وءاثر",
+          "match": "none"
+        },
+        {
+          "word_id": 75432,
+          "word_order_in_verse": 2,
+          "word_raw": "الْحَيَاةَ",
+          "plain_text_raw": "ٱلْحَيَوٰةَ",
+          "root_token_raw": "/حيي/",
+          "norm": "الحيوه",
+          "match": "none"
+        },
+        {
+          "word_id": 75433,
+          "word_order_in_verse": 3,
+          "word_raw": "الدُّنْيَا",
+          "plain_text_raw": "ٱلدُّنْيَا",
+          "root_token_raw": "/دنو/",
+          "norm": "الدنيا",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -1472,8 +2522,55 @@
         27,
         46
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 584,
+        "word_count": 4,
+        "letter_count": 17,
+        "verse_key": "79-39",
+        "text_raw": "فَإِنَّ الْجَحِيمَ هِيَ الْمَأْوَى"
+      },
+      "bahouth_words": {
+        "verse_key": "79-39",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 75434,
+            "word_order_in_verse": 1,
+            "word_raw": "فَإِنَّ",
+            "plain_text_raw": "فَإِنَّ",
+            "root_token_raw": "/إنّ/",
+            "norm": "فان",
+            "match": "none"
+          },
+          {
+            "word_id": 75435,
+            "word_order_in_verse": 2,
+            "word_raw": "الْجَحِيمَ",
+            "plain_text_raw": "ٱلْجَحِيمَ",
+            "root_token_raw": "/جحم/",
+            "norm": "الجحيم",
+            "match": "none"
+          },
+          {
+            "word_id": 75436,
+            "word_order_in_verse": 3,
+            "word_raw": "هِيَ",
+            "plain_text_raw": "هِيَ",
+            "root_token_raw": "/هي/",
+            "norm": "هي",
+            "match": "none"
+          },
+          {
+            "word_id": 75437,
+            "word_order_in_verse": 4,
+            "word_raw": "الْمَأْوَى",
+            "plain_text_raw": "ٱلْمَأْوَىٰ",
+            "root_token_raw": "/أوي/",
+            "norm": "الماوي",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1505,6 +2602,51 @@
         "current_ayah_focus": "আত-ত্বাম্মাতুল কুবরা, সীমালঙ্ঘনকারীদের জন্য জাহান্নাম এবং রবের ভয়ে নফস দমনকারীদের জন্য জান্নাতুল মা'ওয়া (আয়াত 39)।",
         "next_ayah_link": "কিয়ামতের দিনক্ষণ জানার কাফিরদের ব্যগ্রতার জবাব।",
         "source": "তাফসীরে ইবনে কাসীর ও কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75434,
+          "word_order_in_verse": 1,
+          "word_raw": "فَإِنَّ",
+          "plain_text_raw": "فَإِنَّ",
+          "root_token_raw": "/إنّ/",
+          "norm": "فان",
+          "match": "none"
+        },
+        {
+          "word_id": 75435,
+          "word_order_in_verse": 2,
+          "word_raw": "الْجَحِيمَ",
+          "plain_text_raw": "ٱلْجَحِيمَ",
+          "root_token_raw": "/جحم/",
+          "norm": "الجحيم",
+          "match": "none"
+        },
+        {
+          "word_id": 75436,
+          "word_order_in_verse": 3,
+          "word_raw": "هِيَ",
+          "plain_text_raw": "هِيَ",
+          "root_token_raw": "/هي/",
+          "norm": "هي",
+          "match": "none"
+        },
+        {
+          "word_id": 75437,
+          "word_order_in_verse": 4,
+          "word_raw": "الْمَأْوَى",
+          "plain_text_raw": "ٱلْمَأْوَىٰ",
+          "root_token_raw": "/أوي/",
+          "norm": "الماوي",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -1608,8 +2750,100 @@
         27,
         46
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 584,
+        "word_count": 9,
+        "letter_count": 32,
+        "verse_key": "79-40",
+        "text_raw": "وَأَمَّا مَنْ خَافَ مَقَامَ رَبِّهِ وَنَهَى النَّفْسَ عَنْ الْهَوَى"
+      },
+      "bahouth_words": {
+        "verse_key": "79-40",
+        "word_count": 9,
+        "words": [
+          {
+            "word_id": 75438,
+            "word_order_in_verse": 1,
+            "word_raw": "وَأَمَّا",
+            "plain_text_raw": "وَأَمَّا",
+            "root_token_raw": "/أما/",
+            "norm": "واما",
+            "match": "none"
+          },
+          {
+            "word_id": 75439,
+            "word_order_in_verse": 2,
+            "word_raw": "مَنْ",
+            "plain_text_raw": "مَنْ",
+            "root_token_raw": "/مَن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 75440,
+            "word_order_in_verse": 3,
+            "word_raw": "خَافَ",
+            "plain_text_raw": "خَافَ",
+            "root_token_raw": "/خوف/",
+            "norm": "خاف",
+            "match": "none"
+          },
+          {
+            "word_id": 75441,
+            "word_order_in_verse": 4,
+            "word_raw": "مَقَامَ",
+            "plain_text_raw": "مَقَامَ",
+            "root_token_raw": "/قوم/",
+            "norm": "مقام",
+            "match": "none"
+          },
+          {
+            "word_id": 75442,
+            "word_order_in_verse": 5,
+            "word_raw": "رَبِّهِ",
+            "plain_text_raw": "رَبِّهِۦ",
+            "root_token_raw": "/ربب/",
+            "norm": "ربهۦ",
+            "match": "none"
+          },
+          {
+            "word_id": 75443,
+            "word_order_in_verse": 6,
+            "word_raw": "وَنَهَى",
+            "plain_text_raw": "وَنَهَى",
+            "root_token_raw": "/نهي/",
+            "norm": "ونهي",
+            "match": "none"
+          },
+          {
+            "word_id": 75444,
+            "word_order_in_verse": 7,
+            "word_raw": "النَّفْسَ",
+            "plain_text_raw": "ٱلنَّفْسَ",
+            "root_token_raw": "/نفس/",
+            "norm": "النفس",
+            "match": "none"
+          },
+          {
+            "word_id": 75445,
+            "word_order_in_verse": 8,
+            "word_raw": "عَنِ",
+            "plain_text_raw": "عَنِ",
+            "root_token_raw": "/عن/",
+            "norm": "عن",
+            "match": "none"
+          },
+          {
+            "word_id": 75446,
+            "word_order_in_verse": 9,
+            "word_raw": "الْهَوَى",
+            "plain_text_raw": "ٱلْهَوَىٰ",
+            "root_token_raw": "/هوي/",
+            "norm": "الهوي",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1655,6 +2889,96 @@
         "current_ayah_focus": "আত-ত্বাম্মাতুল কুবরা, সীমালঙ্ঘনকারীদের জন্য জাহান্নাম এবং রবের ভয়ে নফস দমনকারীদের জন্য জান্নাতুল মা'ওয়া (আয়াত 40)।",
         "next_ayah_link": "কিয়ামতের দিনক্ষণ জানার কাফিরদের ব্যগ্রতার জবাব।",
         "source": "তাফসীরে ইবনে কাসীর ও কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75438,
+          "word_order_in_verse": 1,
+          "word_raw": "وَأَمَّا",
+          "plain_text_raw": "وَأَمَّا",
+          "root_token_raw": "/أما/",
+          "norm": "واما",
+          "match": "none"
+        },
+        {
+          "word_id": 75439,
+          "word_order_in_verse": 2,
+          "word_raw": "مَنْ",
+          "plain_text_raw": "مَنْ",
+          "root_token_raw": "/مَن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 75440,
+          "word_order_in_verse": 3,
+          "word_raw": "خَافَ",
+          "plain_text_raw": "خَافَ",
+          "root_token_raw": "/خوف/",
+          "norm": "خاف",
+          "match": "none"
+        },
+        {
+          "word_id": 75441,
+          "word_order_in_verse": 4,
+          "word_raw": "مَقَامَ",
+          "plain_text_raw": "مَقَامَ",
+          "root_token_raw": "/قوم/",
+          "norm": "مقام",
+          "match": "none"
+        },
+        {
+          "word_id": 75442,
+          "word_order_in_verse": 5,
+          "word_raw": "رَبِّهِ",
+          "plain_text_raw": "رَبِّهِۦ",
+          "root_token_raw": "/ربب/",
+          "norm": "ربهۦ",
+          "match": "none"
+        },
+        {
+          "word_id": 75443,
+          "word_order_in_verse": 6,
+          "word_raw": "وَنَهَى",
+          "plain_text_raw": "وَنَهَى",
+          "root_token_raw": "/نهي/",
+          "norm": "ونهي",
+          "match": "none"
+        },
+        {
+          "word_id": 75444,
+          "word_order_in_verse": 7,
+          "word_raw": "النَّفْسَ",
+          "plain_text_raw": "ٱلنَّفْسَ",
+          "root_token_raw": "/نفس/",
+          "norm": "النفس",
+          "match": "none"
+        },
+        {
+          "word_id": 75445,
+          "word_order_in_verse": 8,
+          "word_raw": "عَنِ",
+          "plain_text_raw": "عَنِ",
+          "root_token_raw": "/عن/",
+          "norm": "عن",
+          "match": "none"
+        },
+        {
+          "word_id": 75446,
+          "word_order_in_verse": 9,
+          "word_raw": "الْهَوَى",
+          "plain_text_raw": "ٱلْهَوَىٰ",
+          "root_token_raw": "/هوي/",
+          "norm": "الهوي",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 9,
+        "site_total": 0,
+        "bahouth_total": 9
       }
     },
     {
@@ -1764,8 +3088,55 @@
         27,
         46
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 584,
+        "word_count": 4,
+        "letter_count": 16,
+        "verse_key": "79-41",
+        "text_raw": "فَإِنَّ الْجَنَّةَ هِيَ الْمَأْوَى"
+      },
+      "bahouth_words": {
+        "verse_key": "79-41",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 75447,
+            "word_order_in_verse": 1,
+            "word_raw": "فَإِنَّ",
+            "plain_text_raw": "فَإِنَّ",
+            "root_token_raw": "/إنّ/",
+            "norm": "فان",
+            "match": "none"
+          },
+          {
+            "word_id": 75448,
+            "word_order_in_verse": 2,
+            "word_raw": "الْجَنَّةَ",
+            "plain_text_raw": "ٱلْجَنَّةَ",
+            "root_token_raw": "/جنن/",
+            "norm": "الجنه",
+            "match": "none"
+          },
+          {
+            "word_id": 75449,
+            "word_order_in_verse": 3,
+            "word_raw": "هِيَ",
+            "plain_text_raw": "هِيَ",
+            "root_token_raw": "/هي/",
+            "norm": "هي",
+            "match": "none"
+          },
+          {
+            "word_id": 75450,
+            "word_order_in_verse": 4,
+            "word_raw": "الْمَأْوَى",
+            "plain_text_raw": "ٱلْمَأْوَىٰ",
+            "root_token_raw": "/أوي/",
+            "norm": "الماوي",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1804,6 +3175,51 @@
         "current_ayah_focus": "আত-ত্বাম্মাতুল কুবরা, সীমালঙ্ঘনকারীদের জন্য জাহান্নাম এবং রবের ভয়ে নফস দমনকারীদের জন্য জান্নাতুল মা'ওয়া (আয়াত 41)।",
         "next_ayah_link": "কিয়ামতের দিনক্ষণ জানার কাফিরদের ব্যগ্রতার জবাব।",
         "source": "তাফসীরে ইবনে কাসীর ও কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75447,
+          "word_order_in_verse": 1,
+          "word_raw": "فَإِنَّ",
+          "plain_text_raw": "فَإِنَّ",
+          "root_token_raw": "/إنّ/",
+          "norm": "فان",
+          "match": "none"
+        },
+        {
+          "word_id": 75448,
+          "word_order_in_verse": 2,
+          "word_raw": "الْجَنَّةَ",
+          "plain_text_raw": "ٱلْجَنَّةَ",
+          "root_token_raw": "/جنن/",
+          "norm": "الجنه",
+          "match": "none"
+        },
+        {
+          "word_id": 75449,
+          "word_order_in_verse": 3,
+          "word_raw": "هِيَ",
+          "plain_text_raw": "هِيَ",
+          "root_token_raw": "/هي/",
+          "norm": "هي",
+          "match": "none"
+        },
+        {
+          "word_id": 75450,
+          "word_order_in_verse": 4,
+          "word_raw": "الْمَأْوَى",
+          "plain_text_raw": "ٱلْمَأْوَىٰ",
+          "root_token_raw": "/أوي/",
+          "norm": "الماوي",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -1883,8 +3299,64 @@
         27,
         46
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 584,
+        "word_count": 5,
+        "letter_count": 25,
+        "verse_key": "79-42",
+        "text_raw": "يَسْأَلُونَكَ عَنْ السَّاعَةِ أَيَّانَ مُرْسَاهَا"
+      },
+      "bahouth_words": {
+        "verse_key": "79-42",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 75451,
+            "word_order_in_verse": 1,
+            "word_raw": "يَسْأَلُونَكَ",
+            "plain_text_raw": "يَسْـَٔلُونَكَ",
+            "root_token_raw": "/سأل/",
+            "norm": "يسٔلونك",
+            "match": "none"
+          },
+          {
+            "word_id": 75452,
+            "word_order_in_verse": 2,
+            "word_raw": "عَنِ",
+            "plain_text_raw": "عَنِ",
+            "root_token_raw": "/عن/",
+            "norm": "عن",
+            "match": "none"
+          },
+          {
+            "word_id": 75453,
+            "word_order_in_verse": 3,
+            "word_raw": "السَّاعَةِ",
+            "plain_text_raw": "ٱلسَّاعَةِ",
+            "root_token_raw": "/سوع/",
+            "norm": "الساعه",
+            "match": "none"
+          },
+          {
+            "word_id": 75454,
+            "word_order_in_verse": 4,
+            "word_raw": "أَيَّانَ",
+            "plain_text_raw": "أَيَّانَ",
+            "root_token_raw": "/أيان/",
+            "norm": "ايان",
+            "match": "none"
+          },
+          {
+            "word_id": 75455,
+            "word_order_in_verse": 5,
+            "word_raw": "مُرْسَاهَا",
+            "plain_text_raw": "مُرْسَىٰهَا",
+            "root_token_raw": "/رسو/",
+            "norm": "مرسيها",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1916,6 +3388,60 @@
         "current_ayah_focus": "কিয়ামতের জ্ঞান কেবল আল্লাহর অধিকারে, রাসুল কেবল ভীতিপ্রদর্শনকারী, এবং সেই দিনকে দেখে দুনিয়াকে মাত্র এক সকাল বা সন্ধ্যার মতো মনে হওয়া (আয়াত 42)।",
         "next_ayah_link": "পরবর্তী সূরা ‘আবাসায় হেদায়েতপ্রত্যাশী মুমিন বান্দার প্রতি দাওয়াতের অগ্রাধিকার শিক্ষা।",
         "source": "তাফসীরে মা'আরিফুল কুরআন ও বায়যাবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75451,
+          "word_order_in_verse": 1,
+          "word_raw": "يَسْأَلُونَكَ",
+          "plain_text_raw": "يَسْـَٔلُونَكَ",
+          "root_token_raw": "/سأل/",
+          "norm": "يسٔلونك",
+          "match": "none"
+        },
+        {
+          "word_id": 75452,
+          "word_order_in_verse": 2,
+          "word_raw": "عَنِ",
+          "plain_text_raw": "عَنِ",
+          "root_token_raw": "/عن/",
+          "norm": "عن",
+          "match": "none"
+        },
+        {
+          "word_id": 75453,
+          "word_order_in_verse": 3,
+          "word_raw": "السَّاعَةِ",
+          "plain_text_raw": "ٱلسَّاعَةِ",
+          "root_token_raw": "/سوع/",
+          "norm": "الساعه",
+          "match": "none"
+        },
+        {
+          "word_id": 75454,
+          "word_order_in_verse": 4,
+          "word_raw": "أَيَّانَ",
+          "plain_text_raw": "أَيَّانَ",
+          "root_token_raw": "/أيان/",
+          "norm": "ايان",
+          "match": "none"
+        },
+        {
+          "word_id": 75455,
+          "word_order_in_verse": 5,
+          "word_raw": "مُرْسَاهَا",
+          "plain_text_raw": "مُرْسَىٰهَا",
+          "root_token_raw": "/رسو/",
+          "norm": "مرسيها",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 0,
+        "bahouth_total": 5
       }
     },
     {
@@ -1983,8 +3509,55 @@
         27,
         46
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 584,
+        "word_count": 4,
+        "letter_count": 14,
+        "verse_key": "79-43",
+        "text_raw": "فِيمَ أَنْتَ مِنْ ذِكْرَاهَا"
+      },
+      "bahouth_words": {
+        "verse_key": "79-43",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 75456,
+            "word_order_in_verse": 1,
+            "word_raw": "فِيمَ",
+            "plain_text_raw": "فِيمَ",
+            "root_token_raw": "/في/ما/",
+            "norm": "فيم",
+            "match": "none"
+          },
+          {
+            "word_id": 75457,
+            "word_order_in_verse": 2,
+            "word_raw": "أَنْتَ",
+            "plain_text_raw": "أَنتَ",
+            "root_token_raw": "/أنت/",
+            "norm": "انت",
+            "match": "none"
+          },
+          {
+            "word_id": 75458,
+            "word_order_in_verse": 3,
+            "word_raw": "مِنْ",
+            "plain_text_raw": "مِن",
+            "root_token_raw": "/مِن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 75459,
+            "word_order_in_verse": 4,
+            "word_raw": "ذِكْرَاهَا",
+            "plain_text_raw": "ذِكْرَىٰهَآ",
+            "root_token_raw": "/ذكر/",
+            "norm": "ذكريهآ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2009,6 +3582,51 @@
         "current_ayah_focus": "কিয়ামতের জ্ঞান কেবল আল্লাহর অধিকারে, রাসুল কেবল ভীতিপ্রদর্শনকারী, এবং সেই দিনকে দেখে দুনিয়াকে মাত্র এক সকাল বা সন্ধ্যার মতো মনে হওয়া (আয়াত 43)।",
         "next_ayah_link": "পরবর্তী সূরা ‘আবাসায় হেদায়েতপ্রত্যাশী মুমিন বান্দার প্রতি দাওয়াতের অগ্রাধিকার শিক্ষা।",
         "source": "তাফসীরে মা'আরিফুল কুরআন ও বায়যাবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75456,
+          "word_order_in_verse": 1,
+          "word_raw": "فِيمَ",
+          "plain_text_raw": "فِيمَ",
+          "root_token_raw": "/في/ما/",
+          "norm": "فيم",
+          "match": "none"
+        },
+        {
+          "word_id": 75457,
+          "word_order_in_verse": 2,
+          "word_raw": "أَنْتَ",
+          "plain_text_raw": "أَنتَ",
+          "root_token_raw": "/أنت/",
+          "norm": "انت",
+          "match": "none"
+        },
+        {
+          "word_id": 75458,
+          "word_order_in_verse": 3,
+          "word_raw": "مِنْ",
+          "plain_text_raw": "مِن",
+          "root_token_raw": "/مِن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 75459,
+          "word_order_in_verse": 4,
+          "word_raw": "ذِكْرَاهَا",
+          "plain_text_raw": "ذِكْرَىٰهَآ",
+          "root_token_raw": "/ذكر/",
+          "norm": "ذكريهآ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 0,
+        "bahouth_total": 4
       }
     },
     {
@@ -2064,8 +3682,46 @@
         27,
         46
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 584,
+        "word_count": 3,
+        "letter_count": 13,
+        "verse_key": "79-44",
+        "text_raw": "إِلَى رَبِّكَ مُنْتَهَاهَا"
+      },
+      "bahouth_words": {
+        "verse_key": "79-44",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 75460,
+            "word_order_in_verse": 1,
+            "word_raw": "إِلَى",
+            "plain_text_raw": "إِلَىٰ",
+            "root_token_raw": "/إلى/",
+            "norm": "الي",
+            "match": "none"
+          },
+          {
+            "word_id": 75461,
+            "word_order_in_verse": 2,
+            "word_raw": "رَبِّكَ",
+            "plain_text_raw": "رَبِّكَ",
+            "root_token_raw": "/ربب/",
+            "norm": "ربك",
+            "match": "none"
+          },
+          {
+            "word_id": 75462,
+            "word_order_in_verse": 3,
+            "word_raw": "مُنْتَهَاهَا",
+            "plain_text_raw": "مُنتَهَىٰهَآ",
+            "root_token_raw": "/نهي/",
+            "norm": "منتهيهآ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2083,6 +3739,42 @@
         "current_ayah_focus": "কিয়ামতের জ্ঞান কেবল আল্লাহর অধিকারে, রাসুল কেবল ভীতিপ্রদর্শনকারী, এবং সেই দিনকে দেখে দুনিয়াকে মাত্র এক সকাল বা সন্ধ্যার মতো মনে হওয়া (আয়াত 44)।",
         "next_ayah_link": "পরবর্তী সূরা ‘আবাসায় হেদায়েতপ্রত্যাশী মুমিন বান্দার প্রতি দাওয়াতের অগ্রাধিকার শিক্ষা।",
         "source": "তাফসীরে মা'আরিফুল কুরআন ও বায়যাবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75460,
+          "word_order_in_verse": 1,
+          "word_raw": "إِلَى",
+          "plain_text_raw": "إِلَىٰ",
+          "root_token_raw": "/إلى/",
+          "norm": "الي",
+          "match": "none"
+        },
+        {
+          "word_id": 75461,
+          "word_order_in_verse": 2,
+          "word_raw": "رَبِّكَ",
+          "plain_text_raw": "رَبِّكَ",
+          "root_token_raw": "/ربب/",
+          "norm": "ربك",
+          "match": "none"
+        },
+        {
+          "word_id": 75462,
+          "word_order_in_verse": 3,
+          "word_raw": "مُنْتَهَاهَا",
+          "plain_text_raw": "مُنتَهَىٰهَآ",
+          "root_token_raw": "/نهي/",
+          "norm": "منتهيهآ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 0,
+        "bahouth_total": 3
       }
     },
     {
@@ -2171,8 +3863,64 @@
         27,
         46
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 584,
+        "word_count": 5,
+        "letter_count": 19,
+        "verse_key": "79-45",
+        "text_raw": "إِنَّمَا أَنْتَ مُنْذِرُ مَنْ يَخْشَاهَا"
+      },
+      "bahouth_words": {
+        "verse_key": "79-45",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 75463,
+            "word_order_in_verse": 1,
+            "word_raw": "إِنَّمَا",
+            "plain_text_raw": "إِنَّمَآ",
+            "root_token_raw": "/إنّ/ما/",
+            "norm": "انمآ",
+            "match": "none"
+          },
+          {
+            "word_id": 75464,
+            "word_order_in_verse": 2,
+            "word_raw": "أَنْتَ",
+            "plain_text_raw": "أَنتَ",
+            "root_token_raw": "/أنت/",
+            "norm": "انت",
+            "match": "none"
+          },
+          {
+            "word_id": 75465,
+            "word_order_in_verse": 3,
+            "word_raw": "مُنْذِرُ",
+            "plain_text_raw": "مُنذِرُ",
+            "root_token_raw": "/نذر/",
+            "norm": "منذر",
+            "match": "none"
+          },
+          {
+            "word_id": 75466,
+            "word_order_in_verse": 4,
+            "word_raw": "مَنْ",
+            "plain_text_raw": "مَن",
+            "root_token_raw": "/مَن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 75467,
+            "word_order_in_verse": 5,
+            "word_raw": "يَخْشَاهَا",
+            "plain_text_raw": "يَخْشَىٰهَا",
+            "root_token_raw": "/خشي/",
+            "norm": "يخشيها",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2204,6 +3952,60 @@
         "current_ayah_focus": "কিয়ামতের জ্ঞান কেবল আল্লাহর অধিকারে, রাসুল কেবল ভীতিপ্রদর্শনকারী, এবং সেই দিনকে দেখে দুনিয়াকে মাত্র এক সকাল বা সন্ধ্যার মতো মনে হওয়া (আয়াত 45)।",
         "next_ayah_link": "পরবর্তী সূরা ‘আবাসায় হেদায়েতপ্রত্যাশী মুমিন বান্দার প্রতি দাওয়াতের অগ্রাধিকার শিক্ষা।",
         "source": "তাফসীরে মা'আরিফুল কুরআন ও বায়যাবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75463,
+          "word_order_in_verse": 1,
+          "word_raw": "إِنَّمَا",
+          "plain_text_raw": "إِنَّمَآ",
+          "root_token_raw": "/إنّ/ما/",
+          "norm": "انمآ",
+          "match": "none"
+        },
+        {
+          "word_id": 75464,
+          "word_order_in_verse": 2,
+          "word_raw": "أَنْتَ",
+          "plain_text_raw": "أَنتَ",
+          "root_token_raw": "/أنت/",
+          "norm": "انت",
+          "match": "none"
+        },
+        {
+          "word_id": 75465,
+          "word_order_in_verse": 3,
+          "word_raw": "مُنْذِرُ",
+          "plain_text_raw": "مُنذِرُ",
+          "root_token_raw": "/نذر/",
+          "norm": "منذر",
+          "match": "none"
+        },
+        {
+          "word_id": 75466,
+          "word_order_in_verse": 4,
+          "word_raw": "مَنْ",
+          "plain_text_raw": "مَن",
+          "root_token_raw": "/مَن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 75467,
+          "word_order_in_verse": 5,
+          "word_raw": "يَخْشَاهَا",
+          "plain_text_raw": "يَخْشَىٰهَا",
+          "root_token_raw": "/خشي/",
+          "norm": "يخشيها",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 0,
+        "bahouth_total": 5
       }
     },
     {
@@ -2343,8 +4145,100 @@
         27,
         46
       ],
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 584,
+        "word_count": 9,
+        "letter_count": 36,
+        "verse_key": "79-46",
+        "text_raw": "كَأَنَّهُمْ يَوْمَ يَرَوْنَهَا لَمْ يَلْبَثُوا إِلَّا عَشِيَّةً أَوْ ضُحَاهَا"
+      },
+      "bahouth_words": {
+        "verse_key": "79-46",
+        "word_count": 9,
+        "words": [
+          {
+            "word_id": 75468,
+            "word_order_in_verse": 1,
+            "word_raw": "كَأَنَّهُمْ",
+            "plain_text_raw": "كَأَنَّهُمْ",
+            "root_token_raw": "/كأنّ/",
+            "norm": "كانهم",
+            "match": "none"
+          },
+          {
+            "word_id": 75469,
+            "word_order_in_verse": 2,
+            "word_raw": "يَوْمَ",
+            "plain_text_raw": "يَوْمَ",
+            "root_token_raw": "/يوم/",
+            "norm": "يوم",
+            "match": "none"
+          },
+          {
+            "word_id": 75470,
+            "word_order_in_verse": 3,
+            "word_raw": "يَرَوْنَهَا",
+            "plain_text_raw": "يَرَوْنَهَا",
+            "root_token_raw": "/رأي/",
+            "norm": "يرونها",
+            "match": "none"
+          },
+          {
+            "word_id": 75471,
+            "word_order_in_verse": 4,
+            "word_raw": "لَمْ",
+            "plain_text_raw": "لَمْ",
+            "root_token_raw": "/لم/",
+            "norm": "لم",
+            "match": "none"
+          },
+          {
+            "word_id": 75472,
+            "word_order_in_verse": 5,
+            "word_raw": "يَلْبَثُوا",
+            "plain_text_raw": "يَلْبَثُوٓا۟",
+            "root_token_raw": "/لبث/",
+            "norm": "يلبثوٓا۟",
+            "match": "none"
+          },
+          {
+            "word_id": 75473,
+            "word_order_in_verse": 6,
+            "word_raw": "إِلَّا",
+            "plain_text_raw": "إِلَّا",
+            "root_token_raw": "/إلا/",
+            "norm": "الا",
+            "match": "none"
+          },
+          {
+            "word_id": 75474,
+            "word_order_in_verse": 7,
+            "word_raw": "عَشِيَّةً",
+            "plain_text_raw": "عَشِيَّةً",
+            "root_token_raw": "/عشو/",
+            "norm": "عشيه",
+            "match": "none"
+          },
+          {
+            "word_id": 75475,
+            "word_order_in_verse": 8,
+            "word_raw": "أَوْ",
+            "plain_text_raw": "أَوْ",
+            "root_token_raw": "/أو/",
+            "norm": "او",
+            "match": "none"
+          },
+          {
+            "word_id": 75476,
+            "word_order_in_verse": 9,
+            "word_raw": "ضُحَاهَا",
+            "plain_text_raw": "ضُحَىٰهَا",
+            "root_token_raw": "/ضحو/",
+            "norm": "ضحيها",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2397,6 +4291,96 @@
         "current_ayah_focus": "কিয়ামতের জ্ঞান কেবল আল্লাহর অধিকারে, রাসুল কেবল ভীতিপ্রদর্শনকারী, এবং সেই দিনকে দেখে দুনিয়াকে মাত্র এক সকাল বা সন্ধ্যার মতো মনে হওয়া (আয়াত 46)।",
         "next_ayah_link": "পরবর্তী সূরা ‘আবাসায় হেদায়েতপ্রত্যাশী মুমিন বান্দার প্রতি দাওয়াতের অগ্রাধিকার শিক্ষা।",
         "source": "তাফসীরে মা'আরিফুল কুরআন ও বায়যাবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 75468,
+          "word_order_in_verse": 1,
+          "word_raw": "كَأَنَّهُمْ",
+          "plain_text_raw": "كَأَنَّهُمْ",
+          "root_token_raw": "/كأنّ/",
+          "norm": "كانهم",
+          "match": "none"
+        },
+        {
+          "word_id": 75469,
+          "word_order_in_verse": 2,
+          "word_raw": "يَوْمَ",
+          "plain_text_raw": "يَوْمَ",
+          "root_token_raw": "/يوم/",
+          "norm": "يوم",
+          "match": "none"
+        },
+        {
+          "word_id": 75470,
+          "word_order_in_verse": 3,
+          "word_raw": "يَرَوْنَهَا",
+          "plain_text_raw": "يَرَوْنَهَا",
+          "root_token_raw": "/رأي/",
+          "norm": "يرونها",
+          "match": "none"
+        },
+        {
+          "word_id": 75471,
+          "word_order_in_verse": 4,
+          "word_raw": "لَمْ",
+          "plain_text_raw": "لَمْ",
+          "root_token_raw": "/لم/",
+          "norm": "لم",
+          "match": "none"
+        },
+        {
+          "word_id": 75472,
+          "word_order_in_verse": 5,
+          "word_raw": "يَلْبَثُوا",
+          "plain_text_raw": "يَلْبَثُوٓا۟",
+          "root_token_raw": "/لبث/",
+          "norm": "يلبثوٓا۟",
+          "match": "none"
+        },
+        {
+          "word_id": 75473,
+          "word_order_in_verse": 6,
+          "word_raw": "إِلَّا",
+          "plain_text_raw": "إِلَّا",
+          "root_token_raw": "/إلا/",
+          "norm": "الا",
+          "match": "none"
+        },
+        {
+          "word_id": 75474,
+          "word_order_in_verse": 7,
+          "word_raw": "عَشِيَّةً",
+          "plain_text_raw": "عَشِيَّةً",
+          "root_token_raw": "/عشو/",
+          "norm": "عشيه",
+          "match": "none"
+        },
+        {
+          "word_id": 75475,
+          "word_order_in_verse": 8,
+          "word_raw": "أَوْ",
+          "plain_text_raw": "أَوْ",
+          "root_token_raw": "/أو/",
+          "norm": "او",
+          "match": "none"
+        },
+        {
+          "word_id": 75476,
+          "word_order_in_verse": 9,
+          "word_raw": "ضُحَاهَا",
+          "plain_text_raw": "ضُحَىٰهَا",
+          "root_token_raw": "/ضحو/",
+          "norm": "ضحيها",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 9,
+        "site_total": 0,
+        "bahouth_total": 9
       }
     }
   ],
@@ -3471,7 +5455,7 @@
     "hadith": {
       "sec_id": 6,
       "title": "শানে নুযূল ও সংশ্লিষ্ট ঘটনা এবং হাদীসের তাখরীজ",
-      "content": "### আয়াত ২৭–৪৬:\n- **কিয়ামতের সময় নিয়ে কাফিরদের প্রশ্ন ও বিভ্রান্তি (মুসতাদরাকে হাকিম ও জামে তিরমিযী):**\n  - ইমাম তাবারী ও ইবনে কাসীর হযরত আয়েশা ও ইবনে আব্বাস (রা.) থেকে বর্ণনা করেন: মক্কার মুশরিকরা প্রায়শই রাসুলুল্লাহ ﷺ-এর কাছে এসে বাঁকা সুরে জিজ্ঞেস করত: \"হে মুহাম্মদ! আপনি যে কিয়ামতের ভয় দেখান, তা কবে আসবে? তার নির্দিষ্ট দিনক্ষণটি আমাদের বলুন।\" রাসুলুল্লাহ ﷺ তাদের প্রতি দয়াবশত ভাবতেন যে যদি দিনটি জানা যেত তবে হয়তো তারা দ্রুত ঈমান আনত। তখন আল্লাহ তা‘আলা অবতীর্ণ করেন:\n  ﴿يَسْأَلُونَكَ عَنِ السَّاعَةِ أَيَّانَ مُرْسَاهَا ۝ فِيمَ أَنْتَ مِنْ ذِكْرَاهَا ۝ إِلَىٰ رَبِّكَ مُنْتَهَاهَا﴾\n  *অনুবাদ:* \"তারা আপনাকে কিয়ামত সম্পর্কে জিজ্ঞেস করে—কখন তা সংঘটিত হবে? এর সঠিক দিনক্ষণ বলার সাথে আপনার কী সম্পর্ক? এর চূড়ান্ত জ্ঞান তো কেবল আপনার রবের অধিকারেই সংরক্ষিত!\"\n  [তাফসীরে ইবনে কাসীর: ৮/৩২০; তাফসীরে তাবারী: ২৪/২০৮, সনদ সহীহ]।\n- **সহীহ বুখারীর হাদীস (নবীজীর শাহাদাত ও মধ্যমা আঙুল):**\n  - সহীহ বুখারীতে (হাদীস নং ৪৯৩৬) সাহাল ইবনে সা‘দ (রা.) থেকে বর্ণিত: রাসুলুল্লাহ ﷺ নিজের শাহাদাত ও মধ্যমা আঙুল দুটি পাশাপাশি প্রদর্শন করে ইরশাদ করেছেন: «بُعِثْتُ أَنَا وَالسَّاعَةُ كَهَاتَيْنِ» \"আমি এবং কিয়ামত এই দুই আঙুলের মতো পাশাপাশি প্রেরিত হয়েছি।\" অর্থাৎ কিয়ামত অত্যন্ত আসন্ন।"
+      "content": "### আয়াত ২৭–৪৬:\n- **কিয়ামতের সময় নিয়ে কাফিরদের প্রশ্ন ও বিভ্রান্তি (মুসতাদরাকে হাকিম ও জামে তিরমিযী):**\n  - ইমাম তাবারী ও ইবনে কাসীর হযরত আয়েশা ও ইবনে আব্বাস (রা.) থেকে বর্ণনা করেন: মক্কার মুশরিকরা প্রায়শই রাসুলুল্লাহ ﷺ-এর কাছে এসে বাঁকা সুরে জিজ্ঞেস করত: \"হে মুহাম্মদ! আপনি যে কিয়ামতের ভয় দেখান, তা কবে আসবে? তার নির্দিষ্ট দিনক্ষণটি আমাদের বলুন।\" রাসুলুল্লাহ ﷺ তাদের প্রতি দয়াবশত ভাবতেন যে যদি দিনটি জানা যেত তবে হয়তো তারা দ্রুত ঈমান আনত। তখন আল্লাহ তা‘আলা অবতীর্ণ করেন:\n  ﴿يَسْأَلُونَكَ عَنِ السَّاعَةِ أَيَّانَ مُرْسَاهَا ۝ فِيمَ أَنْتَ مِنْ ذِكْرَاهَا ۝ إِلَىٰ رَبِّكَ مُنْتَهَاهَا﴾\n  *অনুবাদ:* \"তারা আপনাকে কিয়ামত সম্পর্কে জিজ্ঞেস করে—কখন তা সংঘটিত হবে? এর সঠিক দিনক্ষণ বলার সাথে আপনার কী সম্পর্ক? এর চূড়ান্ত জ্ঞান তো কেবল আপনার রবের অধিকারেই সংরক্ষিত!\"\n  [তাফসীরে ইবনে কাসীর: ৮/৩২০; তাফসীরে তাবারী: ২৪/২০৮, সনদ সহীহ]।\n- **সহীহ বুখারীর হাদীস (নবীজীর শাহাদাত ও মধ্যমা আঙুল):**\n  - সহীহ বুখারীতে (হাদীস নং ৪৯৩৬) সাহাল ইবনে সা‘দ (রা.) থেকে বর্ণিত: রাসুলুল্লাহ ﷺ নিজের শাহাদাত ও মধ্যমা আঙুল দুটি পাশাপাশি প্রদর্শন করে ইরশাদ করেছেন: «بُعِثْتُ أَنَا وَالسَّاعَةُ كَهَاتَيْنِ»[src:t8473-p3813] \"আমি এবং কিয়ামত এই দুই আঙুলের মতো পাশাপাশি প্রেরিত হয়েছি।\" অর্থাৎ কিয়ামত অত্যন্ত আসন্ন।"
     },
     "ikhtilaf": {
       "sec_id": 7,

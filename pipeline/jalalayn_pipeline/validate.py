@@ -151,6 +151,8 @@ def check_numbers(text: str, v: VCtx) -> list:
 def check_quran_refs(text: str, v: VCtx) -> list:
     errs = []
     t = to_en(text)
+    # [src:...] ট্যাগের অয়াত-কী (যেমন tm-katheer-26:5) কুরআন-রেফ নয় — বাদ দিন
+    t = re.sub(r"\[src:[^\]]*\]", " ", t)
     for m in re.finditer(r"﴿([^﴾]+)﴾[^\n]{0,60}?(\d+)\s*:\s*(\d+)", t):
         s, a = int(m.group(2)), int(m.group(3))
         if not v.quran.has(s, a):

@@ -2,7 +2,7 @@
   "surah_id": 53,
   "ruku_id": 1,
   "ruku_bn": "১",
-  "status": "digital_verified_prose",
+  "status": "digital_verified",
   "ayah_start": 1,
   "ayah_end": 32,
   "ayah_range_str": "1–32",
@@ -68,8 +68,48 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে ওহীর নিষ্কলঙ্ক সত্যতা, মি'রাজের প্রত্যক্ষ চাক্ষুষ দর্শন এবং তাওহীদের সার্বজনীন শিক্ষা প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 526,
+        "word_count": 3,
+        "letter_count": 12,
+        "verse_key": "53-1",
+        "text_raw": "وَالنَّجْمِ إِذَا هَوَى"
+      },
+      "bahouth_words": {
+        "verse_key": "53-1",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 67840,
+            "word_order_in_verse": 1,
+            "word_raw": "وَالنَّجْمِ",
+            "plain_text_raw": "وَٱلنَّجْمِ",
+            "root_token_raw": "/نجم/",
+            "norm": "والنجم",
+            "match": "text",
+            "site_meaning_bn": "শপথ নক্ষত্রের",
+            "site_arabic": "وَالنَّجْمِ"
+          },
+          {
+            "word_id": 67841,
+            "word_order_in_verse": 2,
+            "word_raw": "إِذَا",
+            "plain_text_raw": "إِذَا",
+            "root_token_raw": "/إذا/",
+            "norm": "اذا",
+            "match": "none"
+          },
+          {
+            "word_id": 67842,
+            "word_order_in_verse": 3,
+            "word_raw": "هَوَى",
+            "plain_text_raw": "هَوَىٰ",
+            "root_token_raw": "/هوي/",
+            "norm": "هوي",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -85,6 +125,44 @@
         "current_ayah_focus": "অস্তগামী নক্ষত্রের শপথের মাধ্যমে ওহীর অবতীর্ণকরণ ও নিষ্কলঙ্ক সত্যতা প্রতিষ্ঠা।",
         "next_ayah_link": "নক্ষত্রের শপথের পর রাসূলের মানসিক ভারসাম্য ও সত্যবাদিতা ঘোষণা।",
         "source": "আত-তাহরীর ওয়াত-তানবীর ও তাফসীর তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 67840,
+          "word_order_in_verse": 1,
+          "word_raw": "وَالنَّجْمِ",
+          "plain_text_raw": "وَٱلنَّجْمِ",
+          "root_token_raw": "/نجم/",
+          "norm": "والنجم",
+          "match": "text",
+          "site_meaning_bn": "শপথ নক্ষত্রের",
+          "site_arabic": "وَالنَّجْمِ"
+        },
+        {
+          "word_id": 67841,
+          "word_order_in_verse": 2,
+          "word_raw": "إِذَا",
+          "plain_text_raw": "إِذَا",
+          "root_token_raw": "/إذا/",
+          "norm": "اذا",
+          "match": "none"
+        },
+        {
+          "word_id": 67842,
+          "word_order_in_verse": 3,
+          "word_raw": "هَوَى",
+          "plain_text_raw": "هَوَىٰ",
+          "root_token_raw": "/هوي/",
+          "norm": "هوي",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 0,
+        "none": 2,
+        "site_total": 2,
+        "bahouth_total": 3
       }
     },
     {
@@ -164,8 +242,66 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে ওহীর নিষ্কলঙ্ক সত্যতা, মি'রাজের প্রত্যক্ষ চাক্ষুষ দর্শন এবং তাওহীদের সার্বজনীন শিক্ষা প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 526,
+        "word_count": 5,
+        "letter_count": 16,
+        "verse_key": "53-2",
+        "text_raw": "مَا ضَلَّ صَاحِبُكُمْ وَمَا غَوَى"
+      },
+      "bahouth_words": {
+        "verse_key": "53-2",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 67843,
+            "word_order_in_verse": 1,
+            "word_raw": "مَا",
+            "plain_text_raw": "مَا",
+            "root_token_raw": "/ما/",
+            "norm": "ما",
+            "match": "none"
+          },
+          {
+            "word_id": 67844,
+            "word_order_in_verse": 2,
+            "word_raw": "ضَلَّ",
+            "plain_text_raw": "ضَلَّ",
+            "root_token_raw": "/ضلل/",
+            "norm": "ضل",
+            "match": "none"
+          },
+          {
+            "word_id": 67845,
+            "word_order_in_verse": 3,
+            "word_raw": "صَاحِبُكُمْ",
+            "plain_text_raw": "صَاحِبُكُمْ",
+            "root_token_raw": "/صحب/",
+            "norm": "صاحبكم",
+            "match": "text",
+            "site_meaning_bn": "তোমাদের সঙ্গী",
+            "site_arabic": "صَاحِبُكُمْ"
+          },
+          {
+            "word_id": 67846,
+            "word_order_in_verse": 4,
+            "word_raw": "وَمَا",
+            "plain_text_raw": "وَمَا",
+            "root_token_raw": "/ما/",
+            "norm": "وما",
+            "match": "none"
+          },
+          {
+            "word_id": 67847,
+            "word_order_in_verse": 5,
+            "word_raw": "غَوَى",
+            "plain_text_raw": "غَوَىٰ",
+            "root_token_raw": "/غوي/",
+            "norm": "غوي",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -188,6 +324,62 @@
         "current_ayah_focus": "তোমাদের সঙ্গী পথভ্রষ্টও হননি এবং লক্ষ্যচ্যুতও হননি।",
         "next_ayah_link": "তাঁর পথভ্রষ্ট না হওয়ার দলীল: তিনি ওহী ছাড়া কথা বলেন না।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 67843,
+          "word_order_in_verse": 1,
+          "word_raw": "مَا",
+          "plain_text_raw": "مَا",
+          "root_token_raw": "/ما/",
+          "norm": "ما",
+          "match": "none"
+        },
+        {
+          "word_id": 67844,
+          "word_order_in_verse": 2,
+          "word_raw": "ضَلَّ",
+          "plain_text_raw": "ضَلَّ",
+          "root_token_raw": "/ضلل/",
+          "norm": "ضل",
+          "match": "none"
+        },
+        {
+          "word_id": 67845,
+          "word_order_in_verse": 3,
+          "word_raw": "صَاحِبُكُمْ",
+          "plain_text_raw": "صَاحِبُكُمْ",
+          "root_token_raw": "/صحب/",
+          "norm": "صاحبكم",
+          "match": "text",
+          "site_meaning_bn": "তোমাদের সঙ্গী",
+          "site_arabic": "صَاحِبُكُمْ"
+        },
+        {
+          "word_id": 67846,
+          "word_order_in_verse": 4,
+          "word_raw": "وَمَا",
+          "plain_text_raw": "وَمَا",
+          "root_token_raw": "/ما/",
+          "norm": "وما",
+          "match": "none"
+        },
+        {
+          "word_id": 67847,
+          "word_order_in_verse": 5,
+          "word_raw": "غَوَى",
+          "plain_text_raw": "غَوَىٰ",
+          "root_token_raw": "/غوي/",
+          "norm": "غوي",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 0,
+        "none": 4,
+        "site_total": 3,
+        "bahouth_total": 5
       }
     },
     {
@@ -234,8 +426,55 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৩:\n**হাদীস তাখরীজ:** সুনানে আবু দাউদ (৩৬৪৬): আবদুল্লাহ ইবনে আমর (রা.) বলেন, আমি রাসূলুল্লাহ ﷺ-এর মুখ থেকে যা শুনতাম তা লিখে রাখতাম। কুরাইশরা বাধা দিলে নবীজি ﷺ নিজ ঠোঁটের দিকে ইঙ্গিত করে বললেন: 'তুমি লেখো! যাঁর হাতে আমার প্রাণ, তাঁর কসম—এ মুখ থেকে সত্য ছাড়া আর কিছুই বের হয় না।'",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 526,
+        "word_count": 4,
+        "letter_count": 14,
+        "verse_key": "53-3",
+        "text_raw": "وَمَا يَنْطِقُ عَنْ الْهَوَى"
+      },
+      "bahouth_words": {
+        "verse_key": "53-3",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 67848,
+            "word_order_in_verse": 1,
+            "word_raw": "وَمَا",
+            "plain_text_raw": "وَمَا",
+            "root_token_raw": "/ما/",
+            "norm": "وما",
+            "match": "none"
+          },
+          {
+            "word_id": 67849,
+            "word_order_in_verse": 2,
+            "word_raw": "يَنْطِقُ",
+            "plain_text_raw": "يَنطِقُ",
+            "root_token_raw": "/نطق/",
+            "norm": "ينطق",
+            "match": "none"
+          },
+          {
+            "word_id": 67850,
+            "word_order_in_verse": 3,
+            "word_raw": "عَنِ",
+            "plain_text_raw": "عَنِ",
+            "root_token_raw": "/عن/",
+            "norm": "عن",
+            "match": "none"
+          },
+          {
+            "word_id": 67851,
+            "word_order_in_verse": 4,
+            "word_raw": "الْهَوَى",
+            "plain_text_raw": "ٱلْهَوَىٰٓ",
+            "root_token_raw": "/هوي/",
+            "norm": "الهويٓ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -277,6 +516,51 @@
         "current_ayah_focus": "তিনি নিজ খেয়ালখুশি বা প্রবৃত্তি থেকে কোনো কথা বলেন না।",
         "next_ayah_link": "তাঁর প্রতিটি কথা যে আল্লাহর পক্ষ থেকে অবতীর্ণ ওহী তা প্রমাণ করা।",
         "source": "তাফসীর কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 67848,
+          "word_order_in_verse": 1,
+          "word_raw": "وَمَا",
+          "plain_text_raw": "وَمَا",
+          "root_token_raw": "/ما/",
+          "norm": "وما",
+          "match": "none"
+        },
+        {
+          "word_id": 67849,
+          "word_order_in_verse": 2,
+          "word_raw": "يَنْطِقُ",
+          "plain_text_raw": "يَنطِقُ",
+          "root_token_raw": "/نطق/",
+          "norm": "ينطق",
+          "match": "none"
+        },
+        {
+          "word_id": 67850,
+          "word_order_in_verse": 3,
+          "word_raw": "عَنِ",
+          "plain_text_raw": "عَنِ",
+          "root_token_raw": "/عن/",
+          "norm": "عن",
+          "match": "none"
+        },
+        {
+          "word_id": 67851,
+          "word_order_in_verse": 4,
+          "word_raw": "الْهَوَى",
+          "plain_text_raw": "ٱلْهَوَىٰٓ",
+          "root_token_raw": "/هوي/",
+          "norm": "الهويٓ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 2,
+        "bahouth_total": 4
       }
     },
     {
@@ -347,8 +631,66 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৪:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে ওহীর নিষ্কলঙ্ক সত্যতা, মি'রাজের প্রত্যক্ষ চাক্ষুষ দর্শন এবং তাওহীদের সার্বজনীন শিক্ষা প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 526,
+        "word_count": 5,
+        "letter_count": 14,
+        "verse_key": "53-4",
+        "text_raw": "إِنْ هُوَ إِلَّا وَحْيٌ يُوحَى"
+      },
+      "bahouth_words": {
+        "verse_key": "53-4",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 67852,
+            "word_order_in_verse": 1,
+            "word_raw": "إِنْ",
+            "plain_text_raw": "إِنْ",
+            "root_token_raw": "/إن/",
+            "norm": "ان",
+            "match": "none"
+          },
+          {
+            "word_id": 67853,
+            "word_order_in_verse": 2,
+            "word_raw": "هُوَ",
+            "plain_text_raw": "هُوَ",
+            "root_token_raw": "/هو/",
+            "norm": "هو",
+            "match": "none"
+          },
+          {
+            "word_id": 67854,
+            "word_order_in_verse": 3,
+            "word_raw": "إِلَّا",
+            "plain_text_raw": "إِلَّا",
+            "root_token_raw": "/إلا/",
+            "norm": "الا",
+            "match": "none"
+          },
+          {
+            "word_id": 67855,
+            "word_order_in_verse": 4,
+            "word_raw": "وَحْيٌ",
+            "plain_text_raw": "وَحْيࣱ",
+            "root_token_raw": "/وحي/",
+            "norm": "وحيࣱ",
+            "match": "none"
+          },
+          {
+            "word_id": 67856,
+            "word_order_in_verse": 5,
+            "word_raw": "يُوحَى",
+            "plain_text_raw": "يُوحَىٰ",
+            "root_token_raw": "/وحي/",
+            "norm": "يوحي",
+            "match": "text",
+            "site_meaning_bn": "যা প্রত্যাদেশ করা হয়।",
+            "site_arabic": "يُوحَى"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -378,6 +720,62 @@
         "current_ayah_focus": "কুরআন এক অবতীর্ণ ওহী ছাড়া আর কিছুই নয়।",
         "next_ayah_link": "এই ওহী যিনি নিয়ে এসেছেন সেই মহান দূতের শক্তির পরিচয়।",
         "source": "তাফসীর তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 67852,
+          "word_order_in_verse": 1,
+          "word_raw": "إِنْ",
+          "plain_text_raw": "إِنْ",
+          "root_token_raw": "/إن/",
+          "norm": "ان",
+          "match": "none"
+        },
+        {
+          "word_id": 67853,
+          "word_order_in_verse": 2,
+          "word_raw": "هُوَ",
+          "plain_text_raw": "هُوَ",
+          "root_token_raw": "/هو/",
+          "norm": "هو",
+          "match": "none"
+        },
+        {
+          "word_id": 67854,
+          "word_order_in_verse": 3,
+          "word_raw": "إِلَّا",
+          "plain_text_raw": "إِلَّا",
+          "root_token_raw": "/إلا/",
+          "norm": "الا",
+          "match": "none"
+        },
+        {
+          "word_id": 67855,
+          "word_order_in_verse": 4,
+          "word_raw": "وَحْيٌ",
+          "plain_text_raw": "وَحْيࣱ",
+          "root_token_raw": "/وحي/",
+          "norm": "وحيࣱ",
+          "match": "none"
+        },
+        {
+          "word_id": 67856,
+          "word_order_in_verse": 5,
+          "word_raw": "يُوحَى",
+          "plain_text_raw": "يُوحَىٰ",
+          "root_token_raw": "/وحي/",
+          "norm": "يوحي",
+          "match": "text",
+          "site_meaning_bn": "যা প্রত্যাদেশ করা হয়।",
+          "site_arabic": "يُوحَى"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 0,
+        "none": 4,
+        "site_total": 3,
+        "bahouth_total": 5
       }
     },
     {
@@ -424,8 +822,46 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৫:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে ওহীর নিষ্কলঙ্ক সত্যতা, মি'রাজের প্রত্যক্ষ চাক্ষুষ দর্শন এবং তাওহীদের সার্বজনীন শিক্ষা প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 526,
+        "word_count": 3,
+        "letter_count": 13,
+        "verse_key": "53-5",
+        "text_raw": "عَلَّمَهُ شَدِيدُ الْقُوَى"
+      },
+      "bahouth_words": {
+        "verse_key": "53-5",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 67857,
+            "word_order_in_verse": 1,
+            "word_raw": "عَلَّمَهُ",
+            "plain_text_raw": "عَلَّمَهُۥ",
+            "root_token_raw": "/علم/",
+            "norm": "علمهۥ",
+            "match": "none"
+          },
+          {
+            "word_id": 67858,
+            "word_order_in_verse": 2,
+            "word_raw": "شَدِيدُ",
+            "plain_text_raw": "شَدِيدُ",
+            "root_token_raw": "/شدد/",
+            "norm": "شديد",
+            "match": "none"
+          },
+          {
+            "word_id": 67859,
+            "word_order_in_verse": 3,
+            "word_raw": "الْقُوَى",
+            "plain_text_raw": "ٱلْقُوَىٰ",
+            "root_token_raw": "/قوو/",
+            "norm": "القوي",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -441,6 +877,42 @@
         "current_ayah_focus": "তাঁকে শিক্ষা দিয়েছেন এক মহাশক্তিধর ও বীর্যবান ফেরেশতা।",
         "next_ayah_link": "তাঁর আকৃতি ও দিগন্তে প্রকাশমান রূপের বিবরণ।",
         "source": "তাফসীর ইবনে আশূর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 67857,
+          "word_order_in_verse": 1,
+          "word_raw": "عَلَّمَهُ",
+          "plain_text_raw": "عَلَّمَهُۥ",
+          "root_token_raw": "/علم/",
+          "norm": "علمهۥ",
+          "match": "none"
+        },
+        {
+          "word_id": 67858,
+          "word_order_in_verse": 2,
+          "word_raw": "شَدِيدُ",
+          "plain_text_raw": "شَدِيدُ",
+          "root_token_raw": "/شدد/",
+          "norm": "شديد",
+          "match": "none"
+        },
+        {
+          "word_id": 67859,
+          "word_order_in_verse": 3,
+          "word_raw": "الْقُوَى",
+          "plain_text_raw": "ٱلْقُوَىٰ",
+          "root_token_raw": "/قوو/",
+          "norm": "القوي",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 3,
+        "site_total": 2,
+        "bahouth_total": 3
       }
     },
     {
@@ -505,8 +977,48 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৬:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে ওহীর নিষ্কলঙ্ক সত্যতা, মি'রাজের প্রত্যক্ষ চাক্ষুষ দর্শন এবং তাওহীদের সার্বজনীন শিক্ষা প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 526,
+        "word_count": 3,
+        "letter_count": 11,
+        "verse_key": "53-6",
+        "text_raw": "ذُو مِرَّةٍ فَاسْتَوَى"
+      },
+      "bahouth_words": {
+        "verse_key": "53-6",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 67860,
+            "word_order_in_verse": 1,
+            "word_raw": "ذُو",
+            "plain_text_raw": "ذُو",
+            "root_token_raw": "/ذو/",
+            "norm": "ذو",
+            "match": "none"
+          },
+          {
+            "word_id": 67861,
+            "word_order_in_verse": 2,
+            "word_raw": "مِرَّةٍ",
+            "plain_text_raw": "مِرَّةࣲ",
+            "root_token_raw": "/مرر/",
+            "norm": "مرهࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 67862,
+            "word_order_in_verse": 3,
+            "word_raw": "فَاسْتَوَى",
+            "plain_text_raw": "فَٱسْتَوَىٰ",
+            "root_token_raw": "/سوي/",
+            "norm": "فاستوي",
+            "match": "text",
+            "site_meaning_bn": "অতঃপর তিনি স্থির হলেন।",
+            "site_arabic": "فَاسْتَوَى"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -529,6 +1041,44 @@
         "current_ayah_focus": "পরম রূপ-সৌন্দর্য ও বলবীর্যের অধিকারী জিবরীল স্বরূপে স্থির হলেন।",
         "next_ayah_link": "তিনি ঊর্ধ্ব দিগন্ত থেকে কীভাবে নিকটবর্তী হলেন তার দৃশ্য।",
         "source": "তাফসীর তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 67860,
+          "word_order_in_verse": 1,
+          "word_raw": "ذُو",
+          "plain_text_raw": "ذُو",
+          "root_token_raw": "/ذو/",
+          "norm": "ذو",
+          "match": "none"
+        },
+        {
+          "word_id": 67861,
+          "word_order_in_verse": 2,
+          "word_raw": "مِرَّةٍ",
+          "plain_text_raw": "مِرَّةࣲ",
+          "root_token_raw": "/مرر/",
+          "norm": "مرهࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 67862,
+          "word_order_in_verse": 3,
+          "word_raw": "فَاسْتَوَى",
+          "plain_text_raw": "فَٱسْتَوَىٰ",
+          "root_token_raw": "/سوي/",
+          "norm": "فاستوي",
+          "match": "text",
+          "site_meaning_bn": "অতঃপর তিনি স্থির হলেন।",
+          "site_arabic": "فَاسْتَوَى"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 0,
+        "none": 2,
+        "site_total": 2,
+        "bahouth_total": 3
       }
     },
     {
@@ -635,8 +1185,48 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৭:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে ওহীর নিষ্কলঙ্ক সত্যতা, মি'রাজের প্রত্যক্ষ চাক্ষুষ দর্শন এবং তাওহীদের সার্বজনীন শিক্ষা প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 526,
+        "word_count": 3,
+        "letter_count": 15,
+        "verse_key": "53-7",
+        "text_raw": "وَهُوَ بِالْأُفُقِ الْأَعْلَى"
+      },
+      "bahouth_words": {
+        "verse_key": "53-7",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 67863,
+            "word_order_in_verse": 1,
+            "word_raw": "وَهُوَ",
+            "plain_text_raw": "وَهُوَ",
+            "root_token_raw": "/هو/",
+            "norm": "وهو",
+            "match": "text",
+            "site_meaning_bn": "এমতাবস্থায় যে তিনি ছিলেন",
+            "site_arabic": "وَهُوَ"
+          },
+          {
+            "word_id": 67864,
+            "word_order_in_verse": 2,
+            "word_raw": "بِالْأُفُقِ",
+            "plain_text_raw": "بِٱلْأُفُقِ",
+            "root_token_raw": "/أفق/",
+            "norm": "بالافق",
+            "match": "none"
+          },
+          {
+            "word_id": 67865,
+            "word_order_in_verse": 3,
+            "word_raw": "الْأَعْلَى",
+            "plain_text_raw": "ٱلْأَعْلَىٰ",
+            "root_token_raw": "/علو/",
+            "norm": "الاعلي",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -666,6 +1256,44 @@
         "current_ayah_focus": "তিনি ছিলেন সুদূর ঊর্ধ্ব দিগন্তে যা পূর্ব-পশ্চিম বিস্তার করে রেখেছিল।",
         "next_ayah_link": "দিগন্ত থেকে রাসূলের কাছে তাঁর অবতরণের দৃশ্য।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 67863,
+          "word_order_in_verse": 1,
+          "word_raw": "وَهُوَ",
+          "plain_text_raw": "وَهُوَ",
+          "root_token_raw": "/هو/",
+          "norm": "وهو",
+          "match": "text",
+          "site_meaning_bn": "এমতাবস্থায় যে তিনি ছিলেন",
+          "site_arabic": "وَهُوَ"
+        },
+        {
+          "word_id": 67864,
+          "word_order_in_verse": 2,
+          "word_raw": "بِالْأُفُقِ",
+          "plain_text_raw": "بِٱلْأُفُقِ",
+          "root_token_raw": "/أفق/",
+          "norm": "بالافق",
+          "match": "none"
+        },
+        {
+          "word_id": 67865,
+          "word_order_in_verse": 3,
+          "word_raw": "الْأَعْلَى",
+          "plain_text_raw": "ٱلْأَعْلَىٰ",
+          "root_token_raw": "/علو/",
+          "norm": "الاعلي",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 0,
+        "none": 2,
+        "site_total": 2,
+        "bahouth_total": 3
       }
     },
     {
@@ -712,8 +1340,48 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৮:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে ওহীর নিষ্কলঙ্ক সত্যতা, মি'রাজের প্রত্যক্ষ চাক্ষুষ দর্শন এবং তাওহীদের সার্বজনীন শিক্ষা প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 526,
+        "word_count": 3,
+        "letter_count": 10,
+        "verse_key": "53-8",
+        "text_raw": "ثُمَّ دَنَا فَتَدَلَّى"
+      },
+      "bahouth_words": {
+        "verse_key": "53-8",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 67866,
+            "word_order_in_verse": 1,
+            "word_raw": "ثُمَّ",
+            "plain_text_raw": "ثُمَّ",
+            "root_token_raw": "/ثم/",
+            "norm": "ثم",
+            "match": "none"
+          },
+          {
+            "word_id": 67867,
+            "word_order_in_verse": 2,
+            "word_raw": "دَنَا",
+            "plain_text_raw": "دَنَا",
+            "root_token_raw": "/دنو/",
+            "norm": "دنا",
+            "match": "none"
+          },
+          {
+            "word_id": 67868,
+            "word_order_in_verse": 3,
+            "word_raw": "فَتَدَلَّى",
+            "plain_text_raw": "فَتَدَلَّىٰ",
+            "root_token_raw": "/دلو/",
+            "norm": "فتدلي",
+            "match": "text",
+            "site_meaning_bn": "এবং আরও নিকটবর্তী হলেন।",
+            "site_arabic": "فَتَدَلَّى"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -729,6 +1397,44 @@
         "current_ayah_focus": "অতঃপর তিনি কাছে আসলেন এবং আরও নিকটবর্তী হলেন।",
         "next_ayah_link": "তাঁদের মধ্যকার নিকটবর্তী দূরত্বের উপমা।",
         "source": "তাফসীর কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 67866,
+          "word_order_in_verse": 1,
+          "word_raw": "ثُمَّ",
+          "plain_text_raw": "ثُمَّ",
+          "root_token_raw": "/ثم/",
+          "norm": "ثم",
+          "match": "none"
+        },
+        {
+          "word_id": 67867,
+          "word_order_in_verse": 2,
+          "word_raw": "دَنَا",
+          "plain_text_raw": "دَنَا",
+          "root_token_raw": "/دنو/",
+          "norm": "دنا",
+          "match": "none"
+        },
+        {
+          "word_id": 67868,
+          "word_order_in_verse": 3,
+          "word_raw": "فَتَدَلَّى",
+          "plain_text_raw": "فَتَدَلَّىٰ",
+          "root_token_raw": "/دلو/",
+          "norm": "فتدلي",
+          "match": "text",
+          "site_meaning_bn": "এবং আরও নিকটবর্তী হলেন।",
+          "site_arabic": "فَتَدَلَّى"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 0,
+        "none": 2,
+        "site_total": 2,
+        "bahouth_total": 3
       }
     },
     {
@@ -799,8 +1505,66 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৯:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে ওহীর নিষ্কলঙ্ক সত্যতা, মি'রাজের প্রত্যক্ষ চাক্ষুষ দর্শন এবং তাওহীদের সার্বজনীন শিক্ষা প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 526,
+        "word_count": 5,
+        "letter_count": 18,
+        "verse_key": "53-9",
+        "text_raw": "فَكَانَ قَابَ قَوْسَيْنِ أَوْ أَدْنَى"
+      },
+      "bahouth_words": {
+        "verse_key": "53-9",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 67869,
+            "word_order_in_verse": 1,
+            "word_raw": "فَكَانَ",
+            "plain_text_raw": "فَكَانَ",
+            "root_token_raw": "/كون/",
+            "norm": "فكان",
+            "match": "text",
+            "site_meaning_bn": "ফলে হলো",
+            "site_arabic": "فَكَانَ"
+          },
+          {
+            "word_id": 67870,
+            "word_order_in_verse": 2,
+            "word_raw": "قَابَ",
+            "plain_text_raw": "قَابَ",
+            "root_token_raw": "/قوب/",
+            "norm": "قاب",
+            "match": "none"
+          },
+          {
+            "word_id": 67871,
+            "word_order_in_verse": 3,
+            "word_raw": "قَوْسَيْنِ",
+            "plain_text_raw": "قَوْسَيْنِ",
+            "root_token_raw": "/قوس/",
+            "norm": "قوسين",
+            "match": "none"
+          },
+          {
+            "word_id": 67872,
+            "word_order_in_verse": 4,
+            "word_raw": "أَوْ",
+            "plain_text_raw": "أَوْ",
+            "root_token_raw": "/أو/",
+            "norm": "او",
+            "match": "none"
+          },
+          {
+            "word_id": 67873,
+            "word_order_in_verse": 5,
+            "word_raw": "أَدْنَى",
+            "plain_text_raw": "أَدْنَىٰ",
+            "root_token_raw": "/دنو/",
+            "norm": "ادني",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -823,6 +1587,62 @@
         "current_ayah_focus": "উভয়ের নৈকট্য ছিল দুই ধনুকের প্রান্তসম অথবা তারও কম।",
         "next_ayah_link": "এই চরম নৈকট্যে আল্লাহর ওহী প্রেরণের পরম মুহূর্ত।",
         "source": "তাফসীর তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 67869,
+          "word_order_in_verse": 1,
+          "word_raw": "فَكَانَ",
+          "plain_text_raw": "فَكَانَ",
+          "root_token_raw": "/كون/",
+          "norm": "فكان",
+          "match": "text",
+          "site_meaning_bn": "ফলে হলো",
+          "site_arabic": "فَكَانَ"
+        },
+        {
+          "word_id": 67870,
+          "word_order_in_verse": 2,
+          "word_raw": "قَابَ",
+          "plain_text_raw": "قَابَ",
+          "root_token_raw": "/قوب/",
+          "norm": "قاب",
+          "match": "none"
+        },
+        {
+          "word_id": 67871,
+          "word_order_in_verse": 3,
+          "word_raw": "قَوْسَيْنِ",
+          "plain_text_raw": "قَوْسَيْنِ",
+          "root_token_raw": "/قوس/",
+          "norm": "قوسين",
+          "match": "none"
+        },
+        {
+          "word_id": 67872,
+          "word_order_in_verse": 4,
+          "word_raw": "أَوْ",
+          "plain_text_raw": "أَوْ",
+          "root_token_raw": "/أو/",
+          "norm": "او",
+          "match": "none"
+        },
+        {
+          "word_id": 67873,
+          "word_order_in_verse": 5,
+          "word_raw": "أَدْنَى",
+          "plain_text_raw": "أَدْنَىٰ",
+          "root_token_raw": "/دنو/",
+          "norm": "ادني",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 0,
+        "none": 4,
+        "site_total": 3,
+        "bahouth_total": 5
       }
     },
     {
@@ -893,8 +1713,64 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১০:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে ওহীর নিষ্কলঙ্ক সত্যতা, মি'রাজের প্রত্যক্ষ চাক্ষুষ দর্শন এবং তাওহীদের সার্বজনীন শিক্ষা প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 526,
+        "word_count": 5,
+        "letter_count": 18,
+        "verse_key": "53-10",
+        "text_raw": "فَأَوْحَى إِلَى عَبْدِهِ مَا أَوْحَى"
+      },
+      "bahouth_words": {
+        "verse_key": "53-10",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 67874,
+            "word_order_in_verse": 1,
+            "word_raw": "فَأَوْحَى",
+            "plain_text_raw": "فَأَوْحَىٰٓ",
+            "root_token_raw": "/وحي/",
+            "norm": "فاوحيٓ",
+            "match": "none"
+          },
+          {
+            "word_id": 67875,
+            "word_order_in_verse": 2,
+            "word_raw": "إِلَى",
+            "plain_text_raw": "إِلَىٰ",
+            "root_token_raw": "/إلى/",
+            "norm": "الي",
+            "match": "none"
+          },
+          {
+            "word_id": 67876,
+            "word_order_in_verse": 3,
+            "word_raw": "عَبْدِهِ",
+            "plain_text_raw": "عَبْدِهِۦ",
+            "root_token_raw": "/عبد/",
+            "norm": "عبدهۦ",
+            "match": "none"
+          },
+          {
+            "word_id": 67877,
+            "word_order_in_verse": 4,
+            "word_raw": "مَا",
+            "plain_text_raw": "مَآ",
+            "root_token_raw": "/ما/",
+            "norm": "مآ",
+            "match": "none"
+          },
+          {
+            "word_id": 67878,
+            "word_order_in_verse": 5,
+            "word_raw": "أَوْحَى",
+            "plain_text_raw": "أَوْحَىٰ",
+            "root_token_raw": "/وحي/",
+            "norm": "اوحي",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -917,6 +1793,60 @@
         "current_ayah_focus": "আল্লাহ তাঁর বান্দার প্রতি ওহী করলেন যা ওহী করার ছিল।",
         "next_ayah_link": "রাসূলের হৃদয় এই চাক্ষুষ দৃশ্যকে যথাযথভাবে ধারণ করার স্বীকৃতি।",
         "source": "তাফসীর ইবনে আশূর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 67874,
+          "word_order_in_verse": 1,
+          "word_raw": "فَأَوْحَى",
+          "plain_text_raw": "فَأَوْحَىٰٓ",
+          "root_token_raw": "/وحي/",
+          "norm": "فاوحيٓ",
+          "match": "none"
+        },
+        {
+          "word_id": 67875,
+          "word_order_in_verse": 2,
+          "word_raw": "إِلَى",
+          "plain_text_raw": "إِلَىٰ",
+          "root_token_raw": "/إلى/",
+          "norm": "الي",
+          "match": "none"
+        },
+        {
+          "word_id": 67876,
+          "word_order_in_verse": 3,
+          "word_raw": "عَبْدِهِ",
+          "plain_text_raw": "عَبْدِهِۦ",
+          "root_token_raw": "/عبد/",
+          "norm": "عبدهۦ",
+          "match": "none"
+        },
+        {
+          "word_id": 67877,
+          "word_order_in_verse": 4,
+          "word_raw": "مَا",
+          "plain_text_raw": "مَآ",
+          "root_token_raw": "/ما/",
+          "norm": "مآ",
+          "match": "none"
+        },
+        {
+          "word_id": 67878,
+          "word_order_in_verse": 5,
+          "word_raw": "أَوْحَى",
+          "plain_text_raw": "أَوْحَىٰ",
+          "root_token_raw": "/وحي/",
+          "norm": "اوحي",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 5,
+        "site_total": 3,
+        "bahouth_total": 5
       }
     },
     {
@@ -1005,8 +1935,66 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১১:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে ওহীর নিষ্কলঙ্ক সত্যতা, মি'রাজের প্রত্যক্ষ চাক্ষুষ দর্শন এবং তাওহীদের সার্বজনীন শিক্ষা প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 526,
+        "word_count": 5,
+        "letter_count": 16,
+        "verse_key": "53-11",
+        "text_raw": "مَا كَذَبَ الْفُؤَادُ مَا رَأَى"
+      },
+      "bahouth_words": {
+        "verse_key": "53-11",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 67879,
+            "word_order_in_verse": 1,
+            "word_raw": "مَا",
+            "plain_text_raw": "مَا",
+            "root_token_raw": "/ما/",
+            "norm": "ما",
+            "match": "none"
+          },
+          {
+            "word_id": 67880,
+            "word_order_in_verse": 2,
+            "word_raw": "كَذَبَ",
+            "plain_text_raw": "كَذَبَ",
+            "root_token_raw": "/كذب/",
+            "norm": "كذب",
+            "match": "none"
+          },
+          {
+            "word_id": 67881,
+            "word_order_in_verse": 3,
+            "word_raw": "الْفُؤَادُ",
+            "plain_text_raw": "ٱلْفُؤَادُ",
+            "root_token_raw": "/فأد/",
+            "norm": "الفؤاد",
+            "match": "text",
+            "site_meaning_bn": "অন্তর",
+            "site_arabic": "الْفُؤَادُ"
+          },
+          {
+            "word_id": 67882,
+            "word_order_in_verse": 4,
+            "word_raw": "مَا",
+            "plain_text_raw": "مَا",
+            "root_token_raw": "/ما/",
+            "norm": "ما",
+            "match": "none"
+          },
+          {
+            "word_id": 67883,
+            "word_order_in_verse": 5,
+            "word_raw": "رَأَى",
+            "plain_text_raw": "رَأَىٰٓ",
+            "root_token_raw": "/رأي/",
+            "norm": "رايٓ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1036,6 +2024,62 @@
         "current_ayah_focus": "তিনি যা দেখেছেন তাঁর অন্তর তাতে কোনো মিথ্যা বা ভ্রম কল্পনা করেনি।",
         "next_ayah_link": "কাফিরদের অহেতুক তর্কের তীব্র নিন্দা।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 67879,
+          "word_order_in_verse": 1,
+          "word_raw": "مَا",
+          "plain_text_raw": "مَا",
+          "root_token_raw": "/ما/",
+          "norm": "ما",
+          "match": "none"
+        },
+        {
+          "word_id": 67880,
+          "word_order_in_verse": 2,
+          "word_raw": "كَذَبَ",
+          "plain_text_raw": "كَذَبَ",
+          "root_token_raw": "/كذب/",
+          "norm": "كذب",
+          "match": "none"
+        },
+        {
+          "word_id": 67881,
+          "word_order_in_verse": 3,
+          "word_raw": "الْفُؤَادُ",
+          "plain_text_raw": "ٱلْفُؤَادُ",
+          "root_token_raw": "/فأد/",
+          "norm": "الفؤاد",
+          "match": "text",
+          "site_meaning_bn": "অন্তর",
+          "site_arabic": "الْفُؤَادُ"
+        },
+        {
+          "word_id": 67882,
+          "word_order_in_verse": 4,
+          "word_raw": "مَا",
+          "plain_text_raw": "مَا",
+          "root_token_raw": "/ما/",
+          "norm": "ما",
+          "match": "none"
+        },
+        {
+          "word_id": 67883,
+          "word_order_in_verse": 5,
+          "word_raw": "رَأَى",
+          "plain_text_raw": "رَأَىٰٓ",
+          "root_token_raw": "/رأي/",
+          "norm": "رايٓ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 0,
+        "none": 4,
+        "site_total": 3,
+        "bahouth_total": 5
       }
     },
     {
@@ -1094,8 +2138,55 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১২:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে ওহীর নিষ্কলঙ্ক সত্যতা, মি'রাজের প্রত্যক্ষ চাক্ষুষ দর্শন এবং তাওহীদের সার্বজনীন শিক্ষা প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 526,
+        "word_count": 4,
+        "letter_count": 17,
+        "verse_key": "53-12",
+        "text_raw": "أَفَتُمَارُونَهُ عَلَى مَا يَرَى"
+      },
+      "bahouth_words": {
+        "verse_key": "53-12",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 67884,
+            "word_order_in_verse": 1,
+            "word_raw": "أَفَتُمَارُونَهُ",
+            "plain_text_raw": "أَفَتُمَٰرُونَهُۥ",
+            "root_token_raw": "/مري/",
+            "norm": "افتمرونهۥ",
+            "match": "none"
+          },
+          {
+            "word_id": 67885,
+            "word_order_in_verse": 2,
+            "word_raw": "عَلَى",
+            "plain_text_raw": "عَلَىٰ",
+            "root_token_raw": "/على/",
+            "norm": "علي",
+            "match": "none"
+          },
+          {
+            "word_id": 67886,
+            "word_order_in_verse": 3,
+            "word_raw": "مَا",
+            "plain_text_raw": "مَا",
+            "root_token_raw": "/ما/",
+            "norm": "ما",
+            "match": "none"
+          },
+          {
+            "word_id": 67887,
+            "word_order_in_verse": 4,
+            "word_raw": "يَرَى",
+            "plain_text_raw": "يَرَىٰ",
+            "root_token_raw": "/رأي/",
+            "norm": "يري",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1118,6 +2209,51 @@
         "current_ayah_focus": "তবে কি তিনি যা প্রত্যক্ষ দেখেছেন তোমরা তা নিয়ে তর্ক করবে?",
         "next_ayah_link": "মি'রাজের রাতে দ্বিতীয়বার জিবরীল (আ.)-কে দর্শনের প্রমাণ।",
         "source": "তাফসীর কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 67884,
+          "word_order_in_verse": 1,
+          "word_raw": "أَفَتُمَارُونَهُ",
+          "plain_text_raw": "أَفَتُمَٰرُونَهُۥ",
+          "root_token_raw": "/مري/",
+          "norm": "افتمرونهۥ",
+          "match": "none"
+        },
+        {
+          "word_id": 67885,
+          "word_order_in_verse": 2,
+          "word_raw": "عَلَى",
+          "plain_text_raw": "عَلَىٰ",
+          "root_token_raw": "/على/",
+          "norm": "علي",
+          "match": "none"
+        },
+        {
+          "word_id": 67886,
+          "word_order_in_verse": 3,
+          "word_raw": "مَا",
+          "plain_text_raw": "مَا",
+          "root_token_raw": "/ما/",
+          "norm": "ما",
+          "match": "none"
+        },
+        {
+          "word_id": 67887,
+          "word_order_in_verse": 4,
+          "word_raw": "يَرَى",
+          "plain_text_raw": "يَرَىٰ",
+          "root_token_raw": "/رأي/",
+          "norm": "يري",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 2,
+        "bahouth_total": 4
       }
     },
     {
@@ -1248,8 +2384,55 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১৩:\n**হাদীস তাখরীজ:** সহীহ বুখারী (৪৮৫৫) ও মুসলিম: মাসরূক (রহ.) বলেন, আমি আয়েশা (রা.)-কে জিজ্ঞেস করলাম: মুহাম্মদ ﷺ কি তাঁর রবকে দেখেছিলেন? তিনি বললেন: 'তোমার এ কথায় আমার গায়ের পশম খাড়া হয়ে গেছে! তিনি তো জিবরীল (আ.)-কে তাঁর প্রকৃত আসমানী আকৃতিতে দুইবার স্বরূপে দেখেছিলেন।'",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 526,
+        "word_count": 4,
+        "letter_count": 15,
+        "verse_key": "53-13",
+        "text_raw": "وَلَقَدْ رَآهُ نَزْلَةً أُخْرَى"
+      },
+      "bahouth_words": {
+        "verse_key": "53-13",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 67888,
+            "word_order_in_verse": 1,
+            "word_raw": "وَلَقَدْ",
+            "plain_text_raw": "وَلَقَدْ",
+            "root_token_raw": "/قد/",
+            "norm": "ولقد",
+            "match": "none"
+          },
+          {
+            "word_id": 67889,
+            "word_order_in_verse": 2,
+            "word_raw": "رَآهُ",
+            "plain_text_raw": "رَءَاهُ",
+            "root_token_raw": "/رأي/",
+            "norm": "رءاه",
+            "match": "none"
+          },
+          {
+            "word_id": 67890,
+            "word_order_in_verse": 3,
+            "word_raw": "نَزْلَةً",
+            "plain_text_raw": "نَزْلَةً",
+            "root_token_raw": "/نزل/",
+            "norm": "نزله",
+            "match": "none"
+          },
+          {
+            "word_id": 67891,
+            "word_order_in_verse": 4,
+            "word_raw": "أُخْرَى",
+            "plain_text_raw": "أُخْرَىٰ",
+            "root_token_raw": "/أخر/",
+            "norm": "اخري",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1293,6 +2476,51 @@
         "current_ayah_focus": "নিশ্চয় তিনি তাঁকে দ্বিতীয়বার চাক্ষুষ দেখেছিলেন।",
         "next_ayah_link": "সেই দর্শনের পবিত্র ভৌগোলিক স্থান সিদরাতুল মুনতাহার পরিচয়।",
         "source": "সহীহ বুখারী ও মুসলিম"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 67888,
+          "word_order_in_verse": 1,
+          "word_raw": "وَلَقَدْ",
+          "plain_text_raw": "وَلَقَدْ",
+          "root_token_raw": "/قد/",
+          "norm": "ولقد",
+          "match": "none"
+        },
+        {
+          "word_id": 67889,
+          "word_order_in_verse": 2,
+          "word_raw": "رَآهُ",
+          "plain_text_raw": "رَءَاهُ",
+          "root_token_raw": "/رأي/",
+          "norm": "رءاه",
+          "match": "none"
+        },
+        {
+          "word_id": 67890,
+          "word_order_in_verse": 3,
+          "word_raw": "نَزْلَةً",
+          "plain_text_raw": "نَزْلَةً",
+          "root_token_raw": "/نزل/",
+          "norm": "نزله",
+          "match": "none"
+        },
+        {
+          "word_id": 67891,
+          "word_order_in_verse": 4,
+          "word_raw": "أُخْرَى",
+          "plain_text_raw": "أُخْرَىٰ",
+          "root_token_raw": "/أخر/",
+          "norm": "اخري",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 2,
+        "bahouth_total": 4
       }
     },
     {
@@ -1351,8 +2579,48 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১৪:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে ওহীর নিষ্কলঙ্ক সত্যতা, মি'রাজের প্রত্যক্ষ চাক্ষুষ দর্শন এবং তাওহীদের সার্বজনীন শিক্ষা প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 526,
+        "word_count": 3,
+        "letter_count": 14,
+        "verse_key": "53-14",
+        "text_raw": "عِنْدَ سِدْرَةِ الْمُنْتَهَى"
+      },
+      "bahouth_words": {
+        "verse_key": "53-14",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 67892,
+            "word_order_in_verse": 1,
+            "word_raw": "عِنْدَ",
+            "plain_text_raw": "عِندَ",
+            "root_token_raw": "/عند/",
+            "norm": "عند",
+            "match": "text",
+            "site_meaning_bn": "নিকটে",
+            "site_arabic": "عِنْدَ"
+          },
+          {
+            "word_id": 67893,
+            "word_order_in_verse": 2,
+            "word_raw": "سِدْرَةِ",
+            "plain_text_raw": "سِدْرَةِ",
+            "root_token_raw": "/سدر/",
+            "norm": "سدره",
+            "match": "none"
+          },
+          {
+            "word_id": 67894,
+            "word_order_in_verse": 3,
+            "word_raw": "الْمُنْتَهَى",
+            "plain_text_raw": "ٱلْمُنتَهَىٰ",
+            "root_token_raw": "/نهي/",
+            "norm": "المنتهي",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1375,6 +2643,44 @@
         "current_ayah_focus": "সিদরাতুল মুনতাহা—যেখানে সৃষ্টিজগতের সকল জ্ঞানের পরিসমাপ্তি ঘটে।",
         "next_ayah_link": "সিদরাতুল মুনতাহার নিকটে অবস্থিত চিরস্থায়ী জান্নাতের বিবরণ।",
         "source": "তাফসীর তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 67892,
+          "word_order_in_verse": 1,
+          "word_raw": "عِنْدَ",
+          "plain_text_raw": "عِندَ",
+          "root_token_raw": "/عند/",
+          "norm": "عند",
+          "match": "text",
+          "site_meaning_bn": "নিকটে",
+          "site_arabic": "عِنْدَ"
+        },
+        {
+          "word_id": 67893,
+          "word_order_in_verse": 2,
+          "word_raw": "سِدْرَةِ",
+          "plain_text_raw": "سِدْرَةِ",
+          "root_token_raw": "/سدر/",
+          "norm": "سدره",
+          "match": "none"
+        },
+        {
+          "word_id": 67894,
+          "word_order_in_verse": 3,
+          "word_raw": "الْمُنْتَهَى",
+          "plain_text_raw": "ٱلْمُنتَهَىٰ",
+          "root_token_raw": "/نهي/",
+          "norm": "المنتهي",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 0,
+        "none": 2,
+        "site_total": 2,
+        "bahouth_total": 3
       }
     },
     {
@@ -1457,8 +2763,48 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১৫:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে ওহীর নিষ্কলঙ্ক সত্যতা, মি'রাজের প্রত্যক্ষ চাক্ষুষ দর্শন এবং তাওহীদের সার্বজনীন শিক্ষা প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 526,
+        "word_count": 3,
+        "letter_count": 14,
+        "verse_key": "53-15",
+        "text_raw": "عِنْدَهَا جَنَّةُ الْمَأْوَى"
+      },
+      "bahouth_words": {
+        "verse_key": "53-15",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 67895,
+            "word_order_in_verse": 1,
+            "word_raw": "عِنْدَهَا",
+            "plain_text_raw": "عِندَهَا",
+            "root_token_raw": "/عند/",
+            "norm": "عندها",
+            "match": "text",
+            "site_meaning_bn": "যার সন্নিকটেই",
+            "site_arabic": "عِنْدَهَا"
+          },
+          {
+            "word_id": 67896,
+            "word_order_in_verse": 2,
+            "word_raw": "جَنَّةُ",
+            "plain_text_raw": "جَنَّةُ",
+            "root_token_raw": "/جنن/",
+            "norm": "جنه",
+            "match": "none"
+          },
+          {
+            "word_id": 67897,
+            "word_order_in_verse": 3,
+            "word_raw": "الْمَأْوَى",
+            "plain_text_raw": "ٱلْمَأْوَىٰٓ",
+            "root_token_raw": "/أوي/",
+            "norm": "الماويٓ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1481,6 +2827,44 @@
         "current_ayah_focus": "যার সন্নিকটেই অবস্থিত মুত্তাকীদের চিরন্তন জান্নাতুল মা'ওয়া।",
         "next_ayah_link": "সেই সময় সিদরাতুল মুনতাহাকে আল্লাহর ঐশী আলোয় ঢেকে ফেলার দৃশ্য।",
         "source": "তাফসীর ইবনে আশূর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 67895,
+          "word_order_in_verse": 1,
+          "word_raw": "عِنْدَهَا",
+          "plain_text_raw": "عِندَهَا",
+          "root_token_raw": "/عند/",
+          "norm": "عندها",
+          "match": "text",
+          "site_meaning_bn": "যার সন্নিকটেই",
+          "site_arabic": "عِنْدَهَا"
+        },
+        {
+          "word_id": 67896,
+          "word_order_in_verse": 2,
+          "word_raw": "جَنَّةُ",
+          "plain_text_raw": "جَنَّةُ",
+          "root_token_raw": "/جنن/",
+          "norm": "جنه",
+          "match": "none"
+        },
+        {
+          "word_id": 67897,
+          "word_order_in_verse": 3,
+          "word_raw": "الْمَأْوَى",
+          "plain_text_raw": "ٱلْمَأْوَىٰٓ",
+          "root_token_raw": "/أوي/",
+          "norm": "الماويٓ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 0,
+        "none": 2,
+        "site_total": 2,
+        "bahouth_total": 3
       }
     },
     {
@@ -1557,8 +2941,66 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১৬:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে ওহীর নিষ্কলঙ্ক সত্যতা, মি'রাজের প্রত্যক্ষ চাক্ষুষ দর্শন এবং তাওহীদের সার্বজনীন শিক্ষা প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 526,
+        "word_count": 5,
+        "letter_count": 18,
+        "verse_key": "53-16",
+        "text_raw": "إِذْ يَغْشَى السِّدْرَةَ مَا يَغْشَى"
+      },
+      "bahouth_words": {
+        "verse_key": "53-16",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 67898,
+            "word_order_in_verse": 1,
+            "word_raw": "إِذْ",
+            "plain_text_raw": "إِذْ",
+            "root_token_raw": "/إذ/",
+            "norm": "اذ",
+            "match": "none"
+          },
+          {
+            "word_id": 67899,
+            "word_order_in_verse": 2,
+            "word_raw": "يَغْشَى",
+            "plain_text_raw": "يَغْشَى",
+            "root_token_raw": "/غشي/",
+            "norm": "يغشي",
+            "match": "none"
+          },
+          {
+            "word_id": 67900,
+            "word_order_in_verse": 3,
+            "word_raw": "السِّدْرَةَ",
+            "plain_text_raw": "ٱلسِّدْرَةَ",
+            "root_token_raw": "/سدر/",
+            "norm": "السدره",
+            "match": "text",
+            "site_meaning_bn": "কুলগাছটিকে",
+            "site_arabic": "السِّدْرَةَ"
+          },
+          {
+            "word_id": 67901,
+            "word_order_in_verse": 4,
+            "word_raw": "مَا",
+            "plain_text_raw": "مَا",
+            "root_token_raw": "/ما/",
+            "norm": "ما",
+            "match": "none"
+          },
+          {
+            "word_id": 67902,
+            "word_order_in_verse": 5,
+            "word_raw": "يَغْشَى",
+            "plain_text_raw": "يَغْشَىٰ",
+            "root_token_raw": "/غشي/",
+            "norm": "يغشي",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1588,6 +3030,62 @@
         "current_ayah_focus": "যখন কুলগাছটিকে ঢেকে নিয়েছিল নূরের যা ঢেকে নেওয়ার ছিল।",
         "next_ayah_link": "এমন বিস্ময়কর দৃশ্যে রাসূলের দৃষ্টিশক্তির স্থিরতা।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 67898,
+          "word_order_in_verse": 1,
+          "word_raw": "إِذْ",
+          "plain_text_raw": "إِذْ",
+          "root_token_raw": "/إذ/",
+          "norm": "اذ",
+          "match": "none"
+        },
+        {
+          "word_id": 67899,
+          "word_order_in_verse": 2,
+          "word_raw": "يَغْشَى",
+          "plain_text_raw": "يَغْشَى",
+          "root_token_raw": "/غشي/",
+          "norm": "يغشي",
+          "match": "none"
+        },
+        {
+          "word_id": 67900,
+          "word_order_in_verse": 3,
+          "word_raw": "السِّدْرَةَ",
+          "plain_text_raw": "ٱلسِّدْرَةَ",
+          "root_token_raw": "/سدر/",
+          "norm": "السدره",
+          "match": "text",
+          "site_meaning_bn": "কুলগাছটিকে",
+          "site_arabic": "السِّدْرَةَ"
+        },
+        {
+          "word_id": 67901,
+          "word_order_in_verse": 4,
+          "word_raw": "مَا",
+          "plain_text_raw": "مَا",
+          "root_token_raw": "/ما/",
+          "norm": "ما",
+          "match": "none"
+        },
+        {
+          "word_id": 67902,
+          "word_order_in_verse": 5,
+          "word_raw": "يَغْشَى",
+          "plain_text_raw": "يَغْشَىٰ",
+          "root_token_raw": "/غشي/",
+          "norm": "يغشي",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 0,
+        "none": 4,
+        "site_total": 3,
+        "bahouth_total": 5
       }
     },
     {
@@ -1646,8 +3144,66 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১৭:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে ওহীর নিষ্কলঙ্ক সত্যতা, মি'রাজের প্রত্যক্ষ চাক্ষুষ দর্শন এবং তাওহীদের সার্বজনীন শিক্ষা প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 526,
+        "word_count": 5,
+        "letter_count": 16,
+        "verse_key": "53-17",
+        "text_raw": "مَا زَاغَ الْبَصَرُ وَمَا طَغَى"
+      },
+      "bahouth_words": {
+        "verse_key": "53-17",
+        "word_count": 5,
+        "words": [
+          {
+            "word_id": 67903,
+            "word_order_in_verse": 1,
+            "word_raw": "مَا",
+            "plain_text_raw": "مَا",
+            "root_token_raw": "/ما/",
+            "norm": "ما",
+            "match": "none"
+          },
+          {
+            "word_id": 67904,
+            "word_order_in_verse": 2,
+            "word_raw": "زَاغَ",
+            "plain_text_raw": "زَاغَ",
+            "root_token_raw": "/زيغ/",
+            "norm": "زاغ",
+            "match": "none"
+          },
+          {
+            "word_id": 67905,
+            "word_order_in_verse": 3,
+            "word_raw": "الْبَصَرُ",
+            "plain_text_raw": "ٱلْبَصَرُ",
+            "root_token_raw": "/بصر/",
+            "norm": "البصر",
+            "match": "text",
+            "site_meaning_bn": "তাঁর দৃষ্টি",
+            "site_arabic": "الْبَصَرُ"
+          },
+          {
+            "word_id": 67906,
+            "word_order_in_verse": 4,
+            "word_raw": "وَمَا",
+            "plain_text_raw": "وَمَا",
+            "root_token_raw": "/ما/",
+            "norm": "وما",
+            "match": "none"
+          },
+          {
+            "word_id": 67907,
+            "word_order_in_verse": 5,
+            "word_raw": "طَغَى",
+            "plain_text_raw": "طَغَىٰ",
+            "root_token_raw": "/طغو/",
+            "norm": "طغي",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1670,6 +3226,62 @@
         "current_ayah_focus": "তাঁর দৃষ্টি ডানে-বায়ে বিভ্রমে পড়েনি এবং লক্ষ্য অতিক্রমও করেনি।",
         "next_ayah_link": "এই দর্শনের মাধ্যমে আল্লাহর শ্রেষ্ঠ নিদর্শনাবলী অবলোকন।",
         "source": "তাফসীর কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 67903,
+          "word_order_in_verse": 1,
+          "word_raw": "مَا",
+          "plain_text_raw": "مَا",
+          "root_token_raw": "/ما/",
+          "norm": "ما",
+          "match": "none"
+        },
+        {
+          "word_id": 67904,
+          "word_order_in_verse": 2,
+          "word_raw": "زَاغَ",
+          "plain_text_raw": "زَاغَ",
+          "root_token_raw": "/زيغ/",
+          "norm": "زاغ",
+          "match": "none"
+        },
+        {
+          "word_id": 67905,
+          "word_order_in_verse": 3,
+          "word_raw": "الْبَصَرُ",
+          "plain_text_raw": "ٱلْبَصَرُ",
+          "root_token_raw": "/بصر/",
+          "norm": "البصر",
+          "match": "text",
+          "site_meaning_bn": "তাঁর দৃষ্টি",
+          "site_arabic": "الْبَصَرُ"
+        },
+        {
+          "word_id": 67906,
+          "word_order_in_verse": 4,
+          "word_raw": "وَمَا",
+          "plain_text_raw": "وَمَا",
+          "root_token_raw": "/ما/",
+          "norm": "وما",
+          "match": "none"
+        },
+        {
+          "word_id": 67907,
+          "word_order_in_verse": 5,
+          "word_raw": "طَغَى",
+          "plain_text_raw": "طَغَىٰ",
+          "root_token_raw": "/طغو/",
+          "norm": "طغي",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 0,
+        "none": 4,
+        "site_total": 3,
+        "bahouth_total": 5
       }
     },
     {
@@ -1782,8 +3394,73 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১৮:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে ওহীর নিষ্কলঙ্ক সত্যতা, মি'রাজের প্রত্যক্ষ চাক্ষুষ দর্শন এবং তাওহীদের সার্বজনীন শিক্ষা প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 526,
+        "word_count": 6,
+        "letter_count": 21,
+        "verse_key": "53-18",
+        "text_raw": "لَقَدْ رَأَى مِنْ آيَاتِ رَبِّهِ الْكُبْرَى"
+      },
+      "bahouth_words": {
+        "verse_key": "53-18",
+        "word_count": 6,
+        "words": [
+          {
+            "word_id": 67908,
+            "word_order_in_verse": 1,
+            "word_raw": "لَقَدْ",
+            "plain_text_raw": "لَقَدْ",
+            "root_token_raw": "/قد/",
+            "norm": "لقد",
+            "match": "none"
+          },
+          {
+            "word_id": 67909,
+            "word_order_in_verse": 2,
+            "word_raw": "رَأَى",
+            "plain_text_raw": "رَأَىٰ",
+            "root_token_raw": "/رأي/",
+            "norm": "راي",
+            "match": "none"
+          },
+          {
+            "word_id": 67910,
+            "word_order_in_verse": 3,
+            "word_raw": "مِنْ",
+            "plain_text_raw": "مِنْ",
+            "root_token_raw": "/مِن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 67911,
+            "word_order_in_verse": 4,
+            "word_raw": "آيَاتِ",
+            "plain_text_raw": "ءَايَٰتِ",
+            "root_token_raw": "/أيي/",
+            "norm": "ءايت",
+            "match": "none"
+          },
+          {
+            "word_id": 67912,
+            "word_order_in_verse": 5,
+            "word_raw": "رَبِّهِ",
+            "plain_text_raw": "رَبِّهِ",
+            "root_token_raw": "/ربب/",
+            "norm": "ربه",
+            "match": "none"
+          },
+          {
+            "word_id": 67913,
+            "word_order_in_verse": 6,
+            "word_raw": "الْكُبْرَى",
+            "plain_text_raw": "ٱلْكُبْرَىٰٓ",
+            "root_token_raw": "/كبر/",
+            "norm": "الكبريٓ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1820,6 +3497,69 @@
         "current_ayah_focus": "নিশ্চয় তিনি তাঁর রবের মহত্তম শ্রেষ্ঠ নিদর্শনাবলী চাক্ষুষ প্রত্যক্ষ করেছেন।",
         "next_ayah_link": "এই পরম সত্যের বিপরীতে মুশরিকদের নিকৃষ্ট মূর্তিপূজার সমালোচনা।",
         "source": "তাফসীর তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 67908,
+          "word_order_in_verse": 1,
+          "word_raw": "لَقَدْ",
+          "plain_text_raw": "لَقَدْ",
+          "root_token_raw": "/قد/",
+          "norm": "لقد",
+          "match": "none"
+        },
+        {
+          "word_id": 67909,
+          "word_order_in_verse": 2,
+          "word_raw": "رَأَى",
+          "plain_text_raw": "رَأَىٰ",
+          "root_token_raw": "/رأي/",
+          "norm": "راي",
+          "match": "none"
+        },
+        {
+          "word_id": 67910,
+          "word_order_in_verse": 3,
+          "word_raw": "مِنْ",
+          "plain_text_raw": "مِنْ",
+          "root_token_raw": "/مِن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 67911,
+          "word_order_in_verse": 4,
+          "word_raw": "آيَاتِ",
+          "plain_text_raw": "ءَايَٰتِ",
+          "root_token_raw": "/أيي/",
+          "norm": "ءايت",
+          "match": "none"
+        },
+        {
+          "word_id": 67912,
+          "word_order_in_verse": 5,
+          "word_raw": "رَبِّهِ",
+          "plain_text_raw": "رَبِّهِ",
+          "root_token_raw": "/ربب/",
+          "norm": "ربه",
+          "match": "none"
+        },
+        {
+          "word_id": 67913,
+          "word_order_in_verse": 6,
+          "word_raw": "الْكُبْرَى",
+          "plain_text_raw": "ٱلْكُبْرَىٰٓ",
+          "root_token_raw": "/كبر/",
+          "norm": "الكبريٓ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 6,
+        "site_total": 3,
+        "bahouth_total": 6
       }
     },
     {
@@ -1914,8 +3654,52 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ১৯:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে ওহীর নিষ্কলঙ্ক সত্যতা, মি'রাজের প্রত্যক্ষ চাক্ষুষ দর্শন এবং তাওহীদের সার্বজনীন শিক্ষা প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 526,
+        "word_count": 3,
+        "letter_count": 18,
+        "verse_key": "53-19",
+        "text_raw": "أَفَرَأَيْتُمْ اللَّاتَ وَالْعُزَّى"
+      },
+      "bahouth_words": {
+        "verse_key": "53-19",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 67914,
+            "word_order_in_verse": 1,
+            "word_raw": "أَفَرَأَيْتُمُ",
+            "plain_text_raw": "أَفَرَءَيْتُمُ",
+            "root_token_raw": "/رأي/",
+            "norm": "افرءيتم",
+            "match": "order",
+            "site_meaning_bn": "তোমরা কি ভেবে দেখেছ",
+            "site_arabic": "أَفَرَأَيْتُمُ"
+          },
+          {
+            "word_id": 67915,
+            "word_order_in_verse": 2,
+            "word_raw": "اللَّاتَ",
+            "plain_text_raw": "ٱللَّٰتَ",
+            "root_token_raw": "/لوت/",
+            "norm": "اللت",
+            "match": "order",
+            "site_meaning_bn": "লাত",
+            "site_arabic": "اللَّاتَ"
+          },
+          {
+            "word_id": 67916,
+            "word_order_in_verse": 3,
+            "word_raw": "وَالْعُزَّى",
+            "plain_text_raw": "وَٱلْعُزَّىٰ",
+            "root_token_raw": "/عزز/",
+            "norm": "والعزي",
+            "match": "text",
+            "site_meaning_bn": "ও উয্যা সম্পর্কে?",
+            "site_arabic": "وَالْعُزَّى"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -1945,6 +3729,48 @@
         "current_ayah_focus": "তোমরা কি ভেবে দেখেছ লাত ও উয্যা মূর্তি সম্পর্কে?",
         "next_ayah_link": "তাদের তৃতীয় অপর মূর্তি মানাত সম্পর্কে প্রশ্ন।",
         "source": "তাফসীর ইবনে আশূর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 67914,
+          "word_order_in_verse": 1,
+          "word_raw": "أَفَرَأَيْتُمُ",
+          "plain_text_raw": "أَفَرَءَيْتُمُ",
+          "root_token_raw": "/رأي/",
+          "norm": "افرءيتم",
+          "match": "order",
+          "site_meaning_bn": "তোমরা কি ভেবে দেখেছ",
+          "site_arabic": "أَفَرَأَيْتُمُ"
+        },
+        {
+          "word_id": 67915,
+          "word_order_in_verse": 2,
+          "word_raw": "اللَّاتَ",
+          "plain_text_raw": "ٱللَّٰتَ",
+          "root_token_raw": "/لوت/",
+          "norm": "اللت",
+          "match": "order",
+          "site_meaning_bn": "লাত",
+          "site_arabic": "اللَّاتَ"
+        },
+        {
+          "word_id": 67916,
+          "word_order_in_verse": 3,
+          "word_raw": "وَالْعُزَّى",
+          "plain_text_raw": "وَٱلْعُزَّىٰ",
+          "root_token_raw": "/عزز/",
+          "norm": "والعزي",
+          "match": "text",
+          "site_meaning_bn": "ও উয্যা সম্পর্কে?",
+          "site_arabic": "وَالْعُزَّى"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 2,
+        "none": 0,
+        "site_total": 3,
+        "bahouth_total": 3
       }
     },
     {
@@ -2027,8 +3853,52 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২০:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে ওহীর নিষ্কলঙ্ক সত্যতা, মি'রাজের প্রত্যক্ষ চাক্ষুষ দর্শন এবং তাওহীদের সার্বজনীন শিক্ষা প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 526,
+        "word_count": 3,
+        "letter_count": 18,
+        "verse_key": "53-20",
+        "text_raw": "وَمَنَاةَ الثَّالِثَةَ الْأُخْرَى"
+      },
+      "bahouth_words": {
+        "verse_key": "53-20",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 67917,
+            "word_order_in_verse": 1,
+            "word_raw": "وَمَنَاةَ",
+            "plain_text_raw": "وَمَنَوٰةَ",
+            "root_token_raw": "/مناة/",
+            "norm": "ومنوه",
+            "match": "order",
+            "site_meaning_bn": "এবং মানাত",
+            "site_arabic": "وَمَنَاةَ"
+          },
+          {
+            "word_id": 67918,
+            "word_order_in_verse": 2,
+            "word_raw": "الثَّالِثَةَ",
+            "plain_text_raw": "ٱلثَّالِثَةَ",
+            "root_token_raw": "/ثلث/",
+            "norm": "الثالثه",
+            "match": "text",
+            "site_meaning_bn": "তৃতীয়",
+            "site_arabic": "الثَّالِثَةَ"
+          },
+          {
+            "word_id": 67919,
+            "word_order_in_verse": 3,
+            "word_raw": "الْأُخْرَى",
+            "plain_text_raw": "ٱلْأُخْرَىٰٓ",
+            "root_token_raw": "/أخر/",
+            "norm": "الاخريٓ",
+            "match": "order",
+            "site_meaning_bn": "অপরটি সম্পর্কে?",
+            "site_arabic": "الْأُخْرَى"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2058,6 +3928,48 @@
         "current_ayah_focus": "এবং তৃতীয় অপর নিকৃষ্ট প্রতিমা মানাত সম্পর্কে?",
         "next_ayah_link": "তাদের সন্তান বণ্টনের বৈষম্য ও অন্ধ আকিদার খণ্ডন।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 67917,
+          "word_order_in_verse": 1,
+          "word_raw": "وَمَنَاةَ",
+          "plain_text_raw": "وَمَنَوٰةَ",
+          "root_token_raw": "/مناة/",
+          "norm": "ومنوه",
+          "match": "order",
+          "site_meaning_bn": "এবং মানাত",
+          "site_arabic": "وَمَنَاةَ"
+        },
+        {
+          "word_id": 67918,
+          "word_order_in_verse": 2,
+          "word_raw": "الثَّالِثَةَ",
+          "plain_text_raw": "ٱلثَّالِثَةَ",
+          "root_token_raw": "/ثلث/",
+          "norm": "الثالثه",
+          "match": "text",
+          "site_meaning_bn": "তৃতীয়",
+          "site_arabic": "الثَّالِثَةَ"
+        },
+        {
+          "word_id": 67919,
+          "word_order_in_verse": 3,
+          "word_raw": "الْأُخْرَى",
+          "plain_text_raw": "ٱلْأُخْرَىٰٓ",
+          "root_token_raw": "/أخر/",
+          "norm": "الاخريٓ",
+          "match": "order",
+          "site_meaning_bn": "অপরটি সম্পর্কে?",
+          "site_arabic": "الْأُخْرَى"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 2,
+        "none": 0,
+        "site_total": 3,
+        "bahouth_total": 3
       }
     },
     {
@@ -2122,8 +4034,63 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২১:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে ওহীর নিষ্কলঙ্ক সত্যতা, মি'রাজের প্রত্যক্ষ চাক্ষুষ দর্শন এবং তাওহীদের সার্বজনীন শিক্ষা প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 526,
+        "word_count": 4,
+        "letter_count": 18,
+        "verse_key": "53-21",
+        "text_raw": "أَلَكُمْ الذَّكَرُ وَلَهُ الْأُنْثَى"
+      },
+      "bahouth_words": {
+        "verse_key": "53-21",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 67920,
+            "word_order_in_verse": 1,
+            "word_raw": "أَلَكُمُ",
+            "plain_text_raw": "أَلَكُمُ",
+            "root_token_raw": "/ل/",
+            "norm": "الكم",
+            "match": "text",
+            "site_meaning_bn": "তোমাদের জন্য কি",
+            "site_arabic": "أَلَكُمُ"
+          },
+          {
+            "word_id": 67921,
+            "word_order_in_verse": 2,
+            "word_raw": "الذَّكَرُ",
+            "plain_text_raw": "ٱلذَّكَرُ",
+            "root_token_raw": "/ذكر/",
+            "norm": "الذكر",
+            "match": "text",
+            "site_meaning_bn": "পুত্রসন্তান",
+            "site_arabic": "الذَّكَرُ"
+          },
+          {
+            "word_id": 67922,
+            "word_order_in_verse": 3,
+            "word_raw": "وَلَهُ",
+            "plain_text_raw": "وَلَهُ",
+            "root_token_raw": "/ل/",
+            "norm": "وله",
+            "match": "text",
+            "site_meaning_bn": "আর আল্লাহর জন্য",
+            "site_arabic": "وَلَهُ"
+          },
+          {
+            "word_id": 67923,
+            "word_order_in_verse": 4,
+            "word_raw": "الْأُنْثَى",
+            "plain_text_raw": "ٱلْأُنثَىٰ",
+            "root_token_raw": "/أنث/",
+            "norm": "الانثي",
+            "match": "text",
+            "site_meaning_bn": "কন্যাসন্তান?",
+            "site_arabic": "الْأُنْثَى"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2139,6 +4106,59 @@
         "current_ayah_focus": "তোমাদের জন্য কি শ্রেষ্ঠ পুত্র আর আল্লাহর জন্য অপছন্দনীয় কন্যা?",
         "next_ayah_link": "এই বণ্টনের চরম অবিচার ও ত্রুটি প্রকাশ।",
         "source": "তাফসীর কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 67920,
+          "word_order_in_verse": 1,
+          "word_raw": "أَلَكُمُ",
+          "plain_text_raw": "أَلَكُمُ",
+          "root_token_raw": "/ل/",
+          "norm": "الكم",
+          "match": "text",
+          "site_meaning_bn": "তোমাদের জন্য কি",
+          "site_arabic": "أَلَكُمُ"
+        },
+        {
+          "word_id": 67921,
+          "word_order_in_verse": 2,
+          "word_raw": "الذَّكَرُ",
+          "plain_text_raw": "ٱلذَّكَرُ",
+          "root_token_raw": "/ذكر/",
+          "norm": "الذكر",
+          "match": "text",
+          "site_meaning_bn": "পুত্রসন্তান",
+          "site_arabic": "الذَّكَرُ"
+        },
+        {
+          "word_id": 67922,
+          "word_order_in_verse": 3,
+          "word_raw": "وَلَهُ",
+          "plain_text_raw": "وَلَهُ",
+          "root_token_raw": "/ل/",
+          "norm": "وله",
+          "match": "text",
+          "site_meaning_bn": "আর আল্লাহর জন্য",
+          "site_arabic": "وَلَهُ"
+        },
+        {
+          "word_id": 67923,
+          "word_order_in_verse": 4,
+          "word_raw": "الْأُنْثَى",
+          "plain_text_raw": "ٱلْأُنثَىٰ",
+          "root_token_raw": "/أنث/",
+          "norm": "الانثي",
+          "match": "text",
+          "site_meaning_bn": "কন্যাসন্তান?",
+          "site_arabic": "الْأُنْثَى"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 4,
+        "order": 0,
+        "none": 0,
+        "site_total": 4,
+        "bahouth_total": 4
       }
     },
     {
@@ -2211,8 +4231,55 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২২:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে ওহীর নিষ্কলঙ্ক সত্যতা, মি'রাজের প্রত্যক্ষ চাক্ষুষ দর্শন এবং তাওহীদের সার্বজনীন শিক্ষা প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 526,
+        "word_count": 4,
+        "letter_count": 14,
+        "verse_key": "53-22",
+        "text_raw": "تِلْكَ إِذًا قِسْمَةٌ ضِيزَى"
+      },
+      "bahouth_words": {
+        "verse_key": "53-22",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 67924,
+            "word_order_in_verse": 1,
+            "word_raw": "تِلْكَ",
+            "plain_text_raw": "تِلْكَ",
+            "root_token_raw": "/تي/",
+            "norm": "تلك",
+            "match": "none"
+          },
+          {
+            "word_id": 67925,
+            "word_order_in_verse": 2,
+            "word_raw": "إِذًا",
+            "plain_text_raw": "إِذࣰا",
+            "root_token_raw": "/إذن/",
+            "norm": "اذࣰا",
+            "match": "none"
+          },
+          {
+            "word_id": 67926,
+            "word_order_in_verse": 3,
+            "word_raw": "قِسْمَةٌ",
+            "plain_text_raw": "قِسْمَةࣱ",
+            "root_token_raw": "/قسم/",
+            "norm": "قسمهࣱ",
+            "match": "none"
+          },
+          {
+            "word_id": 67927,
+            "word_order_in_verse": 4,
+            "word_raw": "ضِيزَى",
+            "plain_text_raw": "ضِيزَىٰٓ",
+            "root_token_raw": "/ضيز/",
+            "norm": "ضيزيٓ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2235,6 +4302,51 @@
         "current_ayah_focus": "তবে তো এটি এক চরম বৈষম্যমূলক ও অন্যায় বণ্টন!",
         "next_ayah_link": "মূর্তিগুলোর কোনো ঐশী ক্ষমতার ভিত্তি না থাকার ঘোষণা।",
         "source": "তাফসীর তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 67924,
+          "word_order_in_verse": 1,
+          "word_raw": "تِلْكَ",
+          "plain_text_raw": "تِلْكَ",
+          "root_token_raw": "/تي/",
+          "norm": "تلك",
+          "match": "none"
+        },
+        {
+          "word_id": 67925,
+          "word_order_in_verse": 2,
+          "word_raw": "إِذًا",
+          "plain_text_raw": "إِذࣰا",
+          "root_token_raw": "/إذن/",
+          "norm": "اذࣰا",
+          "match": "none"
+        },
+        {
+          "word_id": 67926,
+          "word_order_in_verse": 3,
+          "word_raw": "قِسْمَةٌ",
+          "plain_text_raw": "قِسْمَةࣱ",
+          "root_token_raw": "/قسم/",
+          "norm": "قسمهࣱ",
+          "match": "none"
+        },
+        {
+          "word_id": 67927,
+          "word_order_in_verse": 4,
+          "word_raw": "ضِيزَى",
+          "plain_text_raw": "ضِيزَىٰٓ",
+          "root_token_raw": "/ضيز/",
+          "norm": "ضيزيٓ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 3,
+        "bahouth_total": 4
       }
     },
     {
@@ -2503,8 +4615,248 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৩:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে ওহীর নিষ্কলঙ্ক সত্যতা, মি'রাজের প্রত্যক্ষ চাক্ষুষ দর্শন এবং তাওহীদের সার্বজনীন শিক্ষা প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 526,
+        "word_count": 25,
+        "letter_count": 99,
+        "verse_key": "53-23",
+        "text_raw": "إِنْ هِيَ إِلَّا أَسْمَاءٌ سَمَّيْتُمُوهَا أَنْتُمْ وَآبَاؤُكُمْ مَا أَنْزَلَ اللَّهُ بِهَا مِنْ سُلْطَانٍ إِنْ يَتَّبِعُونَ إِلَّا الظَّنَّ وَمَا تَهْوَى الْأَنْفُسُ وَلَقَدْ جَاءَهُمْ مِنْ رَبِّهِمْ الْهُدَى"
+      },
+      "bahouth_words": {
+        "verse_key": "53-23",
+        "word_count": 25,
+        "words": [
+          {
+            "word_id": 67928,
+            "word_order_in_verse": 1,
+            "word_raw": "إِنْ",
+            "plain_text_raw": "إِنْ",
+            "root_token_raw": "/إن/",
+            "norm": "ان",
+            "match": "none"
+          },
+          {
+            "word_id": 67929,
+            "word_order_in_verse": 2,
+            "word_raw": "هِيَ",
+            "plain_text_raw": "هِيَ",
+            "root_token_raw": "/هي/",
+            "norm": "هي",
+            "match": "none"
+          },
+          {
+            "word_id": 67930,
+            "word_order_in_verse": 3,
+            "word_raw": "إِلَّا",
+            "plain_text_raw": "إِلَّآ",
+            "root_token_raw": "/إلا/",
+            "norm": "الآ",
+            "match": "none"
+          },
+          {
+            "word_id": 67931,
+            "word_order_in_verse": 4,
+            "word_raw": "أَسْمَاءٌ",
+            "plain_text_raw": "أَسْمَآءࣱ",
+            "root_token_raw": "/سمو/",
+            "norm": "اسمآءࣱ",
+            "match": "none"
+          },
+          {
+            "word_id": 67932,
+            "word_order_in_verse": 5,
+            "word_raw": "سَمَّيْتُمُوهَا",
+            "plain_text_raw": "سَمَّيْتُمُوهَآ",
+            "root_token_raw": "/سمو/",
+            "norm": "سميتموهآ",
+            "match": "none"
+          },
+          {
+            "word_id": 67933,
+            "word_order_in_verse": 6,
+            "word_raw": "أَنْتُمْ",
+            "plain_text_raw": "أَنتُمْ",
+            "root_token_raw": "/أنتم/",
+            "norm": "انتم",
+            "match": "text",
+            "site_meaning_bn": "তোমরা",
+            "site_arabic": "أَنْتُمْ"
+          },
+          {
+            "word_id": 67934,
+            "word_order_in_verse": 7,
+            "word_raw": "وَآبَاؤُكُمْ",
+            "plain_text_raw": "وَءَابَآؤُكُم",
+            "root_token_raw": "/أبو/",
+            "norm": "وءابآؤكم",
+            "match": "none"
+          },
+          {
+            "word_id": 67935,
+            "word_order_in_verse": 8,
+            "word_raw": "مَا",
+            "plain_text_raw": "مَّآ",
+            "root_token_raw": "/ما/",
+            "norm": "مآ",
+            "match": "none"
+          },
+          {
+            "word_id": 67936,
+            "word_order_in_verse": 9,
+            "word_raw": "أَنْزَلَ",
+            "plain_text_raw": "أَنزَلَ",
+            "root_token_raw": "/نزل/",
+            "norm": "انزل",
+            "match": "none"
+          },
+          {
+            "word_id": 67937,
+            "word_order_in_verse": 10,
+            "word_raw": "اللَّهُ",
+            "plain_text_raw": "ٱللَّهُ",
+            "root_token_raw": "/أله/",
+            "norm": "الله",
+            "match": "none"
+          },
+          {
+            "word_id": 67938,
+            "word_order_in_verse": 11,
+            "word_raw": "بِهَا",
+            "plain_text_raw": "بِهَا",
+            "root_token_raw": "/ب/",
+            "norm": "بها",
+            "match": "text",
+            "site_meaning_bn": "এ বিষয়ে",
+            "site_arabic": "بِهَا"
+          },
+          {
+            "word_id": 67939,
+            "word_order_in_verse": 12,
+            "word_raw": "مِنْ",
+            "plain_text_raw": "مِن",
+            "root_token_raw": "/مِن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 67940,
+            "word_order_in_verse": 13,
+            "word_raw": "سُلْطَانٍ",
+            "plain_text_raw": "سُلْطَٰنٍۚ",
+            "root_token_raw": "/سلط/",
+            "norm": "سلطنۚ",
+            "match": "none"
+          },
+          {
+            "word_id": 67941,
+            "word_order_in_verse": 14,
+            "word_raw": "إِنْ",
+            "plain_text_raw": "إِن",
+            "root_token_raw": "/إن/",
+            "norm": "ان",
+            "match": "none"
+          },
+          {
+            "word_id": 67942,
+            "word_order_in_verse": 15,
+            "word_raw": "يَتَّبِعُونَ",
+            "plain_text_raw": "يَتَّبِعُونَ",
+            "root_token_raw": "/تبع/",
+            "norm": "يتبعون",
+            "match": "none"
+          },
+          {
+            "word_id": 67943,
+            "word_order_in_verse": 16,
+            "word_raw": "إِلَّا",
+            "plain_text_raw": "إِلَّا",
+            "root_token_raw": "/إلا/",
+            "norm": "الا",
+            "match": "none"
+          },
+          {
+            "word_id": 67944,
+            "word_order_in_verse": 17,
+            "word_raw": "الظَّنَّ",
+            "plain_text_raw": "ٱلظَّنَّ",
+            "root_token_raw": "/ظنن/",
+            "norm": "الظن",
+            "match": "none"
+          },
+          {
+            "word_id": 67945,
+            "word_order_in_verse": 18,
+            "word_raw": "وَمَا",
+            "plain_text_raw": "وَمَا",
+            "root_token_raw": "/ما/",
+            "norm": "وما",
+            "match": "none"
+          },
+          {
+            "word_id": 67946,
+            "word_order_in_verse": 19,
+            "word_raw": "تَهْوَى",
+            "plain_text_raw": "تَهْوَى",
+            "root_token_raw": "/هوي/",
+            "norm": "تهوي",
+            "match": "none"
+          },
+          {
+            "word_id": 67947,
+            "word_order_in_verse": 20,
+            "word_raw": "الْأَنْفُسُ",
+            "plain_text_raw": "ٱلْأَنفُسُۖ",
+            "root_token_raw": "/نفس/",
+            "norm": "الانفسۖ",
+            "match": "none"
+          },
+          {
+            "word_id": 67948,
+            "word_order_in_verse": 21,
+            "word_raw": "وَلَقَدْ",
+            "plain_text_raw": "وَلَقَدْ",
+            "root_token_raw": "/قد/",
+            "norm": "ولقد",
+            "match": "none"
+          },
+          {
+            "word_id": 67949,
+            "word_order_in_verse": 22,
+            "word_raw": "جَاءَهُمْ",
+            "plain_text_raw": "جَآءَهُم",
+            "root_token_raw": "/جيأ/",
+            "norm": "جآءهم",
+            "match": "none"
+          },
+          {
+            "word_id": 67950,
+            "word_order_in_verse": 23,
+            "word_raw": "مِنْ",
+            "plain_text_raw": "مِّن",
+            "root_token_raw": "/مِن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 67951,
+            "word_order_in_verse": 24,
+            "word_raw": "رَبِّهِمُ",
+            "plain_text_raw": "رَّبِّهِمُ",
+            "root_token_raw": "/ربب/",
+            "norm": "ربهم",
+            "match": "none"
+          },
+          {
+            "word_id": 67952,
+            "word_order_in_verse": 25,
+            "word_raw": "الْهُدَى",
+            "plain_text_raw": "ٱلْهُدَىٰٓ",
+            "root_token_raw": "/هدي/",
+            "norm": "الهديٓ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2611,6 +4963,244 @@
         "current_ayah_focus": "এগুলো নিছক কিছু মনগড়া নাম যার কোনো ঐশী প্রমাণ আল্লাহ নাযিল করেননি।",
         "next_ayah_link": "মানুষের খেয়ালখুশির বিপরীতে সত্য প্রাপ্তির নীতি।",
         "source": "তাফসীর ইবনে আশূর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 67928,
+          "word_order_in_verse": 1,
+          "word_raw": "إِنْ",
+          "plain_text_raw": "إِنْ",
+          "root_token_raw": "/إن/",
+          "norm": "ان",
+          "match": "none"
+        },
+        {
+          "word_id": 67929,
+          "word_order_in_verse": 2,
+          "word_raw": "هِيَ",
+          "plain_text_raw": "هِيَ",
+          "root_token_raw": "/هي/",
+          "norm": "هي",
+          "match": "none"
+        },
+        {
+          "word_id": 67930,
+          "word_order_in_verse": 3,
+          "word_raw": "إِلَّا",
+          "plain_text_raw": "إِلَّآ",
+          "root_token_raw": "/إلا/",
+          "norm": "الآ",
+          "match": "none"
+        },
+        {
+          "word_id": 67931,
+          "word_order_in_verse": 4,
+          "word_raw": "أَسْمَاءٌ",
+          "plain_text_raw": "أَسْمَآءࣱ",
+          "root_token_raw": "/سمو/",
+          "norm": "اسمآءࣱ",
+          "match": "none"
+        },
+        {
+          "word_id": 67932,
+          "word_order_in_verse": 5,
+          "word_raw": "سَمَّيْتُمُوهَا",
+          "plain_text_raw": "سَمَّيْتُمُوهَآ",
+          "root_token_raw": "/سمو/",
+          "norm": "سميتموهآ",
+          "match": "none"
+        },
+        {
+          "word_id": 67933,
+          "word_order_in_verse": 6,
+          "word_raw": "أَنْتُمْ",
+          "plain_text_raw": "أَنتُمْ",
+          "root_token_raw": "/أنتم/",
+          "norm": "انتم",
+          "match": "text",
+          "site_meaning_bn": "তোমরা",
+          "site_arabic": "أَنْتُمْ"
+        },
+        {
+          "word_id": 67934,
+          "word_order_in_verse": 7,
+          "word_raw": "وَآبَاؤُكُمْ",
+          "plain_text_raw": "وَءَابَآؤُكُم",
+          "root_token_raw": "/أبو/",
+          "norm": "وءابآؤكم",
+          "match": "none"
+        },
+        {
+          "word_id": 67935,
+          "word_order_in_verse": 8,
+          "word_raw": "مَا",
+          "plain_text_raw": "مَّآ",
+          "root_token_raw": "/ما/",
+          "norm": "مآ",
+          "match": "none"
+        },
+        {
+          "word_id": 67936,
+          "word_order_in_verse": 9,
+          "word_raw": "أَنْزَلَ",
+          "plain_text_raw": "أَنزَلَ",
+          "root_token_raw": "/نزل/",
+          "norm": "انزل",
+          "match": "none"
+        },
+        {
+          "word_id": 67937,
+          "word_order_in_verse": 10,
+          "word_raw": "اللَّهُ",
+          "plain_text_raw": "ٱللَّهُ",
+          "root_token_raw": "/أله/",
+          "norm": "الله",
+          "match": "none"
+        },
+        {
+          "word_id": 67938,
+          "word_order_in_verse": 11,
+          "word_raw": "بِهَا",
+          "plain_text_raw": "بِهَا",
+          "root_token_raw": "/ب/",
+          "norm": "بها",
+          "match": "text",
+          "site_meaning_bn": "এ বিষয়ে",
+          "site_arabic": "بِهَا"
+        },
+        {
+          "word_id": 67939,
+          "word_order_in_verse": 12,
+          "word_raw": "مِنْ",
+          "plain_text_raw": "مِن",
+          "root_token_raw": "/مِن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 67940,
+          "word_order_in_verse": 13,
+          "word_raw": "سُلْطَانٍ",
+          "plain_text_raw": "سُلْطَٰنٍۚ",
+          "root_token_raw": "/سلط/",
+          "norm": "سلطنۚ",
+          "match": "none"
+        },
+        {
+          "word_id": 67941,
+          "word_order_in_verse": 14,
+          "word_raw": "إِنْ",
+          "plain_text_raw": "إِن",
+          "root_token_raw": "/إن/",
+          "norm": "ان",
+          "match": "none"
+        },
+        {
+          "word_id": 67942,
+          "word_order_in_verse": 15,
+          "word_raw": "يَتَّبِعُونَ",
+          "plain_text_raw": "يَتَّبِعُونَ",
+          "root_token_raw": "/تبع/",
+          "norm": "يتبعون",
+          "match": "none"
+        },
+        {
+          "word_id": 67943,
+          "word_order_in_verse": 16,
+          "word_raw": "إِلَّا",
+          "plain_text_raw": "إِلَّا",
+          "root_token_raw": "/إلا/",
+          "norm": "الا",
+          "match": "none"
+        },
+        {
+          "word_id": 67944,
+          "word_order_in_verse": 17,
+          "word_raw": "الظَّنَّ",
+          "plain_text_raw": "ٱلظَّنَّ",
+          "root_token_raw": "/ظنن/",
+          "norm": "الظن",
+          "match": "none"
+        },
+        {
+          "word_id": 67945,
+          "word_order_in_verse": 18,
+          "word_raw": "وَمَا",
+          "plain_text_raw": "وَمَا",
+          "root_token_raw": "/ما/",
+          "norm": "وما",
+          "match": "none"
+        },
+        {
+          "word_id": 67946,
+          "word_order_in_verse": 19,
+          "word_raw": "تَهْوَى",
+          "plain_text_raw": "تَهْوَى",
+          "root_token_raw": "/هوي/",
+          "norm": "تهوي",
+          "match": "none"
+        },
+        {
+          "word_id": 67947,
+          "word_order_in_verse": 20,
+          "word_raw": "الْأَنْفُسُ",
+          "plain_text_raw": "ٱلْأَنفُسُۖ",
+          "root_token_raw": "/نفس/",
+          "norm": "الانفسۖ",
+          "match": "none"
+        },
+        {
+          "word_id": 67948,
+          "word_order_in_verse": 21,
+          "word_raw": "وَلَقَدْ",
+          "plain_text_raw": "وَلَقَدْ",
+          "root_token_raw": "/قد/",
+          "norm": "ولقد",
+          "match": "none"
+        },
+        {
+          "word_id": 67949,
+          "word_order_in_verse": 22,
+          "word_raw": "جَاءَهُمْ",
+          "plain_text_raw": "جَآءَهُم",
+          "root_token_raw": "/جيأ/",
+          "norm": "جآءهم",
+          "match": "none"
+        },
+        {
+          "word_id": 67950,
+          "word_order_in_verse": 23,
+          "word_raw": "مِنْ",
+          "plain_text_raw": "مِّن",
+          "root_token_raw": "/مِن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 67951,
+          "word_order_in_verse": 24,
+          "word_raw": "رَبِّهِمُ",
+          "plain_text_raw": "رَّبِّهِمُ",
+          "root_token_raw": "/ربب/",
+          "norm": "ربهم",
+          "match": "none"
+        },
+        {
+          "word_id": 67952,
+          "word_order_in_verse": 25,
+          "word_raw": "الْهُدَى",
+          "plain_text_raw": "ٱلْهُدَىٰٓ",
+          "root_token_raw": "/هدي/",
+          "norm": "الهديٓ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 2,
+        "order": 0,
+        "none": 23,
+        "site_total": 14,
+        "bahouth_total": 25
       }
     },
     {
@@ -2681,8 +5271,55 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৪:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে ওহীর নিষ্কলঙ্ক সত্যতা, মি'রাজের প্রত্যক্ষ চাক্ষুষ দর্শন এবং তাওহীদের সার্বজনীন শিক্ষা প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 526,
+        "word_count": 4,
+        "letter_count": 15,
+        "verse_key": "53-24",
+        "text_raw": "أَمْ لِلْإِنْسَانِ مَا تَمَنَّى"
+      },
+      "bahouth_words": {
+        "verse_key": "53-24",
+        "word_count": 4,
+        "words": [
+          {
+            "word_id": 67953,
+            "word_order_in_verse": 1,
+            "word_raw": "أَمْ",
+            "plain_text_raw": "أَمْ",
+            "root_token_raw": "/أم/",
+            "norm": "ام",
+            "match": "none"
+          },
+          {
+            "word_id": 67954,
+            "word_order_in_verse": 2,
+            "word_raw": "لِلْإِنْسَانِ",
+            "plain_text_raw": "لِلْإِنسَٰنِ",
+            "root_token_raw": "/أنس/",
+            "norm": "للانسن",
+            "match": "none"
+          },
+          {
+            "word_id": 67955,
+            "word_order_in_verse": 3,
+            "word_raw": "مَا",
+            "plain_text_raw": "مَا",
+            "root_token_raw": "/ما/",
+            "norm": "ما",
+            "match": "none"
+          },
+          {
+            "word_id": 67956,
+            "word_order_in_verse": 4,
+            "word_raw": "تَمَنَّى",
+            "plain_text_raw": "تَمَنَّىٰ",
+            "root_token_raw": "/مني/",
+            "norm": "تمني",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2705,6 +5342,51 @@
         "current_ayah_focus": "মানুষ যা-ই কামনা করে তা-ই কি তার প্রাপ্য হতে পারে?",
         "next_ayah_link": "ইহকাল ও পরকালের নিরঙ্কুশ কর্তৃত্ব কেবল আল্লাহর।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 67953,
+          "word_order_in_verse": 1,
+          "word_raw": "أَمْ",
+          "plain_text_raw": "أَمْ",
+          "root_token_raw": "/أم/",
+          "norm": "ام",
+          "match": "none"
+        },
+        {
+          "word_id": 67954,
+          "word_order_in_verse": 2,
+          "word_raw": "لِلْإِنْسَانِ",
+          "plain_text_raw": "لِلْإِنسَٰنِ",
+          "root_token_raw": "/أنس/",
+          "norm": "للانسن",
+          "match": "none"
+        },
+        {
+          "word_id": 67955,
+          "word_order_in_verse": 3,
+          "word_raw": "مَا",
+          "plain_text_raw": "مَا",
+          "root_token_raw": "/ما/",
+          "norm": "ما",
+          "match": "none"
+        },
+        {
+          "word_id": 67956,
+          "word_order_in_verse": 4,
+          "word_raw": "تَمَنَّى",
+          "plain_text_raw": "تَمَنَّىٰ",
+          "root_token_raw": "/مني/",
+          "norm": "تمني",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 4,
+        "site_total": 2,
+        "bahouth_total": 4
       }
     },
     {
@@ -2799,8 +5481,52 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৫:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে ওহীর নিষ্কলঙ্ক সত্যতা, মি'রাজের প্রত্যক্ষ চাক্ষুষ দর্শন এবং তাওহীদের সার্বজনীন শিক্ষা প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 526,
+        "word_count": 3,
+        "letter_count": 17,
+        "verse_key": "53-25",
+        "text_raw": "فَلِلَّهِ الْآخِرَةُ وَالْأُولَى"
+      },
+      "bahouth_words": {
+        "verse_key": "53-25",
+        "word_count": 3,
+        "words": [
+          {
+            "word_id": 67957,
+            "word_order_in_verse": 1,
+            "word_raw": "فَلِلَّهِ",
+            "plain_text_raw": "فَلِلَّهِ",
+            "root_token_raw": "/أله/",
+            "norm": "فلله",
+            "match": "text",
+            "site_meaning_bn": "বস্তুত আল্লাহরই মালিকানাধীন",
+            "site_arabic": "فَلِلَّهِ"
+          },
+          {
+            "word_id": 67958,
+            "word_order_in_verse": 2,
+            "word_raw": "الْآخِرَةُ",
+            "plain_text_raw": "ٱلْـَٔاخِرَةُ",
+            "root_token_raw": "/أخر/",
+            "norm": "الٔاخره",
+            "match": "order",
+            "site_meaning_bn": "পরকাল",
+            "site_arabic": "الْآخِرَةُ"
+          },
+          {
+            "word_id": 67959,
+            "word_order_in_verse": 3,
+            "word_raw": "وَالْأُولَى",
+            "plain_text_raw": "وَٱلْأُولَىٰ",
+            "root_token_raw": "/أول/",
+            "norm": "والاولي",
+            "match": "text",
+            "site_meaning_bn": "ও ইহকাল।",
+            "site_arabic": "وَالْأُولَى"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -2823,6 +5549,48 @@
         "current_ayah_focus": "বস্তুত পরকাল ও ইহকাল সমগ্র জগতের একচ্ছত্র মালিকানা কেবল আল্লাহর।",
         "next_ayah_link": "আল্লাহর অনুমতি ছাড়া ফেরেশতাদের সুপারিশের অকার্যকারিতা।",
         "source": "তাফসীর কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 67957,
+          "word_order_in_verse": 1,
+          "word_raw": "فَلِلَّهِ",
+          "plain_text_raw": "فَلِلَّهِ",
+          "root_token_raw": "/أله/",
+          "norm": "فلله",
+          "match": "text",
+          "site_meaning_bn": "বস্তুত আল্লাহরই মালিকানাধীন",
+          "site_arabic": "فَلِلَّهِ"
+        },
+        {
+          "word_id": 67958,
+          "word_order_in_verse": 2,
+          "word_raw": "الْآخِرَةُ",
+          "plain_text_raw": "ٱلْـَٔاخِرَةُ",
+          "root_token_raw": "/أخر/",
+          "norm": "الٔاخره",
+          "match": "order",
+          "site_meaning_bn": "পরকাল",
+          "site_arabic": "الْآخِرَةُ"
+        },
+        {
+          "word_id": 67959,
+          "word_order_in_verse": 3,
+          "word_raw": "وَالْأُولَى",
+          "plain_text_raw": "وَٱلْأُولَىٰ",
+          "root_token_raw": "/أول/",
+          "norm": "والاولي",
+          "match": "text",
+          "site_meaning_bn": "ও ইহকাল।",
+          "site_arabic": "وَالْأُولَى"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 2,
+        "order": 1,
+        "none": 0,
+        "site_total": 3,
+        "bahouth_total": 3
       }
     },
     {
@@ -2989,8 +5757,181 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৬:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে ওহীর নিষ্কলঙ্ক সত্যতা, মি'রাজের প্রত্যক্ষ চাক্ষুষ দর্শন এবং তাওহীদের সার্বজনীন শিক্ষা প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 526,
+        "word_count": 18,
+        "letter_count": 65,
+        "verse_key": "53-26",
+        "text_raw": "وَكَمْ مِنْ مَلَكٍ فِي السَّمَاوَاتِ لَا تُغْنِي شَفَاعَتُهُمْ شَيْئًا إِلَّا مِنْ بَعْدِ أَنْ يَأْذَنَ اللَّهُ لِمَنْ يَشَاءُ وَيَرْضَى"
+      },
+      "bahouth_words": {
+        "verse_key": "53-26",
+        "word_count": 18,
+        "words": [
+          {
+            "word_id": 67960,
+            "word_order_in_verse": 1,
+            "word_raw": "وَكَمْ",
+            "plain_text_raw": "۞ وَكَم",
+            "root_token_raw": "/كَم/",
+            "norm": "۞ وكم",
+            "match": "none"
+          },
+          {
+            "word_id": 67961,
+            "word_order_in_verse": 2,
+            "word_raw": "مِنْ",
+            "plain_text_raw": "مِّن",
+            "root_token_raw": "/مِن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 67962,
+            "word_order_in_verse": 3,
+            "word_raw": "مَلَكٍ",
+            "plain_text_raw": "مَّلَكࣲ",
+            "root_token_raw": "/ألك/",
+            "norm": "ملكࣲ",
+            "match": "none"
+          },
+          {
+            "word_id": 67963,
+            "word_order_in_verse": 4,
+            "word_raw": "فِي",
+            "plain_text_raw": "فِي",
+            "root_token_raw": "/في/",
+            "norm": "في",
+            "match": "none"
+          },
+          {
+            "word_id": 67964,
+            "word_order_in_verse": 5,
+            "word_raw": "السَّمَاوَاتِ",
+            "plain_text_raw": "ٱلسَّمَٰوَٰتِ",
+            "root_token_raw": "/سمو/",
+            "norm": "السموت",
+            "match": "none"
+          },
+          {
+            "word_id": 67965,
+            "word_order_in_verse": 6,
+            "word_raw": "لَا",
+            "plain_text_raw": "لَا",
+            "root_token_raw": "/لا/",
+            "norm": "لا",
+            "match": "none"
+          },
+          {
+            "word_id": 67966,
+            "word_order_in_verse": 7,
+            "word_raw": "تُغْنِي",
+            "plain_text_raw": "تُغْنِي",
+            "root_token_raw": "/غني/",
+            "norm": "تغني",
+            "match": "none"
+          },
+          {
+            "word_id": 67967,
+            "word_order_in_verse": 8,
+            "word_raw": "شَفَاعَتُهُمْ",
+            "plain_text_raw": "شَفَٰعَتُهُمْ",
+            "root_token_raw": "/شفع/",
+            "norm": "شفعتهم",
+            "match": "none"
+          },
+          {
+            "word_id": 67968,
+            "word_order_in_verse": 9,
+            "word_raw": "شَيْئًا",
+            "plain_text_raw": "شَيْـًٔا",
+            "root_token_raw": "/شيأ/",
+            "norm": "شئا",
+            "match": "none"
+          },
+          {
+            "word_id": 67969,
+            "word_order_in_verse": 10,
+            "word_raw": "إِلَّا",
+            "plain_text_raw": "إِلَّا",
+            "root_token_raw": "/إلا/",
+            "norm": "الا",
+            "match": "none"
+          },
+          {
+            "word_id": 67970,
+            "word_order_in_verse": 11,
+            "word_raw": "مِنْ",
+            "plain_text_raw": "مِنۢ",
+            "root_token_raw": "/مِن/",
+            "norm": "منۢ",
+            "match": "none"
+          },
+          {
+            "word_id": 67971,
+            "word_order_in_verse": 12,
+            "word_raw": "بَعْدِ",
+            "plain_text_raw": "بَعْدِ",
+            "root_token_raw": "/بعد/",
+            "norm": "بعد",
+            "match": "none"
+          },
+          {
+            "word_id": 67972,
+            "word_order_in_verse": 13,
+            "word_raw": "أَنْ",
+            "plain_text_raw": "أَن",
+            "root_token_raw": "/أن/",
+            "norm": "ان",
+            "match": "none"
+          },
+          {
+            "word_id": 67973,
+            "word_order_in_verse": 14,
+            "word_raw": "يَأْذَنَ",
+            "plain_text_raw": "يَأْذَنَ",
+            "root_token_raw": "/أذن/",
+            "norm": "ياذن",
+            "match": "none"
+          },
+          {
+            "word_id": 67974,
+            "word_order_in_verse": 15,
+            "word_raw": "اللَّهُ",
+            "plain_text_raw": "ٱللَّهُ",
+            "root_token_raw": "/أله/",
+            "norm": "الله",
+            "match": "none"
+          },
+          {
+            "word_id": 67975,
+            "word_order_in_verse": 16,
+            "word_raw": "لِمَنْ",
+            "plain_text_raw": "لِمَن",
+            "root_token_raw": "/مَن/",
+            "norm": "لمن",
+            "match": "none"
+          },
+          {
+            "word_id": 67976,
+            "word_order_in_verse": 17,
+            "word_raw": "يَشَاءُ",
+            "plain_text_raw": "يَشَآءُ",
+            "root_token_raw": "/شيأ/",
+            "norm": "يشآء",
+            "match": "none"
+          },
+          {
+            "word_id": 67977,
+            "word_order_in_verse": 18,
+            "word_raw": "وَيَرْضَى",
+            "plain_text_raw": "وَيَرْضَىٰٓ",
+            "root_token_raw": "/رضو/",
+            "norm": "ويرضيٓ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -3055,6 +5996,177 @@
         "current_ayah_focus": "ফেরেশতাদের সুপারিশও আল্লাহর অনুমতি ও সন্তুষ্টি ছাড়া কোনো কাজে আসবে না।",
         "next_ayah_link": "পরকালে অবিশ্বাসীদের ফেরেশতাদের নারীবাচক নাম রাখার ভ্রষ্টতা।",
         "source": "তাফসীর তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 67960,
+          "word_order_in_verse": 1,
+          "word_raw": "وَكَمْ",
+          "plain_text_raw": "۞ وَكَم",
+          "root_token_raw": "/كَم/",
+          "norm": "۞ وكم",
+          "match": "none"
+        },
+        {
+          "word_id": 67961,
+          "word_order_in_verse": 2,
+          "word_raw": "مِنْ",
+          "plain_text_raw": "مِّن",
+          "root_token_raw": "/مِن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 67962,
+          "word_order_in_verse": 3,
+          "word_raw": "مَلَكٍ",
+          "plain_text_raw": "مَّلَكࣲ",
+          "root_token_raw": "/ألك/",
+          "norm": "ملكࣲ",
+          "match": "none"
+        },
+        {
+          "word_id": 67963,
+          "word_order_in_verse": 4,
+          "word_raw": "فِي",
+          "plain_text_raw": "فِي",
+          "root_token_raw": "/في/",
+          "norm": "في",
+          "match": "none"
+        },
+        {
+          "word_id": 67964,
+          "word_order_in_verse": 5,
+          "word_raw": "السَّمَاوَاتِ",
+          "plain_text_raw": "ٱلسَّمَٰوَٰتِ",
+          "root_token_raw": "/سمو/",
+          "norm": "السموت",
+          "match": "none"
+        },
+        {
+          "word_id": 67965,
+          "word_order_in_verse": 6,
+          "word_raw": "لَا",
+          "plain_text_raw": "لَا",
+          "root_token_raw": "/لا/",
+          "norm": "لا",
+          "match": "none"
+        },
+        {
+          "word_id": 67966,
+          "word_order_in_verse": 7,
+          "word_raw": "تُغْنِي",
+          "plain_text_raw": "تُغْنِي",
+          "root_token_raw": "/غني/",
+          "norm": "تغني",
+          "match": "none"
+        },
+        {
+          "word_id": 67967,
+          "word_order_in_verse": 8,
+          "word_raw": "شَفَاعَتُهُمْ",
+          "plain_text_raw": "شَفَٰعَتُهُمْ",
+          "root_token_raw": "/شفع/",
+          "norm": "شفعتهم",
+          "match": "none"
+        },
+        {
+          "word_id": 67968,
+          "word_order_in_verse": 9,
+          "word_raw": "شَيْئًا",
+          "plain_text_raw": "شَيْـًٔا",
+          "root_token_raw": "/شيأ/",
+          "norm": "شئا",
+          "match": "none"
+        },
+        {
+          "word_id": 67969,
+          "word_order_in_verse": 10,
+          "word_raw": "إِلَّا",
+          "plain_text_raw": "إِلَّا",
+          "root_token_raw": "/إلا/",
+          "norm": "الا",
+          "match": "none"
+        },
+        {
+          "word_id": 67970,
+          "word_order_in_verse": 11,
+          "word_raw": "مِنْ",
+          "plain_text_raw": "مِنۢ",
+          "root_token_raw": "/مِن/",
+          "norm": "منۢ",
+          "match": "none"
+        },
+        {
+          "word_id": 67971,
+          "word_order_in_verse": 12,
+          "word_raw": "بَعْدِ",
+          "plain_text_raw": "بَعْدِ",
+          "root_token_raw": "/بعد/",
+          "norm": "بعد",
+          "match": "none"
+        },
+        {
+          "word_id": 67972,
+          "word_order_in_verse": 13,
+          "word_raw": "أَنْ",
+          "plain_text_raw": "أَن",
+          "root_token_raw": "/أن/",
+          "norm": "ان",
+          "match": "none"
+        },
+        {
+          "word_id": 67973,
+          "word_order_in_verse": 14,
+          "word_raw": "يَأْذَنَ",
+          "plain_text_raw": "يَأْذَنَ",
+          "root_token_raw": "/أذن/",
+          "norm": "ياذن",
+          "match": "none"
+        },
+        {
+          "word_id": 67974,
+          "word_order_in_verse": 15,
+          "word_raw": "اللَّهُ",
+          "plain_text_raw": "ٱللَّهُ",
+          "root_token_raw": "/أله/",
+          "norm": "الله",
+          "match": "none"
+        },
+        {
+          "word_id": 67975,
+          "word_order_in_verse": 16,
+          "word_raw": "لِمَنْ",
+          "plain_text_raw": "لِمَن",
+          "root_token_raw": "/مَن/",
+          "norm": "لمن",
+          "match": "none"
+        },
+        {
+          "word_id": 67976,
+          "word_order_in_verse": 17,
+          "word_raw": "يَشَاءُ",
+          "plain_text_raw": "يَشَآءُ",
+          "root_token_raw": "/شيأ/",
+          "norm": "يشآء",
+          "match": "none"
+        },
+        {
+          "word_id": 67977,
+          "word_order_in_verse": 18,
+          "word_raw": "وَيَرْضَى",
+          "plain_text_raw": "وَيَرْضَىٰٓ",
+          "root_token_raw": "/رضو/",
+          "norm": "ويرضيٓ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 18,
+        "site_total": 9,
+        "bahouth_total": 18
       }
     },
     {
@@ -3209,8 +6321,102 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৭:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে ওহীর নিষ্কলঙ্ক সত্যতা, মি'রাজের প্রত্যক্ষ চাক্ষুষ দর্শন এবং তাওহীদের সার্বজনীন শিক্ষা প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 527,
+        "word_count": 9,
+        "letter_count": 47,
+        "verse_key": "53-27",
+        "text_raw": "إِنَّ الَّذِينَ لَا يُؤْمِنُونَ بِالْآخِرَةِ لَيُسَمُّونَ الْمَلَائِكَةَ تَسْمِيَةَ الْأُنْثَى"
+      },
+      "bahouth_words": {
+        "verse_key": "53-27",
+        "word_count": 9,
+        "words": [
+          {
+            "word_id": 67978,
+            "word_order_in_verse": 1,
+            "word_raw": "إِنَّ",
+            "plain_text_raw": "إِنَّ",
+            "root_token_raw": "/إنّ/",
+            "norm": "ان",
+            "match": "none"
+          },
+          {
+            "word_id": 67979,
+            "word_order_in_verse": 2,
+            "word_raw": "الَّذِينَ",
+            "plain_text_raw": "ٱلَّذِينَ",
+            "root_token_raw": "/الذي/",
+            "norm": "الذين",
+            "match": "none"
+          },
+          {
+            "word_id": 67980,
+            "word_order_in_verse": 3,
+            "word_raw": "لَا",
+            "plain_text_raw": "لَا",
+            "root_token_raw": "/لا/",
+            "norm": "لا",
+            "match": "none"
+          },
+          {
+            "word_id": 67981,
+            "word_order_in_verse": 4,
+            "word_raw": "يُؤْمِنُونَ",
+            "plain_text_raw": "يُؤْمِنُونَ",
+            "root_token_raw": "/أمن/",
+            "norm": "يؤمنون",
+            "match": "none"
+          },
+          {
+            "word_id": 67982,
+            "word_order_in_verse": 5,
+            "word_raw": "بِالْآخِرَةِ",
+            "plain_text_raw": "بِٱلْـَٔاخِرَةِ",
+            "root_token_raw": "/أخر/",
+            "norm": "بالٔاخره",
+            "match": "none"
+          },
+          {
+            "word_id": 67983,
+            "word_order_in_verse": 6,
+            "word_raw": "لَيُسَمُّونَ",
+            "plain_text_raw": "لَيُسَمُّونَ",
+            "root_token_raw": "/سمو/",
+            "norm": "ليسمون",
+            "match": "text",
+            "site_meaning_bn": "তারা অবশ্যই নাম রাখে",
+            "site_arabic": "لَيُسَمُّونَ"
+          },
+          {
+            "word_id": 67984,
+            "word_order_in_verse": 7,
+            "word_raw": "الْمَلَائِكَةَ",
+            "plain_text_raw": "ٱلْمَلَٰٓئِكَةَ",
+            "root_token_raw": "/ألك/",
+            "norm": "الملٓئكه",
+            "match": "none"
+          },
+          {
+            "word_id": 67985,
+            "word_order_in_verse": 8,
+            "word_raw": "تَسْمِيَةَ",
+            "plain_text_raw": "تَسْمِيَةَ",
+            "root_token_raw": "/سمو/",
+            "norm": "تسميه",
+            "match": "none"
+          },
+          {
+            "word_id": 67986,
+            "word_order_in_verse": 9,
+            "word_raw": "الْأُنْثَى",
+            "plain_text_raw": "ٱلْأُنثَىٰ",
+            "root_token_raw": "/أنث/",
+            "norm": "الانثي",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -3261,6 +6467,98 @@
         "current_ayah_focus": "পরকালে যারা বিশ্বাস করে না তারাই ফেরেশতাদের নারী সাব্যস্ত করে।",
         "next_ayah_link": "তাদের এই অনুমানের কোনো বৈজ্ঞানিক বা ঐশী ভিত্তি না থাকা।",
         "source": "তাফসীর ইবনে আশূর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 67978,
+          "word_order_in_verse": 1,
+          "word_raw": "إِنَّ",
+          "plain_text_raw": "إِنَّ",
+          "root_token_raw": "/إنّ/",
+          "norm": "ان",
+          "match": "none"
+        },
+        {
+          "word_id": 67979,
+          "word_order_in_verse": 2,
+          "word_raw": "الَّذِينَ",
+          "plain_text_raw": "ٱلَّذِينَ",
+          "root_token_raw": "/الذي/",
+          "norm": "الذين",
+          "match": "none"
+        },
+        {
+          "word_id": 67980,
+          "word_order_in_verse": 3,
+          "word_raw": "لَا",
+          "plain_text_raw": "لَا",
+          "root_token_raw": "/لا/",
+          "norm": "لا",
+          "match": "none"
+        },
+        {
+          "word_id": 67981,
+          "word_order_in_verse": 4,
+          "word_raw": "يُؤْمِنُونَ",
+          "plain_text_raw": "يُؤْمِنُونَ",
+          "root_token_raw": "/أمن/",
+          "norm": "يؤمنون",
+          "match": "none"
+        },
+        {
+          "word_id": 67982,
+          "word_order_in_verse": 5,
+          "word_raw": "بِالْآخِرَةِ",
+          "plain_text_raw": "بِٱلْـَٔاخِرَةِ",
+          "root_token_raw": "/أخر/",
+          "norm": "بالٔاخره",
+          "match": "none"
+        },
+        {
+          "word_id": 67983,
+          "word_order_in_verse": 6,
+          "word_raw": "لَيُسَمُّونَ",
+          "plain_text_raw": "لَيُسَمُّونَ",
+          "root_token_raw": "/سمو/",
+          "norm": "ليسمون",
+          "match": "text",
+          "site_meaning_bn": "তারা অবশ্যই নাম রাখে",
+          "site_arabic": "لَيُسَمُّونَ"
+        },
+        {
+          "word_id": 67984,
+          "word_order_in_verse": 7,
+          "word_raw": "الْمَلَائِكَةَ",
+          "plain_text_raw": "ٱلْمَلَٰٓئِكَةَ",
+          "root_token_raw": "/ألك/",
+          "norm": "الملٓئكه",
+          "match": "none"
+        },
+        {
+          "word_id": 67985,
+          "word_order_in_verse": 8,
+          "word_raw": "تَسْمِيَةَ",
+          "plain_text_raw": "تَسْمِيَةَ",
+          "root_token_raw": "/سمو/",
+          "norm": "تسميه",
+          "match": "none"
+        },
+        {
+          "word_id": 67986,
+          "word_order_in_verse": 9,
+          "word_raw": "الْأُنْثَى",
+          "plain_text_raw": "ٱلْأُنثَىٰ",
+          "root_token_raw": "/أنث/",
+          "norm": "الانثي",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 1,
+        "order": 0,
+        "none": 8,
+        "site_total": 6,
+        "bahouth_total": 9
       }
     },
     {
@@ -3379,8 +6677,163 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৮:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে ওহীর নিষ্কলঙ্ক সত্যতা, মি'রাজের প্রত্যক্ষ চাক্ষুষ দর্শন এবং তাওহীদের সার্বজনীন শিক্ষা প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 527,
+        "word_count": 16,
+        "letter_count": 51,
+        "verse_key": "53-28",
+        "text_raw": "وَمَا لَهُمْ بِهِ مِنْ عِلْمٍ إِنْ يَتَّبِعُونَ إِلَّا الظَّنَّ وَإِنَّ الظَّنَّ لَا يُغْنِي مِنْ الْحَقِّ شَيْئًا"
+      },
+      "bahouth_words": {
+        "verse_key": "53-28",
+        "word_count": 16,
+        "words": [
+          {
+            "word_id": 67987,
+            "word_order_in_verse": 1,
+            "word_raw": "وَمَا",
+            "plain_text_raw": "وَمَا",
+            "root_token_raw": "/ما/",
+            "norm": "وما",
+            "match": "none"
+          },
+          {
+            "word_id": 67988,
+            "word_order_in_verse": 2,
+            "word_raw": "لَهُمْ",
+            "plain_text_raw": "لَهُم",
+            "root_token_raw": "/ل/",
+            "norm": "لهم",
+            "match": "none"
+          },
+          {
+            "word_id": 67989,
+            "word_order_in_verse": 3,
+            "word_raw": "بِهِ",
+            "plain_text_raw": "بِهِۦ",
+            "root_token_raw": "/ب/",
+            "norm": "بهۦ",
+            "match": "none"
+          },
+          {
+            "word_id": 67990,
+            "word_order_in_verse": 4,
+            "word_raw": "مِنْ",
+            "plain_text_raw": "مِنْ",
+            "root_token_raw": "/مِن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 67991,
+            "word_order_in_verse": 5,
+            "word_raw": "عِلْمٍ",
+            "plain_text_raw": "عِلْمٍۖ",
+            "root_token_raw": "/علم/",
+            "norm": "علمۖ",
+            "match": "none"
+          },
+          {
+            "word_id": 67992,
+            "word_order_in_verse": 6,
+            "word_raw": "إِنْ",
+            "plain_text_raw": "إِن",
+            "root_token_raw": "/إن/",
+            "norm": "ان",
+            "match": "none"
+          },
+          {
+            "word_id": 67993,
+            "word_order_in_verse": 7,
+            "word_raw": "يَتَّبِعُونَ",
+            "plain_text_raw": "يَتَّبِعُونَ",
+            "root_token_raw": "/تبع/",
+            "norm": "يتبعون",
+            "match": "none"
+          },
+          {
+            "word_id": 67994,
+            "word_order_in_verse": 8,
+            "word_raw": "إِلَّا",
+            "plain_text_raw": "إِلَّا",
+            "root_token_raw": "/إلا/",
+            "norm": "الا",
+            "match": "none"
+          },
+          {
+            "word_id": 67995,
+            "word_order_in_verse": 9,
+            "word_raw": "الظَّنَّ",
+            "plain_text_raw": "ٱلظَّنَّۖ",
+            "root_token_raw": "/ظنن/",
+            "norm": "الظنۖ",
+            "match": "none"
+          },
+          {
+            "word_id": 67996,
+            "word_order_in_verse": 10,
+            "word_raw": "وَإِنَّ",
+            "plain_text_raw": "وَإِنَّ",
+            "root_token_raw": "/إنّ/",
+            "norm": "وان",
+            "match": "none"
+          },
+          {
+            "word_id": 67997,
+            "word_order_in_verse": 11,
+            "word_raw": "الظَّنَّ",
+            "plain_text_raw": "ٱلظَّنَّ",
+            "root_token_raw": "/ظنن/",
+            "norm": "الظن",
+            "match": "none"
+          },
+          {
+            "word_id": 67998,
+            "word_order_in_verse": 12,
+            "word_raw": "لَا",
+            "plain_text_raw": "لَا",
+            "root_token_raw": "/لا/",
+            "norm": "لا",
+            "match": "none"
+          },
+          {
+            "word_id": 67999,
+            "word_order_in_verse": 13,
+            "word_raw": "يُغْنِي",
+            "plain_text_raw": "يُغْنِي",
+            "root_token_raw": "/غني/",
+            "norm": "يغني",
+            "match": "none"
+          },
+          {
+            "word_id": 68000,
+            "word_order_in_verse": 14,
+            "word_raw": "مِنَ",
+            "plain_text_raw": "مِنَ",
+            "root_token_raw": "/مِن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 68001,
+            "word_order_in_verse": 15,
+            "word_raw": "الْحَقِّ",
+            "plain_text_raw": "ٱلْحَقِّ",
+            "root_token_raw": "/حقق/",
+            "norm": "الحق",
+            "match": "none"
+          },
+          {
+            "word_id": 68002,
+            "word_order_in_verse": 16,
+            "word_raw": "شَيْئًا",
+            "plain_text_raw": "شَيْـࣰٔا",
+            "root_token_raw": "/شيأ/",
+            "norm": "شئࣰا",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -3424,6 +6877,159 @@
         "current_ayah_focus": "তাদের কোনো জ্ঞান নেই; অনুমান সত্যের মোকাবেলায় সামান্যতমও কাজে আসে না।",
         "next_ayah_link": "দ্বীনহীন পার্থিব ভোগবাদীদের থেকে মুখ ফিরিয়ে নেওয়ার নির্দেশ।",
         "source": "তাফসীর ইবনে কাসীর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 67987,
+          "word_order_in_verse": 1,
+          "word_raw": "وَمَا",
+          "plain_text_raw": "وَمَا",
+          "root_token_raw": "/ما/",
+          "norm": "وما",
+          "match": "none"
+        },
+        {
+          "word_id": 67988,
+          "word_order_in_verse": 2,
+          "word_raw": "لَهُمْ",
+          "plain_text_raw": "لَهُم",
+          "root_token_raw": "/ل/",
+          "norm": "لهم",
+          "match": "none"
+        },
+        {
+          "word_id": 67989,
+          "word_order_in_verse": 3,
+          "word_raw": "بِهِ",
+          "plain_text_raw": "بِهِۦ",
+          "root_token_raw": "/ب/",
+          "norm": "بهۦ",
+          "match": "none"
+        },
+        {
+          "word_id": 67990,
+          "word_order_in_verse": 4,
+          "word_raw": "مِنْ",
+          "plain_text_raw": "مِنْ",
+          "root_token_raw": "/مِن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 67991,
+          "word_order_in_verse": 5,
+          "word_raw": "عِلْمٍ",
+          "plain_text_raw": "عِلْمٍۖ",
+          "root_token_raw": "/علم/",
+          "norm": "علمۖ",
+          "match": "none"
+        },
+        {
+          "word_id": 67992,
+          "word_order_in_verse": 6,
+          "word_raw": "إِنْ",
+          "plain_text_raw": "إِن",
+          "root_token_raw": "/إن/",
+          "norm": "ان",
+          "match": "none"
+        },
+        {
+          "word_id": 67993,
+          "word_order_in_verse": 7,
+          "word_raw": "يَتَّبِعُونَ",
+          "plain_text_raw": "يَتَّبِعُونَ",
+          "root_token_raw": "/تبع/",
+          "norm": "يتبعون",
+          "match": "none"
+        },
+        {
+          "word_id": 67994,
+          "word_order_in_verse": 8,
+          "word_raw": "إِلَّا",
+          "plain_text_raw": "إِلَّا",
+          "root_token_raw": "/إلا/",
+          "norm": "الا",
+          "match": "none"
+        },
+        {
+          "word_id": 67995,
+          "word_order_in_verse": 9,
+          "word_raw": "الظَّنَّ",
+          "plain_text_raw": "ٱلظَّنَّۖ",
+          "root_token_raw": "/ظنن/",
+          "norm": "الظنۖ",
+          "match": "none"
+        },
+        {
+          "word_id": 67996,
+          "word_order_in_verse": 10,
+          "word_raw": "وَإِنَّ",
+          "plain_text_raw": "وَإِنَّ",
+          "root_token_raw": "/إنّ/",
+          "norm": "وان",
+          "match": "none"
+        },
+        {
+          "word_id": 67997,
+          "word_order_in_verse": 11,
+          "word_raw": "الظَّنَّ",
+          "plain_text_raw": "ٱلظَّنَّ",
+          "root_token_raw": "/ظنن/",
+          "norm": "الظن",
+          "match": "none"
+        },
+        {
+          "word_id": 67998,
+          "word_order_in_verse": 12,
+          "word_raw": "لَا",
+          "plain_text_raw": "لَا",
+          "root_token_raw": "/لا/",
+          "norm": "لا",
+          "match": "none"
+        },
+        {
+          "word_id": 67999,
+          "word_order_in_verse": 13,
+          "word_raw": "يُغْنِي",
+          "plain_text_raw": "يُغْنِي",
+          "root_token_raw": "/غني/",
+          "norm": "يغني",
+          "match": "none"
+        },
+        {
+          "word_id": 68000,
+          "word_order_in_verse": 14,
+          "word_raw": "مِنَ",
+          "plain_text_raw": "مِنَ",
+          "root_token_raw": "/مِن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 68001,
+          "word_order_in_verse": 15,
+          "word_raw": "الْحَقِّ",
+          "plain_text_raw": "ٱلْحَقِّ",
+          "root_token_raw": "/حقق/",
+          "norm": "الحق",
+          "match": "none"
+        },
+        {
+          "word_id": 68002,
+          "word_order_in_verse": 16,
+          "word_raw": "شَيْئًا",
+          "plain_text_raw": "شَيْـࣰٔا",
+          "root_token_raw": "/شيأ/",
+          "norm": "شئࣰا",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 16,
+        "site_total": 9,
+        "bahouth_total": 16
       }
     },
     {
@@ -3524,8 +7130,122 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ২৯:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে ওহীর নিষ্কলঙ্ক সত্যতা, মি'রাজের প্রত্যক্ষ চাক্ষুষ দর্শন এবং তাওহীদের সার্বজনীন শিক্ষা প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 527,
+        "word_count": 11,
+        "letter_count": 41,
+        "verse_key": "53-29",
+        "text_raw": "فَأَعْرِضْ عَنْ مَنْ تَوَلَّى عَنْ ذِكْرِنَا وَلَمْ يُرِدْ إِلَّا الْحَيَاةَ الدُّنْيَا"
+      },
+      "bahouth_words": {
+        "verse_key": "53-29",
+        "word_count": 11,
+        "words": [
+          {
+            "word_id": 68003,
+            "word_order_in_verse": 1,
+            "word_raw": "فَأَعْرِضْ",
+            "plain_text_raw": "فَأَعْرِضْ",
+            "root_token_raw": "/عرض/",
+            "norm": "فاعرض",
+            "match": "text",
+            "site_meaning_bn": "অতএব মুখ ফিরিয়ে নিন",
+            "site_arabic": "فَأَعْرِضْ"
+          },
+          {
+            "word_id": 68004,
+            "word_order_in_verse": 2,
+            "word_raw": "عَنْ",
+            "plain_text_raw": "عَن",
+            "root_token_raw": "/عن/",
+            "norm": "عن",
+            "match": "none"
+          },
+          {
+            "word_id": 68005,
+            "word_order_in_verse": 3,
+            "word_raw": "مَنْ",
+            "plain_text_raw": "مَّن",
+            "root_token_raw": "/مَن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 68006,
+            "word_order_in_verse": 4,
+            "word_raw": "تَوَلَّى",
+            "plain_text_raw": "تَوَلَّىٰ",
+            "root_token_raw": "/ولي/",
+            "norm": "تولي",
+            "match": "text",
+            "site_meaning_bn": "মুখ ফিরিয়ে নিয়েছে",
+            "site_arabic": "تَوَلَّى"
+          },
+          {
+            "word_id": 68007,
+            "word_order_in_verse": 5,
+            "word_raw": "عَنْ",
+            "plain_text_raw": "عَن",
+            "root_token_raw": "/عن/",
+            "norm": "عن",
+            "match": "none"
+          },
+          {
+            "word_id": 68008,
+            "word_order_in_verse": 6,
+            "word_raw": "ذِكْرِنَا",
+            "plain_text_raw": "ذِكْرِنَا",
+            "root_token_raw": "/ذكر/",
+            "norm": "ذكرنا",
+            "match": "none"
+          },
+          {
+            "word_id": 68009,
+            "word_order_in_verse": 7,
+            "word_raw": "وَلَمْ",
+            "plain_text_raw": "وَلَمْ",
+            "root_token_raw": "/لم/",
+            "norm": "ولم",
+            "match": "none"
+          },
+          {
+            "word_id": 68010,
+            "word_order_in_verse": 8,
+            "word_raw": "يُرِدْ",
+            "plain_text_raw": "يُرِدْ",
+            "root_token_raw": "/رود/",
+            "norm": "يرد",
+            "match": "none"
+          },
+          {
+            "word_id": 68011,
+            "word_order_in_verse": 9,
+            "word_raw": "إِلَّا",
+            "plain_text_raw": "إِلَّا",
+            "root_token_raw": "/إلا/",
+            "norm": "الا",
+            "match": "none"
+          },
+          {
+            "word_id": 68012,
+            "word_order_in_verse": 10,
+            "word_raw": "الْحَيَاةَ",
+            "plain_text_raw": "ٱلْحَيَوٰةَ",
+            "root_token_raw": "/حيي/",
+            "norm": "الحيوه",
+            "match": "none"
+          },
+          {
+            "word_id": 68013,
+            "word_order_in_verse": 11,
+            "word_raw": "الدُّنْيَا",
+            "plain_text_raw": "ٱلدُّنْيَا",
+            "root_token_raw": "/دنو/",
+            "norm": "الدنيا",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -3562,6 +7282,118 @@
         "current_ayah_focus": "যে আমার স্মরণ থেকে মুখ ফিরিয়ে নেয় এবং দুনিয়া চায় তার থেকে মুখ ফিরিয়ে নিন।",
         "next_ayah_link": "তাদের বস্তুবাদী চিন্তার দৌড় ও পরিমাপ তুলে ধরা।",
         "source": "তাফসীর কুরতুবী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68003,
+          "word_order_in_verse": 1,
+          "word_raw": "فَأَعْرِضْ",
+          "plain_text_raw": "فَأَعْرِضْ",
+          "root_token_raw": "/عرض/",
+          "norm": "فاعرض",
+          "match": "text",
+          "site_meaning_bn": "অতএব মুখ ফিরিয়ে নিন",
+          "site_arabic": "فَأَعْرِضْ"
+        },
+        {
+          "word_id": 68004,
+          "word_order_in_verse": 2,
+          "word_raw": "عَنْ",
+          "plain_text_raw": "عَن",
+          "root_token_raw": "/عن/",
+          "norm": "عن",
+          "match": "none"
+        },
+        {
+          "word_id": 68005,
+          "word_order_in_verse": 3,
+          "word_raw": "مَنْ",
+          "plain_text_raw": "مَّن",
+          "root_token_raw": "/مَن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 68006,
+          "word_order_in_verse": 4,
+          "word_raw": "تَوَلَّى",
+          "plain_text_raw": "تَوَلَّىٰ",
+          "root_token_raw": "/ولي/",
+          "norm": "تولي",
+          "match": "text",
+          "site_meaning_bn": "মুখ ফিরিয়ে নিয়েছে",
+          "site_arabic": "تَوَلَّى"
+        },
+        {
+          "word_id": 68007,
+          "word_order_in_verse": 5,
+          "word_raw": "عَنْ",
+          "plain_text_raw": "عَن",
+          "root_token_raw": "/عن/",
+          "norm": "عن",
+          "match": "none"
+        },
+        {
+          "word_id": 68008,
+          "word_order_in_verse": 6,
+          "word_raw": "ذِكْرِنَا",
+          "plain_text_raw": "ذِكْرِنَا",
+          "root_token_raw": "/ذكر/",
+          "norm": "ذكرنا",
+          "match": "none"
+        },
+        {
+          "word_id": 68009,
+          "word_order_in_verse": 7,
+          "word_raw": "وَلَمْ",
+          "plain_text_raw": "وَلَمْ",
+          "root_token_raw": "/لم/",
+          "norm": "ولم",
+          "match": "none"
+        },
+        {
+          "word_id": 68010,
+          "word_order_in_verse": 8,
+          "word_raw": "يُرِدْ",
+          "plain_text_raw": "يُرِدْ",
+          "root_token_raw": "/رود/",
+          "norm": "يرد",
+          "match": "none"
+        },
+        {
+          "word_id": 68011,
+          "word_order_in_verse": 9,
+          "word_raw": "إِلَّا",
+          "plain_text_raw": "إِلَّا",
+          "root_token_raw": "/إلا/",
+          "norm": "الا",
+          "match": "none"
+        },
+        {
+          "word_id": 68012,
+          "word_order_in_verse": 10,
+          "word_raw": "الْحَيَاةَ",
+          "plain_text_raw": "ٱلْحَيَوٰةَ",
+          "root_token_raw": "/حيي/",
+          "norm": "الحيوه",
+          "match": "none"
+        },
+        {
+          "word_id": 68013,
+          "word_order_in_verse": 11,
+          "word_raw": "الدُّنْيَا",
+          "plain_text_raw": "ٱلدُّنْيَا",
+          "root_token_raw": "/دنو/",
+          "norm": "الدنيا",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 2,
+        "order": 0,
+        "none": 9,
+        "site_total": 6,
+        "bahouth_total": 11
       }
     },
     {
@@ -3688,8 +7520,167 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৩০:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে ওহীর নিষ্কলঙ্ক সত্যতা, মি'রাজের প্রত্যক্ষ চাক্ষুষ দর্শন এবং তাওহীদের সার্বজনীন শিক্ষা প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 527,
+        "word_count": 16,
+        "letter_count": 54,
+        "verse_key": "53-30",
+        "text_raw": "ذَلِكَ مَبْلَغُهُمْ مِنْ الْعِلْمِ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَنْ ضَلَّ عَنْ سَبِيلِهِ وَهُوَ أَعْلَمُ بِمَنْ اهْتَدَى"
+      },
+      "bahouth_words": {
+        "verse_key": "53-30",
+        "word_count": 16,
+        "words": [
+          {
+            "word_id": 68014,
+            "word_order_in_verse": 1,
+            "word_raw": "ذَلِكَ",
+            "plain_text_raw": "ذَٰلِكَ",
+            "root_token_raw": "/ذا/",
+            "norm": "ذلك",
+            "match": "text",
+            "site_meaning_bn": "এটিই",
+            "site_arabic": "ذَلِكَ"
+          },
+          {
+            "word_id": 68015,
+            "word_order_in_verse": 2,
+            "word_raw": "مَبْلَغُهُمْ",
+            "plain_text_raw": "مَبْلَغُهُم",
+            "root_token_raw": "/بلغ/",
+            "norm": "مبلغهم",
+            "match": "text",
+            "site_meaning_bn": "তাদের পৌঁছার সীমা",
+            "site_arabic": "مَبْلَغُهُمْ"
+          },
+          {
+            "word_id": 68016,
+            "word_order_in_verse": 3,
+            "word_raw": "مِنَ",
+            "plain_text_raw": "مِّنَ",
+            "root_token_raw": "/مِن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 68017,
+            "word_order_in_verse": 4,
+            "word_raw": "الْعِلْمِ",
+            "plain_text_raw": "ٱلْعِلْمِۚ",
+            "root_token_raw": "/علم/",
+            "norm": "العلمۚ",
+            "match": "none"
+          },
+          {
+            "word_id": 68018,
+            "word_order_in_verse": 5,
+            "word_raw": "إِنَّ",
+            "plain_text_raw": "إِنَّ",
+            "root_token_raw": "/إنّ/",
+            "norm": "ان",
+            "match": "none"
+          },
+          {
+            "word_id": 68019,
+            "word_order_in_verse": 6,
+            "word_raw": "رَبَّكَ",
+            "plain_text_raw": "رَبَّكَ",
+            "root_token_raw": "/ربب/",
+            "norm": "ربك",
+            "match": "none"
+          },
+          {
+            "word_id": 68020,
+            "word_order_in_verse": 7,
+            "word_raw": "هُوَ",
+            "plain_text_raw": "هُوَ",
+            "root_token_raw": "/هو/",
+            "norm": "هو",
+            "match": "none"
+          },
+          {
+            "word_id": 68021,
+            "word_order_in_verse": 8,
+            "word_raw": "أَعْلَمُ",
+            "plain_text_raw": "أَعْلَمُ",
+            "root_token_raw": "/علم/",
+            "norm": "اعلم",
+            "match": "none"
+          },
+          {
+            "word_id": 68022,
+            "word_order_in_verse": 9,
+            "word_raw": "بِمَنْ",
+            "plain_text_raw": "بِمَن",
+            "root_token_raw": "/مَن/",
+            "norm": "بمن",
+            "match": "none"
+          },
+          {
+            "word_id": 68023,
+            "word_order_in_verse": 10,
+            "word_raw": "ضَلَّ",
+            "plain_text_raw": "ضَلَّ",
+            "root_token_raw": "/ضلل/",
+            "norm": "ضل",
+            "match": "none"
+          },
+          {
+            "word_id": 68024,
+            "word_order_in_verse": 11,
+            "word_raw": "عَنْ",
+            "plain_text_raw": "عَن",
+            "root_token_raw": "/عن/",
+            "norm": "عن",
+            "match": "none"
+          },
+          {
+            "word_id": 68025,
+            "word_order_in_verse": 12,
+            "word_raw": "سَبِيلِهِ",
+            "plain_text_raw": "سَبِيلِهِۦ",
+            "root_token_raw": "/سبل/",
+            "norm": "سبيلهۦ",
+            "match": "none"
+          },
+          {
+            "word_id": 68026,
+            "word_order_in_verse": 13,
+            "word_raw": "وَهُوَ",
+            "plain_text_raw": "وَهُوَ",
+            "root_token_raw": "/هو/",
+            "norm": "وهو",
+            "match": "none"
+          },
+          {
+            "word_id": 68027,
+            "word_order_in_verse": 14,
+            "word_raw": "أَعْلَمُ",
+            "plain_text_raw": "أَعْلَمُ",
+            "root_token_raw": "/علم/",
+            "norm": "اعلم",
+            "match": "none"
+          },
+          {
+            "word_id": 68028,
+            "word_order_in_verse": 15,
+            "word_raw": "بِمَنِ",
+            "plain_text_raw": "بِمَنِ",
+            "root_token_raw": "/مَن/",
+            "norm": "بمن",
+            "match": "none"
+          },
+          {
+            "word_id": 68029,
+            "word_order_in_verse": 16,
+            "word_raw": "اهْتَدَى",
+            "plain_text_raw": "ٱهْتَدَىٰ",
+            "root_token_raw": "/هدي/",
+            "norm": "اهتدي",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -3740,6 +7731,163 @@
         "current_ayah_focus": "তাদের জ্ঞানের পরিধি এতটুকুই; আল্লাহই জানেন কে বিপথগামী আর কে সৎপথপ্রাপ্ত।",
         "next_ayah_link": "আসমান-জমিনের সকল সৃষ্টির ন্যায়সংগত কর্মফলের ঘোষণা।",
         "source": "তাফসীর তাবারী"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68014,
+          "word_order_in_verse": 1,
+          "word_raw": "ذَلِكَ",
+          "plain_text_raw": "ذَٰلِكَ",
+          "root_token_raw": "/ذا/",
+          "norm": "ذلك",
+          "match": "text",
+          "site_meaning_bn": "এটিই",
+          "site_arabic": "ذَلِكَ"
+        },
+        {
+          "word_id": 68015,
+          "word_order_in_verse": 2,
+          "word_raw": "مَبْلَغُهُمْ",
+          "plain_text_raw": "مَبْلَغُهُم",
+          "root_token_raw": "/بلغ/",
+          "norm": "مبلغهم",
+          "match": "text",
+          "site_meaning_bn": "তাদের পৌঁছার সীমা",
+          "site_arabic": "مَبْلَغُهُمْ"
+        },
+        {
+          "word_id": 68016,
+          "word_order_in_verse": 3,
+          "word_raw": "مِنَ",
+          "plain_text_raw": "مِّنَ",
+          "root_token_raw": "/مِن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 68017,
+          "word_order_in_verse": 4,
+          "word_raw": "الْعِلْمِ",
+          "plain_text_raw": "ٱلْعِلْمِۚ",
+          "root_token_raw": "/علم/",
+          "norm": "العلمۚ",
+          "match": "none"
+        },
+        {
+          "word_id": 68018,
+          "word_order_in_verse": 5,
+          "word_raw": "إِنَّ",
+          "plain_text_raw": "إِنَّ",
+          "root_token_raw": "/إنّ/",
+          "norm": "ان",
+          "match": "none"
+        },
+        {
+          "word_id": 68019,
+          "word_order_in_verse": 6,
+          "word_raw": "رَبَّكَ",
+          "plain_text_raw": "رَبَّكَ",
+          "root_token_raw": "/ربب/",
+          "norm": "ربك",
+          "match": "none"
+        },
+        {
+          "word_id": 68020,
+          "word_order_in_verse": 7,
+          "word_raw": "هُوَ",
+          "plain_text_raw": "هُوَ",
+          "root_token_raw": "/هو/",
+          "norm": "هو",
+          "match": "none"
+        },
+        {
+          "word_id": 68021,
+          "word_order_in_verse": 8,
+          "word_raw": "أَعْلَمُ",
+          "plain_text_raw": "أَعْلَمُ",
+          "root_token_raw": "/علم/",
+          "norm": "اعلم",
+          "match": "none"
+        },
+        {
+          "word_id": 68022,
+          "word_order_in_verse": 9,
+          "word_raw": "بِمَنْ",
+          "plain_text_raw": "بِمَن",
+          "root_token_raw": "/مَن/",
+          "norm": "بمن",
+          "match": "none"
+        },
+        {
+          "word_id": 68023,
+          "word_order_in_verse": 10,
+          "word_raw": "ضَلَّ",
+          "plain_text_raw": "ضَلَّ",
+          "root_token_raw": "/ضلل/",
+          "norm": "ضل",
+          "match": "none"
+        },
+        {
+          "word_id": 68024,
+          "word_order_in_verse": 11,
+          "word_raw": "عَنْ",
+          "plain_text_raw": "عَن",
+          "root_token_raw": "/عن/",
+          "norm": "عن",
+          "match": "none"
+        },
+        {
+          "word_id": 68025,
+          "word_order_in_verse": 12,
+          "word_raw": "سَبِيلِهِ",
+          "plain_text_raw": "سَبِيلِهِۦ",
+          "root_token_raw": "/سبل/",
+          "norm": "سبيلهۦ",
+          "match": "none"
+        },
+        {
+          "word_id": 68026,
+          "word_order_in_verse": 13,
+          "word_raw": "وَهُوَ",
+          "plain_text_raw": "وَهُوَ",
+          "root_token_raw": "/هو/",
+          "norm": "وهو",
+          "match": "none"
+        },
+        {
+          "word_id": 68027,
+          "word_order_in_verse": 14,
+          "word_raw": "أَعْلَمُ",
+          "plain_text_raw": "أَعْلَمُ",
+          "root_token_raw": "/علم/",
+          "norm": "اعلم",
+          "match": "none"
+        },
+        {
+          "word_id": 68028,
+          "word_order_in_verse": 15,
+          "word_raw": "بِمَنِ",
+          "plain_text_raw": "بِمَنِ",
+          "root_token_raw": "/مَن/",
+          "norm": "بمن",
+          "match": "none"
+        },
+        {
+          "word_id": 68029,
+          "word_order_in_verse": 16,
+          "word_raw": "اهْتَدَى",
+          "plain_text_raw": "ٱهْتَدَىٰ",
+          "root_token_raw": "/هدي/",
+          "norm": "اهتدي",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 2,
+        "order": 0,
+        "none": 14,
+        "site_total": 9,
+        "bahouth_total": 16
       }
     },
     {
@@ -3828,8 +7976,171 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৩১:\nস্বতন্ত্র শানে নুযূল বর্ণিত হয়নি; তবে ওহীর নিষ্কলঙ্ক সত্যতা, মি'রাজের প্রত্যক্ষ চাক্ষুষ দর্শন এবং তাওহীদের সার্বজনীন শিক্ষা প্রচারের প্রেক্ষাপটের সাথে তা অবিচ্ছেদ্যভাবে সম্পর্কিত।",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 527,
+        "word_count": 16,
+        "letter_count": 73,
+        "verse_key": "53-31",
+        "text_raw": "وَلِلَّهِ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ لِيَجْزِيَ الَّذِينَ أَسَاءُوا بِمَا عَمِلُوا وَيَجْزِيَ الَّذِينَ أَحْسَنُوا بِالْحُسْنَى"
+      },
+      "bahouth_words": {
+        "verse_key": "53-31",
+        "word_count": 16,
+        "words": [
+          {
+            "word_id": 68030,
+            "word_order_in_verse": 1,
+            "word_raw": "وَلِلَّهِ",
+            "plain_text_raw": "وَلِلَّهِ",
+            "root_token_raw": "/أله/",
+            "norm": "ولله",
+            "match": "text",
+            "site_meaning_bn": "আর আল্লাহরই",
+            "site_arabic": "وَلِلَّهِ"
+          },
+          {
+            "word_id": 68031,
+            "word_order_in_verse": 2,
+            "word_raw": "مَا",
+            "plain_text_raw": "مَا",
+            "root_token_raw": "/ما/",
+            "norm": "ما",
+            "match": "none"
+          },
+          {
+            "word_id": 68032,
+            "word_order_in_verse": 3,
+            "word_raw": "فِي",
+            "plain_text_raw": "فِي",
+            "root_token_raw": "/في/",
+            "norm": "في",
+            "match": "none"
+          },
+          {
+            "word_id": 68033,
+            "word_order_in_verse": 4,
+            "word_raw": "السَّمَاوَاتِ",
+            "plain_text_raw": "ٱلسَّمَٰوَٰتِ",
+            "root_token_raw": "/سمو/",
+            "norm": "السموت",
+            "match": "none"
+          },
+          {
+            "word_id": 68034,
+            "word_order_in_verse": 5,
+            "word_raw": "وَمَا",
+            "plain_text_raw": "وَمَا",
+            "root_token_raw": "/ما/",
+            "norm": "وما",
+            "match": "none"
+          },
+          {
+            "word_id": 68035,
+            "word_order_in_verse": 6,
+            "word_raw": "فِي",
+            "plain_text_raw": "فِي",
+            "root_token_raw": "/في/",
+            "norm": "في",
+            "match": "none"
+          },
+          {
+            "word_id": 68036,
+            "word_order_in_verse": 7,
+            "word_raw": "الْأَرْضِ",
+            "plain_text_raw": "ٱلْأَرْضِ",
+            "root_token_raw": "/أرض/",
+            "norm": "الارض",
+            "match": "none"
+          },
+          {
+            "word_id": 68037,
+            "word_order_in_verse": 8,
+            "word_raw": "لِيَجْزِيَ",
+            "plain_text_raw": "لِيَجْزِيَ",
+            "root_token_raw": "/جزي/",
+            "norm": "ليجزي",
+            "match": "text",
+            "site_meaning_bn": "যাতে তিনি প্রতিফল দেন",
+            "site_arabic": "لِيَجْزِيَ"
+          },
+          {
+            "word_id": 68038,
+            "word_order_in_verse": 9,
+            "word_raw": "الَّذِينَ",
+            "plain_text_raw": "ٱلَّذِينَ",
+            "root_token_raw": "/الذي/",
+            "norm": "الذين",
+            "match": "none"
+          },
+          {
+            "word_id": 68039,
+            "word_order_in_verse": 10,
+            "word_raw": "أَسَاءُوا",
+            "plain_text_raw": "أَسَٰٓـُٔوا۟",
+            "root_token_raw": "/سوأ/",
+            "norm": "اسٓٔوا۟",
+            "match": "none"
+          },
+          {
+            "word_id": 68040,
+            "word_order_in_verse": 11,
+            "word_raw": "بِمَا",
+            "plain_text_raw": "بِمَا",
+            "root_token_raw": "/ما/",
+            "norm": "بما",
+            "match": "none"
+          },
+          {
+            "word_id": 68041,
+            "word_order_in_verse": 12,
+            "word_raw": "عَمِلُوا",
+            "plain_text_raw": "عَمِلُوا۟",
+            "root_token_raw": "/عمل/",
+            "norm": "عملوا۟",
+            "match": "none"
+          },
+          {
+            "word_id": 68042,
+            "word_order_in_verse": 13,
+            "word_raw": "وَيَجْزِيَ",
+            "plain_text_raw": "وَيَجْزِيَ",
+            "root_token_raw": "/جزي/",
+            "norm": "ويجزي",
+            "match": "text",
+            "site_meaning_bn": "এবং পুরস্কৃত করেন",
+            "site_arabic": "وَيَجْزِيَ"
+          },
+          {
+            "word_id": 68043,
+            "word_order_in_verse": 14,
+            "word_raw": "الَّذِينَ",
+            "plain_text_raw": "ٱلَّذِينَ",
+            "root_token_raw": "/الذي/",
+            "norm": "الذين",
+            "match": "none"
+          },
+          {
+            "word_id": 68044,
+            "word_order_in_verse": 15,
+            "word_raw": "أَحْسَنُوا",
+            "plain_text_raw": "أَحْسَنُوا۟",
+            "root_token_raw": "/حسن/",
+            "norm": "احسنوا۟",
+            "match": "none"
+          },
+          {
+            "word_id": 68045,
+            "word_order_in_verse": 16,
+            "word_raw": "بِالْحُسْنَى",
+            "plain_text_raw": "بِٱلْحُسْنَى",
+            "root_token_raw": "/حسن/",
+            "norm": "بالحسني",
+            "match": "text",
+            "site_meaning_bn": "সর্বোত্তম প্রতিদান দিয়ে।",
+            "site_arabic": "بِالْحُسْنَى"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -3859,6 +8170,167 @@
         "current_ayah_focus": "আসমান-জমিনের সবকিছুর মালিক তিনি—মন্দদের প্রতিফল ও নেককারদের সর্বোত্তম পুরস্কারের জন্য।",
         "next_ayah_link": "এই নেককার ও মুত্তাকীদের চারিত্রিক গুণাবলীর পরিচয়।",
         "source": "তাফসীর ইবনে আশূর"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68030,
+          "word_order_in_verse": 1,
+          "word_raw": "وَلِلَّهِ",
+          "plain_text_raw": "وَلِلَّهِ",
+          "root_token_raw": "/أله/",
+          "norm": "ولله",
+          "match": "text",
+          "site_meaning_bn": "আর আল্লাহরই",
+          "site_arabic": "وَلِلَّهِ"
+        },
+        {
+          "word_id": 68031,
+          "word_order_in_verse": 2,
+          "word_raw": "مَا",
+          "plain_text_raw": "مَا",
+          "root_token_raw": "/ما/",
+          "norm": "ما",
+          "match": "none"
+        },
+        {
+          "word_id": 68032,
+          "word_order_in_verse": 3,
+          "word_raw": "فِي",
+          "plain_text_raw": "فِي",
+          "root_token_raw": "/في/",
+          "norm": "في",
+          "match": "none"
+        },
+        {
+          "word_id": 68033,
+          "word_order_in_verse": 4,
+          "word_raw": "السَّمَاوَاتِ",
+          "plain_text_raw": "ٱلسَّمَٰوَٰتِ",
+          "root_token_raw": "/سمو/",
+          "norm": "السموت",
+          "match": "none"
+        },
+        {
+          "word_id": 68034,
+          "word_order_in_verse": 5,
+          "word_raw": "وَمَا",
+          "plain_text_raw": "وَمَا",
+          "root_token_raw": "/ما/",
+          "norm": "وما",
+          "match": "none"
+        },
+        {
+          "word_id": 68035,
+          "word_order_in_verse": 6,
+          "word_raw": "فِي",
+          "plain_text_raw": "فِي",
+          "root_token_raw": "/في/",
+          "norm": "في",
+          "match": "none"
+        },
+        {
+          "word_id": 68036,
+          "word_order_in_verse": 7,
+          "word_raw": "الْأَرْضِ",
+          "plain_text_raw": "ٱلْأَرْضِ",
+          "root_token_raw": "/أرض/",
+          "norm": "الارض",
+          "match": "none"
+        },
+        {
+          "word_id": 68037,
+          "word_order_in_verse": 8,
+          "word_raw": "لِيَجْزِيَ",
+          "plain_text_raw": "لِيَجْزِيَ",
+          "root_token_raw": "/جزي/",
+          "norm": "ليجزي",
+          "match": "text",
+          "site_meaning_bn": "যাতে তিনি প্রতিফল দেন",
+          "site_arabic": "لِيَجْزِيَ"
+        },
+        {
+          "word_id": 68038,
+          "word_order_in_verse": 9,
+          "word_raw": "الَّذِينَ",
+          "plain_text_raw": "ٱلَّذِينَ",
+          "root_token_raw": "/الذي/",
+          "norm": "الذين",
+          "match": "none"
+        },
+        {
+          "word_id": 68039,
+          "word_order_in_verse": 10,
+          "word_raw": "أَسَاءُوا",
+          "plain_text_raw": "أَسَٰٓـُٔوا۟",
+          "root_token_raw": "/سوأ/",
+          "norm": "اسٓٔوا۟",
+          "match": "none"
+        },
+        {
+          "word_id": 68040,
+          "word_order_in_verse": 11,
+          "word_raw": "بِمَا",
+          "plain_text_raw": "بِمَا",
+          "root_token_raw": "/ما/",
+          "norm": "بما",
+          "match": "none"
+        },
+        {
+          "word_id": 68041,
+          "word_order_in_verse": 12,
+          "word_raw": "عَمِلُوا",
+          "plain_text_raw": "عَمِلُوا۟",
+          "root_token_raw": "/عمل/",
+          "norm": "عملوا۟",
+          "match": "none"
+        },
+        {
+          "word_id": 68042,
+          "word_order_in_verse": 13,
+          "word_raw": "وَيَجْزِيَ",
+          "plain_text_raw": "وَيَجْزِيَ",
+          "root_token_raw": "/جزي/",
+          "norm": "ويجزي",
+          "match": "text",
+          "site_meaning_bn": "এবং পুরস্কৃত করেন",
+          "site_arabic": "وَيَجْزِيَ"
+        },
+        {
+          "word_id": 68043,
+          "word_order_in_verse": 14,
+          "word_raw": "الَّذِينَ",
+          "plain_text_raw": "ٱلَّذِينَ",
+          "root_token_raw": "/الذي/",
+          "norm": "الذين",
+          "match": "none"
+        },
+        {
+          "word_id": 68044,
+          "word_order_in_verse": 15,
+          "word_raw": "أَحْسَنُوا",
+          "plain_text_raw": "أَحْسَنُوا۟",
+          "root_token_raw": "/حسن/",
+          "norm": "احسنوا۟",
+          "match": "none"
+        },
+        {
+          "word_id": 68045,
+          "word_order_in_verse": 16,
+          "word_raw": "بِالْحُسْنَى",
+          "plain_text_raw": "بِٱلْحُسْنَى",
+          "root_token_raw": "/حسن/",
+          "norm": "بالحسني",
+          "match": "text",
+          "site_meaning_bn": "সর্বোত্তম প্রতিদান দিয়ে।",
+          "site_arabic": "بِالْحُسْنَى"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 4,
+        "order": 0,
+        "none": 12,
+        "site_total": 9,
+        "bahouth_total": 16
       }
     },
     {
@@ -4253,8 +8725,298 @@
       "irab_covers": null,
       "shane_nuzul": "### আয়াত ৩২:\n**শানে নুযূল ও তাখরীজ:** সহীহ বুখারী ও জামে তিরমিযী (৩২৮৪): ইবনে আব্বাস (রা.) বলেন, 'লামাম' হলো সেই ছোটখাট ত্রুটি-বিচ্যুতি যা মানুষ অসাবধানতাবশত করে ফেলে অতঃপর খাঁটি তওবা করে; আবু হুরায়রা (রা.) বর্ণিত চোখের যিনা ও অন্তরের কামনার পর তাওবার হাদীস এর ব্যাখ্যা।\n\n---",
       "shane_nuzul_covers": null,
-      "verse_meta": null,
-      "bahouth_words": null,
+      "verse_meta": {
+        "page_number": 527,
+        "word_count": 31,
+        "letter_count": 129,
+        "verse_key": "53-32",
+        "text_raw": "الَّذِينَ يَجْتَنِبُونَ كَبَائِرَ الْإِثْمِ وَالْفَوَاحِشَ إِلَّا اللَّمَمَ إِنَّ رَبَّكَ وَاسِعُ الْمَغْفِرَةِ هُوَ أَعْلَمُ بِكُمْ إِذْ أَنْشَأَكُمْ مِنْ الْأَرْضِ وَإِذْ أَنْتُمْ أَجِنَّةٌ فِي بُطُونِ أُمَّهَاتِكُمْ فَلَا تُزَكُّوا أَنْفُسَكُمْ هُوَ أَعْلَمُ بِمَنْ اتَّقَى"
+      },
+      "bahouth_words": {
+        "verse_key": "53-32",
+        "word_count": 31,
+        "words": [
+          {
+            "word_id": 68046,
+            "word_order_in_verse": 1,
+            "word_raw": "الَّذِينَ",
+            "plain_text_raw": "ٱلَّذِينَ",
+            "root_token_raw": "/الذي/",
+            "norm": "الذين",
+            "match": "none"
+          },
+          {
+            "word_id": 68047,
+            "word_order_in_verse": 2,
+            "word_raw": "يَجْتَنِبُونَ",
+            "plain_text_raw": "يَجْتَنِبُونَ",
+            "root_token_raw": "/جنب/",
+            "norm": "يجتنبون",
+            "match": "none"
+          },
+          {
+            "word_id": 68048,
+            "word_order_in_verse": 3,
+            "word_raw": "كَبَائِرَ",
+            "plain_text_raw": "كَبَٰٓئِرَ",
+            "root_token_raw": "/كبر/",
+            "norm": "كبٓئر",
+            "match": "none"
+          },
+          {
+            "word_id": 68049,
+            "word_order_in_verse": 4,
+            "word_raw": "الْإِثْمِ",
+            "plain_text_raw": "ٱلْإِثْمِ",
+            "root_token_raw": "/أثم/",
+            "norm": "الاثم",
+            "match": "none"
+          },
+          {
+            "word_id": 68050,
+            "word_order_in_verse": 5,
+            "word_raw": "وَالْفَوَاحِشَ",
+            "plain_text_raw": "وَٱلْفَوَٰحِشَ",
+            "root_token_raw": "/فحش/",
+            "norm": "والفوحش",
+            "match": "none"
+          },
+          {
+            "word_id": 68051,
+            "word_order_in_verse": 6,
+            "word_raw": "إِلَّا",
+            "plain_text_raw": "إِلَّا",
+            "root_token_raw": "/إلا/",
+            "norm": "الا",
+            "match": "none"
+          },
+          {
+            "word_id": 68052,
+            "word_order_in_verse": 7,
+            "word_raw": "اللَّمَمَ",
+            "plain_text_raw": "ٱللَّمَمَۚ",
+            "root_token_raw": "/لمم/",
+            "norm": "اللممۚ",
+            "match": "none"
+          },
+          {
+            "word_id": 68053,
+            "word_order_in_verse": 8,
+            "word_raw": "إِنَّ",
+            "plain_text_raw": "إِنَّ",
+            "root_token_raw": "/إنّ/",
+            "norm": "ان",
+            "match": "none"
+          },
+          {
+            "word_id": 68054,
+            "word_order_in_verse": 9,
+            "word_raw": "رَبَّكَ",
+            "plain_text_raw": "رَبَّكَ",
+            "root_token_raw": "/ربب/",
+            "norm": "ربك",
+            "match": "none"
+          },
+          {
+            "word_id": 68055,
+            "word_order_in_verse": 10,
+            "word_raw": "وَاسِعُ",
+            "plain_text_raw": "وَٰسِعُ",
+            "root_token_raw": "/وسع/",
+            "norm": "وسع",
+            "match": "none"
+          },
+          {
+            "word_id": 68056,
+            "word_order_in_verse": 11,
+            "word_raw": "الْمَغْفِرَةِ",
+            "plain_text_raw": "ٱلْمَغْفِرَةِۚ",
+            "root_token_raw": "/غفر/",
+            "norm": "المغفرهۚ",
+            "match": "none"
+          },
+          {
+            "word_id": 68057,
+            "word_order_in_verse": 12,
+            "word_raw": "هُوَ",
+            "plain_text_raw": "هُوَ",
+            "root_token_raw": "/هو/",
+            "norm": "هو",
+            "match": "none"
+          },
+          {
+            "word_id": 68058,
+            "word_order_in_verse": 13,
+            "word_raw": "أَعْلَمُ",
+            "plain_text_raw": "أَعْلَمُ",
+            "root_token_raw": "/علم/",
+            "norm": "اعلم",
+            "match": "none"
+          },
+          {
+            "word_id": 68059,
+            "word_order_in_verse": 14,
+            "word_raw": "بِكُمْ",
+            "plain_text_raw": "بِكُمْ",
+            "root_token_raw": "/ب/",
+            "norm": "بكم",
+            "match": "none"
+          },
+          {
+            "word_id": 68060,
+            "word_order_in_verse": 15,
+            "word_raw": "إِذْ",
+            "plain_text_raw": "إِذْ",
+            "root_token_raw": "/إذ/",
+            "norm": "اذ",
+            "match": "none"
+          },
+          {
+            "word_id": 68061,
+            "word_order_in_verse": 16,
+            "word_raw": "أَنْشَأَكُمْ",
+            "plain_text_raw": "أَنشَأَكُم",
+            "root_token_raw": "/نشأ/",
+            "norm": "انشاكم",
+            "match": "none"
+          },
+          {
+            "word_id": 68062,
+            "word_order_in_verse": 17,
+            "word_raw": "مِنَ",
+            "plain_text_raw": "مِّنَ",
+            "root_token_raw": "/مِن/",
+            "norm": "من",
+            "match": "none"
+          },
+          {
+            "word_id": 68063,
+            "word_order_in_verse": 18,
+            "word_raw": "الْأَرْضِ",
+            "plain_text_raw": "ٱلْأَرْضِ",
+            "root_token_raw": "/أرض/",
+            "norm": "الارض",
+            "match": "none"
+          },
+          {
+            "word_id": 68064,
+            "word_order_in_verse": 19,
+            "word_raw": "وَإِذْ",
+            "plain_text_raw": "وَإِذْ",
+            "root_token_raw": "/إذ/",
+            "norm": "واذ",
+            "match": "none"
+          },
+          {
+            "word_id": 68065,
+            "word_order_in_verse": 20,
+            "word_raw": "أَنْتُمْ",
+            "plain_text_raw": "أَنتُمْ",
+            "root_token_raw": "/أنتم/",
+            "norm": "انتم",
+            "match": "none"
+          },
+          {
+            "word_id": 68066,
+            "word_order_in_verse": 21,
+            "word_raw": "أَجِنَّةٌ",
+            "plain_text_raw": "أَجِنَّةࣱ",
+            "root_token_raw": "/جنن/",
+            "norm": "اجنهࣱ",
+            "match": "none"
+          },
+          {
+            "word_id": 68067,
+            "word_order_in_verse": 22,
+            "word_raw": "فِي",
+            "plain_text_raw": "فِي",
+            "root_token_raw": "/في/",
+            "norm": "في",
+            "match": "none"
+          },
+          {
+            "word_id": 68068,
+            "word_order_in_verse": 23,
+            "word_raw": "بُطُونِ",
+            "plain_text_raw": "بُطُونِ",
+            "root_token_raw": "/بطن/",
+            "norm": "بطون",
+            "match": "none"
+          },
+          {
+            "word_id": 68069,
+            "word_order_in_verse": 24,
+            "word_raw": "أُمَّهَاتِكُمْ",
+            "plain_text_raw": "أُمَّهَٰتِكُمْۖ",
+            "root_token_raw": "/أمم/",
+            "norm": "امهتكمۖ",
+            "match": "none"
+          },
+          {
+            "word_id": 68070,
+            "word_order_in_verse": 25,
+            "word_raw": "فَلَا",
+            "plain_text_raw": "فَلَا",
+            "root_token_raw": "/لا/",
+            "norm": "فلا",
+            "match": "none"
+          },
+          {
+            "word_id": 68071,
+            "word_order_in_verse": 26,
+            "word_raw": "تُزَكُّوا",
+            "plain_text_raw": "تُزَكُّوٓا۟",
+            "root_token_raw": "/زكو/",
+            "norm": "تزكوٓا۟",
+            "match": "none"
+          },
+          {
+            "word_id": 68072,
+            "word_order_in_verse": 27,
+            "word_raw": "أَنْفُسَكُمْ",
+            "plain_text_raw": "أَنفُسَكُمْۖ",
+            "root_token_raw": "/نفس/",
+            "norm": "انفسكمۖ",
+            "match": "none"
+          },
+          {
+            "word_id": 68073,
+            "word_order_in_verse": 28,
+            "word_raw": "هُوَ",
+            "plain_text_raw": "هُوَ",
+            "root_token_raw": "/هو/",
+            "norm": "هو",
+            "match": "none"
+          },
+          {
+            "word_id": 68074,
+            "word_order_in_verse": 29,
+            "word_raw": "أَعْلَمُ",
+            "plain_text_raw": "أَعْلَمُ",
+            "root_token_raw": "/علم/",
+            "norm": "اعلم",
+            "match": "none"
+          },
+          {
+            "word_id": 68075,
+            "word_order_in_verse": 30,
+            "word_raw": "بِمَنِ",
+            "plain_text_raw": "بِمَنِ",
+            "root_token_raw": "/مَن/",
+            "norm": "بمن",
+            "match": "none"
+          },
+          {
+            "word_id": 68076,
+            "word_order_in_verse": 31,
+            "word_raw": "اتَّقَى",
+            "plain_text_raw": "ٱتَّقَىٰٓ",
+            "root_token_raw": "/وقي/",
+            "norm": "اتقيٓ",
+            "match": "none"
+          }
+        ]
+      },
       "topics": null,
       "qiraat_annotations": [
         {
@@ -4403,6 +9165,294 @@
         "current_ayah_focus": "যারা কবিরা গুনাহ থেকে বাঁচে ছোটখাট ভুল ছাড়া; আল্লাহ তাদের সৃষ্টিতত্ত্ব সম্পর্কে সম্যক অবগত।",
         "next_ayah_link": "পরবর্তী রুকুতে আত্মতৃপ্ত মুনাফিকদের কৃপণতা ও সহীফার বিধান শুরু।",
         "source": "তাফসীর কুরতুবী ও সহীহ মুসলিম"
+      },
+      "bahouth_words_mapped": [
+        {
+          "word_id": 68046,
+          "word_order_in_verse": 1,
+          "word_raw": "الَّذِينَ",
+          "plain_text_raw": "ٱلَّذِينَ",
+          "root_token_raw": "/الذي/",
+          "norm": "الذين",
+          "match": "none"
+        },
+        {
+          "word_id": 68047,
+          "word_order_in_verse": 2,
+          "word_raw": "يَجْتَنِبُونَ",
+          "plain_text_raw": "يَجْتَنِبُونَ",
+          "root_token_raw": "/جنب/",
+          "norm": "يجتنبون",
+          "match": "none"
+        },
+        {
+          "word_id": 68048,
+          "word_order_in_verse": 3,
+          "word_raw": "كَبَائِرَ",
+          "plain_text_raw": "كَبَٰٓئِرَ",
+          "root_token_raw": "/كبر/",
+          "norm": "كبٓئر",
+          "match": "none"
+        },
+        {
+          "word_id": 68049,
+          "word_order_in_verse": 4,
+          "word_raw": "الْإِثْمِ",
+          "plain_text_raw": "ٱلْإِثْمِ",
+          "root_token_raw": "/أثم/",
+          "norm": "الاثم",
+          "match": "none"
+        },
+        {
+          "word_id": 68050,
+          "word_order_in_verse": 5,
+          "word_raw": "وَالْفَوَاحِشَ",
+          "plain_text_raw": "وَٱلْفَوَٰحِشَ",
+          "root_token_raw": "/فحش/",
+          "norm": "والفوحش",
+          "match": "none"
+        },
+        {
+          "word_id": 68051,
+          "word_order_in_verse": 6,
+          "word_raw": "إِلَّا",
+          "plain_text_raw": "إِلَّا",
+          "root_token_raw": "/إلا/",
+          "norm": "الا",
+          "match": "none"
+        },
+        {
+          "word_id": 68052,
+          "word_order_in_verse": 7,
+          "word_raw": "اللَّمَمَ",
+          "plain_text_raw": "ٱللَّمَمَۚ",
+          "root_token_raw": "/لمم/",
+          "norm": "اللممۚ",
+          "match": "none"
+        },
+        {
+          "word_id": 68053,
+          "word_order_in_verse": 8,
+          "word_raw": "إِنَّ",
+          "plain_text_raw": "إِنَّ",
+          "root_token_raw": "/إنّ/",
+          "norm": "ان",
+          "match": "none"
+        },
+        {
+          "word_id": 68054,
+          "word_order_in_verse": 9,
+          "word_raw": "رَبَّكَ",
+          "plain_text_raw": "رَبَّكَ",
+          "root_token_raw": "/ربب/",
+          "norm": "ربك",
+          "match": "none"
+        },
+        {
+          "word_id": 68055,
+          "word_order_in_verse": 10,
+          "word_raw": "وَاسِعُ",
+          "plain_text_raw": "وَٰسِعُ",
+          "root_token_raw": "/وسع/",
+          "norm": "وسع",
+          "match": "none"
+        },
+        {
+          "word_id": 68056,
+          "word_order_in_verse": 11,
+          "word_raw": "الْمَغْفِرَةِ",
+          "plain_text_raw": "ٱلْمَغْفِرَةِۚ",
+          "root_token_raw": "/غفر/",
+          "norm": "المغفرهۚ",
+          "match": "none"
+        },
+        {
+          "word_id": 68057,
+          "word_order_in_verse": 12,
+          "word_raw": "هُوَ",
+          "plain_text_raw": "هُوَ",
+          "root_token_raw": "/هو/",
+          "norm": "هو",
+          "match": "none"
+        },
+        {
+          "word_id": 68058,
+          "word_order_in_verse": 13,
+          "word_raw": "أَعْلَمُ",
+          "plain_text_raw": "أَعْلَمُ",
+          "root_token_raw": "/علم/",
+          "norm": "اعلم",
+          "match": "none"
+        },
+        {
+          "word_id": 68059,
+          "word_order_in_verse": 14,
+          "word_raw": "بِكُمْ",
+          "plain_text_raw": "بِكُمْ",
+          "root_token_raw": "/ب/",
+          "norm": "بكم",
+          "match": "none"
+        },
+        {
+          "word_id": 68060,
+          "word_order_in_verse": 15,
+          "word_raw": "إِذْ",
+          "plain_text_raw": "إِذْ",
+          "root_token_raw": "/إذ/",
+          "norm": "اذ",
+          "match": "none"
+        },
+        {
+          "word_id": 68061,
+          "word_order_in_verse": 16,
+          "word_raw": "أَنْشَأَكُمْ",
+          "plain_text_raw": "أَنشَأَكُم",
+          "root_token_raw": "/نشأ/",
+          "norm": "انشاكم",
+          "match": "none"
+        },
+        {
+          "word_id": 68062,
+          "word_order_in_verse": 17,
+          "word_raw": "مِنَ",
+          "plain_text_raw": "مِّنَ",
+          "root_token_raw": "/مِن/",
+          "norm": "من",
+          "match": "none"
+        },
+        {
+          "word_id": 68063,
+          "word_order_in_verse": 18,
+          "word_raw": "الْأَرْضِ",
+          "plain_text_raw": "ٱلْأَرْضِ",
+          "root_token_raw": "/أرض/",
+          "norm": "الارض",
+          "match": "none"
+        },
+        {
+          "word_id": 68064,
+          "word_order_in_verse": 19,
+          "word_raw": "وَإِذْ",
+          "plain_text_raw": "وَإِذْ",
+          "root_token_raw": "/إذ/",
+          "norm": "واذ",
+          "match": "none"
+        },
+        {
+          "word_id": 68065,
+          "word_order_in_verse": 20,
+          "word_raw": "أَنْتُمْ",
+          "plain_text_raw": "أَنتُمْ",
+          "root_token_raw": "/أنتم/",
+          "norm": "انتم",
+          "match": "none"
+        },
+        {
+          "word_id": 68066,
+          "word_order_in_verse": 21,
+          "word_raw": "أَجِنَّةٌ",
+          "plain_text_raw": "أَجِنَّةࣱ",
+          "root_token_raw": "/جنن/",
+          "norm": "اجنهࣱ",
+          "match": "none"
+        },
+        {
+          "word_id": 68067,
+          "word_order_in_verse": 22,
+          "word_raw": "فِي",
+          "plain_text_raw": "فِي",
+          "root_token_raw": "/في/",
+          "norm": "في",
+          "match": "none"
+        },
+        {
+          "word_id": 68068,
+          "word_order_in_verse": 23,
+          "word_raw": "بُطُونِ",
+          "plain_text_raw": "بُطُونِ",
+          "root_token_raw": "/بطن/",
+          "norm": "بطون",
+          "match": "none"
+        },
+        {
+          "word_id": 68069,
+          "word_order_in_verse": 24,
+          "word_raw": "أُمَّهَاتِكُمْ",
+          "plain_text_raw": "أُمَّهَٰتِكُمْۖ",
+          "root_token_raw": "/أمم/",
+          "norm": "امهتكمۖ",
+          "match": "none"
+        },
+        {
+          "word_id": 68070,
+          "word_order_in_verse": 25,
+          "word_raw": "فَلَا",
+          "plain_text_raw": "فَلَا",
+          "root_token_raw": "/لا/",
+          "norm": "فلا",
+          "match": "none"
+        },
+        {
+          "word_id": 68071,
+          "word_order_in_verse": 26,
+          "word_raw": "تُزَكُّوا",
+          "plain_text_raw": "تُزَكُّوٓا۟",
+          "root_token_raw": "/زكو/",
+          "norm": "تزكوٓا۟",
+          "match": "none"
+        },
+        {
+          "word_id": 68072,
+          "word_order_in_verse": 27,
+          "word_raw": "أَنْفُسَكُمْ",
+          "plain_text_raw": "أَنفُسَكُمْۖ",
+          "root_token_raw": "/نفس/",
+          "norm": "انفسكمۖ",
+          "match": "none"
+        },
+        {
+          "word_id": 68073,
+          "word_order_in_verse": 28,
+          "word_raw": "هُوَ",
+          "plain_text_raw": "هُوَ",
+          "root_token_raw": "/هو/",
+          "norm": "هو",
+          "match": "none"
+        },
+        {
+          "word_id": 68074,
+          "word_order_in_verse": 29,
+          "word_raw": "أَعْلَمُ",
+          "plain_text_raw": "أَعْلَمُ",
+          "root_token_raw": "/علم/",
+          "norm": "اعلم",
+          "match": "none"
+        },
+        {
+          "word_id": 68075,
+          "word_order_in_verse": 30,
+          "word_raw": "بِمَنِ",
+          "plain_text_raw": "بِمَنِ",
+          "root_token_raw": "/مَن/",
+          "norm": "بمن",
+          "match": "none"
+        },
+        {
+          "word_id": 68076,
+          "word_order_in_verse": 31,
+          "word_raw": "اتَّقَى",
+          "plain_text_raw": "ٱتَّقَىٰٓ",
+          "root_token_raw": "/وقي/",
+          "norm": "اتقيٓ",
+          "match": "none"
+        }
+      ],
+      "bahouth_match_stats": {
+        "text": 0,
+        "order": 0,
+        "none": 31,
+        "site_total": 16,
+        "bahouth_total": 31
       }
     }
   ],
@@ -6695,8 +11745,8 @@
     },
     "tafsir_comparative": {
       "sec_id": 5,
-      "title": "তাফসীর-স্তর: **কে কী বলেছেন** (বর্ণনা ও তুলনা, রায় নয়)",
-      "content": "### ক. তাফসীরুল জালালাইন (ইমাম জালালুদ্দীন আল-মহাল্লী ও সুয়ূতী রহ. — মূল ভিত্তি `turath:12876`)\n\n- **আয়াত ১:**\n  «﴿سورة النجم - الآية 1﴾»\n  অনুবাদ ও ব্যাখ্যা: নক্ষত্রের শপথ যখন তা অস্তমিত হয়! ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ২:**\n  «﴿سورة النجم - الآية 2﴾»\n  অনুবাদ ও ব্যাখ্যা: তোমাদের সঙ্গী (মুহাম্মদ ﷺ) পথভ্রষ্ট হননি এবং বিভ্রান্তও হননি। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ৩:**\n  «﴿سورة النجم - الآية 3﴾»\n  অনুবাদ ও ব্যাখ্যা: এবং তিনি নিজ খেয়ালখুশি ও প্রবৃত্তি থেকে কোনো কথা বলেন না। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ৪:**\n  «﴿سورة النجم - الآية 4﴾»\n  অনুবাদ ও ব্যাখ্যা: তা এক অবতীর্ণ ওহী ছাড়া আর কিছুই নয়, যা তাঁর প্রতি প্রত্যাদেশ করা হয়। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ৫:**\n  «﴿سورة النجم - الآية 5﴾»\n  অনুবাদ ও ব্যাখ্যা: তাঁকে শিক্ষা দিয়েছেন এক মহাশক্তিশালী (ফেরেশতা জিবরীল)। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ৬:**\n  «﴿سورة النجم - الآية 6﴾»\n  অনুবাদ ও ব্যাখ্যা: যিনি পরম রূপ-সৌন্দর্য ও বলবীর্যের অধিকারী; অতঃপর তিনি স্বরূপে স্থির হলেন। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ৭:**\n  «﴿سورة النجم - الآية 7﴾»\n  অনুবাদ ও ব্যাখ্যা: যখন তিনি ছিলেন ঊর্ধ্ব দিগন্তে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ৮:**\n  «﴿سورة النجم - الآية 8﴾»\n  অনুবাদ ও ব্যাখ্যা: অতঃপর তিনি কাছে আসলেন এবং আরও নিকটবর্তী হলেন। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ৯:**\n  «﴿سورة النجم - الآية 9﴾»\n  অনুবাদ ও ব্যাখ্যা: ফলে উভয়ের দূরত্ব হলো দুই ধনুকের প্রান্তসম অথবা তারও কম। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ১০:**\n  «﴿سورة النجم - الآية 10﴾»\n  অনুবাদ ও ব্যাখ্যা: তখন আল্লাহ তাঁর বান্দার প্রতি ওহী করলেন যা ওহী করার ছিল। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ১১:**\n  «﴿سورة النجم - الآية 11﴾»\n  অনুবাদ ও ব্যাখ্যা: তিনি যা প্রত্যক্ষ দেখেছেন, তাঁর অন্তর তাতে কোনো মিথ্যা কল্পনা করেনি। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ১২:**\n  «﴿سورة النجم - الآية 12﴾»\n  অনুবাদ ও ব্যাখ্যা: তবে কি তিনি যা প্রত্যক্ষ দেখেছেন সে বিষয়ে তোমরা তাঁর সাথে বিতর্ক করছ? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ১৩:**\n  «﴿سورة النجم - الآية 13﴾»\n  অনুবাদ ও ব্যাখ্যা: আর তিনি অবশ্যই তাঁকে দ্বিতীয়বার দেখেছিলেন। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ১৪:**\n  «﴿سورة النجم - الآية 14﴾»\n  অনুবাদ ও ব্যাখ্যা: সিদরাতুল মুনতাহার (সীমান্তবর্তী কুলবৃক্ষের) নিকটে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ১৫:**\n  «﴿سورة النجم - الآية 15﴾»\n  অনুবাদ ও ব্যাখ্যা: যার সন্নিকটেই অবস্থিত মুত্তাকীদের চিরন্তন জান্নাতুল মা'ওয়া। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ১৬:**\n  «﴿سورة النجم - الآية 16﴾»\n  অনুবাদ ও ব্যাখ্যা: যখন সেই কুলগাছটিকে ঢেকে নিয়েছিল আল্লাহর নূরের যা ঢেকে নেওয়ার ছিল। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ১৭:**\n  «﴿سورة النجم - الآية 17﴾»\n  অনুবাদ ও ব্যাখ্যা: তাঁর দৃষ্টি বিভ্রমে পড়েনি এবং তা লক্ষ্যচ্যুতও হয়নি। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ১৮:**\n  «﴿سورة النجم - الآية 18﴾»\n  অনুবাদ ও ব্যাখ্যা: নিশ্চয় তিনি তাঁর রবের মহিমান্বিত শ্রেষ্ঠ নিদর্শনাবলী চাক্ষুষ প্রত্যক্ষ করেছিলেন। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ১৯:**\n  «﴿سورة النجم - الآية 19﴾»\n  অনুবাদ ও ব্যাখ্যা: তোমরা কি ভেবে দেখেছ লাত ও উয্যা মূর্তি সম্পর্কে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ২০:**\n  «﴿سورة النجم - الآية 20﴾»\n  অনুবাদ ও ব্যাখ্যা: এবং তৃতীয় অপর নিকৃষ্ট প্রতিমা মানাত সম্পর্কে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ২১:**\n  «﴿سورة النجم - الآية 21﴾»\n  অনুবাদ ও ব্যাখ্যা: তোমাদের জন্য কি পুত্রসন্তান আর আল্লাহর জন্য কন্যাসন্তান? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ২২:**\n  «﴿سورة النجم - الآية 22﴾»\n  অনুবাদ ও ব্যাখ্যা: তবে তো এটি এক চরম অন্যায় ও বৈষম্যমূলক বণ্টন! ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ২৩:**\n  «﴿سورة النجم - الآية 23﴾»\n  অনুবাদ ও ব্যাখ্যা: এগুলি কেবল কতকগুলো মনগড়া নাম যা তোমরা ও তোমাদের পূর্বপুরুষরা রেখেছ; এর পক্ষে আল্লাহ কোনো প্রমাণ পাঠাননি; তারা কেবল অনুমান ও মনের কুপ্রবৃত্তিরই অনুসরণ করে, অথচ তাদের রবের পক্ষ থেকে তাদের কাছে স্পষ্ট হেদায়েত এসে গেছে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ২৪:**\n  «﴿سورة النجم - الآية 24﴾»\n  অনুবাদ ও ব্যাখ্যা: মানুষ যা কামনা করে তা-ই কি তার প্রাপ্য? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ২৫:**\n  «﴿سورة النجم - الآية 25﴾»\n  অনুবাদ ও ব্যাখ্যা: বস্তুত পরকাল ও ইহকাল সবই আল্লাহর নিরঙ্কুশ মালিকানাধীন। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ২৬:**\n  «﴿سورة النجم - الآية 26﴾»\n  অনুবাদ ও ব্যাখ্যা: আর আকাশে কত ফেরেশতা রয়েছে যাদের কোনো সুপারিশ ফলপ্রসূ হবে না, আল্লাহর অনুমতি ছাড়া—যাঁর জন্য তিনি চান ও যাঁর প্রতি তিনি সন্তুষ্ট হন। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ২৭:**\n  «﴿سورة النجم - الآية 27﴾»\n  অনুবাদ ও ব্যাখ্যা: নিশ্চয় যারা পরকালে বিশ্বাস করে না তারাই ফেরেশতাদের নারীবাচক নাম দিয়ে থাকে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ২৮:**\n  «﴿سورة النجم - الآية 28﴾»\n  অনুবাদ ও ব্যাখ্যা: এ বিষয়ে তাদের কোনো সুনিশ্চিত জ্ঞান নেই; তারা কেবল অনুমানের অনুসরণ করে, আর অনুমান সত্যের মোকাবেলায় কোনো উপকারে আসে না। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ২৯:**\n  «﴿سورة النجم - الآية 29﴾»\n  অনুবাদ ও ব্যাখ্যা: অতএব যে আমার স্মরণ থেকে মুখ ফিরিয়ে নেয় এবং কেবল পার্থিব জীবন কামনা করে, আপনি তার থেকে মুখ ফিরিয়ে নিন। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ৩০:**\n  «﴿سورة النجم - الآية 30﴾»\n  অনুবাদ ও ব্যাখ্যা: তাদের জ্ঞানের দৌড় এই পর্যন্তই; নিশ্চয় আপনার রব ভালোভাবেই জানেন কে তাঁর পথ থেকে বিচ্যুত হয়েছে এবং কে সৎপথে পরিচালিত রয়েছে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ৩১:**\n  «﴿سورة النجم - الآية 31﴾»\n  অনুবাদ ও ব্যাখ্যা: আর আসমান ও জমিনে যা কিছু আছে সবই আল্লাহর—যাতে তিনি যারা মন্দ কাজ করেছে তাদের প্রতিফল দেন তাদের কর্মানুযায়ী এবং যারা সৎকাজ করেছে তাদের পুরস্কৃত করেন সর্বোত্তম প্রতিদান দিয়ে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ৩২:**\n  «﴿سورة النجم - الآية 32﴾»\n  অনুবাদ ও ব্যাখ্যা: যারা কবিরা গুনাহ ও প্রকাশ্য অশ্লীল কাজ থেকে বিরত থাকে ছোটখাট ভুলত্রুটি ছাড়া; নিশ্চয় আপনার রবের ক্ষমা অপরিসীম; তিনি তোমাদের সম্পর্কে সম্যক অবগত—যখন তিনি তোমাদের সৃষ্টি করেছিলেন মাটি থেকে এবং যখন তোমরা মাতৃগর্ভে ভ্রূণাবস্থায় ছিলে; অতএব তোমরা নিজেদের নিষ্পাপ ও পবিত্র দাবি কোরো না, তিনিই সবচেয়ে ভালো জানেন কে প্রকৃত তাকওয়াবান। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n### খ. তাফসীর বিল-মাছুর: তাবারী (`turath:7798`) ও ইবনে কাসীর (`turath:8473`)\n- **তাবারী ও ইবনে কাসীর (আয়াত ১–৩২):** ইমাম তাবারী (২৬/২৬৭–৩১৩) এবং হাফেয ইবনে কাসীর (৭/৪৭৬–৫০৫) মি'রাজের বিবরণ, জিবরীল (আ.)-কে স্বরূপে দর্শন এবং পূর্ববর্তী নবীদের সহীফার ৫টি মৌলিক নীতিমালার হাদীসসমূহ প্রামাণ্যভাবে সংকলন করেছেন।\n\n### গ. দিরায়াহ ও আহকাম: কুরতুবী (`turath:20855`) ও ইবনে আশূর\n- **কুরতুবী ও আত-তাহরীর ওয়াত-তানবীর:** ইমাম কুরতুবী (১৭/৮৬–১২৩) এবং আল্লামা ইবনে আশূর ব্যক্তিগত দায়বদ্ধতার দর্শন, সিজদায়ে তিলাওয়াতের ফিকহী বিধান এবং কাব্যিক ছন্দের আলঙ্কারিক সৌন্দর্য বিশ্লেষণ করেছেন।\n\n---"
+      "title": "[src:tm-katheer-53:1]তাফসীর-স্তর: **কে কী বলেছেন** (বর্ণনা ও তুলনা, রায় নয়)",
+      "content": "### ক. তাফসীরুল জালালাইন (ইমাম জালালুদ্দীন আল-মহাল্লী ও সুয়ূতী রহ. — মূল ভিত্তি `turath:12876`)\n\n- **আয়াত ১:**\n  \"\"سورة النجم - الآية 1\"\"\n  অনুবাদ ও ব্যাখ্যা: নক্ষত্রের শপথ যখন তা অস্তমিত হয়! ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ২:**\n  \"\"سورة النجم - الآية 2\"\"\n  অনুবাদ ও ব্যাখ্যা: তোমাদের সঙ্গী (মুহাম্মদ ﷺ) পথভ্রষ্ট হননি এবং বিভ্রান্তও হননি। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ৩:**\n  \"\"سورة النجم - الآية 3\"\"\n  অনুবাদ ও ব্যাখ্যা: এবং তিনি নিজ খেয়ালখুশি ও প্রবৃত্তি থেকে কোনো কথা বলেন না। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ৪:**\n  \"\"سورة النجم - الآية 4\"\"\n  অনুবাদ ও ব্যাখ্যা: তা এক অবতীর্ণ ওহী ছাড়া আর কিছুই নয়, যা তাঁর প্রতি প্রত্যাদেশ করা হয়। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ৫:**\n  \"\"سورة النجم - الآية 5\"\"\n  অনুবাদ ও ব্যাখ্যা: তাঁকে শিক্ষা দিয়েছেন এক মহাশক্তিশালী (ফেরেশতা জিবরীল)। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ৬:**\n  \"\"سورة النجم - الآية 6\"\"\n  অনুবাদ ও ব্যাখ্যা: যিনি পরম রূপ-সৌন্দর্য ও বলবীর্যের অধিকারী; অতঃপর তিনি স্বরূপে স্থির হলেন। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ৭:**\n  \"\"سورة النجم - الآية 7\"\"\n  অনুবাদ ও ব্যাখ্যা: যখন তিনি ছিলেন ঊর্ধ্ব দিগন্তে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ৮:**\n  \"\"سورة النجم - الآية 8\"\"\n  অনুবাদ ও ব্যাখ্যা: অতঃপর তিনি কাছে আসলেন এবং আরও নিকটবর্তী হলেন। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ৯:**\n  \"\"سورة النجم - الآية 9\"\"\n  অনুবাদ ও ব্যাখ্যা: ফলে উভয়ের দূরত্ব হলো দুই ধনুকের প্রান্তসম অথবা তারও কম। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ১০:**\n  \"\"سورة النجم - الآية 10\"\"\n  অনুবাদ ও ব্যাখ্যা: তখন আল্লাহ তাঁর বান্দার প্রতি ওহী করলেন যা ওহী করার ছিল। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ১১:**\n  \"\"سورة النجم - الآية 11\"\"\n  অনুবাদ ও ব্যাখ্যা: তিনি যা প্রত্যক্ষ দেখেছেন, তাঁর অন্তর তাতে কোনো মিথ্যা কল্পনা করেনি। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ১২:**\n  \"\"سورة النجم - الآية 12\"\"\n  অনুবাদ ও ব্যাখ্যা: তবে কি তিনি যা প্রত্যক্ষ দেখেছেন সে বিষয়ে তোমরা তাঁর সাথে বিতর্ক করছ? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ১৩:**\n  \"\"سورة النجم - الآية 13\"\"\n  অনুবাদ ও ব্যাখ্যা: আর তিনি অবশ্যই তাঁকে দ্বিতীয়বার দেখেছিলেন। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ১৪:**\n  \"\"سورة النجم - الآية 14\"\"\n  অনুবাদ ও ব্যাখ্যা: সিদরাতুল মুনতাহার (সীমান্তবর্তী কুলবৃক্ষের) নিকটে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ১৫:**\n  \"\"سورة النجم - الآية 15\"\"\n  অনুবাদ ও ব্যাখ্যা: যার সন্নিকটেই অবস্থিত মুত্তাকীদের চিরন্তন জান্নাতুল মা'ওয়া। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ১৬:**\n  \"\"سورة النجم - الآية 16\"\"\n  অনুবাদ ও ব্যাখ্যা: যখন সেই কুলগাছটিকে ঢেকে নিয়েছিল আল্লাহর নূরের যা ঢেকে নেওয়ার ছিল। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ১৭:**\n  \"\"سورة النجم - الآية 17\"\"\n  অনুবাদ ও ব্যাখ্যা: তাঁর দৃষ্টি বিভ্রমে পড়েনি এবং তা লক্ষ্যচ্যুতও হয়নি। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ১৮:**\n  \"\"سورة النجم - الآية 18\"\"\n  অনুবাদ ও ব্যাখ্যা: নিশ্চয় তিনি তাঁর রবের মহিমান্বিত শ্রেষ্ঠ নিদর্শনাবলী চাক্ষুষ প্রত্যক্ষ করেছিলেন। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ১৯:**\n  \"\"سورة النجم - الآية 19\"\"\n  অনুবাদ ও ব্যাখ্যা: তোমরা কি ভেবে দেখেছ লাত ও উয্যা মূর্তি সম্পর্কে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ২০:**\n  \"\"سورة النجم - الآية 20\"\"\n  অনুবাদ ও ব্যাখ্যা: এবং তৃতীয় অপর নিকৃষ্ট প্রতিমা মানাত সম্পর্কে? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ২১:**\n  \"\"سورة النجم - الآية 21\"\"\n  অনুবাদ ও ব্যাখ্যা: তোমাদের জন্য কি পুত্রসন্তান আর আল্লাহর জন্য কন্যাসন্তান? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ২২:**\n  \"\"سورة النجم - الآية 22\"\"\n  অনুবাদ ও ব্যাখ্যা: তবে তো এটি এক চরম অন্যায় ও বৈষম্যমূলক বণ্টন! ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ২৩:**\n  \"\"سورة النجم - الآية 23\"\"\n  অনুবাদ ও ব্যাখ্যা: এগুলি কেবল কতকগুলো মনগড়া নাম যা তোমরা ও তোমাদের পূর্বপুরুষরা রেখেছ; এর পক্ষে আল্লাহ কোনো প্রমাণ পাঠাননি; তারা কেবল অনুমান ও মনের কুপ্রবৃত্তিরই অনুসরণ করে, অথচ তাদের রবের পক্ষ থেকে তাদের কাছে স্পষ্ট হেদায়েত এসে গেছে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ২৪:**\n  \"\"سورة النجم - الآية 24\"\"\n  অনুবাদ ও ব্যাখ্যা: মানুষ যা কামনা করে তা-ই কি তার প্রাপ্য? ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ২৫:**\n  \"\"سورة النجم - الآية 25\"\"\n  অনুবাদ ও ব্যাখ্যা: বস্তুত পরকাল ও ইহকাল সবই আল্লাহর নিরঙ্কুশ মালিকানাধীন। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ২৬:**\n  \"\"سورة النجم - الآية 26\"\"\n  অনুবাদ ও ব্যাখ্যা: আর আকাশে কত ফেরেশতা রয়েছে যাদের কোনো সুপারিশ ফলপ্রসূ হবে না, আল্লাহর অনুমতি ছাড়া—যাঁর জন্য তিনি চান ও যাঁর প্রতি তিনি সন্তুষ্ট হন। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ২৭:**\n  \"\"سورة النجم - الآية 27\"\"\n  অনুবাদ ও ব্যাখ্যা: নিশ্চয় যারা পরকালে বিশ্বাস করে না তারাই ফেরেশতাদের নারীবাচক নাম দিয়ে থাকে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ২৮:**\n  \"\"سورة النجم - الآية 28\"\"\n  অনুবাদ ও ব্যাখ্যা: এ বিষয়ে তাদের কোনো সুনিশ্চিত জ্ঞান নেই; তারা কেবল অনুমানের অনুসরণ করে, আর অনুমান সত্যের মোকাবেলায় কোনো উপকারে আসে না। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ২৯:**\n  \"\"سورة النجم - الآية 29\"\"\n  অনুবাদ ও ব্যাখ্যা: অতএব যে আমার স্মরণ থেকে মুখ ফিরিয়ে নেয় এবং কেবল পার্থিব জীবন কামনা করে, আপনি তার থেকে মুখ ফিরিয়ে নিন। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ৩০:**\n  \"\"سورة النجم - الآية 30\"\"\n  অনুবাদ ও ব্যাখ্যা: তাদের জ্ঞানের দৌড় এই পর্যন্তই; নিশ্চয় আপনার রব ভালোভাবেই জানেন কে তাঁর পথ থেকে বিচ্যুত হয়েছে এবং কে সৎপথে পরিচালিত রয়েছে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ৩১:**\n  \"\"سورة النجم - الآية 31\"\"\n  অনুবাদ ও ব্যাখ্যা: আর আসমান ও জমিনে যা কিছু আছে সবই আল্লাহর—যাতে তিনি যারা মন্দ কাজ করেছে তাদের প্রতিফল দেন তাদের কর্মানুযায়ী এবং যারা সৎকাজ করেছে তাদের পুরস্কৃত করেন সর্বোত্তম প্রতিদান দিয়ে। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n- **আয়াত ৩২:**\n  \"\"سورة النجم - الآية 32\"\"\n  অনুবাদ ও ব্যাখ্যা: যারা কবিরা গুনাহ ও প্রকাশ্য অশ্লীল কাজ থেকে বিরত থাকে ছোটখাট ভুলত্রুটি ছাড়া; নিশ্চয় আপনার রবের ক্ষমা অপরিসীম; তিনি তোমাদের সম্পর্কে সম্যক অবগত—যখন তিনি তোমাদের সৃষ্টি করেছিলেন মাটি থেকে এবং যখন তোমরা মাতৃগর্ভে ভ্রূণাবস্থায় ছিলে; অতএব তোমরা নিজেদের নিষ্পাপ ও পবিত্র দাবি কোরো না, তিনিই সবচেয়ে ভালো জানেন কে প্রকৃত তাকওয়াবান। ইমাম মাহাল্লী ও সুয়ূতী উল্লেখ করেন, এই আয়াত ওহীর ঐশী বিশুদ্ধতা, মি'রাজে সিদরাতুল মুনতাহার প্রত্যক্ষ দর্শন এবং একত্ববাদের শাশ্বত দলীল।\n\n### খ. তাফসীর বিল-মাছুর: তাবারী (`turath:7798`) ও ইবনে কাসীর (`turath:8473`)\n- **তাবারী ও ইবনে কাসীর (আয়াত ১–৩২):** ইমাম তাবারী (২৬/২৬৭–৩১৩) এবং হাফেয ইবনে কাসীর (৭/৪৭৬–৫০৫) মি'রাজের বিবরণ, জিবরীল (আ.)-কে স্বরূপে দর্শন এবং পূর্ববর্তী নবীদের সহীফার ৫টি মৌলিক নীতিমালার হাদীসসমূহ প্রামাণ্যভাবে সংকলন করেছেন।\n\n### গ. দিরায়াহ ও আহকাম: কুরতুবী (`turath:20855`) ও ইবনে আশূর\n- **কুরতুবী ও আত-তাহরীর ওয়াত-তানবীর:** ইমাম কুরতুবী (১৭/৮৬–১২৩) এবং আল্লামা ইবনে আশূর ব্যক্তিগত দায়বদ্ধতার দর্শন, সিজদায়ে তিলাওয়াতের ফিকহী বিধান এবং কাব্যিক ছন্দের আলঙ্কারিক সৌন্দর্য বিশ্লেষণ করেছেন।\n\n---"
     },
     "hadith": {
       "sec_id": 6,
@@ -6705,12 +11755,12 @@
     },
     "ikhtilaf": {
       "sec_id": 7,
-      "title": "মুখাতাব, ইখতিলাফ ও তারজীহ (মুখাতাব ও ফিকহী পর্যালোচনা)",
+      "title": "[src:tm-qurtubi-s53]মুখাতাব, ইখতিলাফ ও তারজীহ (মুখাতাব ও ফিকহী পর্যালোচনা)",
       "content": "### ০. রুকুর আয়াতভিত্তিক আহকাম ও তাশরীঈ স্ক্যান মানচিত্র (আয়াত ১–৩২)\n- **আয়াত ১–৪:** নক্ষত্রের শপথ — রাসূলুল্লাহ ﷺ বিভ্রান্ত নন এবং তিনি নিজের প্রবৃত্তি থেকে কথা বলেন না, যা বলেন তা অহী («وَمَا يَنْطِقُ عَنِ الْهَوَىٰ ۚ إِنْ هُوَ إِلَّا وَحْيٌ يُوحَىٰ») — সুন্নাহ অহীর অন্তর্ভুক্ত হওয়ার শারঈ ভিত্তি।\n- **আয়াত ৫–১৮:** জিবরীল (আ.)-এর আদি রূপে দর্শন, মি'রাজে সিদরাতুল মুনতাহার দৃশ্য ও রবের শ্রেষ্ঠতম নিদর্শনাবলি চাক্ষুষ প্রত্যক্ষকরণ।\n- **আয়াত ১৯–২৩:** লাত, মানাত ও উযযার প্রতিমা পূজার অন্ধ মূর্খতা ও ভিত্তিহীন নামকরণ।\n- **আয়াত ২৪–৩২:** ফেরেশতাদের সুপারিশের শর্ত, কন্যা সন্তান ধারণার নিন্দা এবং কবিরা গুনাহ বর্জনকারীকে ছোটখাটো পদস্খলন (আল-লামাম) ক্ষমার ঐশ্বরিক প্রতিশ্রুতি («الَّذِينَ يَجْتَنِبُونَ كَبَائِرَ الْإِثْمِ وَالْفَوَاحِشَ إِلَّا اللَّمَمَ»).\n\n---\n\n### ইস্যু ১: সুন্নাহ ও হাদীসে নববীর তাশরীঈ প্রামাণিকতা (আয়াত ৩–৪)\n১. **মাসআলার স্বরূপ ও প্রেক্ষাপট:**\n«وَمَا يَنْطِقُ عَنِ الْهَوَىٰ ۚ إِنْ هُوَ إِلَّا وَحْيٌ يُوحَىٰ» — রাসূলুল্লাহ ﷺ দ্বীনি বিষয়ে মনগড়া কথা বলেন না, বরং তা অহী। ইসলামি শারীয়াহতে সহীহ হাদীস ও সুন্নাহর আইনি মর্যাদা এবং কুরআন ছাড়া সুন্নাহ অমান্যকারী 'মুনকিরে হাদীস' মতবাদের শারঈ অবস্থান কী?\n\n২. **মাযহাবভিত্তিক অবস্থান ও দলীলাদির পর্যালোচনা:**\n- **চার মাযহাবের ইজমা:** রাসূলুল্লাহ ﷺ-এর সহীহ সুন্নাহ অহীয়ে গায়রে মাতলু (তিলাওয়াতবিহীন অহী) হিসেবে শরীয়তের দ্বিতীয় স্বাধীন ও অকাট্য উৎস।\n- সুন্নাহ কুরআনের সাধারণ বিধানের ব্যাখ্যা ও নতুন হালাল-হারামের বিধান সাব্যস্ত করে (যেমন গাধা ও হিংস্র প্রাণী ভক্ষণ হারাম করা, দাদী ও খালার বিয়ে হারাম করা ইত্যাদি)।\n- সহীহ সুন্নাহকে সামগ্রিকভাবে অস্বীকার করা কুফরি ও ইসলাম থেকে খারিজ হওয়ার কারণ।\n\n৩. **আধুনিক ও সমকালীন জীবনের প্রয়োগ ও নজীর:**\nপাশ্চাত্য প্রভাবিত 'কুরআন অনলি' বা হাদিস অস্বীকারকারী গোষ্ঠীর বুদ্ধিবৃত্তিক বিভ্রান্তি নিরসন করে বিশুদ্ধ হাদীস শাস্ত্রের গবেষণার সুরক্ষা।\n\n৪. **ফতোয়া ও গবেষণা রেফারেন্স:**\n- ইমাম শাফিঈ, *আর-রিসালাহ*, ১/৭৩\n- আল-জাসসাস, *আহকামুল কুরআন*, ৩/৬২০\n- ইবনে হাযম, *আল-ইহকাম ফি উসূলিল আহকাম*, ১/৯৩"
     },
     "ahkam": {
       "sec_id": 8,
-      "title": "আহকাম ও চার মাযহাবের তুলনামূলক ফিকহ",
+      "title": "[src:tm-qurtubi-s53]আহকাম ও চার মাযহাবের তুলনামূলক ফিকহ",
       "intro": "",
       "cards": [
         {

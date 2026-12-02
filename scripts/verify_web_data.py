@@ -139,6 +139,7 @@ def verify():
     total_rukus_checked = 0
     total_ayahs_checked = 0
     gold_rukus = 0
+    digital_rukus = 0
     prose_rukus = 0
     needs_work_rukus = 0
     uthmani_mismatches = []
@@ -189,6 +190,8 @@ def verify():
             r_status = r_data.get("status")
             if r_status == "gold":
                 gold_rukus += 1
+            elif r_status == "digital_verified":
+                digital_rukus += 1
             elif r_status == "digital_verified_prose":
                 prose_rukus += 1
             else:
@@ -487,6 +490,7 @@ def verify():
     print("\n" + "=" * 70)
     print("HONEST SCHOLARLY AUDIT STATUS (from audit_results.json):")
     print(f"  • Gold Standard Rukus: {gold_rukus} / 259 (audited against all 16 academic standards)")
+    print(f"  • Digital-verified (sealed): {digital_rukus} / 259")
     print(f"  • Digital-verified (prose provenance): {prose_rukus} / 259")
     print(f"  • Needs Work Rukus:    {needs_work_rukus} / 259")
     print("=" * 70)
