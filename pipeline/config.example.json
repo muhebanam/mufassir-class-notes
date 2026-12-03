@@ -2,6 +2,9 @@
   "llm": {
     "provider": "litellm",
     "model": "",
+    "api_key": "",
+    "api_keys": [],
+    "base_url": "",
     "temperature": 0.2,
     "max_tokens": 8000
   },
