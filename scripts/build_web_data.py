@@ -33,14 +33,190 @@ def clean_str(s):
         return ""
     return re.sub(r"\s+", " ", str(s)).strip()
 
-def clean_pipeline_artifacts(text):
+TURATH_BOOK_NAMES_BN = {
+    12876: "তাফসীরে জালালাইন",
+    20855: "তাফসীরে কুরতুবী",
+    639: "মাওসূআতুত তাফসীরিল মা'সূর",
+    7798: "তাফসীরে তাবারী",
+    8473: "তাফসীরে ইবনে কাসীর",
+    23635: "তাফসীরে কবীর (রাযী)",
+    22915: "আত-তাফসীরুল মুনীর",
+    9776: "আত-তাহরীর ওয়াত-তানবীর",
+    22835: "রূহুল মাআনী",
+    29909: "ফারীদাতুদ দাহর",
+    1464: "আহকামুল কুরআন (ইবনুল আরাবী)",
+}
+
+TM_SUBTYPE_NAMES_BN = {
+    "jalalayn": "তাফসীরে জালালাইন",
+    "tabary": "তাফসীরে তাবারী",
+    "katheer": "তাফসীরে ইবনে কাসীর",
+    "qurtubi": "তাফসীরে কুরতুবী",
+    "nuzul": "আসবাবুন নুযূল (ওয়াহিদী)",
+    "nuzool": "আসবাবুন নুযূল (ওয়াহিদী)",
+    "mukhtasar_bn": "তাফসীরুল মুখতাসার",
+}
+
+HADITH_COLL_BN = {
+    "bukhari": "সহীহ বুখারী",
+    "muslim": "সহীহ মুসলিম",
+    "abudawud": "সুনানে আবূ দাউদ",
+    "tirmidhi": "জামে আত-তিরমিযী",
+    "nasai": "সুনানে নাসাঈ",
+    "ibnmajah": "সুনানে ইবনে মাজাহ",
+    "ahmad": "মুসনাদে আহমাদ",
+    "wahidi": "আসবাবুন নুযূল (ওয়াহিদী)",
+    "tabari": "তাফসীরে তাবারী",
+}
+
+def build_source_citation_map(s_dir, ruku_idx):
+    """Loads _sources/ruku_XX_sources.json and maps each source id to a readable Bengali citation."""
+    cmap = {}
+    if not s_dir or ruku_idx is None:
+        return cmap
+    src_path = Path(s_dir) / "_sources" / f"ruku_{int(ruku_idx):02d}_sources.json"
+    if not src_path.exists():
+        return cmap
+    try:
+        data = json.loads(src_path.read_text(encoding="utf-8"))
+        for it in data.get("captures", []):
+            sid = it.get("id")
+            if not sid:
+                continue
+            kind = it.get("kind", "")
+            if kind == "turath_page":
+                bid = it.get("book_id")
+                book_bn = TURATH_BOOK_NAMES_BN.get(bid) or it.get("book_title", "")
+                ipage = it.get("internal_page", "")
+                if book_bn and ipage:
+                    cmap[sid] = f"{book_bn}, {to_bn(str(ipage))}"
+                elif book_bn:
+                    cmap[sid] = book_bn
+            elif kind == "tafsir_mcp":
+                st = it.get("subtype", "")
+                book_bn = TM_SUBTYPE_NAMES_BN.get(st) or it.get("source_name", "")
+                key = it.get("key", "")
+                if book_bn and key:
+                    cmap[sid] = f"{book_bn}, {to_bn(str(key))}"
+                elif book_bn:
+                    cmap[sid] = book_bn
+            elif kind == "hadith_mcp":
+                coll = HADITH_COLL_BN.get(it.get("collection", ""), it.get("collection", ""))
+                hnum = it.get("hadith_number")
+                cmap[sid] = f"{coll}, হাদীস {to_bn(str(hnum))}" if hnum else coll
+            elif kind == "shamela_page":
+                bid = it.get("book_id")
+                book_bn = TURATH_BOOK_NAMES_BN.get(bid) or it.get("book_title", "")
+                vol, pg = it.get("volume"), it.get("page")
+                if book_bn and vol and pg:
+                    cmap[sid] = f"{book_bn}, {to_bn(str(vol))}/{to_bn(str(pg))}"
+                elif book_bn and pg:
+                    cmap[sid] = f"{book_bn}, পৃ. {to_bn(str(pg))}"
+                elif book_bn:
+                    cmap[sid] = book_bn
+            elif kind == "bahouth_qiraat":
+                cmap[sid] = "বাহাউথ কিরাআত ডেটাবেস"
+            elif kind in ("bahouth_verses", "bahouth_root", "bahouth_topics"):
+                cmap[sid] = ""
+    except Exception:
+        pass
+    return cmap
+
+def _resolve_src_id(sid, source_map=None):
+    """Resolves a single [src:ID] token to a readable Bengali citation."""
+    if source_map and sid in source_map:
+        return source_map[sid]
+    if sid in ("bah-v",) or sid.startswith("bah-root-") or sid.startswith("bah-topic-"):
+        return ""
+    if sid == "bah-q":
+        return "বাহাউথ কিরাআত ডেটাবেস"
+    m_tm = re.match(r"^tm-([a-z_]+)-(\d+):(\d+)$", sid)
+    if m_tm:
+        st, s_num, a_num = m_tm.groups()
+        book_bn = TM_SUBTYPE_NAMES_BN.get(st)
+        if book_bn:
+            return f"{book_bn}, {to_bn(s_num)}:{to_bn(a_num)}"
+    m_t = re.match(r"^t(\d+)-p\d+$", sid)
+    if m_t:
+        bid = int(m_t.group(1))
+        return TURATH_BOOK_NAMES_BN.get(bid, "")
+    m_sh = re.match(r"^(?:shm|hm)-([a-z]+)-(\d+)(?:-(\d+))?$", sid)
+    if m_sh:
+        coll, n1, n2 = m_sh.groups()
+        coll_bn = HADITH_COLL_BN.get(coll, coll)
+        if n2:
+            return f"{coll_bn}, {to_bn(n1)}:{to_bn(n2)}"
+        return f"{coll_bn}, হাদীস {to_bn(n1)}"
+    return ""
+
+def clean_pipeline_artifacts(text, source_map=None, strip_citations=False):
     """
-    Strips internal pipeline tags (e.g. [src:t7798-p16671]) and standardizes brackets.
+    Converts internal [src:ID] tags into readable Bengali academic citations
+    (or strips them in headings/titles when strip_citations=True) and normalizes brackets.
     """
     if not text:
         return ""
-    # Strip internal pipeline tags
-    text = re.sub(r'\[src:[^\]]+\]', '', text)
+    if strip_citations:
+        text = re.sub(r'`?\[src:[^\]]+\]`?(?:\s*[–—-]\s*`?\[src:[^\]]+\]`?)*', '', text)
+        text = re.sub(r'\[src:[a-z0-9_:-]+["\']?', '', text)
+    else:
+        # 1. Convert ranges like [src:tm-tabary-24:1]–[src:tm-tabary-24:10]
+        def _repl_range(m):
+            st1, s1, a1, st2, s2, a2 = m.groups()
+            if st1 == st2 and s1 == s2 and st1 in TM_SUBTYPE_NAMES_BN:
+                return f" ({TM_SUBTYPE_NAMES_BN[st1]}, {to_bn(s1)}:{to_bn(a1)}–{to_bn(a2)})"
+            c1 = _resolve_src_id(f"tm-{st1}-{s1}:{a1}", source_map)
+            c2 = _resolve_src_id(f"tm-{st2}-{s2}:{a2}", source_map)
+            parts = [c for c in (c1, c2) if c]
+            return f" ({'; '.join(parts)})" if parts else ""
+
+        text = re.sub(
+            r'`?\[src:tm-([a-z_]+)-(\d+):(\d+)\]`?\s*[–—-]\s*`?\[src:tm-([a-z_]+)-(\d+):(\d+)\]`?',
+            _repl_range,
+            text,
+        )
+
+        # 2. Convert single or adjacent [src:ID] groups
+        def _repl_group(m):
+            full = m.group(0)
+            ids = re.findall(r'\[src:([^\]]+)\]', full)
+            cites = []
+            for sid in ids:
+                c = _resolve_src_id(sid, source_map)
+                if c and c not in cites:
+                    cites.append(c)
+            if not cites:
+                return ""
+            joined = "; ".join(cites)
+            start, end = m.start(), m.end()
+            prev_ch = text[start - 1] if start > 0 else ""
+            next_ch = text[end] if end < len(text) else ""
+            if full.startswith("`") and full.endswith("`"):
+                return joined
+            if prev_ch == "(" and next_ch == ")":
+                return joined
+            prefix = "" if (not prev_ch or prev_ch in " \t\n([«﴿") else " "
+            return f"{prefix}({joined})"
+
+        text = re.sub(r'(?:`?\[src:[^\]]+\]`?\s*)+(?=\s|[।.,;:?!\]\)]|$)', _repl_group, text)
+        # Catch any remaining [src:ID] attached directly before non-space text
+        text = re.sub(r'(?:`?\[src:[^\]]+\]`?)+', _repl_group, text)
+
+        # 3. Catch truncated/unclosed [src:tm-... tags (e.g. [src:tm-katheer-26:15" or [src:tm-jalalayn-28:)
+        def _repl_broken_tm(m):
+            st, s_num, a_num = m.groups()
+            book_bn = TM_SUBTYPE_NAMES_BN.get(st)
+            if not book_bn:
+                return ""
+            ref = f"{to_bn(s_num)}:{to_bn(a_num)}" if a_num else to_bn(s_num)
+            return f" ({book_bn}, {ref}) "
+
+        text = re.sub(r'\[src:tm-([a-z_]+)-(\d+):(\d*)["\']?', _repl_broken_tm, text)
+        text = re.sub(r'\[src:[a-z0-9_:-]+["\']?', '', text)
+
+    # Clean up spaces left before punctuation or double spaces on a line
+    text = re.sub(r'[ \t]+([।.,;:?!])', r'\1', text)
+    text = re.sub(r'[ \t]{2,}', ' ', text)
     # Normalize broken brackets
     text = normalize_quran_brackets(text)
     return text.strip()
@@ -297,7 +473,7 @@ def extract_ruku_outline(ruku_obj, sec0_raw="", intro_ruku_desc="", ayahs_list=N
 
     return first_clause, summary, subtopics
 
-def parse_section_ayah_subsections(sec_text, ruku_ayah_texts, ayah_start=None, ayah_end=None, fallback_to_whole=False, return_covers=False):
+def parse_section_ayah_subsections(sec_text, ruku_ayah_texts, ayah_start=None, ayah_end=None, fallback_to_whole=False, return_covers=False, source_map=None):
     """
     Universal Ayah Subsection Mapper.
     Supports ###, ####, bullet points (- **আয়াত...**, * **আয়াত...**), numbered lists (1. **আয়াত...**, 1. আয়াত...),
@@ -358,7 +534,7 @@ def parse_section_ayah_subsections(sec_text, ruku_ayah_texts, ayah_start=None, a
             if not target_ayahs:
                 continue
 
-            content_to_add = clean_pipeline_artifacts(chunk)
+            content_to_add = clean_pipeline_artifacts(chunk, source_map=source_map)
             covers_val = None
             if len(target_ayahs) > 1:
                 s_min, s_max = min(target_ayahs), max(target_ayahs)
@@ -375,7 +551,7 @@ def parse_section_ayah_subsections(sec_text, ruku_ayah_texts, ayah_start=None, a
 
     # Fallback to whole section if requested and no per-ayah map or partial map
     if fallback_to_whole and ayah_start is not None and ayah_end is not None:
-        clean_sec = clean_pipeline_artifacts(sec_text)
+        clean_sec = clean_pipeline_artifacts(sec_text, source_map=source_map)
         if clean_sec:
             whole_prefix = f"*[উৎস: আয়াত {to_bn(ayah_start)}–{to_bn(ayah_end)}-এর রুকুভিত্তিক সামগ্রিক আলোচনা]*\n\n"
             for a_num in range(ayah_start, ayah_end + 1):
@@ -449,6 +625,7 @@ def parse_markdown_table(table_text):
 
 def parse_ruku_markdown(md_text, surah_id, ruku_idx, ayah_start, ayah_end, tanzil, s_dir=None, audit_results=None,
                         bahouth_meta=None, bahouth_words=None, bahouth_topics=None, bahouth_qiraat=None):
+    source_map = build_source_citation_map(s_dir, ruku_idx)
     # 0. Clean redundant backticks surrounding purely Arabic phrases and normalize brackets and links
     md_text = replace_backtick_arabic(md_text)
     md_text = normalize_quran_brackets(md_text)
@@ -584,7 +761,7 @@ def parse_ruku_markdown(md_text, surah_id, ruku_idx, ayah_start, ayah_end, tanzi
     j_matches = list(re.finditer(r"(?m)^[\s\-*]+\*\*আয়াত\s+([০-৯\d\s–—\-]+)[^:]*:\*\*\s*(?:[^\n]*\n+)?([\s\S]*?)(?=^[\s\-*]+\*\*আয়াত|^#{2,4}\s|^---|\Z)", jalal_part))
     for jm in j_matches:
         range_str = to_en(jm.group(1)).strip()
-        content = clean_pipeline_artifacts(jm.group(2).strip())
+        content = clean_pipeline_artifacts(jm.group(2).strip(), source_map=source_map)
         nums = [int(n) for n in re.findall(r"\d+", range_str)]
         if len(nums) == 1:
             jalalayn_map[nums[0]] = content
@@ -597,7 +774,7 @@ def parse_ruku_markdown(md_text, surah_id, ruku_idx, ayah_start, ayah_end, tanzi
 
     missing_jalal = [a for a in range(ayah_start, ayah_end + 1) if a not in jalalayn_map or not jalalayn_map[a].strip()]
     if missing_jalal:
-        j_subs, j_covs = parse_section_ayah_subsections(jalal_part, ruku_ayah_texts, ayah_start=ayah_start, ayah_end=ayah_end, fallback_to_whole=False, return_covers=True)
+        j_subs, j_covs = parse_section_ayah_subsections(jalal_part, ruku_ayah_texts, ayah_start=ayah_start, ayah_end=ayah_end, fallback_to_whole=False, return_covers=True, source_map=source_map)
         for ma in missing_jalal:
             if ma in j_subs:
                 jalalayn_map[ma] = j_subs[ma]
@@ -607,7 +784,7 @@ def parse_ruku_markdown(md_text, surah_id, ruku_idx, ayah_start, ayah_end, tanzi
     c_matches = list(re.finditer(r"(?m)^#{3,4}\s+আয়াত\s+([০-৯\d\s–—\-]+)[^\n]*\n+([\s\S]*?)(?=^#{3,4}\s+আয়াত|^#{2,3}\s|^---|\Z)", comp_part))
     for cm in c_matches:
         range_str = to_en(cm.group(1)).strip()
-        content = clean_pipeline_artifacts(cm.group(2).strip())
+        content = clean_pipeline_artifacts(cm.group(2).strip(), source_map=source_map)
         nums = [int(n) for n in re.findall(r"\d+", range_str)]
         if len(nums) == 1:
             comparative_map[nums[0]] = content
@@ -620,7 +797,7 @@ def parse_ruku_markdown(md_text, surah_id, ruku_idx, ayah_start, ayah_end, tanzi
 
     missing_comp = [a for a in range(ayah_start, ayah_end + 1) if a not in comparative_map or not comparative_map[a].strip()]
     if missing_comp:
-        c_subs, c_covs = parse_section_ayah_subsections(comp_part, ruku_ayah_texts, ayah_start=ayah_start, ayah_end=ayah_end, fallback_to_whole=True, return_covers=True)
+        c_subs, c_covs = parse_section_ayah_subsections(comp_part, ruku_ayah_texts, ayah_start=ayah_start, ayah_end=ayah_end, fallback_to_whole=True, return_covers=True, source_map=source_map)
         for ma in missing_comp:
             if ma in c_subs and c_subs[ma].strip():
                 comparative_map[ma] = c_subs[ma]
@@ -629,7 +806,7 @@ def parse_ruku_markdown(md_text, surah_id, ruku_idx, ayah_start, ayah_end, tanzi
     # Fallback to ruku-level comparative tafsir if still missing
     still_missing_comp = [a for a in range(ayah_start, ayah_end + 1) if a not in comparative_map or not comparative_map[a].strip()]
     if still_missing_comp and comp_part.strip():
-        comp_clean = clean_pipeline_artifacts(comp_part.strip())
+        comp_clean = clean_pipeline_artifacts(comp_part.strip(), source_map=source_map)
         whole_prefix = f"*[উৎস: আয়াত {to_bn(ayah_start)}–{to_bn(ayah_end)}-এর রুকুভিত্তিক সামগ্রিক তুলনামূলক তাফসীর]*\n\n"
         for ma in still_missing_comp:
             comparative_map[ma] = whole_prefix + comp_clean
@@ -640,13 +817,13 @@ def parse_ruku_markdown(md_text, surah_id, ruku_idx, ayah_start, ayah_end, tanzi
     if missing_ayahs and sec5_text:
         m_jalal = re.search(r"(?m)^###\s+[ক\w\.\s]*জালালাইন[^\n]*\n([\s\S]*?)(?=^###\s+|\Z)", sec5_text)
         if m_jalal:
-            jalal_text = clean_pipeline_artifacts(m_jalal.group(1).strip())
+            jalal_text = clean_pipeline_artifacts(m_jalal.group(1).strip(), source_map=source_map)
             if jalal_text:
                 for ma in missing_ayahs:
                     jalalayn_map[ma] = f"*[উৎস: রুকুর জালালাইন সারসংক্ষেপ]*\n\n" + jalal_text
                     jalalayn_covers_map[ma] = [ayah_start, ayah_end]
         else:
-            sec5_clean = clean_pipeline_artifacts(sec5_text)
+            sec5_clean = clean_pipeline_artifacts(sec5_text, source_map=source_map)
             if sec5_clean:
                 for ma in missing_ayahs:
                     jalalayn_map[ma] = f"*[উৎস: রুকুর তুলনামূলক তাফসীর ও সারসংক্ষেপ]*\n\n" + sec5_clean
@@ -655,8 +832,8 @@ def parse_ruku_markdown(md_text, surah_id, ruku_idx, ayah_start, ayah_end, tanzi
     # 6. Extract Section 3 (Irab) & Section 6 (Shaan-e-Nuzul) via Ayah mapper
     sec3_text = sections.get(3, {}).get("body", "")
     sec6_text = sections.get(6, {}).get("body", "")
-    irab_map, irab_covers_map = parse_section_ayah_subsections(sec3_text, ruku_ayah_texts, ayah_start=ayah_start, ayah_end=ayah_end, fallback_to_whole=False, return_covers=True)
-    nuzul_map, nuzul_covers_map = parse_section_ayah_subsections(sec6_text, ruku_ayah_texts, ayah_start=ayah_start, ayah_end=ayah_end, fallback_to_whole=False, return_covers=True)
+    irab_map, irab_covers_map = parse_section_ayah_subsections(sec3_text, ruku_ayah_texts, ayah_start=ayah_start, ayah_end=ayah_end, fallback_to_whole=False, return_covers=True, source_map=source_map)
+    nuzul_map, nuzul_covers_map = parse_section_ayah_subsections(sec6_text, ruku_ayah_texts, ayah_start=ayah_start, ayah_end=ayah_end, fallback_to_whole=False, return_covers=True, source_map=source_map)
 
     # Build Ayah List
     ayahs = []
@@ -722,7 +899,7 @@ def parse_ruku_markdown(md_text, surah_id, ruku_idx, ayah_start, ayah_end, tanzi
         ayahs.append(ayah_obj)
 
     # Extract Section 0 Clean Summary
-    sec0_text = sections.get(0, {}).get("body", "")
+    sec0_text = clean_pipeline_artifacts(sections.get(0, {}).get("body", ""), source_map=source_map)
     sec0_summary = plain_markdown(sec0_text, limit=280)
 
     # Extract Section 8 Ahkam Mas'ala Cards with multi-table safety and negative-consensus filtering
@@ -797,94 +974,94 @@ def parse_ruku_markdown(md_text, surah_id, ruku_idx, ayah_start, ayah_end, tanzi
                     is_consensus = has_consensus_keyword and not has_negative and not has_madhhab_conflict
 
                     ahkam_cards.append({
-                        "title": title,
+                        "title": clean_pipeline_artifacts(title, strip_citations=True),
                         "ayahs": ayah_nums,
-                        "hanafi": h,
-                        "maliki": m_op,
-                        "shafii": s,
-                        "hanbali": han,
+                        "hanafi": clean_pipeline_artifacts(h, source_map=source_map),
+                        "maliki": clean_pipeline_artifacts(m_op, source_map=source_map),
+                        "shafii": clean_pipeline_artifacts(s, source_map=source_map),
+                        "hanbali": clean_pipeline_artifacts(han, source_map=source_map),
                         "consensus": is_consensus,
-                        "tarjih": tarjih,
-                        "contemporary": contemporary,
-                        "daleel": daleels,
-                        "sources": sources
+                        "tarjih": clean_pipeline_artifacts(tarjih, source_map=source_map) if tarjih else tarjih,
+                        "contemporary": [clean_pipeline_artifacts(c, source_map=source_map) for c in contemporary],
+                        "daleel": [clean_pipeline_artifacts(d, source_map=source_map) for d in daleels],
+                        "sources": [clean_pipeline_artifacts(sr, source_map=source_map) for sr in sources]
                     })
 
     # Assemble Ruku-level thematic topics
     thematic_topics = {
         "makasid": {
             "sec_id": 0,
-            "title": sections.get(0, {}).get("title", "ভূমিকা ও মাকাসিদ"),
+            "title": clean_pipeline_artifacts(sections.get(0, {}).get("title", "ভূমিকা ও মাকাসিদ"), strip_citations=True),
             "summary": sec0_summary,
             "content": sec0_text
         },
         "irab_full": {
             "sec_id": 3,
-            "title": sections.get(3, {}).get("title", "ই'রাব ও নাহবী বিশ্লেষণ"),
-            "content": sec3_text
+            "title": clean_pipeline_artifacts(sections.get(3, {}).get("title", "ই'রাব ও নাহবী বিশ্লেষণ"), strip_citations=True),
+            "content": clean_pipeline_artifacts(sec3_text, source_map=source_map)
         },
         "qiraat_full": {
             "sec_id": 4,
-            "title": sections.get(4, {}).get("title", "১০ মুতাওয়াতির কিরাআত সারণি"),
+            "title": clean_pipeline_artifacts(sections.get(4, {}).get("title", "১০ মুতাওয়াতির কিরাআত সারণি"), strip_citations=True),
             "table": qiraat_rows,
-            "content": sec4_content
+            "content": clean_pipeline_artifacts(sec4_content, source_map=source_map)
         },
         "tafsir_comparative": {
             "sec_id": 5,
-            "title": sections.get(5, {}).get("title", "তুলনামূলক তাফসীর ও ব্যাখ্যা"),
-            "content": sec5_text
+            "title": clean_pipeline_artifacts(sections.get(5, {}).get("title", "তুলনামূলক তাফসীর ও ব্যাখ্যা"), strip_citations=True),
+            "content": clean_pipeline_artifacts(sec5_text, source_map=source_map)
         },
         "hadith": {
             "sec_id": 6,
-            "title": sections.get(6, {}).get("title", "শানে নুযূল ও হাদীসের তাখরীজ"),
-            "content": sec6_text
+            "title": clean_pipeline_artifacts(sections.get(6, {}).get("title", "শানে নুযূল ও হাদীসের তাখরীজ"), strip_citations=True),
+            "content": clean_pipeline_artifacts(sec6_text, source_map=source_map)
         },
         "ikhtilaf": {
             "sec_id": 7,
-            "title": sections.get(7, {}).get("title", "মতভেদ, দলীল ও তারজীহ"),
-            "content": sections.get(7, {}).get("body", "")
+            "title": clean_pipeline_artifacts(sections.get(7, {}).get("title", "মতভেদ, দলীল ও তারজীহ"), strip_citations=True),
+            "content": clean_pipeline_artifacts(sections.get(7, {}).get("body", ""), source_map=source_map)
         },
         "ahkam": {
             "sec_id": 8,
-            "title": sections.get(8, {}).get("title", "আহকাম ও চার মাযহাবের ফিকহ"),
-            "intro": sec8_intro,
+            "title": clean_pipeline_artifacts(sections.get(8, {}).get("title", "আহকাম ও চার মাযহাবের ফিকহ"), strip_citations=True),
+            "intro": clean_pipeline_artifacts(sec8_intro, source_map=source_map),
             "cards": ahkam_cards,
-            "content": sec8_text
+            "content": clean_pipeline_artifacts(sec8_text, source_map=source_map)
         },
         "ulumul_quran": {
             "sec_id": 9,
-            "title": sections.get(9, {}).get("title", "উলূমুল কুরআন ও উসূলুত তাফসীর"),
-            "content": sections.get(9, {}).get("body", "")
+            "title": clean_pipeline_artifacts(sections.get(9, {}).get("title", "উলূমুল কুরআন ও উসূলুত তাফসীর"), strip_citations=True),
+            "content": clean_pipeline_artifacts(sections.get(9, {}).get("body", ""), source_map=source_map)
         },
         "balaghat": {
             "sec_id": 10,
-            "title": sections.get(10, {}).get("title", "বালাগাত ও আল-কুরআনের ই'জায"),
-            "content": sections.get(10, {}).get("body", "")
+            "title": clean_pipeline_artifacts(sections.get(10, {}).get("title", "বালাগাত ও আল-কুরআনের ই'জায"), strip_citations=True),
+            "content": clean_pipeline_artifacts(sections.get(10, {}).get("body", ""), source_map=source_map)
         },
         "samakalin": {
             "sec_id": 11,
-            "title": sections.get(11, {}).get("title", "সমকালীন প্রাসঙ্গিকতা ও সংশয় নিরসন"),
-            "content": sections.get(11, {}).get("body", "")
+            "title": clean_pipeline_artifacts(sections.get(11, {}).get("title", "সমকালীন প্রাসঙ্গিকতা ও সংশয় নিরসন"), strip_citations=True),
+            "content": clean_pipeline_artifacts(sections.get(11, {}).get("body", ""), source_map=source_map)
         },
         "connections": {
             "sec_id": 12,
-            "title": sections.get(12, {}).get("title", "আন্তঃআয়াত ও বিষয়ভিত্তিক সংযোগ"),
-            "content": sections.get(12, {}).get("body", "")
+            "title": clean_pipeline_artifacts(sections.get(12, {}).get("title", "আন্তঃআয়াত ও বিষয়ভিত্তিক সংযোগ"), strip_citations=True),
+            "content": clean_pipeline_artifacts(sections.get(12, {}).get("body", ""), source_map=source_map)
         },
         "dars": {
             "sec_id": 13,
-            "title": sections.get(13, {}).get("title", "দরসের উপকরণ ও সমকালীন প্রয়োগ"),
-            "content": sections.get(13, {}).get("body", "")
+            "title": clean_pipeline_artifacts(sections.get(13, {}).get("title", "দরসের উপকরণ ও সমকালীন প্রয়োগ"), strip_citations=True),
+            "content": clean_pipeline_artifacts(sections.get(13, {}).get("body", ""), source_map=source_map)
         },
         "bibliography": {
             "sec_id": 14,
-            "title": sections.get(14, {}).get("title", "প্রামাণ্য গ্রন্থপঞ্জি ও তথ্যসূত্র"),
-            "content": sections.get(14, {}).get("body", "")
+            "title": clean_pipeline_artifacts(sections.get(14, {}).get("title", "প্রামাণ্য গ্রন্থপঞ্জি ও তথ্যসূত্র"), strip_citations=True),
+            "content": clean_pipeline_artifacts(sections.get(14, {}).get("body", ""), source_map=source_map)
         },
         "limitations": {
             "sec_id": 15,
-            "title": sections.get(15, {}).get("title", "গবেষণাগত সীমাবদ্ধতা ও পদ্ধতিগত পর্যালোচনা"),
-            "content": sections.get(15, {}).get("body", "")
+            "title": clean_pipeline_artifacts(sections.get(15, {}).get("title", "গবেষণাগত সীমাবদ্ধতা ও পদ্ধতিগত পর্যালোচনা"), strip_citations=True),
+            "content": clean_pipeline_artifacts(sections.get(15, {}).get("body", ""), source_map=source_map)
         }
     }
 
@@ -1149,14 +1326,25 @@ def build_all_web_data(limit_surahs=None):
                 except Exception:
                     pass
 
+            ruku_source_map = build_source_citation_map(s_dir, r_idx)
+
+            def _clean_nested(obj):
+                if isinstance(obj, str):
+                    return clean_pipeline_artifacts(obj, source_map=ruku_source_map) if "[src:" in obj else obj
+                if isinstance(obj, list):
+                    return [_clean_nested(x) for x in obj]
+                if isinstance(obj, dict):
+                    return {k: _clean_nested(v) for k, v in obj.items()}
+                return obj
+
             for a in ruku_obj["ayahs"]:
                 num = a.get("ayah") or a.get("number")
                 enrich_a = source_enrich_map.get(num, {})
                 old_a = old_ayah_map.get(num, {})
                 if enrich_a.get("tahqeeq") and isinstance(enrich_a["tahqeeq"], list):
-                    a["tahqeeq"] = enrich_a["tahqeeq"]
+                    a["tahqeeq"] = _clean_nested(enrich_a["tahqeeq"])
                 elif "tahqeeq" in old_a and old_a["tahqeeq"] and isinstance(old_a["tahqeeq"], list):
-                    a["tahqeeq"] = old_a["tahqeeq"]
+                    a["tahqeeq"] = _clean_nested(old_a["tahqeeq"])
                 if enrich_a.get("munasabat"):
                     a["munasabat"] = enrich_a["munasabat"]
                 elif "munasabat" in old_a and old_a["munasabat"]:
@@ -1194,6 +1382,7 @@ def build_all_web_data(limit_surahs=None):
                             if "_match_stats" in bw:
                                 a["bahouth_match_stats"] = bw.pop("_match_stats")
                                 break
+            ruku_obj = _clean_nested(ruku_obj)
             with open(ruku_json_path, "w", encoding="utf-8") as rf:
                 json.dump(ruku_obj, rf, ensure_ascii=False, indent=2)
 
