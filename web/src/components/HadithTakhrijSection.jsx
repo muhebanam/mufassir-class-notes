@@ -201,9 +201,15 @@ export default function HadithTakhrijSection({
                         </div>
                       )}
                       {(h.takhrijNote || h.rawTakhrij) && (
-                        <div className="flex items-center gap-1.5 text-gray-600 dark:text-gray-400">
-                          <BookCheck className="w-3.5 h-3.5 text-teal-600 dark:text-teal-400 shrink-0" />
-                          <span><strong>তাখরীজ:</strong> {h.takhrijNote || h.rawTakhrij}</span>
+                        <div className="flex items-start gap-1.5 text-gray-600 dark:text-gray-400">
+                          <BookCheck className="w-3.5 h-3.5 text-teal-600 dark:text-teal-400 shrink-0 mt-0.5" />
+                          <span>
+                            <strong>তাখরীজ:</strong>{' '}
+                            <MarkdownContent
+                              content={h.takhrijNote || h.rawTakhrij}
+                              className="inline [&_p]:inline [&_a]:text-teal-600 dark:[&_a]:text-teal-400 [&_a]:underline"
+                            />
+                          </span>
                         </div>
                       )}
                     </div>
