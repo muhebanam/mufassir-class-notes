@@ -20,6 +20,9 @@ from utils import (
 # Bahouth helpers
 from bahouth_common import normalize_arabic_for_matching as normalize_arabic_bahouth
 
+# §৫ (ফযীলত) পার্সার — validate_intro.py-এর সাথে একক উৎস শেয়ার করে
+from validate_intro import parse_intro as _parse_intro_v, TIER_RE as _TIER_RE_V
+
 # Ensure UTF-8 output
 if sys.stdout.encoding != 'utf-8':
     try:
@@ -376,6 +379,39 @@ def parse_surah_intro_metadata(intro_raw, first_ruku_md=""):
                         ruku_topics_map[r_id] = topic_txt
 
     return revelation_type, subtitle, ruku_topics_map
+
+
+def parse_surah_fazilat(intro_raw):
+    """
+    সূরা-পরিচিতির §৫.২ (fazilat-tier মার্কারসহ মাইগ্রেটেড ফাইল) থেকে প্রতি-আয়াত
+    ফযীলত মানচিত্র: {int(ayah): markdown_body}। আয়াত-রেঞ্জ (২৮৫–২৮৬) হলে
+    প্রতিটি আয়াত-নম্বরে মানচিত্রিত হয়। মাইগ্রেট-না-করা (tier-মার্কারবিহীন) পুরোনো
+    §৫ কনটেন্ট ফযীলত নয় — সেক্ষেত্রে {} দেয়। এটিই ayahs[].fazilat-এর একক উৎস
+    (প্রতি বিল্ডে recompute — old_ayah_map fallback নয়)।
+    """
+    if not intro_raw or not _TIER_RE_V.search(intro_raw):
+        return {}
+    try:
+        intro_v = _parse_intro_v(intro_raw)
+    except Exception:
+        return {}
+    if "5.2" not in intro_v.subs:
+        return {}
+    lines = intro_raw.splitlines()
+    heads = [(ln, rng) for (ln, _raw, rng, sub) in intro_v.ayah_heads if sub == "5.2" and rng]
+    if not heads:
+        return {}
+    span_end = intro_v.subs["5.2"][1]
+    out = {}
+    for k, (ln, rng) in enumerate(heads):
+        end = heads[k + 1][0] if k + 1 < len(heads) else span_end
+        body = "\n".join(lines[ln + 1:end]).strip()
+        if not body:
+            continue
+        a, b = rng
+        for v in range(a, b + 1):
+            out[v] = body
+    return out
 
 
 def extract_ruku_outline(ruku_obj, sec0_raw="", intro_ruku_desc="", ayahs_list=None):
@@ -890,6 +926,8 @@ def parse_ruku_markdown(md_text, surah_id, ruku_idx, ayah_start, ayah_end, tanzi
             "irab_covers": irab_covers_map.get(a_num),
             "shane_nuzul": a_nuzul,
             "shane_nuzul_covers": nuzul_covers_map.get(a_num),
+            # Phase 2: §৫.২ থেকে আসা প্রতি-আয়াত ফযীলত (না থাকলে খালি স্ট্রিং)
+            "fazilat": "",
             # Bahouth enrichments
             "verse_meta": v_meta if v_meta else None,
             "bahouth_words": b_words if b_words else None,
@@ -1158,6 +1196,9 @@ def build_all_web_data(limit_surahs=None):
 
         revelation_type, subtitle, ruku_topics_map = parse_surah_intro_metadata(intro_raw, first_ruku_md)
 
+        # Phase 2: §৫.২ → প্রতি-আয়াত ফযীলত মানচিত্র (একক উৎস; tier-মার্কার না থাকলে খালি)
+        fazilat_map = parse_surah_fazilat(intro_raw)
+
         surah_meta = {
             "id": sid,
             "id_bn": to_bn(sid),
@@ -1341,6 +1382,11 @@ def build_all_web_data(limit_surahs=None):
                 num = a.get("ayah") or a.get("number")
                 enrich_a = source_enrich_map.get(num, {})
                 old_a = old_ayah_map.get(num, {})
+
+                # Phase 2: §৫.২-ভিত্তিক ফযীলত (recompute-always; old_ayah_map fallback নয়)
+                fz_body = fazilat_map.get(num)
+                if fz_body:
+                    a["fazilat"] = clean_pipeline_artifacts(fz_body, source_map=ruku_source_map)
                 if enrich_a.get("tahqeeq") and isinstance(enrich_a["tahqeeq"], list):
                     a["tahqeeq"] = _clean_nested(enrich_a["tahqeeq"])
                 elif "tahqeeq" in old_a and old_a["tahqeeq"] and isinstance(old_a["tahqeeq"], list):

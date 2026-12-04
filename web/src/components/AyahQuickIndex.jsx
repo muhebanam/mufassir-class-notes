@@ -7,6 +7,7 @@ import {
 import { toBn } from '../utils/helpers';
 
 export const AYAH_SECTIONS = [
+  { id: 'sec-00-fazilat', num: '০০', label: 'বিশেষ আয়াতের ফযীলত ও মহাত্ব', icon: Sparkles, type: 'ayah' },
   { id: 'sec-tahqeeq', num: 'শাব্দিক', label: 'তাহকীক ও মুফরাদাত', icon: Bookmark, type: 'ayah' },
   { id: 'sec-02-munasabat', num: '০২', label: 'আন্তঃআয়াত মুনাসাবাত', icon: Compass, type: 'ayah' },
   { id: 'sec-03-irab', num: '০৩', label: "ই'রাব ও ব্যাকরণ", icon: FileText, type: 'ayah' },

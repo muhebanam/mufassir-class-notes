@@ -42,6 +42,7 @@ from utils import (
     load_ruku_map,
     load_audit_results,
 )
+from validate_intro import AYAH_COUNTS
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = BASE_DIR / "web" / "public" / "data"
@@ -505,6 +506,50 @@ def verify():
 
     print("✓ Bahouth enrichment verification passed.")
 
+    # ========== Phase 2: Fazilat Field Verification (§৫.২ → ayahs[].fazilat) ==========
+    print("\n" + "=" * 70)
+    print("FAZILAT FIELD VERIFICATION")
+    print("=" * 70)
+
+    fazilat_total = 0
+    fazilat_errors = []
+
+    for s in surahs:
+        sid = s["id"]
+        s_dir = DATA_DIR / str(sid)
+        if not s_dir.exists():
+            continue
+        max_ayah = AYAH_COUNTS[sid - 1] if 1 <= sid <= 114 else 0
+        surah_texts = [tanzil.get((sid, n), "") for n in range(1, max_ayah + 1)]
+        for ruku_f in sorted(s_dir.glob("ruku-*.json")):
+            r_data = json.loads(ruku_f.read_text(encoding="utf-8"))
+            for a in r_data.get("ayahs", []):
+                fz = a.get("fazilat")
+                a_num = a.get("ayah")
+                if not isinstance(fz, str):
+                    fazilat_errors.append((sid, a_num, "fazilat স্ট্রিং নয়"))
+                    continue
+                if not fz:
+                    continue
+                fazilat_total += 1
+                if "[src:" in fz:
+                    fazilat_errors.append((sid, a_num, "fazilat-এ [src:ID] অবশিষ্ট"))
+                if re.search(r"[（(]\s*[)）]", fz):
+                    fazilat_errors.append((sid, a_num, "fazilat-এ খালি ()"))
+                if fz.count("﴿") != fz.count("﴾"):
+                    fazilat_errors.append((sid, a_num, "﴿ ও ﴾ সংখ্যায় সমান নয়"))
+                else:
+                    for q in re.findall(r"﴿(.*?)﴾", fz, re.S):
+                        if q.strip() and not any(q in t for t in surah_texts):
+                            fazilat_errors.append((sid, a_num, f"﴿…﴾ উদ্ধৃতি Tanzil-এ নেই: {q[:40]}"))
+
+    if fazilat_errors:
+        for sid, a_num, msg in fazilat_errors[:10]:
+            print(f"  ✗ সূরা {sid} আয়াত {a_num}: {msg}")
+        raise AssertionError(f"Fazilat verification failed: {len(fazilat_errors)} error(s)")
+    print(f"  • Ayahs with Fazilat: {fazilat_total} / {total_ayahs_checked}")
+    print("✓ Fazilat field verification passed.")
+
     print("\n" + "=" * 70)
     print("HONEST SCHOLARLY AUDIT STATUS (from audit_results.json):")
     print(f"  • Gold Standard Rukus: {gold_rukus} / 259 (audited against all 16 academic standards)")
@@ -520,6 +565,7 @@ def verify():
     print(f"  • Ayahs with Munasabat:              {total_munasabat} / {total_ayahs_checked} ({total_munasabat*100/max(1, total_ayahs_checked):.1f}%)")
     print(f"  • Ayahs with Irab parsed:            {total_irab} / {total_ayahs_checked} ({total_irab*100/max(1, total_ayahs_checked):.1f}%)")
     print(f"  • Ayahs with Bahouth Words:          {total_bahouth_words} / {total_ayahs_checked} ({total_bahouth_words*100/max(1, total_ayahs_checked):.1f}%)")
+    print(f"  • Ayahs with Fazilat (§৫.২):         {fazilat_total} / {total_ayahs_checked} ({fazilat_total*100/max(1, total_ayahs_checked):.1f}%)")
     print(f"  • Surahs with 8-Section Intro:       {surahs_with_8_sec} / {len(surahs)}")
     print("=" * 70)
     print("ALL VERIFICATIONS COMPLETED SUCCESSFULLY WITH 100% SCHOLARLY INTEGRITY!")

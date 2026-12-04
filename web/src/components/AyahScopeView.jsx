@@ -327,6 +327,22 @@ export default function AyahScopeView({
           </div>
 
           {/* Render target single card */}
+          {activeSection === 'sec-00-fazilat' && (
+            <div id="sec-00-fazilat" className="bg-white dark:bg-gray-800 rounded-2xl border border-gray-200 dark:border-gray-700 p-4 sm:p-5 shadow-xs space-y-3 font-bengali">
+              <div className="flex items-center justify-between pb-2 border-b border-gray-100 dark:border-gray-700">
+                <div className="flex items-center gap-2">
+                  <Sparkles className="w-5 h-5 text-amber-600 dark:text-amber-400" />
+                  <h4 className="font-bold text-sm sm:text-base text-gray-900 dark:text-gray-100">
+                    ০০. বিশেষ আয়াতের ফযীলত ও মহাত্ব (আয়াত {toBn(ayah.ayah)})
+                  </h4>
+                </div>
+              </div>
+              <div className="prose dark:prose-invert text-xs sm:text-sm text-gray-800 dark:text-gray-200 leading-relaxed pt-1">
+                <MarkdownContent content={ayah.fazilat} />
+              </div>
+            </div>
+          )}
+
           {activeSection === 'sec-tahqeeq' && (
             <div id="sec-tahqeeq" className="bg-white dark:bg-gray-800 rounded-2xl border border-gray-200 dark:border-gray-700 p-4 sm:p-5 shadow-xs">
               <TahqeeqTable words={tahqeeqWords} ayahNumber={ayah.ayah} />
@@ -467,7 +483,31 @@ export default function AyahScopeView({
             
             {/* Left Column: Tafsir, Hadith, Irab, Munasabat */}
             <div className={`space-y-4 sm:space-y-5 ${splitView ? 'lg:col-span-6' : ''}`}>
-              
+
+              {/* 0. §৫.২ থেকে আসা প্রতি-আয়াত ফযীলত (কনটেন্ট থাকলেই শুধু রেন্ডার) */}
+              {ayah.fazilat && (
+                <div id="sec-00-fazilat" className="scroll-mt-36 sm:scroll-mt-44 bg-white dark:bg-gray-800 rounded-2xl border border-amber-200 dark:border-amber-800 p-4 sm:p-5 shadow-xs space-y-3 font-bengali">
+                  <div className="flex items-center justify-between pb-2 border-b border-amber-100 dark:border-amber-800/60">
+                    <div className="flex items-center gap-2">
+                      <div className="w-7 h-7 rounded-lg bg-amber-50 dark:bg-amber-950/60 flex items-center justify-center text-amber-600 dark:text-amber-400">
+                        <Sparkles className="w-4 h-4" />
+                      </div>
+                      <div>
+                        <h4 className="font-bold text-sm sm:text-base text-gray-900 dark:text-gray-100">
+                          ০০. বিশেষ আয়াতের ফযীলত ও মহাত্ব
+                        </h4>
+                        <p className="text-[11px] text-gray-500 dark:text-gray-400">
+                          সূরার পরিচিতি §৫.২ — প্রামাণ্য হাদীস ও আসার (হুকুম-লেবেলসহ)
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="prose dark:prose-invert text-xs sm:text-sm text-gray-800 dark:text-gray-200 leading-relaxed">
+                    <MarkdownContent content={ayah.fazilat} />
+                  </div>
+                </div>
+              )}
+
               {/* 1. Jalalayn 3-Tier Layered View with View Toggles (sec-05-tafsir) */}
               <div id="sec-05-tafsir" className="scroll-mt-36 sm:scroll-mt-44 space-y-4">
                 <JalalaynView 
