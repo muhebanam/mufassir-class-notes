@@ -216,8 +216,24 @@ export default function BahouthTopics({ ayah }) {
                   
                   <div className="flex items-center gap-2 shrink-0">
                     {hasGlobalData && (
-                      <span className="text-[10px] font-mono bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 px-2 py-0.5 rounded border border-emerald-200 dark:border-emerald-800">
-                        قرآنে {topic.global_ayah_count} আয়াত
+                      <span
+                        role="button"
+                        tabIndex={0}
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          window.dispatchEvent(new CustomEvent('open-thematic-topic', { detail: topic.topic_id }));
+                        }}
+                        onKeyDown={(e) => {
+                          if (e.key === 'Enter' || e.key === ' ') {
+                            e.stopPropagation();
+                            window.dispatchEvent(new CustomEvent('open-thematic-topic', { detail: topic.topic_id }));
+                          }
+                        }}
+                        className="text-[10px] font-bold bg-emerald-50 dark:bg-emerald-950/50 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 text-emerald-700 dark:text-emerald-300 px-2 py-0.5 rounded border border-emerald-200 dark:border-emerald-800 inline-flex items-center gap-1 cursor-pointer"
+                        title="বিষয়ভিত্তিক কুরআন (৫০৮)-এ সব আয়াত দেখুন"
+                      >
+                        <span>কুরআনে {topic.global_ayah_count} আয়াত</span>
+                        <ExternalLink className="w-2.5 h-2.5" />
                       </span>
                     )}
                     <span className={`text-lg transition-transform ${isExpanded ? 'rotate-180' : ''}`}>

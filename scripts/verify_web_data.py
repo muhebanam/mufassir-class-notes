@@ -485,6 +485,24 @@ def verify():
     if topics_missing > 0:
         raise AssertionError(f"Topics missing from global index: {topics_missing}")
 
+    # Verify 508 topics enrichment & 6,236 Bengali translations
+    missing_topic_meta = [
+        tid for tid, tinfo in topics_index.items()
+        if not tinfo.get("topic_arabic") or not tinfo.get("topic_text") or not tinfo.get("category_id")
+    ]
+    print(f"  • Enriched topics (Arabic+Bengali+Category): {len(topics_index) - len(missing_topic_meta)}/{len(topics_index)}")
+    if missing_topic_meta:
+        raise AssertionError(f"Topics missing Arabic/Bengali metadata: {missing_topic_meta[:10]}")
+
+    bn_all_path = DATA_DIR / "quran_bn_6236.json"
+    if not bn_all_path.exists():
+        raise AssertionError("Missing web/public/data/quran_bn_6236.json")
+    bn_all_data = json.loads(bn_all_path.read_text(encoding="utf-8"))
+    bn_trans = bn_all_data.get("translations", {})
+    print(f"  • Quran-wide Bengali translations: {len(bn_trans)}/6236")
+    if len(bn_trans) != 6236:
+        raise AssertionError(f"Expected 6236 Bengali translations, got {len(bn_trans)}")
+
     print("✓ Bahouth enrichment verification passed.")
 
     print("\n" + "=" * 70)

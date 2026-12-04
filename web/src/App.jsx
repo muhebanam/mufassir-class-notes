@@ -16,6 +16,7 @@ import AuthorModal from './components/AuthorModal';
 import { dataUrl } from './utils/dataUrl';
 import SurahSidebar from './components/SurahSidebar';
 import TopicExplorerModal from './components/TopicExplorerModal';
+import ThematicQuranView from './components/ThematicQuranView';
 
 export default function App() {
   // Global Data
@@ -32,8 +33,9 @@ export default function App() {
   const [rukuData, setRukuData] = useState(null);
   const [loading, setLoading] = useState(true);
 
-  // Views & Modes: 'dashboard' or 'study'
-  const [activeView, setActiveView] = useState('study'); 
+  // Views & Modes: 'dashboard', 'study', or 'topics'
+  const [activeView, setActiveView] = useState('study');
+  const [selectedTopicId, setSelectedTopicId] = useState(null);
   // 3 Distinct Academic Modes: 'mushaf', 'ayah', 'thematic'
   const [studyMode, setStudyMode] = useState('ayah'); 
   const [initialThematicTab, setInitialThematicTab] = useState(() => {
@@ -337,6 +339,35 @@ export default function App() {
     setStudyMode('ayah');
   };
 
+  const handleNavigateToAyah = async (sId, aId) => {
+    try {
+      const res = await fetch(dataUrl(`${sId}/meta.json`));
+      if (res.ok) {
+        const meta = await res.json();
+        const match = meta?.rukus?.find((r) => aId >= r.ayah_start && aId <= r.ayah_end);
+        const rId = match ? match.ruku_id : 1;
+        handleJumpFromNote(sId, rId, aId);
+        return;
+      }
+    } catch {
+      // fallback
+    }
+    handleJumpFromNote(sId, 1, aId);
+  };
+
+  useEffect(() => {
+    const onOpenTopic = (e) => {
+      const tid = Number(e?.detail);
+      if (!isNaN(tid)) {
+        setSelectedTopicId(tid);
+        setActiveView('topics');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    };
+    window.addEventListener('open-thematic-topic', onOpenTopic);
+    return () => window.removeEventListener('open-thematic-topic', onOpenTopic);
+  }, []);
+
   // Keyboard Navigation: Ctrl+K, Left/Right Arrows, Escape
   useEffect(() => {
     const handleKeyDown = (e) => {
@@ -372,7 +403,11 @@ export default function App() {
         onSelectRuku={handleSelectRuku}
         onOpenSidebar={() => setIsSidebarOpen(true)}
         onOpenSearch={() => setIsSearchOpen(true)}
-        onOpenTopics={() => setIsTopicsOpen(true)}
+        onOpenTopics={() => {
+          setSelectedTopicId(null);
+          setActiveView('topics');
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }}
         onOpenSettings={() => setIsSettingsOpen(true)}
         onOpenNotes={() => setIsNotesOpen(true)}
         onOpenAuthor={() => setIsAuthorOpen(true)}
@@ -428,7 +463,13 @@ export default function App() {
 
       {/* Main Content Area: Strict 3-Tier Isolation */}
       <main className="flex-1">
-        {activeView === 'dashboard' ? (
+        {activeView === 'topics' ? (
+          <ThematicQuranView
+            initialTopicId={selectedTopicId}
+            onBack={() => setActiveView('study')}
+            onNavigateToAyah={handleNavigateToAyah}
+          />
+        ) : activeView === 'dashboard' ? (
           <SurahDashboard
             surahs={surahs}
             siteMeta={siteMeta}
