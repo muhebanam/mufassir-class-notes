@@ -106,6 +106,10 @@ def build_topics_store():
     if bn_path.exists():
         surah_meta = json.loads(bn_path.read_text(encoding="utf-8")).get("surahs", {})
 
+    essays_dir = REF_DIR / "topic_essays"
+    essays_dir.mkdir(parents=True, exist_ok=True)
+    (essays_dir / "raw_outputs").mkdir(parents=True, exist_ok=True)
+
     topics_dir = OUT_DIR / "topics"
     topics_dir.mkdir(parents=True, exist_ok=True)
 
@@ -170,6 +174,11 @@ def build_topics_store():
         scored.sort(key=lambda x: (-x[0], x[1]))
         related_topics = [o for _, o in scored[:4]]
 
+        essay_file = essays_dir / f"t{tid}.md"
+        essay_bn = essay_file.read_text(encoding="utf-8").strip() if essay_file.exists() else ""
+        has_essay = bool(essay_bn)
+        essay_words = len(essay_bn.split()) if essay_bn else 0
+
         topic_file = topics_dir / f"t{tid}.json"
         topic_obj = {
             "schema_version": "2",
@@ -179,6 +188,9 @@ def build_topics_store():
             "category_id": cat_id,
             "category_bn": cat_bn,
             "summary_bn": summary_bn,
+            "has_essay": has_essay,
+            "essay_words": essay_words,
+            "essay_bn": essay_bn,
             "count": len(verses),
             "makki_count": makki_count,
             "madani_count": madani_count,
@@ -205,6 +217,8 @@ def build_topics_store():
             "category_id": cat_id,
             "category_bn": cat_bn,
             "summary_bn": summary_bn,
+            "has_essay": has_essay,
+            "essay_words": essay_words,
             "makki_count": makki_count,
             "madani_count": madani_count,
             "surahs": [int(k) for k in surah_counts.keys()],

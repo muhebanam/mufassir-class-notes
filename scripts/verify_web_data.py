@@ -504,6 +504,34 @@ def verify():
     if len(bn_trans) != 6236:
         raise AssertionError(f"Expected 6236 Bengali translations, got {len(bn_trans)}")
 
+    # Essay integrity: has_essay == True topics must have intact essay_bn ≥ 1,500 words
+    essay_topics = [tid for tid, tinfo in topics_index.items() if tinfo.get("has_essay")]
+    essay_checked = 0
+    essay_errors = []
+    for tid in essay_topics:
+        topic_file = topics_dir / f"t{tid}.json"
+        if not topic_file.exists():
+            essay_errors.append((tid, "t{tid}.json ফাইল নেই"))
+            continue
+        try:
+            tdata = json.loads(topic_file.read_text(encoding="utf-8"))
+        except Exception as e:
+            essay_errors.append((tid, f"t{tid}.json পড়া যায়নি: {e}"))
+            continue
+        essay_bn = tdata.get("essay_bn", "")
+        if not essay_bn or not essay_bn.strip():
+            essay_errors.append((tid, "essay_bn খালি"))
+            continue
+        essay_words = len([w for w in essay_bn.split() if w.strip()])
+        if essay_words < 1500:
+            essay_errors.append((tid, f"essay_bn শব্দসংখ্যা {essay_words} < ১,৫০০"))
+        essay_checked += 1
+    print(f"  • প্রবন্ধ-সম্পন্ন বিষয় যাচাই: {essay_checked}/{len(essay_topics)} (essay_bn অক্ষুণ্ণ ও ≥ ১,৫০০ শব্দ)")
+    if essay_errors:
+        for tid, msg in essay_errors[:10]:
+            print(f"    ✗ বিষয় {tid}: {msg}")
+        raise AssertionError(f"Essay integrity failed: {len(essay_errors)} error(s)")
+
     print("✓ Bahouth enrichment verification passed.")
 
     # ========== Phase 2: Fazilat Field Verification (§৫.২ → ayahs[].fazilat) ==========

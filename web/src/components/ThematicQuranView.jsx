@@ -1,8 +1,9 @@
 import React, { useState, useEffect, useMemo } from 'react';
 import {
   ArrowLeft, Search, Tag, BookOpen, Layers, Sparkles,
-  ExternalLink, Loader2, X, ChevronLeft, ChevronRight, Compass
+  ExternalLink, Loader2, X, ChevronLeft, ChevronRight, Compass, FileText, Copy, Check
 } from 'lucide-react';
+import MarkdownContent from './MarkdownContent';
 import { toBn } from '../utils/helpers';
 import { dataUrl } from '../utils/dataUrl';
 
@@ -20,10 +21,13 @@ export default function ThematicQuranView({
   const [indexError, setIndexError] = useState(null);
 
   const [selectedCategory, setSelectedCategory] = useState('all');
+  const [onlyWithEssay, setOnlyWithEssay] = useState(false);
   const [query, setQuery] = useState('');
   const [sortBy, setSortBy] = useState('count'); // 'count' | 'id'
 
   const [selectedTopic, setSelectedTopic] = useState(null);
+  const [detailTab, setDetailTab] = useState('essay'); // 'essay' | 'verses'
+  const [copiedEssay, setCopiedEssay] = useState(false);
   const [topicDetail, setTopicDetail] = useState(null);
   const [loadingDetail, setLoadingDetail] = useState(false);
   const [detailError, setDetailError] = useState(null);
@@ -72,6 +76,8 @@ export default function ThematicQuranView({
           summary_bn: info.summary_bn || '',
           makki_count: info.makki_count || 0,
           madani_count: info.madani_count || 0,
+          has_essay: Boolean(info.has_essay),
+          essay_words: info.essay_words || 0,
           surahs: info.surahs || [],
         }));
         setTopicsList(arr);
@@ -98,7 +104,9 @@ export default function ThematicQuranView({
 
     const cacheKey = topic.file_id || `t${topic.topic_id}`;
     if (topicDetailCache[cacheKey]) {
-      setTopicDetail(topicDetailCache[cacheKey]);
+      const cached = topicDetailCache[cacheKey];
+      setTopicDetail(cached);
+      setDetailTab(cached?.essay_bn ? 'essay' : 'verses');
       return;
     }
 
@@ -110,6 +118,7 @@ export default function ThematicQuranView({
       const data = await res.json();
       topicDetailCache[cacheKey] = data;
       setTopicDetail(data);
+      setDetailTab(data?.essay_bn ? 'essay' : 'verses');
     } catch (err) {
       setDetailError(err.message);
     } finally {
@@ -141,6 +150,9 @@ export default function ThematicQuranView({
     if (selectedCategory !== 'all') {
       list = list.filter((t) => t.category_id === selectedCategory);
     }
+    if (onlyWithEssay) {
+      list = list.filter((t) => t.has_essay);
+    }
     if (q) {
       list = list.filter(
         (t) =>
@@ -153,7 +165,7 @@ export default function ThematicQuranView({
     return [...list].sort((a, b) =>
       sortBy === 'count' ? b.count - a.count : a.topic_id - b.topic_id
     );
-  }, [topicsList, selectedCategory, query, sortBy]);
+  }, [topicsList, selectedCategory, onlyWithEssay, query, sortBy]);
 
   // Surah distribution inside selected topic
   const topicSurahGroups = useMemo(() => {
@@ -299,6 +311,16 @@ export default function ThematicQuranView({
             {/* 12 Category Filter Pills */}
             <div className="flex flex-wrap gap-1.5 pt-1">
               <button
+                onClick={() => setOnlyWithEssay((v) => !v)}
+                className={`px-2.5 py-1 rounded-full text-xs font-semibold transition ${
+                  onlyWithEssay
+                    ? 'bg-amber-600 text-white shadow-xs'
+                    : 'bg-amber-50 dark:bg-amber-950/40 text-amber-800 dark:text-amber-300 border border-amber-200 dark:border-amber-800'
+                }`}
+              >
+                📝 প্রবন্ধ প্রস্তুত ({toBn(topicsList.filter((t) => t.has_essay).length)})
+              </button>
+              <button
                 onClick={() => setSelectedCategory('all')}
                 className={`px-2.5 py-1 rounded-full text-xs font-semibold transition ${
                   selectedCategory === 'all'
@@ -342,9 +364,16 @@ export default function ThematicQuranView({
                     <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 border border-emerald-200/70 dark:border-emerald-800/60">
                       {t.category_bn || 'কুরআনিক বিষয়'}
                     </span>
-                    <span className="text-[11px] font-mono text-gray-400">
-                      #{toBn(t.topic_id)}
-                    </span>
+                    <div className="flex items-center gap-1.5">
+                      {t.has_essay && (
+                        <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-amber-100 dark:bg-amber-900/40 text-amber-800 dark:text-amber-300">
+                          প্রবন্ধ প্রস্তুত
+                        </span>
+                      )}
+                      <span className="text-[11px] font-mono text-gray-400">
+                        #{toBn(t.topic_id)}
+                      </span>
+                    </div>
                   </div>
 
                   <h3 className="font-bold text-sm sm:text-base text-gray-900 dark:text-gray-100 group-hover:text-emerald-700 dark:group-hover:text-emerald-400 leading-snug">
@@ -479,7 +508,80 @@ export default function ThematicQuranView({
                 )}
               </div>
 
-              {/* Surah Filter & Search inside Topic */}
+              {/* Dual-Tab Switcher: Essay (Monograph) vs Quran-wide Verses */}
+              <div className="flex flex-wrap items-center gap-2 bg-white dark:bg-gray-800 rounded-2xl border border-gray-200 dark:border-gray-700 p-2">
+                <button
+                  onClick={() => setDetailTab('essay')}
+                  className={`flex-1 min-w-[180px] inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition ${
+                    detailTab === 'essay'
+                      ? 'bg-emerald-600 text-white shadow-xs'
+                      : 'bg-gray-50 dark:bg-gray-900/60 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700'
+                  }`}
+                >
+                  <FileText className="w-4 h-4" />
+                  <span>📝 পূর্ণাঙ্গ প্রবন্ধ (মনোগ্রাফ)</span>
+                  {topicDetail?.essay_words > 0 && (
+                    <span className="text-[11px] opacity-85">
+                      ({toBn(topicDetail.essay_words)} শব্দ)
+                    </span>
+                  )}
+                </button>
+                <button
+                  onClick={() => setDetailTab('verses')}
+                  className={`flex-1 min-w-[180px] inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition ${
+                    detailTab === 'verses'
+                      ? 'bg-emerald-600 text-white shadow-xs'
+                      : 'bg-gray-50 dark:bg-gray-900/60 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700'
+                  }`}
+                >
+                  <BookOpen className="w-4 h-4" />
+                  <span>📖 কুরআনব্যাপী আয়াতসমূহ ({toBn(topicDetail?.count || 0)}টি)</span>
+                </button>
+              </div>
+
+              {detailTab === 'essay' ? (
+                <div className="bg-white dark:bg-gray-800 rounded-2xl border border-gray-200 dark:border-gray-700 p-5 sm:p-7 space-y-4">
+                  {topicDetail?.essay_bn ? (
+                    <>
+                      <div className="flex items-center justify-between pb-3 border-b border-gray-100 dark:border-gray-700/60">
+                        <span className="text-xs text-gray-500 dark:text-gray-400">
+                          আনুমানিক পাঠ সময়: ~{toBn(Math.max(1, Math.round((topicDetail.essay_words || 1500) / 180)))} মিনিট
+                        </span>
+                        <button
+                          onClick={() => {
+                            navigator.clipboard?.writeText(topicDetail.essay_bn);
+                            setCopiedEssay(true);
+                            setTimeout(() => setCopiedEssay(false), 2000);
+                          }}
+                          className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-semibold bg-gray-100 dark:bg-gray-700 hover:bg-emerald-50 dark:hover:bg-emerald-900/30 text-gray-700 dark:text-gray-200"
+                        >
+                          {copiedEssay ? <Check className="w-3.5 h-3.5 text-emerald-600" /> : <Copy className="w-3.5 h-3.5" />}
+                          <span>{copiedEssay ? 'কপি হয়েছে' : 'প্রবন্ধ কপি করুন'}</span>
+                        </button>
+                      </div>
+                      <div className="prose dark:prose-invert max-w-none font-bengali leading-relaxed text-gray-800 dark:text-gray-200">
+                        <MarkdownContent content={topicDetail.essay_bn} />
+                      </div>
+                    </>
+                  ) : (
+                    <div className="py-12 text-center space-y-3">
+                      <FileText className="w-10 h-10 text-gray-300 dark:text-gray-600 mx-auto" />
+                      <p className="text-sm font-semibold text-gray-600 dark:text-gray-300">
+                        এই বিষয়ের পূর্ণাঙ্গ মনোগ্রাফ প্রবন্ধটি এখনো সংযোজিত হয়নি।
+                      </p>
+                      <button
+                        onClick={() => setDetailTab('verses')}
+                        className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-600 text-white text-xs font-bold hover:bg-emerald-700"
+                      >
+                        <BookOpen className="w-3.5 h-3.5" />
+                        <span>কুরআনব্যাপী {toBn(topicDetail?.count || 0)}টি আয়াত দেখুন</span>
+                      </button>
+                    </div>
+                  )}
+                </div>
+              ) : (
+                <>
+                  {/* Surah Filter & Search inside Topic */}
               <div className="bg-white dark:bg-gray-800 rounded-2xl border border-gray-200 dark:border-gray-700 p-4 space-y-3">
                 <div className="flex flex-col sm:flex-row gap-2.5">
                   <div className="relative flex-1">
@@ -593,6 +695,8 @@ export default function ThematicQuranView({
                     পরবর্তী <ChevronRight className="w-4 h-4" />
                   </button>
                 </div>
+              )}
+                </>
               )}
             </>
           )}

@@ -58,7 +58,7 @@ _RAW_HINTS = [
     (r"বুখারী|বুখারি", ["صحيح البخاري"]),
     (r"মুসলিম", ["صحيح مسلم"]),
     (r"তিরমিযী|তিরমিজী|তিরমিযি|তিরমিজি", ["سنن الترمذي", "جامع الترمذي"]),
-    (r"আবূ দাঊদ|আবু দাউদ|আবূ দাউদ|আবু দাঊদ", ["سنن ابي داود", "سنن أبي داود"]),
+    (r"আবূ দাঊদ|আবু দাউদ|আবূ দাউদ|আবু দাঊদ|আবী দাঊদ|আবি দাউদ|আবী দাউদ|আবি দাঊদ", ["سنن ابي داود", "سنن أبي داود"]),
     (r"নাসাঈ|নাসায়ী|নাসাঈ", ["سنن النسائي", "المجتبى"]),
     (r"ইবনু মাজাহ|ইবনে মাজাহ|ইবন মাজাহ", ["سنن ابن ماجه"]),
     (r"আহমাদ|আহমদ", ["مسند احمد", "مسند الامام احمد"]),
@@ -68,6 +68,12 @@ _RAW_HINTS = [
     (r"বাইহাকী|বায়হাকী|বাইহাক্বী", ["السنن الكبرى", "شعب الايمان", "السنن الصغرى"]),
     (r"তাবারানী|ত্বাবারানী|তাবারানি", ["المعجم"]),
     (r"মুওয়াত্তা|মুয়াত্তা", ["الموطا", "الموطأ"]),
+    (r"আবী ইয়া.?লা|আবু ইয়া.?লা", ["مسند ابي يعلى", "مسند أبي يعلى"]),
+    (r"ইবনু কাসীর|ইবনে কাসীর", ["تفسير ابن كثير", "تفسير القران العظيم"]),
+    (r"খাল্লাল|আল-খাল্লাল", ["فضائل سورة الاخلاص", "الموسوعة الحديثية"]),
+    (r"মাওসূআতুল হাদীসিয়্যাহ", ["الموسوعة الحديثية"]),
+    (r"আলবানী|সিলসিলা|সহীহুল জামে|যঈফুল জামে", ["سلسلة الاحاديث", "صحيح الجامع", "ضعيف الجامع"]),
+    (r"যঈফুত তারগীব|সহীহুত তারগীব", ["ضعيف الترغيب", "صحيح الترغيب"]),
 ]
 BOOK_HINTS = [(re.compile(p), [ar_norm(x) for x in names]) for p, names in _RAW_HINTS]
 SAHIHAYN = {"صحيح البخاري", "صحيح مسلم"}
@@ -89,12 +95,12 @@ def windows(arabic: str, size: int = 5, cap: int = 4) -> list:
         w = ar_norm(seg).split()
         if len(w) < 4:
             continue
-        cand.append(w[:size])
         if len(w) > size * 2:
             mid = len(w) // 2 - size // 2
             cand.append(w[mid:mid + size])
         if len(w) > size:
             cand.append(w[-size:])
+        cand.append(w[:size])
     seen, out = set(), []
     for w in cand:
         k = " ".join(w)
@@ -188,11 +194,39 @@ async def verify_claim(session, c, args) -> dict:
         scope["category_ids"] = args.category_ids
 
     other, matched, used = [], None, None
+    delay = getattr(args, "delay", 0.0)
+
+    async def call_with_retry(tool_name, payload):
+        for attempt in range(3):
+            if delay > 0:
+                await asyncio.sleep(delay)
+            try:
+                res = await session.call_tool(tool_name, payload)
+                txt = str(res)
+                if "Keyless limit" in txt or "429" in txt:
+                    if attempt < 2:
+                        print("  [rate-limit] waiting 62s...", flush=True)
+                        await asyncio.sleep(62)
+                        continue
+                return res
+            except Exception as ex:
+                if ("Keyless limit" in str(ex) or "429" in str(ex)) and attempt < 2:
+                    print("  [rate-limit] waiting 62s...", flush=True)
+                    await asyncio.sleep(62)
+                    continue
+                raise
+
     for w in wins:
-        res = await session.call_tool("shamela_search_phrase", {
-            "query": w, "mode": "phrase", "limit": 20,
-            "response_format": "json", "scope": scope,
-        })
+        if getattr(args, "_use_v2_tools", False):
+            res = await call_with_retry("shamela_search", {
+                "match": "phrase", "query": w, "limit": 50,
+                "response_format": "json", "scope": scope,
+            })
+        else:
+            res = await call_with_retry("shamela_search_phrase", {
+                "query": w, "mode": "phrase", "limit": 20,
+                "response_format": "json", "scope": scope,
+            })
         hits = find_hits(tool_json(res))
         for h in hits:
             bn = ar_norm(str(h.get("book_name", "")))
@@ -204,6 +238,34 @@ async def verify_claim(session, c, args) -> dict:
         other += hits
         if hits and not used:
             used = w
+
+    if not matched and hints and getattr(args, "_use_v2_tools", False):
+        hint_books = []
+        if any("البخاري" in h for h in hints):
+            hint_books.append(1681)
+        if any("مسلم" in h for h in hints):
+            hint_books.append(711)
+        if any("داود" in h for h in hints):
+            hint_books.append(654)
+        if any("الترمذي" in h for h in hints):
+            hint_books.append(7895)
+        if any("ضعيف الترغيب" in h for h in hints):
+            hint_books.append(179)
+        if hint_books:
+            hb_scope = {"downloaded_only": True, "book_ids": hint_books}
+            for w in wins[:2]:
+                res = await call_with_retry("shamela_search", {
+                    "match": "phrase", "query": w, "limit": 10,
+                    "response_format": "json", "scope": hb_scope,
+                })
+                hits = find_hits(tool_json(res))
+                for h in hits:
+                    bn = ar_norm(str(h.get("book_name", "")))
+                    if any(x in bn for x in hints):
+                        matched, used = h, w
+                        break
+                if matched:
+                    break
 
     out = {"query": used, "hints": hints}
     if matched:
@@ -222,8 +284,12 @@ async def verify_claim(session, c, args) -> dict:
 
     # পৃষ্ঠা পড়ে সামঞ্জস্য-সূচক (তথ্যমূলক)
     try:
-        pg = await session.call_tool("shamela_get_page", {
-            "book_id": best["book_id"], "page_id": best["page_id"], "response_format": "json"})
+        if getattr(args, "_use_v2_tools", False):
+            pg = await call_with_retry("shamela_read", {
+                "unit": "page", "book_id": best["book_id"], "page_id": best["page_id"], "response_format": "json"})
+        else:
+            pg = await call_with_retry("shamela_get_page", {
+                "book_id": best["book_id"], "page_id": best["page_id"], "response_format": "json"})
         body = find_key(tool_json(pg), "body") or ""
         page_words = set(ar_norm(body).split())
         claim_words = set(ar_norm(c["arabic"]).split())
@@ -258,9 +324,12 @@ async def verify_all(claims, args):
         async with ClientSession(rd, wr) as s:
             await s.initialize()
             tools = {t.name for t in (await s.list_tools()).tools}
-            need = {"shamela_search_phrase", "shamela_get_page"}
-            if not need <= tools:
-                raise SystemExit(f"সার্ভারে টুল নেই: {sorted(need - tools)}; আছে: {sorted(tools)[:10]}…")
+            if {"shamela_search", "shamela_read"} <= tools:
+                args._use_v2_tools = True
+            elif {"shamela_search_phrase", "shamela_get_page"} <= tools:
+                args._use_v2_tools = False
+            else:
+                raise SystemExit(f"সার্ভারে টুল নেই: {sorted({'shamela_search', 'shamela_read'} - tools)}; আছে: {sorted(tools)[:10]}…")
             for i, c in enumerate(claims, 1):
                 old = cache.get(c["id"])
                 if old and not args.refresh and old.get("status") != "ERROR":
@@ -323,6 +392,7 @@ def main():
     pv.add_argument("--category-ids", type=int, nargs="*", default=None, help="হাদীস-ক্যাটাগরি ID (ঐচ্ছিক)")
     pv.add_argument("--refresh", action="store_true", help="ক্যাশ উপেক্ষা")
     pv.add_argument("--strict", action="store_true", help="FOUND_OTHER_BOOK/NO_HINT-ও ব্যর্থ গণ্য")
+    pv.add_argument("--delay", type=float, default=6.2, help="প্রতি কল-এর মাঝে বিরতি (সেকেন্ড)")
     pv.set_defaults(fn=cmd_verify)
 
     args = ap.parse_args()
