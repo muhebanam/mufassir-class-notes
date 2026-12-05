@@ -543,23 +543,29 @@ export default function ThematicQuranView({
                 <div className="bg-white dark:bg-gray-800 rounded-2xl border border-gray-200 dark:border-gray-700 p-5 sm:p-7 space-y-4">
                   {topicDetail?.essay_bn ? (
                     <>
-                      <div className="flex items-center justify-between pb-3 border-b border-gray-100 dark:border-gray-700/60">
-                        <span className="text-xs text-gray-500 dark:text-gray-400">
-                          আনুমানিক পাঠ সময়: ~{toBn(Math.max(1, Math.round((topicDetail.essay_words || 1500) / 180)))} মিনিট
-                        </span>
+                      <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-gray-100 dark:border-gray-700/60">
+                        <div className="flex flex-wrap items-center gap-2 text-xs text-gray-500 dark:text-gray-400">
+                          <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 font-semibold">
+                            শব্দসংখ্যা: {toBn((topicDetail.essay_words || 1500).toLocaleString('en-US'))}টি
+                          </span>
+                          <span>•</span>
+                          <span>
+                            আনুমানিক পাঠ সময়: ~{toBn(Math.max(1, Math.round((topicDetail.essay_words || 1500) / 180)))} মিনিট
+                          </span>
+                        </div>
                         <button
                           onClick={() => {
                             navigator.clipboard?.writeText(topicDetail.essay_bn);
                             setCopiedEssay(true);
                             setTimeout(() => setCopiedEssay(false), 2000);
                           }}
-                          className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-semibold bg-gray-100 dark:bg-gray-700 hover:bg-emerald-50 dark:hover:bg-emerald-900/30 text-gray-700 dark:text-gray-200"
+                          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-gray-100 dark:bg-gray-700 hover:bg-emerald-50 dark:hover:bg-emerald-900/30 text-gray-700 dark:text-gray-200 transition-colors"
                         >
                           {copiedEssay ? <Check className="w-3.5 h-3.5 text-emerald-600" /> : <Copy className="w-3.5 h-3.5" />}
                           <span>{copiedEssay ? 'কপি হয়েছে' : 'প্রবন্ধ কপি করুন'}</span>
                         </button>
                       </div>
-                      <div className="prose dark:prose-invert max-w-none font-bengali leading-relaxed text-gray-800 dark:text-gray-200">
+                      <div className="prose dark:prose-invert max-w-none font-bengali leading-relaxed text-gray-800 dark:text-gray-200 prose-headings:text-emerald-900 dark:prose-headings:text-emerald-300 prose-blockquote:border-emerald-500 prose-blockquote:bg-emerald-50/40 dark:prose-blockquote:bg-emerald-950/20 prose-blockquote:rounded-r-xl prose-blockquote:py-1 prose-blockquote:px-4">
                         <MarkdownContent content={topicDetail.essay_bn} />
                       </div>
                     </>
