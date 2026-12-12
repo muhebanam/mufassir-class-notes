@@ -832,38 +832,16 @@ def parse_ruku_markdown(md_text, surah_id, ruku_idx, ayah_start, ayah_end, tanzi
                 comparative_covers_map[n] = [s_min, s_max]
 
     missing_comp = [a for a in range(ayah_start, ayah_end + 1) if a not in comparative_map or not comparative_map[a].strip()]
+    # P0-dedup: রুকু-স্তরের টেক্সট প্রতি আয়াতে কপি করা নিষিদ্ধ (GEMINI.md §৪.২)।
+    # fallback_to_whole বন্ধ — আয়াত-কাটা না পেলে ফিল্ড খালি থাকবে; পূর্ণ আলোচনা
+    # রুকু-ট্যাবের thematic_topics.tafsir_comparative থেকেই দেখাবে।
+    # যৌথ-আয়াত রেঞ্জ-ম্যাপিং (আয়াত ১–৫) ইচ্ছাকৃত — সেটা অক্ষুণ্ণ।
     if missing_comp:
-        c_subs, c_covs = parse_section_ayah_subsections(comp_part, ruku_ayah_texts, ayah_start=ayah_start, ayah_end=ayah_end, fallback_to_whole=True, return_covers=True, source_map=source_map)
+        c_subs, c_covs = parse_section_ayah_subsections(comp_part, ruku_ayah_texts, ayah_start=ayah_start, ayah_end=ayah_end, fallback_to_whole=False, return_covers=True, source_map=source_map)
         for ma in missing_comp:
             if ma in c_subs and c_subs[ma].strip():
                 comparative_map[ma] = c_subs[ma]
                 comparative_covers_map[ma] = c_covs.get(ma)
-
-    # Fallback to ruku-level comparative tafsir if still missing
-    still_missing_comp = [a for a in range(ayah_start, ayah_end + 1) if a not in comparative_map or not comparative_map[a].strip()]
-    if still_missing_comp and comp_part.strip():
-        comp_clean = clean_pipeline_artifacts(comp_part.strip(), source_map=source_map)
-        whole_prefix = f"*[উৎস: আয়াত {to_bn(ayah_start)}–{to_bn(ayah_end)}-এর রুকুভিত্তিক সামগ্রিক তুলনামূলক তাফসীর]*\n\n"
-        for ma in still_missing_comp:
-            comparative_map[ma] = whole_prefix + comp_clean
-            comparative_covers_map[ma] = [ayah_start, ayah_end]
-
-    # Fallbacks for missing jalalayn
-    missing_ayahs = [a for a in range(ayah_start, ayah_end + 1) if a not in jalalayn_map or not jalalayn_map[a].strip()]
-    if missing_ayahs and sec5_text:
-        m_jalal = re.search(r"(?m)^###\s+[ক\w\.\s]*জালালাইন[^\n]*\n([\s\S]*?)(?=^###\s+|\Z)", sec5_text)
-        if m_jalal:
-            jalal_text = clean_pipeline_artifacts(m_jalal.group(1).strip(), source_map=source_map)
-            if jalal_text:
-                for ma in missing_ayahs:
-                    jalalayn_map[ma] = f"*[উৎস: রুকুর জালালাইন সারসংক্ষেপ]*\n\n" + jalal_text
-                    jalalayn_covers_map[ma] = [ayah_start, ayah_end]
-        else:
-            sec5_clean = clean_pipeline_artifacts(sec5_text, source_map=source_map)
-            if sec5_clean:
-                for ma in missing_ayahs:
-                    jalalayn_map[ma] = f"*[উৎস: রুকুর তুলনামূলক তাফসীর ও সারসংক্ষেপ]*\n\n" + sec5_clean
-                    jalalayn_covers_map[ma] = [ayah_start, ayah_end]
 
     # 6. Extract Section 3 (Irab) & Section 6 (Shaan-e-Nuzul) via Ayah mapper
     sec3_text = sections.get(3, {}).get("body", "")
@@ -1397,22 +1375,9 @@ def build_all_web_data(limit_surahs=None):
                     a["munasabat"] = old_a["munasabat"]
                 if not a.get("translation") and old_a.get("translation"):
                     a["translation"] = old_a["translation"]
-                if not a.get("shane_nuzul") and old_a.get("shane_nuzul"):
-                    a["shane_nuzul"] = old_a["shane_nuzul"]
-                if not a.get("jalalayn") and old_a.get("jalalayn"):
-                    a["jalalayn"] = old_a["jalalayn"]
-                if not a.get("comparative_tafsir") and old_a.get("comparative_tafsir"):
-                    a["comparative_tafsir"] = old_a["comparative_tafsir"]
-                if not a.get("irab") and old_a.get("irab"):
-                    a["irab"] = old_a["irab"]
-                if a.get("comparative_tafsir_covers") is None and old_a.get("comparative_tafsir_covers"):
-                    a["comparative_tafsir_covers"] = old_a["comparative_tafsir_covers"]
-                if a.get("shane_nuzul_covers") is None and old_a.get("shane_nuzul_covers"):
-                    a["shane_nuzul_covers"] = old_a["shane_nuzul_covers"]
-                if a.get("jalalayn_covers") is None and old_a.get("jalalayn_covers"):
-                    a["jalalayn_covers"] = old_a["jalalayn_covers"]
-                if a.get("irab_covers") is None and old_a.get("irab_covers"):
-                    a["irab_covers"] = old_a["irab_covers"]
+                # P0-dedup: jalalayn/comparative_tafsir/shane_nuzul ও তাদের _covers
+                # পুরনো JSON থেকে বয়ে আনা বন্ধ — পুরনো ডেটা ফলব্যাক-কপিতে দূষিত ছিল;
+                # প্রতি বিল্ডে সূত্র .md থেকেই recompute হবে (irab/translation মডেলের মতোই নয়)।
 
                 # T2.2: Build-time word mapping (site word_translation <-> bahouth_words)
                 b_words = a.get("bahouth_words")

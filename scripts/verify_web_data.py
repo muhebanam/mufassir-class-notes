@@ -155,6 +155,8 @@ def verify():
 
     duplicate_nuzul = []
     duplicate_irab = []
+    duplicate_jalalayn = []   # P0-dedup: রুকু-স্তরের টেক্সট প্রতি আয়াতে কপি হওয়া নিষিদ্ধ
+    duplicate_comparative = []
 
     # True 3-layer depth tracking
     generic_sn_count = 0
@@ -223,6 +225,8 @@ def verify():
 
             nuzul_seen = {}
             irab_seen = {}
+            jl_seen = {}    # P0-dedup
+            comp_seen = {}  # P0-dedup
 
             for a in r_data["ayahs"]:
                 total_ayahs_checked += 1
@@ -271,6 +275,19 @@ def verify():
                         duplicate_irab.append((sid, rid, a_num, irab_seen[ir]))
                     else:
                         irab_seen[ir] = a_num
+
+                # 5b. P0-dedup: illegal identical Jalalayn / Comparative Tafsir across ayahs.
+                # ব্যতিক্রম: "*[উৎস: … যৌথ আলোচনা]*" প্রিফিক্স (আয়াত-রেঞ্জ ম্যাপিং ইচ্ছাকৃত)।
+                for _fname, _seen_map, _dup_list in (
+                    ("jalalayn", jl_seen, duplicate_jalalayn),
+                    ("comparative_tafsir", comp_seen, duplicate_comparative),
+                ):
+                    _t = (a.get(_fname) or "").strip()
+                    if _t and not a.get(f"{_fname}_covers") and not _t.startswith("*[উৎস:") and "যৌথ আলোচনা" not in _t[:120]:
+                        if _t in _seen_map:
+                            _dup_list.append((sid, rid, a_num, _seen_map[_t]))
+                        else:
+                            _seen_map[_t] = a_num
 
                 # 6. True 3-layer depth tracking metrics
                 if "এই রুকুর আয়াতসমূহ সংশ্লিষ্ট ঐতিহাসিক" in sn:
@@ -341,6 +358,20 @@ def verify():
         raise AssertionError("Irab duplication detected.")
     else:
         print("✓ Irab Mapping: Verified zero unmapped cross-ayah text collision.")
+
+    if duplicate_jalalayn:
+        print(f"⚠ WARNING: Found {len(duplicate_jalalayn)} source-level duplicate Jalalayn entries across ayahs (whole-ruku fallback is 0).")
+        for sid, rid, a1, a2 in duplicate_jalalayn[:5]:
+            print(f"   - Surah {sid} Ruku {rid}: Ayah {a1} and Ayah {a2} have identical Jalalayn")
+    else:
+        print("✓ Jalalayn Mapping: Verified zero unmapped cross-ayah text collision (except joint-range).")
+
+    if duplicate_comparative:
+        print(f"⚠ WARNING: Found {len(duplicate_comparative)} source-level duplicate Comparative Tafsir entries across ayahs.")
+        for sid, rid, a1, a2 in duplicate_comparative[:5]:
+            print(f"   - Surah {sid} Ruku {rid}: Ayah {a1} and Ayah {a2} have identical Comparative Tafsir")
+    else:
+        print("✓ Comparative Tafsir Mapping: Verified zero unmapped cross-ayah text collision (except joint-range).")
 
     # ========== T2.4: Bahouth Enrichment Verification ==========
     print("\n" + "=" * 70)
