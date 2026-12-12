@@ -531,6 +531,7 @@ export default function App() {
             arabicLineHeight={arabicLineHeight}
             splitView={splitView}
             onToggleSplitView={() => setSplitView(!splitView)}
+            onSwitchToRukuScope={() => setStudyMode('ruku')}
           />
         )}
       </main>

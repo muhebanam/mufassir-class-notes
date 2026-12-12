@@ -29,12 +29,12 @@ export default function AyahScopeView({
   bengaliFontSize = 16,
   arabicLineHeight = 2.2,
   splitView = true,
-  onToggleSplitView
+  onToggleSplitView,
+  onSwitchToRukuScope
 }) {
   const [copied, setCopied] = useState(false);
   const [activeSection, setActiveSection] = useState('sec-tahqeeq');
   const [viewMode, setViewMode] = useState('continuous'); // 'continuous' | 'single'
-  const [isRukuGroupOpen, setIsRukuGroupOpen] = useState(false);
 
   // Reset local state whenever ayah changes
   useEffect(() => {
@@ -433,46 +433,28 @@ export default function AyahScopeView({
             </div>
           )}
 
-          {/* Group 2 Ruku Sections when selected in single mode */}
+          {/* Group 2 Ruku Sections when selected in single mode -> Link Card */}
           {RUKU_CONTEXT_SECTIONS.some(s => s.id === activeSection) && (
-            <div className="bg-white dark:bg-gray-800 rounded-2xl border border-indigo-200 dark:border-indigo-800 p-4 sm:p-6 shadow-xs space-y-3 font-bengali">
-              {(() => {
-                const secDef = RUKU_CONTEXT_SECTIONS.find(s => s.id === activeSection);
-                const topic = thematic[secDef?.secKey] || {};
-                const Icon = secDef?.icon || BookOpen;
-                return (
-                  <>
-                    <div className="flex items-center justify-between pb-3 border-b border-indigo-100 dark:border-indigo-900">
-                      <div className="flex items-center gap-2">
-                        <Icon className="w-5 h-5 text-indigo-600 dark:text-indigo-400" />
-                        <div>
-                          <h4 className="font-bold text-sm sm:text-base text-gray-900 dark:text-gray-100">
-                            {secDef?.num}. {topic.title || secDef?.label}
-                          </h4>
-                          <span className="text-[11px] text-indigo-700 dark:text-indigo-400">
-                            রুকুর সামগ্রিক প্রেক্ষাপট (আয়াত {toBn(rukuInfo.ayah_start)}–{toBn(rukuInfo.ayah_end)})
-                          </span>
-                        </div>
-                      </div>
-                    </div>
-                    {topic.cards && Array.isArray(topic.cards) && topic.cards.length > 0 ? (
-                      <div className="space-y-4 pt-2">
-                        {topic.cards.map((card, idx) => (
-                          <MasalaCard key={idx} card={card} index={idx} />
-                        ))}
-                      </div>
-                    ) : topic.content ? (
-                      <div className="prose dark:prose-invert text-xs sm:text-sm text-gray-800 dark:text-gray-200 leading-relaxed pt-2">
-                        <MarkdownContent content={topic.content} />
-                      </div>
-                    ) : (
-                      <p className="text-gray-500 text-sm italic text-center py-4">
-                        এই অধ্যায়ের তথ্য এখনো প্রস্তুত করা হচ্ছে।
-                      </p>
-                    )}
-                  </>
-                );
-              })()}
+            <div className="bg-white dark:bg-gray-800 rounded-2xl border border-indigo-200 dark:border-indigo-800 p-5 shadow-xs space-y-3 font-bengali">
+              <div className="flex items-center gap-2.5">
+                <Layers className="w-5 h-5 text-indigo-600 dark:text-indigo-400" />
+                <h4 className="font-bold text-sm sm:text-base text-gray-900 dark:text-gray-100">
+                  রুকুর সামগ্রিক প্রেক্ষাপট ও গবেষণা অধ্যায়সমূহ (আয়াত {toBn(rukuInfo.ayah_start)}–{toBn(rukuInfo.ayah_end)})
+                </h4>
+              </div>
+              {thematic.makasid?.summary && (
+                <p className="text-xs sm:text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
+                  {thematic.makasid.summary}
+                </p>
+              )}
+              {onSwitchToRukuScope && (
+                <button
+                  onClick={onSwitchToRukuScope}
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-semibold transition"
+                >
+                  <span>রুকু আলোচনায় পূর্ণাঙ্গ অধ্যায়গুলো দেখুন →</span>
+                </button>
+              )}
             </div>
           )}
         </div>
@@ -624,7 +606,7 @@ export default function AyahScopeView({
                       এই আয়াতের সংশ্লিষ্ট ফিকহী বিধান ও ৪ মাযহাবের সিদ্ধান্ত
                     </h4>
                     <p className="text-[11px] text-gray-500 dark:text-gray-400">
-                      রুকুর অধ্যায় ০৮ থেকে আয়াত {toBn(ayah.ayah)}-এর সাথে সরাসরি সম্পর্কিত {toBn(matchingMasalas.length)}টি ফিকহী মাসআলা
+                      সূত্র: রুকুর অধ্যায় ০৮ • আয়াত {toBn(ayah.ayah)}-এর সাথে সম্পর্কিত {toBn(matchingMasalas.length)}টি ফিকহী মাসআলা
                     </p>
                   </div>
                 </div>
@@ -637,187 +619,34 @@ export default function AyahScopeView({
             </div>
           )}
 
-          {/* GROUP 2: RUKU-LEVEL CONTEXT SECTIONS (COLLAPSIBLE TO PREVENT BLOAT) */}
+          {/* GROUP 2: RUKU-LEVEL CONTEXT LINK CARD (P1-dedup) */}
           <div className="pt-4 border-t-2 border-dashed border-gray-200 dark:border-gray-700 font-bengali">
-            <div className="rounded-2xl border border-indigo-200 dark:border-indigo-800 bg-gradient-to-br from-indigo-50/40 via-white to-teal-50/30 dark:from-gray-900 dark:via-gray-850 dark:to-gray-900 shadow-xs overflow-hidden transition-all">
-              {/* Collapsible Header */}
-              <button
-                onClick={() => setIsRukuGroupOpen(!isRukuGroupOpen)}
-                className="w-full p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-left hover:bg-indigo-50/50 dark:hover:bg-gray-800/80 transition"
-              >
-                <div className="flex items-center gap-3">
-                  <div className="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center shrink-0 shadow-xs">
-                    <Layers className="w-5 h-5" />
-                  </div>
-                  <div>
-                    <div className="flex flex-wrap items-center gap-2">
-                      <h3 className="font-bold text-base sm:text-lg text-gray-900 dark:text-gray-100">
-                        রুকুর সামগ্রিক প্রেক্ষাপট ও গবেষণা অধ্যায়সমূহ
-                      </h3>
-                      <span className="text-xs px-2.5 py-0.5 rounded-full bg-indigo-100 dark:bg-indigo-950 text-indigo-800 dark:text-indigo-300 font-semibold border border-indigo-200 dark:border-indigo-800">
-                        আয়াত {toBn(rukuInfo.ayah_start)}–{toBn(rukuInfo.ayah_end)}
-                      </span>
-                    </div>
-                    <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">
-                      ভূমিকা ও মাকাসিদ, ফিকহী মতভেদ, আহকাম ও ৪ মাযহাব, উলূমুল কুরআন, বালাগাত, সমকালীন প্রাসঙ্গিকতা ও দরস
-                    </p>
-                  </div>
+            <div className="rounded-2xl border border-indigo-200 dark:border-indigo-800 bg-gradient-to-br from-indigo-50/40 via-white to-teal-50/30 dark:from-gray-900 dark:via-gray-850 dark:to-gray-900 shadow-xs p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div className="flex items-start gap-3">
+                <div className="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center shrink-0 shadow-xs mt-0.5">
+                  <Layers className="w-5 h-5" />
                 </div>
-
-                <div className="flex items-center gap-2 self-end sm:self-auto shrink-0">
-                  <span className="text-xs font-semibold text-indigo-700 dark:text-indigo-400">
-                    {isRukuGroupOpen ? 'ভাঁজ করুন' : 'বিস্তারিত উন্মুক্ত করুন'}
-                  </span>
-                  <div className="p-1 rounded-lg bg-indigo-100 dark:bg-indigo-900/60 text-indigo-700 dark:text-indigo-300">
-                    {isRukuGroupOpen ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
+                <div className="space-y-1">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <h3 className="font-bold text-base sm:text-lg text-gray-900 dark:text-gray-100">
+                      রুকুর সামগ্রিক প্রেক্ষাপট ও গবেষণা অধ্যায়সমূহ
+                    </h3>
+                    <span className="text-xs px-2.5 py-0.5 rounded-full bg-indigo-100 dark:bg-indigo-950 text-indigo-800 dark:text-indigo-300 font-semibold border border-indigo-200 dark:border-indigo-800">
+                      আয়াত {toBn(rukuInfo.ayah_start)}–{toBn(rukuInfo.ayah_end)}
+                    </span>
                   </div>
+                  <p className="text-xs sm:text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
+                    {thematic.makasid?.summary || 'ভূমিকা ও মাকাসিদ, ফিকহী মতভেদ, আহকাম ও ৪ মাযহাব, উলূমুল কুরআন, বালাগাত, সমকালীন প্রাসঙ্গিকতা ও দরস।'}
+                  </p>
                 </div>
-              </button>
-
-              {/* Collapsible Content */}
-              {isRukuGroupOpen && (
-                <div className="p-4 sm:p-6 border-t border-indigo-100 dark:border-indigo-900/60 space-y-6">
-                  
-                  {/* 1. ভূমিকা ও মাকাসিদ (sec-01-makasid) */}
-                  <div id="sec-01-makasid" className="scroll-mt-36 sm:scroll-mt-44 p-4 sm:p-5 rounded-2xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 space-y-3">
-                    <div className="flex items-center gap-2 pb-2 border-b border-gray-100 dark:border-gray-700">
-                      <Compass className="w-5 h-5 text-indigo-600 dark:text-indigo-400" />
-                      <h4 className="font-bold text-sm sm:text-base text-gray-900 dark:text-gray-100">
-                        ০১. ভূমিকা ও মাকাসিদ (সূরা {surahInfo?.name_bn || toBn(ayah.surah)}, রুকু {toBn(rukuInfo.ruku_id)})
-                      </h4>
-                    </div>
-                    {thematic.makasid?.summary && (
-                      <div className="p-3 rounded-xl bg-indigo-50/60 dark:bg-indigo-950/30 text-indigo-950 dark:text-indigo-200 text-xs sm:text-sm font-medium">
-                        {thematic.makasid.summary}
-                      </div>
-                    )}
-                    <div className="prose dark:prose-invert text-xs sm:text-sm text-gray-800 dark:text-gray-200 leading-relaxed">
-                      <MarkdownContent content={thematic.makasid?.content || 'তথ্য সংকলিত হচ্ছে...'} />
-                    </div>
-                  </div>
-
-                  {/* 7. ফিকহী মতভেদ ও তারজীহ (sec-07-ikhtilaf) */}
-                  <div id="sec-07-ikhtilaf" className="scroll-mt-36 sm:scroll-mt-44 p-4 sm:p-5 rounded-2xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 space-y-3">
-                    <div className="flex items-center gap-2 pb-2 border-b border-gray-100 dark:border-gray-700">
-                      <Scale className="w-5 h-5 text-amber-600 dark:text-amber-400" />
-                      <h4 className="font-bold text-sm sm:text-base text-gray-900 dark:text-gray-100">
-                        ০৭. ফিকহী মতভেদ ও তারজীহ (দলীলভিত্তিক পর্যালোচনা)
-                      </h4>
-                    </div>
-                    <div className="prose dark:prose-invert text-xs sm:text-sm text-gray-800 dark:text-gray-200 leading-relaxed">
-                      <MarkdownContent content={thematic.ikhtilaf?.content || 'এই রুকুর জন্য স্বতন্ত্র মতভেদ সংকলিত হয়নি।'} />
-                    </div>
-                  </div>
-
-                  {/* 8. আহকাম ও ৪ মাযহাব (sec-08-ahkam) */}
-                  <div id="sec-08-ahkam" className="scroll-mt-36 sm:scroll-mt-44 p-4 sm:p-5 rounded-2xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 space-y-3">
-                    <div className="flex items-center justify-between pb-2 border-b border-gray-100 dark:border-gray-700">
-                      <div className="flex items-center gap-2">
-                        <Scale className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
-                        <h4 className="font-bold text-sm sm:text-base text-gray-900 dark:text-gray-100">
-                          ০৮. আহকাম ও ৪ মাযহাবের তুলনামূলক ফতোয়া
-                        </h4>
-                      </div>
-                    </div>
-                    {thematic.ahkam?.intro && (
-                      <p className="text-xs sm:text-sm text-gray-700 dark:text-gray-300 leading-relaxed italic bn-justify">
-                        {thematic.ahkam.intro}
-                      </p>
-                    )}
-                    {thematic.ahkam?.cards && Array.isArray(thematic.ahkam.cards) && thematic.ahkam.cards.length > 0 ? (
-                      <div className="space-y-3 pt-2">
-                        {thematic.ahkam.cards.map((card, idx) => (
-                          <MasalaCard key={idx} card={card} index={idx} />
-                        ))}
-                      </div>
-                    ) : thematic.ahkam?.content ? (
-                      <div className="prose dark:prose-invert text-xs sm:text-sm text-gray-800 dark:text-gray-200 leading-relaxed">
-                        <MarkdownContent content={thematic.ahkam.content} />
-                      </div>
-                    ) : (
-                      <p className="text-gray-500 text-xs italic">কোনো মাযহাবী বিরোধ বা পৃথক মাসআলা প্রযোজ্য নয়।</p>
-                    )}
-                  </div>
-
-                  {/* 9. উলূমুল কুরআন (sec-09-ulum) */}
-                  <div id="sec-09-ulum" className="scroll-mt-36 sm:scroll-mt-44 p-4 sm:p-5 rounded-2xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 space-y-3">
-                    <div className="flex items-center gap-2 pb-2 border-b border-gray-100 dark:border-gray-700">
-                      <GraduationCap className="w-5 h-5 text-teal-600 dark:text-teal-400" />
-                      <h4 className="font-bold text-sm sm:text-base text-gray-900 dark:text-gray-100">
-                        ০৯. উলূমুল কুরআন (নাসিখ-মানসূখ ও উসূল)
-                      </h4>
-                    </div>
-                    <div className="prose dark:prose-invert text-xs sm:text-sm text-gray-800 dark:text-gray-200 leading-relaxed">
-                      <MarkdownContent content={thematic.ulumul_quran?.content || 'তথ্য সংকলিত হচ্ছে...'} />
-                    </div>
-                  </div>
-
-                  {/* 10. বালাগাত ও ই'জায (sec-10-balaghat) */}
-                  <div id="sec-10-balaghat" className="scroll-mt-36 sm:scroll-mt-44 p-4 sm:p-5 rounded-2xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 space-y-3">
-                    <div className="flex items-center gap-2 pb-2 border-b border-gray-100 dark:border-gray-700">
-                      <Sparkles className="w-5 h-5 text-indigo-600 dark:text-indigo-400" />
-                      <h4 className="font-bold text-sm sm:text-base text-gray-900 dark:text-gray-100">
-                        ১০. বালাগাত ও অলঙ্কারশাস্ত্র (إعجاز وبلاغة)
-                      </h4>
-                    </div>
-                    <div className="prose dark:prose-invert text-xs sm:text-sm text-gray-800 dark:text-gray-200 leading-relaxed">
-                      <MarkdownContent content={thematic.balaghat?.content || 'তথ্য সংকলিত হচ্ছে...'} />
-                    </div>
-                  </div>
-
-                  {/* 11. সমকালীন প্রাসঙ্গিকতা (sec-11-samakalin) */}
-                  <div id="sec-11-samakalin" className="scroll-mt-36 sm:scroll-mt-44 p-4 sm:p-5 rounded-2xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 space-y-3">
-                    <div className="flex items-center gap-2 pb-2 border-b border-gray-100 dark:border-gray-700">
-                      <AlertCircle className="w-5 h-5 text-rose-600 dark:text-rose-400" />
-                      <h4 className="font-bold text-sm sm:text-base text-gray-900 dark:text-gray-100">
-                        ১১. সমকালীন প্রাসঙ্গিকতা ও সংশয় নিরসন
-                      </h4>
-                    </div>
-                    <div className="prose dark:prose-invert text-xs sm:text-sm text-gray-800 dark:text-gray-200 leading-relaxed">
-                      <MarkdownContent content={thematic.samakalin?.content || 'তথ্য সংকলিত হচ্ছে...'} />
-                    </div>
-                  </div>
-
-                  {/* 12. দরসের উপকরণ (sec-12-dars) */}
-                  <div id="sec-12-dars" className="scroll-mt-36 sm:scroll-mt-44 p-4 sm:p-5 rounded-2xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 space-y-3">
-                    <div className="flex items-center gap-2 pb-2 border-b border-gray-100 dark:border-gray-700">
-                      <BookOpen className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
-                      <h4 className="font-bold text-sm sm:text-base text-gray-900 dark:text-gray-100">
-                        ১২. দরসের উপকরণ (দারসে নেযামী পাঠদান গাইড)
-                      </h4>
-                    </div>
-                    <div className="prose dark:prose-invert text-xs sm:text-sm text-gray-800 dark:text-gray-200 leading-relaxed">
-                      <MarkdownContent content={thematic.dars?.content || 'তথ্য সংকলিত হচ্ছে...'} />
-                    </div>
-                  </div>
-
-                  {/* 13. গ্রন্থপঞ্জি ও রেফারেন্স (sec-13-bibliography) */}
-                  <div id="sec-13-bibliography" className="scroll-mt-36 sm:scroll-mt-44 p-4 sm:p-5 rounded-2xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 space-y-3">
-                    <div className="flex items-center gap-2 pb-2 border-b border-gray-100 dark:border-gray-700">
-                      <Library className="w-5 h-5 text-blue-600 dark:text-blue-400" />
-                      <h4 className="font-bold text-sm sm:text-base text-gray-900 dark:text-gray-100">
-                        ১৩. গ্রন্থপঞ্জি ও রেফারেন্স (প্রামাণ্য মূলগ্রন্থের তালিকা)
-                      </h4>
-                    </div>
-                    <div className="prose dark:prose-invert text-xs sm:text-sm text-gray-800 dark:text-gray-200 leading-relaxed">
-                      <MarkdownContent content={thematic.bibliography?.content || 'তথ্য সংকলিত হচ্ছে...'} />
-                    </div>
-                  </div>
-
-                  {/* 14. গবেষণার সীমাবদ্ধতা (sec-14-limitations) */}
-                  <div id="sec-14-limitations" className="scroll-mt-36 sm:scroll-mt-44 p-4 sm:p-5 rounded-2xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 space-y-3">
-                    <div className="flex items-center gap-2 pb-2 border-b border-gray-100 dark:border-gray-700">
-                      <AlertCircle className="w-5 h-5 text-gray-600 dark:text-gray-400" />
-                      <h4 className="font-bold text-sm sm:text-base text-gray-900 dark:text-gray-100">
-                        ১৪. গবেষণার সীমাবদ্ধতা ও ভবিষ্যৎ কর্মপন্থা
-                      </h4>
-                    </div>
-                    <div className="prose dark:prose-invert text-xs sm:text-sm text-gray-800 dark:text-gray-200 leading-relaxed">
-                      <MarkdownContent content={thematic.limitations?.content || 'তথ্য সংকলিত হচ্ছে...'} />
-                    </div>
-                  </div>
-
-                </div>
+              </div>
+              {onSwitchToRukuScope && (
+                <button
+                  onClick={onSwitchToRukuScope}
+                  className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-semibold shrink-0 transition shadow-xs self-end sm:self-center"
+                >
+                  <span>রুকু আলোচনায় পূর্ণাঙ্গ অধ্যায়গুলো দেখুন →</span>
+                </button>
               )}
             </div>
           </div>
