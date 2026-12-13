@@ -91,6 +91,7 @@ export default function RukuScopeView({
     if (item.id === 'hadith') {
       return (
         <HadithTakhrijSection 
+          key={`ruku-hadith-${rukuData.surah_id || surahInfo?.id || ''}-${rukuData.ruku_id}`}
           content={item.sec?.content || item.sec?.summary || ''}
           title={`রুকু ${toBn(rukuData.ruku_id)}-এর শানে নুযূল, সংশ্লিষ্ট ঘটনা ও হাদীসের তাখরীজ`}
         />

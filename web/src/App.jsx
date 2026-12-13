@@ -41,8 +41,12 @@ export default function App() {
   const [studyMode, setStudyMode] = useState(() => (initialHashRoute?.mode === 'ruku' ? 'ruku' : 'ayah'));
 
   // True when the ruku was explicitly chosen (hash ruku-N or ruku selector):
-  // meta-load must sync the ayah to that ruku instead of re-deriving the ruku
+  // meta-load must sync the ayah to that ruku instead of re-deriving the ruku.
+  // A ref mirror lets async callbacks read the current value without re-running
+  // the effect when it flips on its own (same-target mode switches).
   const [explicitRuku, setExplicitRuku] = useState(() => initialHashRoute?.mode === 'ruku');
+  const explicitRukuRef = useRef(explicitRuku);
+  explicitRukuRef.current = explicitRuku;
   const [initialThematicTab, setInitialThematicTab] = useState(() => {
     if (typeof window !== 'undefined') {
       const p = new URLSearchParams(window.location.search);
@@ -164,17 +168,18 @@ export default function App() {
     if (!currentSurahId) return;
     const controller = new AbortController();
     setLoading(true);
+    // Drop the previous surah's meta immediately: stale meta must never pass
+    // the ruku-fetch gate below while the new meta is still in flight
+    setSurahMeta(null);
     fetch(dataUrl(`${currentSurahId}/meta.json`), { signal: controller.signal })
       .then((r) => r.json())
       .then((meta) => {
+        // Ignore a resolved-but-stale response (surah changed mid-flight)
+        if (meta.id !== currentSurahId) return;
         setSurahMeta(meta);
-        if (explicitRuku) {
-          // Ruku came from the hash or the ruku selector: sync the selected ayah
-          // to that ruku's first ayah instead of re-deriving the ruku
-          const rEntry = meta.rukus?.find((r) => r.ruku_id === currentRukuId);
-          if (rEntry) {
-            setSelectedAyahNum(rEntry.ayah_start);
-          }
+        if (explicitRukuRef.current) {
+          // An explicitly chosen ruku (hash ruku-N or selector) is synced by the
+          // dedicated explicit-ruku sync effect below — nothing to derive here
           return;
         }
         // Find which ruku contains selectedAyahNum or default to ruku 1
@@ -201,12 +206,25 @@ export default function App() {
     return () => controller.abort();
   }, [currentSurahId]);
 
+  // 2b. Explicit-ruku ayah sync: when a hash/selector ruku's meta arrives, sync
+  // the selected ayah to that ruku's first ayah (fresh deps, no stale closure)
+  useEffect(() => {
+    if (!explicitRuku || !surahMeta || surahMeta.id !== currentSurahId) return;
+    const rEntry = surahMeta.rukus?.find((r) => r.ruku_id === currentRukuId);
+    if (rEntry) {
+      setSelectedAyahNum(rEntry.ayah_start);
+    }
+  }, [explicitRuku, surahMeta, currentSurahId, currentRukuId]);
+
   // 3. Load Ruku Data when currentSurahId or currentRukuId changes (With AbortController & Zero Leakage)
   useEffect(() => {
     if (!currentSurahId || !currentRukuId) return;
-    // Derived-ruku (ayah) flows wait for surah meta so the correct ruku is
-    // fetched first — a premature placeholder fetch would flash mismatched data
-    if (!explicitRuku && !surahMeta) return;
+    // Derived-ruku (ayah) flows wait for surah meta of the CURRENT surah so the
+    // correct ruku is fetched first — stale meta (previous surah) must not pass
+    // and trigger a premature placeholder fetch on cross-surah jumps.
+    // explicitRuku is read via its ref mirror (not a dep): flipping it alone on
+    // a same-target mode switch must not refetch/clear already-loaded data.
+    if (!explicitRukuRef.current && (!surahMeta || surahMeta.id !== currentSurahId)) return;
     const controller = new AbortController();
     setLoading(true);
     setRukuData(null); // Clear previous ruku data immediately to prevent leakage
@@ -218,6 +236,14 @@ export default function App() {
         setLoading(false);
         // Reset scroll position to top
         window.scrollTo({ top: 0, behavior: 'instant' });
+        // Safety net: if the selected ayah falls outside this ruku's range
+        // (e.g. a hand-edited deep link), clamp it so the study view never
+        // dead-ends on the loading spinner with an undefined currentAyah
+        if (data.ayahs && data.ayahs.length > 0) {
+          setSelectedAyahNum((prev) =>
+            data.ayahs.some((a) => a.ayah === prev) ? prev : data.ayahs[0].ayah
+          );
+        }
       })
       .catch((err) => {
         if (err.name !== 'AbortError') {
@@ -227,7 +253,7 @@ export default function App() {
       });
 
     return () => controller.abort();
-  }, [currentSurahId, currentRukuId, explicitRuku, surahMeta]);
+  }, [currentSurahId, currentRukuId, surahMeta]);
 
   // 4. Update URL Hash for Permanent Deep Linking (echo-guarded writer)
   const lastWrittenHashRef = useRef(null);
@@ -279,13 +305,28 @@ export default function App() {
       } else if (route.mode === 'ayah' && route.ayahNum) {
         setStudyMode('ayah');
         setExplicitRuku(false);
-        setSelectedAyahNum(route.ayahNum);
-        if (!surahChanged && surahMeta?.rukus) {
-          const match = surahMeta.rukus.find(
-            (r) => route.ayahNum >= r.ayah_start && route.ayahNum <= r.ayah_end
-          );
-          if (match && match.ruku_id !== currentRukuId) {
-            setCurrentRukuId(match.ruku_id);
+        const metaForSurah = surahMeta?.id === currentSurahId ? surahMeta : null;
+        const inRange = metaForSurah?.rukus?.some(
+          (r) => route.ayahNum >= r.ayah_start && route.ayahNum <= r.ayah_end
+        );
+        if (metaForSurah && !inRange) {
+          // Out-of-range ayah (e.g. #/24/9999): clamp to the first ruku so the
+          // study view never dead-ends on its loading guard; the hash writer
+          // heals the URL once the clamped ayah lands
+          const firstR = metaForSurah.rukus[0];
+          setSelectedAyahNum(firstR.ayah_start);
+          if (firstR.ruku_id !== currentRukuId) {
+            setCurrentRukuId(firstR.ruku_id);
+          }
+        } else {
+          setSelectedAyahNum(route.ayahNum);
+          if (!surahChanged && surahMeta?.rukus) {
+            const match = surahMeta.rukus.find(
+              (r) => route.ayahNum >= r.ayah_start && route.ayahNum <= r.ayah_end
+            );
+            if (match && match.ruku_id !== currentRukuId) {
+              setCurrentRukuId(match.ruku_id);
+            }
           }
         }
       } else if (surahChanged) {
@@ -322,7 +363,9 @@ export default function App() {
   };
 
   const handleSelectAyah = (aNum) => {
-    setExplicitRuku(false);
+    // Note: explicitRuku is intentionally left as-is here — the jumper only
+    // lists ayahs of the current ruku, and flipping the flag alone would
+    // re-run the ruku fetch and flash cleared data on a mode switch
     setSelectedAyahNum(aNum);
     // Switch to ayah study view if in another view
     if (studyMode !== 'ayah') {

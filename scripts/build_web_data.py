@@ -22,6 +22,7 @@ from bahouth_common import normalize_arabic_for_matching as normalize_arabic_bah
 
 # §৫ (ফযীলত) পার্সার — validate_intro.py-এর সাথে একক উৎস শেয়ার করে
 from validate_intro import parse_intro as _parse_intro_v, TIER_RE as _TIER_RE_V
+from asbab_compendium_parser import build_ruku_asbab_overlay
 
 # Ensure UTF-8 output
 if sys.stdout.encoding != 'utf-8':
@@ -848,6 +849,21 @@ def parse_ruku_markdown(md_text, surah_id, ruku_idx, ayah_start, ayah_end, tanzi
     sec6_text = sections.get(6, {}).get("body", "")
     irab_map, irab_covers_map = parse_section_ayah_subsections(sec3_text, ruku_ayah_texts, ayah_start=ayah_start, ayah_end=ayah_end, fallback_to_whole=False, return_covers=True, source_map=source_map)
     nuzul_map, nuzul_covers_map = parse_section_ayah_subsections(sec6_text, ruku_ayah_texts, ayah_start=ayah_start, ayah_end=ayah_end, fallback_to_whole=False, return_covers=True, source_map=source_map)
+    ruku_hadith_content = clean_pipeline_artifacts(sec6_text, source_map=source_map)
+    if 24 <= surah_id <= 114:
+        overlay = build_ruku_asbab_overlay(
+            surah_id,
+            ayah_start,
+            ayah_end,
+            ruku_ayah_texts,
+            sec6_text,
+            legacy_nuzul_map=nuzul_map,
+            legacy_covers_map=nuzul_covers_map,
+            clean_fn=clean_pipeline_artifacts,
+            source_map=source_map,
+        )
+        if overlay is not None:
+            nuzul_map, nuzul_covers_map, ruku_hadith_content = overlay
 
     # Build Ayah List
     ayahs = []
@@ -1030,7 +1046,7 @@ def parse_ruku_markdown(md_text, surah_id, ruku_idx, ayah_start, ayah_end, tanzi
         "hadith": {
             "sec_id": 6,
             "title": clean_pipeline_artifacts(sections.get(6, {}).get("title", "শানে নুযূল ও হাদীসের তাখরীজ"), strip_citations=True),
-            "content": clean_pipeline_artifacts(sec6_text, source_map=source_map)
+            "content": ruku_hadith_content
         },
         "ikhtilaf": {
             "sec_id": 7,
@@ -1106,8 +1122,9 @@ def parse_ruku_markdown(md_text, surah_id, ruku_idx, ayah_start, ayah_end, tanzi
 
     return ruku_data
 
-def build_all_web_data(limit_surahs=None):
-    DATA_DIR.mkdir(parents=True, exist_ok=True)
+def build_all_web_data(limit_surahs=None, out_dir=None):
+    target_data_dir = Path(out_dir).resolve() if out_dir else DATA_DIR
+    target_data_dir.mkdir(parents=True, exist_ok=True)
     tanzil = load_tanzil()
     author_meta = load_author_meta()
     audit_results = load_audit_results()
@@ -1118,7 +1135,7 @@ def build_all_web_data(limit_surahs=None):
     existing_search_index = []
     if limit_surahs:
         surah_ids = limit_surahs
-        surahs_f = DATA_DIR / "surahs.json"
+        surahs_f = target_data_dir / "surahs.json"
         if surahs_f.exists():
             try:
                 for s in json.loads(surahs_f.read_text(encoding="utf-8")):
@@ -1126,7 +1143,7 @@ def build_all_web_data(limit_surahs=None):
                         existing_surahs[s["id"]] = s
             except Exception:
                 pass
-        search_f = DATA_DIR / "search_index.json"
+        search_f = target_data_dir / "search_index.json"
         if search_f.exists():
             try:
                 existing_search_index = [item for item in json.loads(search_f.read_text(encoding="utf-8")) if item["surah"] not in limit_surahs]
@@ -1151,7 +1168,7 @@ def build_all_web_data(limit_surahs=None):
             intro_raw = unicodedata.normalize('NFC', intro_file.read_text(encoding="utf-8"))
             intro_content = rewrite_markdown_links(normalize_quran_brackets(replace_backtick_arabic(intro_raw)), sid)
 
-        surah_data_dir = DATA_DIR / str(sid)
+        surah_data_dir = target_data_dir / str(sid)
         surah_data_dir.mkdir(parents=True, exist_ok=True)
 
         ayah_count = s_info.get("ayah_count") or s_info.get("total_ayahs")
@@ -1462,18 +1479,17 @@ def build_all_web_data(limit_surahs=None):
     final_search_index.sort(key=lambda x: (x["surah"], x["ayah"]))
 
     # Save surahs.json atomically
-    surahs_tmp = DATA_DIR / "surahs.json.tmp"
+    surahs_tmp = target_data_dir / "surahs.json.tmp"
     with open(surahs_tmp, "w", encoding="utf-8") as sf:
         json.dump(final_surahs, sf, ensure_ascii=False, indent=2)
-    import os
-    os.replace(surahs_tmp, DATA_DIR / "surahs.json")
+    os.replace(surahs_tmp, target_data_dir / "surahs.json")
     print(f"Saved surahs.json with {len(final_surahs)} surahs.")
 
     # Save search_index.json atomically
-    search_tmp = DATA_DIR / "search_index.json.tmp"
+    search_tmp = target_data_dir / "search_index.json.tmp"
     with open(search_tmp, "w", encoding="utf-8") as sif:
         json.dump(final_search_index, sif, ensure_ascii=False)
-    os.replace(search_tmp, DATA_DIR / "search_index.json")
+    os.replace(search_tmp, target_data_dir / "search_index.json")
     print(f"Saved search_index.json with {len(final_search_index)} items.")
 
     # Calculate global totals across all surahs
@@ -1483,7 +1499,7 @@ def build_all_web_data(limit_surahs=None):
     total_prose = 0
     total_rukus = 0
     for s in final_surahs:
-        m_file = DATA_DIR / str(s["id"]) / "meta.json"
+        m_file = target_data_dir / str(s["id"]) / "meta.json"
         if m_file.exists():
             try:
                 m_data = json.loads(m_file.read_text(encoding="utf-8"))
@@ -1518,10 +1534,10 @@ def build_all_web_data(limit_surahs=None):
             "needs_work": total_needs_work
         }
     }
-    site_meta_tmp = DATA_DIR / "site_meta.json.tmp"
+    site_meta_tmp = target_data_dir / "site_meta.json.tmp"
     with open(site_meta_tmp, "w", encoding="utf-8") as f:
         json.dump(site_meta, f, ensure_ascii=False, indent=2)
-    os.replace(site_meta_tmp, DATA_DIR / "site_meta.json")
+    os.replace(site_meta_tmp, target_data_dir / "site_meta.json")
     print(f"Saved site_meta.json: {total_gold} Gold, {total_digital} Digital-verified (sealed), {total_prose} Digital-verified (prose), {total_needs_work} Needs Work, {len(final_search_index)} total ayahs.")
 
 if __name__ == "__main__":
@@ -1529,11 +1545,12 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--surah", type=int, default=None, help="Process single Surah")
     parser.add_argument("--all", action="store_true", help="Process all Surahs 24 to 114")
+    parser.add_argument("--out-dir", type=str, default=None, help="Output data directory (default: web/public/data)")
     args = parser.parse_args()
 
     if args.surah:
         print(f"Processing single Surah: {args.surah}")
-        build_all_web_data(limit_surahs=[args.surah])
+        build_all_web_data(limit_surahs=[args.surah], out_dir=args.out_dir)
     else:
         print("Processing all Surahs 24 to 114...")
-        build_all_web_data()
+        build_all_web_data(out_dir=args.out_dir)

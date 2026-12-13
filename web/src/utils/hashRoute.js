@@ -9,7 +9,10 @@
 
 export function parseHash(rawHash) {
   const hash = (rawHash || '').replace(/^#/, '').split('?')[0];
-  if (!hash || hash === '/') return { view: 'dashboard' };
+  // Empty hash (fresh visit without a deep link) → null: the app falls back to
+  // its default study view instead of forcing the dashboard
+  if (!hash) return null;
+  if (hash === '/') return { view: 'dashboard' };
   const parts = hash.split('/').filter(Boolean);
   if (parts.length === 1 && parts[0] === 'topics') return { view: 'topics' };
   if (parts.length < 1 || parts.length > 2) return null;

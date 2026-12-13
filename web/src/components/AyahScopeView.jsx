@@ -422,6 +422,7 @@ export default function AyahScopeView({
             <div id="sec-06-hadith">
               {ayah.shane_nuzul ? (
                 <HadithTakhrijSection 
+                  key={`single-${ayah.surah}-${ayah.ruku}-${ayah.ayah}`}
                   content={ayah.shane_nuzul} 
                   ayahNumber={ayah.ayah} 
                   covers={ayah.shane_nuzul_covers}
@@ -514,6 +515,7 @@ export default function AyahScopeView({
               {/* 3. Shan-e-Nuzul & Hadith Takhrij (Cards / Table) */}
               {ayah.shane_nuzul ? (
                 <HadithTakhrijSection 
+                  key={`cont-${ayah.surah}-${ayah.ruku}-${ayah.ayah}`}
                   content={ayah.shane_nuzul} 
                   ayahNumber={ayah.ayah} 
                   covers={ayah.shane_nuzul_covers}
