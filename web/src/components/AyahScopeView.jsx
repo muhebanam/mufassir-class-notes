@@ -35,6 +35,7 @@ export default function AyahScopeView({
   const [copied, setCopied] = useState(false);
   const [activeSection, setActiveSection] = useState('sec-tahqeeq');
   const [viewMode, setViewMode] = useState('continuous'); // 'continuous' | 'single'
+  const [isRukuGroupOpen, setIsRukuGroupOpen] = useState(false);
 
   // Reset local state whenever ayah changes
   useEffect(() => {
