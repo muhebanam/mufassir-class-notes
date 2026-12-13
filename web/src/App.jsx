@@ -2,8 +2,6 @@ import React, { useState, useEffect, useCallback, useRef } from 'react';
 import Header from './components/Header';
 import BottomNav from './components/BottomNav';
 import AyahJumper from './components/AyahJumper';
-import AyahStudyView from './components/AyahStudyView';
-import ThematicView from './components/ThematicView';
 import MushafView from './components/MushafView';
 import SurahScopeView from './components/SurahScopeView';
 import RukuScopeView from './components/RukuScopeView';
@@ -16,7 +14,6 @@ import AuthorModal from './components/AuthorModal';
 import { dataUrl } from './utils/dataUrl';
 import { parseHash, buildHash } from './utils/hashRoute';
 import SurahSidebar from './components/SurahSidebar';
-import TopicExplorerModal from './components/TopicExplorerModal';
 import ThematicQuranView from './components/ThematicQuranView';
 
 export default function App() {
@@ -57,7 +54,6 @@ export default function App() {
   // Modals & Sidebar
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
   const [isSearchOpen, setIsSearchOpen] = useState(false);
-  const [isTopicsOpen, setIsTopicsOpen] = useState(false);
   const [isSettingsOpen, setIsSettingsOpen] = useState(false);
   const [isNotesOpen, setIsNotesOpen] = useState(false);
   const [isAuthorOpen, setIsAuthorOpen] = useState(false);
@@ -392,7 +388,6 @@ export default function App() {
         setIsSearchOpen((prev) => !prev);
       } else if (e.key === 'Escape') {
         setIsSearchOpen(false);
-        setIsTopicsOpen(false);
         setIsSidebarOpen(false);
         setIsSettingsOpen(false);
         setIsNotesOpen(false);
@@ -604,11 +599,6 @@ export default function App() {
       <AuthorModal
         isOpen={isAuthorOpen}
         onClose={() => setIsAuthorOpen(false)}
-      />
-
-      <TopicExplorerModal
-        isOpen={isTopicsOpen}
-        onClose={() => setIsTopicsOpen(false)}
       />
     </div>
   );

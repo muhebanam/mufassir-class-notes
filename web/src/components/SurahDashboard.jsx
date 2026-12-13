@@ -4,7 +4,6 @@ import { toBn } from '../utils/helpers';
 
 export default function SurahDashboard({ surahs, siteMeta, onSelectSurah, onOpenAuthor }) {
   const [searchQuery, setSearchQuery] = useState("");
-  const [filterType, setFilterType] = useState("all"); // 'all', 'makki', 'madani'
 
   const filteredSurahs = useMemo(() => {
     if (!surahs) return [];
