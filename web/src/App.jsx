@@ -377,6 +377,7 @@ export default function App() {
       } else if (e.key === 'Escape') {
         setIsSearchOpen(false);
         setIsTopicsOpen(false);
+        setIsSidebarOpen(false);
         setIsSettingsOpen(false);
         setIsNotesOpen(false);
         setIsAuthorOpen(false);
