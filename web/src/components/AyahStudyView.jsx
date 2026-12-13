@@ -397,7 +397,7 @@ export default function AyahStudyView({
                   <Icon className="w-3.5 h-3.5" />
                   <span>{t.label}</span>
                   {t.count !== null && (
-                    <span className={`text-[10px] px-1.5 py-0.2 rounded-full font-mono ${
+                    <span className={`text-[10px] px-1.5 py-0.5 rounded-full font-mono ${
                       isActive ? 'bg-white/20 text-white' : 'bg-gray-100 dark:bg-gray-700 text-gray-600 dark:text-gray-300'
                     }`}>
                       {toBn(t.count)}

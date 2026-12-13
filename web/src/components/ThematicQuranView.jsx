@@ -295,7 +295,7 @@ export default function ThematicQuranView({
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
                   placeholder="বাংলা বা আরবি বিষয় খুঁজুন (যেমন: তাওহীদ, নামাজ, কিয়ামত, التوحيد)..."
-                  className="w-full pl-9 pr-3 py-2 text-sm rounded-xl border border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100 focus:outline-hidden focus:ring-2 focus:ring-emerald-500"
+                  className="w-full pl-9 pr-3 py-2 text-sm rounded-xl border border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100 focus:outline-none focus:ring-2 focus:ring-emerald-500"
                 />
               </div>
               <select
@@ -600,7 +600,7 @@ export default function ThematicQuranView({
                         setPage(0);
                       }}
                       placeholder="আয়াতের বাংলা অনুবাদ, আরবি শব্দ বা সূরা:আয়াত (যেমন 2:255) খুঁজুন..."
-                      className="w-full pl-9 pr-3 py-2 text-sm rounded-xl border border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100 focus:outline-hidden focus:ring-2 focus:ring-emerald-500"
+                      className="w-full pl-9 pr-3 py-2 text-sm rounded-xl border border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100 focus:outline-none focus:ring-2 focus:ring-emerald-500"
                     />
                   </div>
                   <select

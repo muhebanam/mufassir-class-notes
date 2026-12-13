@@ -69,7 +69,7 @@ export default function SearchModal({ isOpen, onClose, onSelectAyah }) {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="আয়াত, শব্দ বা বিষয় দিয়ে খুঁজুন (যেমন: '২৪:৩৫', 'আল্লাহ নূর', 'ব্যভিচার')..."
-            className="flex-1 bg-transparent border-none outline-hidden text-sm sm:text-base text-gray-900 dark:text-gray-100 placeholder-gray-400"
+            className="flex-1 bg-transparent border-none outline-none text-sm sm:text-base text-gray-900 dark:text-gray-100 placeholder-gray-400"
           />
           {query && (
             <button

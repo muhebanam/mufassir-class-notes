@@ -53,7 +53,7 @@ export default function SurahSidebar({
   return (
     <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex animate-in fade-in duration-200">
       {/* Sidebar Panel */}
-      <div className="bg-white dark:bg-gray-800 w-full max-w-sm sm:max-w-md h-full shadow-2xl flex flex-col border-r border-gray-200 dark:border-gray-700 animate-in slide-in-from-left duration-200">
+      <div className="bg-white dark:bg-gray-800 w-full max-w-sm sm:max-w-md h-full shadow-2xl flex flex-col border-r border-gray-200 dark:border-gray-700 animate-in slide-in-from-left-4 duration-200">
         {/* Header */}
         <div className="p-4 border-b border-gray-200 dark:border-gray-700 flex items-center justify-between">
           <div className="flex items-center gap-2">
@@ -85,7 +85,7 @@ export default function SurahSidebar({
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="সূরার নাম, নম্বর বা অর্থ দিয়ে খুঁজুন..."
-              className="w-full pl-9 pr-3 py-1.5 text-xs sm:text-sm bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl focus:outline-hidden focus:ring-2 focus:ring-emerald-500/40 text-gray-800 dark:text-gray-200 placeholder-gray-400"
+              className="w-full pl-9 pr-3 py-1.5 text-xs sm:text-sm bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500/40 text-gray-800 dark:text-gray-200 placeholder-gray-400"
             />
             {searchQuery && (
               <button

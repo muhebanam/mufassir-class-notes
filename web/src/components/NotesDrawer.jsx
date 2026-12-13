@@ -170,7 +170,7 @@ export default function NotesDrawer({ isOpen, onClose, onSelectAyahFromNote }) {
                         rows={3}
                         value={editDraftText}
                         onChange={(e) => setEditDraftText(e.target.value)}
-                        className="w-full p-2 text-xs bg-white dark:bg-gray-800 border border-emerald-500 rounded-lg focus:outline-hidden text-gray-800 dark:text-gray-200"
+                        className="w-full p-2 text-xs bg-white dark:bg-gray-800 border border-emerald-500 rounded-lg focus:outline-none text-gray-800 dark:text-gray-200"
                         placeholder="নোট লিখুন..."
                       />
                       <div className="flex justify-end gap-1.5">

@@ -50,7 +50,7 @@ export default function Header({
                 value={currentSurah?.id || ""}
                 onChange={(e) => onSelectSurah(Number(e.target.value))}
                 aria-label="সূরা নির্বাচন করুন"
-                className="bg-gray-100 dark:bg-gray-700 text-gray-900 dark:text-gray-100 text-xs sm:text-sm font-semibold rounded-xl px-2 sm:px-3 py-1.5 border border-transparent hover:border-gray-300 dark:hover:border-gray-600 focus:outline-hidden focus:ring-2 focus:ring-emerald-500 min-w-0 flex-1 sm:flex-none sm:max-w-[170px] truncate transition"
+                className="bg-gray-100 dark:bg-gray-700 text-gray-900 dark:text-gray-100 text-xs sm:text-sm font-semibold rounded-xl px-2 sm:px-3 py-1.5 border border-transparent hover:border-gray-300 dark:hover:border-gray-600 focus:outline-none focus:ring-2 focus:ring-emerald-500 min-w-0 flex-1 sm:flex-none sm:max-w-[170px] truncate transition"
               >
                 {surahs.map((s) => (
                   <option key={s.id} value={s.id}>

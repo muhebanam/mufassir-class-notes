@@ -1,3 +1,5 @@
+import tailwindcssAnimate from 'tailwindcss-animate';
+
 /** @type {import('tailwindcss').Config} */
 export default {
   content: [
@@ -8,6 +10,12 @@ export default {
   theme: {
     extend: {
       colors: {
+        // Tailwind v4-official extra shades used by components (gray-750/850
+        // are harmonized with the dark theme card tone, not Tailwind defaults)
+        gray: {
+          750: '#2a3441',
+          850: '#161b21',
+        },
         paper: {
           bg: '#faf9f6',
           ink: '#1f2933',
@@ -37,6 +45,29 @@ export default {
           teal: '#004d40',
         }
       },
+      boxShadow: {
+        // Tailwind v4 official values (drop this block when migrating to v4)
+        '2xs': '0 1px rgb(0 0 0 / 0.05)',
+        xs: '0 1px 2px 0 rgb(0 0 0 / 0.05)',
+      },
+      backdropBlur: {
+        xs: '4px',
+      },
+      borderWidth: {
+        3: '3px',
+      },
+      scale: {
+        102: '1.02',
+      },
+      keyframes: {
+        fadeIn: {
+          from: { opacity: '0' },
+          to: { opacity: '1' },
+        },
+      },
+      animation: {
+        fadeIn: 'fadeIn 0.3s ease-out',
+      },
       fontFamily: {
         quran: ['"Amiri Quran"', '"Scheherazade New"', '"Amiri"', 'serif'],
         amiri: ['"Amiri"', '"Scheherazade New"', '"Traditional Arabic"', '"Segoe UI"', 'serif'],
@@ -51,5 +82,5 @@ export default {
       }
     },
   },
-  plugins: [],
+  plugins: [tailwindcssAnimate],
 }
