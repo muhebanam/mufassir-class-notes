@@ -11,6 +11,7 @@ import SearchModal from './components/SearchModal';
 import SettingsModal, { QURAN_COLOR_OPTIONS } from './components/SettingsModal';
 import NotesDrawer from './components/NotesDrawer';
 import AuthorModal from './components/AuthorModal';
+import MethodologyModal from './components/MethodologyModal';
 import { dataUrl } from './utils/dataUrl';
 import { parseHash, buildHash } from './utils/hashRoute';
 import SurahSidebar from './components/SurahSidebar';
@@ -61,6 +62,24 @@ export default function App() {
   const [isSettingsOpen, setIsSettingsOpen] = useState(false);
   const [isNotesOpen, setIsNotesOpen] = useState(false);
   const [isAuthorOpen, setIsAuthorOpen] = useState(false);
+  const [isMethodologyOpen, setIsMethodologyOpen] = useState(false);
+
+  // Dynamic academic document title
+  useEffect(() => {
+    const base = 'মুফাস্সির ক্লাস নোট — তাফসীরুল জালালাইন';
+    if (!currentSurah) {
+      document.title = studyMode === 'thematic' ? `বিষয়ভিত্তিক কুরআন সূচী | ${base}` : base;
+      return;
+    }
+    const sName = currentSurah.name_bn ? `সূরা ${currentSurah.name_bn}` : `সূরা ${currentSurah.id}`;
+    if (studyMode === 'ayah' && currentAyah) {
+      document.title = `${sName} (${currentSurah.id}:${currentAyah}) | ${base}`;
+    } else if (studyMode === 'ruku' && currentRuku) {
+      document.title = `${sName} — রুকু ${currentRuku} | ${base}`;
+    } else {
+      document.title = `${sName} | ${base}`;
+    }
+  }, [currentSurah, currentAyah, currentRuku, studyMode]);
 
   // Typography & Theme Settings (Paper Light, Warm Sepia, Academic Dark)
   const [theme, setTheme] = useState(() => {
@@ -466,6 +485,7 @@ export default function App() {
         onOpenSettings={() => setIsSettingsOpen(true)}
         onOpenNotes={() => setIsNotesOpen(true)}
         onOpenAuthor={() => setIsAuthorOpen(true)}
+        onOpenMethodology={() => setIsMethodologyOpen(true)}
         theme={theme}
         setTheme={setTheme}
         isHidden={isHeaderHidden}
@@ -530,6 +550,7 @@ export default function App() {
             siteMeta={siteMeta}
             onSelectSurah={handleSelectSurah}
             onOpenAuthor={() => setIsAuthorOpen(true)}
+        onOpenMethodology={() => setIsMethodologyOpen(true)}
           />
         ) : loading ? (
           <div className="max-w-4xl mx-auto py-24 text-center space-y-3 font-bengali">
@@ -642,6 +663,11 @@ export default function App() {
       <AuthorModal
         isOpen={isAuthorOpen}
         onClose={() => setIsAuthorOpen(false)}
+      />
+
+      <MethodologyModal
+        isOpen={isMethodologyOpen}
+        onClose={() => setIsMethodologyOpen(false)}
       />
     </div>
   );

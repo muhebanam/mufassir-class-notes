@@ -3,8 +3,10 @@ import {
   BookOpen, ChevronLeft, ChevronRight, Copy, Check, 
   Columns, AlignLeft, Volume2, Sparkles, Scale, Maximize2, Minimize2,
   Bookmark, Share2, Languages, ExternalLink, Compass, GraduationCap,
-  AlertCircle, Library, FileText, Layers, CheckCircle2, ChevronDown, ChevronUp
+  AlertCircle, Library, FileText, Layers, CheckCircle2, ChevronDown, ChevronUp,
+  Quote, Link2, Printer
 } from 'lucide-react';
+import CiteModal from './CiteModal';
 import MarkdownContent, { normalizeQuranBrackets } from './MarkdownContent';
 import TahqeeqTable from './TahqeeqTable';
 import QiraatTable from './QiraatTable';
@@ -33,6 +35,8 @@ export default function AyahScopeView({
   onSwitchToRukuScope
 }) {
   const [copied, setCopied] = useState(false);
+  const [linkCopied, setLinkCopied] = useState(false);
+  const [isCiteOpen, setIsCiteOpen] = useState(false);
   const [activeSection, setActiveSection] = useState('sec-tahqeeq');
   const [viewMode, setViewMode] = useState('continuous'); // 'continuous' | 'single'
   const [isRukuGroupOpen, setIsRukuGroupOpen] = useState(false);
@@ -124,6 +128,14 @@ export default function AyahScopeView({
     navigator.clipboard.writeText(copyText).then(() => {
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
+    });
+  };
+
+  const handleCopyLink = () => {
+    const url = `${window.location.origin}${window.location.pathname}#/${ayah.surah}/${ayah.ayah}`;
+    navigator.clipboard.writeText(url).then(() => {
+      setLinkCopied(true);
+      setTimeout(() => setLinkCopied(false), 2000);
     });
   };
 
@@ -219,6 +231,33 @@ export default function AyahScopeView({
             className="p-2 rounded-xl border border-gray-200 dark:border-gray-700 hover:bg-gray-100 dark:hover:bg-gray-700 text-gray-600 dark:text-gray-300 transition"
           >
             {copied ? <Check className="w-4 h-4 text-emerald-600" /> : <Copy className="w-4 h-4" />}
+          </button>
+
+          {/* Copy Permalink */}
+          <button
+            onClick={handleCopyLink}
+            title="এই আয়াতের পার্মালিংক কপি করুন"
+            className="p-2 rounded-xl border border-gray-200 dark:border-gray-700 hover:bg-gray-100 dark:hover:bg-gray-700 text-gray-600 dark:text-gray-300 transition"
+          >
+            {linkCopied ? <Check className="w-4 h-4 text-emerald-600" /> : <Link2 className="w-4 h-4" />}
+          </button>
+
+          {/* Academic Citation Modal */}
+          <button
+            onClick={() => setIsCiteOpen(true)}
+            title="একাডেমিক উদ্ধৃতি (Cite / BibTeX / APA)"
+            className="p-2 rounded-xl border border-gray-200 dark:border-gray-700 hover:bg-emerald-50 dark:hover:bg-emerald-950/40 text-emerald-700 dark:text-emerald-400 transition"
+          >
+            <Quote className="w-4 h-4" />
+          </button>
+
+          {/* Print / PDF */}
+          <button
+            onClick={() => window.print()}
+            title="প্রিন্ট বা PDF সংরক্ষণ করুন"
+            className="hidden sm:flex p-2 rounded-xl border border-gray-200 dark:border-gray-700 hover:bg-gray-100 dark:hover:bg-gray-700 text-gray-600 dark:text-gray-300 transition"
+          >
+            <Printer className="w-4 h-4" />
           </button>
 
           {/* External Tafsir.app Enhanced Dropdown */}
@@ -655,6 +694,15 @@ export default function AyahScopeView({
           </div>
         </div>
       )}
+
+      <CiteModal
+        isOpen={isCiteOpen}
+        onClose={() => setIsCiteOpen(false)}
+        surah={ayah.surah}
+        surahNameBn={surahInfo?.name_bn}
+        ruku={rukuInfo.ruku_id}
+        ayah={ayah.ayah}
+      />
     </div>
   );
 }

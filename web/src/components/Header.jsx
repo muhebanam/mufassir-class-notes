@@ -1,5 +1,5 @@
 import React from 'react';
-import { BookOpen, Search, FileText, UserCheck, Moon, Sun, Sparkles, Compass, Tag } from 'lucide-react';
+import { BookOpen, Search, FileText, UserCheck, Moon, Sun, Sparkles, Compass, Tag, BookMarked } from 'lucide-react';
 import { toBn } from '../utils/helpers';
 
 export default function Header({
@@ -17,6 +17,7 @@ export default function Header({
   onOpenSettings,
   onOpenNotes,
   onOpenAuthor,
+  onOpenMethodology,
   theme,
   setTheme,
   isHidden = false
@@ -167,6 +168,17 @@ export default function Header({
           >
             <UserCheck className="w-4 h-4 sm:w-5 sm:h-5" />
           </button>
+
+          {/* Methodology & Bibliography Modal */}
+          {onOpenMethodology && (
+            <button
+              onClick={onOpenMethodology}
+              className="hidden sm:flex p-2 rounded-xl text-indigo-700 dark:text-indigo-400 hover:bg-indigo-50 dark:hover:bg-indigo-950/40 transition"
+              title="গবেষণা মানহাজ, গ্রন্থপঞ্জি ও পরিভাষা কোষ"
+            >
+              <BookMarked className="w-4 h-4 sm:w-5 sm:h-5" />
+            </button>
+          )}
 
           {/* Theme Switcher Button */}
           <button
