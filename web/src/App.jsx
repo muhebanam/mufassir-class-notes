@@ -14,6 +14,7 @@ import SettingsModal, { QURAN_COLOR_OPTIONS } from './components/SettingsModal';
 import NotesDrawer from './components/NotesDrawer';
 import AuthorModal from './components/AuthorModal';
 import { dataUrl } from './utils/dataUrl';
+import { parseHash, buildHash } from './utils/hashRoute';
 import SurahSidebar from './components/SurahSidebar';
 import TopicExplorerModal from './components/TopicExplorerModal';
 import ThematicQuranView from './components/ThematicQuranView';
@@ -23,10 +24,13 @@ export default function App() {
   const [surahs, setSurahs] = useState([]);
   const [siteMeta, setSiteMeta] = useState(null);
 
-  // Navigation State
-  const [currentSurahId, setCurrentSurahId] = useState(24);
-  const [currentRukuId, setCurrentRukuId] = useState(1);
-  const [selectedAyahNum, setSelectedAyahNum] = useState(1);
+  // Initial route parsed once from the URL hash (single source of truth)
+  const initialHashRoute = typeof window !== 'undefined' ? parseHash(window.location.hash) : null;
+
+  // Navigation State (lazy-initialized from the hash so effects start with correct values)
+  const [currentSurahId, setCurrentSurahId] = useState(() => (initialHashRoute?.view === 'study' ? initialHashRoute.surahId : 24));
+  const [currentRukuId, setCurrentRukuId] = useState(() => (initialHashRoute?.mode === 'ruku' && initialHashRoute.rukuId ? initialHashRoute.rukuId : 1));
+  const [selectedAyahNum, setSelectedAyahNum] = useState(() => (initialHashRoute?.mode === 'ayah' && initialHashRoute.ayahNum ? initialHashRoute.ayahNum : 1));
 
   // Loaded Surah & Ruku Data
   const [surahMeta, setSurahMeta] = useState(null);
@@ -34,10 +38,14 @@ export default function App() {
   const [loading, setLoading] = useState(true);
 
   // Views & Modes: 'dashboard', 'study', or 'topics'
-  const [activeView, setActiveView] = useState('study');
+  const [activeView, setActiveView] = useState(() => (initialHashRoute?.view === 'topics' ? 'topics' : initialHashRoute?.view === 'dashboard' ? 'dashboard' : 'study'));
   const [selectedTopicId, setSelectedTopicId] = useState(null);
   // 3 Distinct Academic Modes: 'mushaf', 'ayah', 'thematic'
-  const [studyMode, setStudyMode] = useState('ayah'); 
+  const [studyMode, setStudyMode] = useState(() => (initialHashRoute?.mode === 'ruku' ? 'ruku' : 'ayah'));
+
+  // True when the ruku was explicitly chosen (hash ruku-N or ruku selector):
+  // meta-load must sync the ayah to that ruku instead of re-deriving the ruku
+  const [explicitRuku, setExplicitRuku] = useState(() => initialHashRoute?.mode === 'ruku');
   const [initialThematicTab, setInitialThematicTab] = useState(() => {
     if (typeof window !== 'undefined') {
       const p = new URLSearchParams(window.location.search);
@@ -138,6 +146,11 @@ export default function App() {
         setSiteMeta(meta);
 
         // Parse URL search params (e.g. ?tab=ulumul_quran)
+        // NOTE: ?tab= is intentionally not encoded in the hash format (scoped out).
+        // The hash writer only rewrites location.hash, so the query param survives
+        // rewrites and the tab still restores on refresh of the original shared link.
+        // Edge case: ?tab= combined with an ayah hash may rewrite the hash into
+        // ruku format after meta loads (extra history entry, same content).
         const urlParams = new URLSearchParams(window.location.search);
         const tabParam = urlParams.get('tab');
         if (tabParam) {
@@ -145,35 +158,7 @@ export default function App() {
           setStudyMode('ruku');
           setActiveView('study');
         }
-
-        // Parse initial hash (e.g. #/24/35 or #/24/ruku-5)
-        const hash = window.location.hash.replace('#/', '').replace('#', '');
-        if (hash) {
-          const parts = hash.split('/');
-          const sId = parseInt(parts[0]);
-          if (!isNaN(sId) && sId >= 24 && sId <= 114) {
-            setCurrentSurahId(sId);
-            setActiveView('study');
-            if (parts[1]) {
-              if (parts[1].startsWith('ruku-')) {
-                const rId = parseInt(parts[1].replace('ruku-', ''));
-                if (!isNaN(rId)) {
-                  setCurrentRukuId(rId);
-                  setStudyMode('ruku');
-                }
-              } else {
-                const aId = parseInt(parts[1]);
-                if (!isNaN(aId)) {
-                  setSelectedAyahNum(aId);
-                  // Only set studyMode to ayah if no tab query parameter was supplied
-                  if (!tabParam) {
-                    setStudyMode('ayah');
-                  }
-                }
-              }
-            }
-          }
-        }
+        // Initial hash parsing happens in the lazy useState initializers above.
       })
       .catch((err) => console.error('Failed to load initial data', err));
   }, []);
@@ -187,6 +172,15 @@ export default function App() {
       .then((r) => r.json())
       .then((meta) => {
         setSurahMeta(meta);
+        if (explicitRuku) {
+          // Ruku came from the hash or the ruku selector: sync the selected ayah
+          // to that ruku's first ayah instead of re-deriving the ruku
+          const rEntry = meta.rukus?.find((r) => r.ruku_id === currentRukuId);
+          if (rEntry) {
+            setSelectedAyahNum(rEntry.ayah_start);
+          }
+          return;
+        }
         // Find which ruku contains selectedAyahNum or default to ruku 1
         let targetRuku = 1;
         if (meta.rukus && meta.rukus.length > 0) {
@@ -214,6 +208,9 @@ export default function App() {
   // 3. Load Ruku Data when currentSurahId or currentRukuId changes (With AbortController & Zero Leakage)
   useEffect(() => {
     if (!currentSurahId || !currentRukuId) return;
+    // Derived-ruku (ayah) flows wait for surah meta so the correct ruku is
+    // fetched first — a premature placeholder fetch would flash mismatched data
+    if (!explicitRuku && !surahMeta) return;
     const controller = new AbortController();
     setLoading(true);
     setRukuData(null); // Clear previous ruku data immediately to prevent leakage
@@ -225,13 +222,6 @@ export default function App() {
         setLoading(false);
         // Reset scroll position to top
         window.scrollTo({ top: 0, behavior: 'instant' });
-        // Ensure selected ayah is within this ruku's range
-        if (data.ayahs && data.ayahs.length > 0) {
-          const exists = data.ayahs.some((a) => a.ayah === selectedAyahNum);
-          if (!exists) {
-            setSelectedAyahNum(data.ayahs[0].ayah);
-          }
-        }
       })
       .catch((err) => {
         if (err.name !== 'AbortError') {
@@ -241,53 +231,75 @@ export default function App() {
       });
 
     return () => controller.abort();
-  }, [currentSurahId, currentRukuId]);
+  }, [currentSurahId, currentRukuId, explicitRuku, surahMeta]);
 
-  // 4. Update URL Hash for Permanent Deep Linking
+  // 4. Update URL Hash for Permanent Deep Linking (echo-guarded writer)
+  const lastWrittenHashRef = useRef(null);
   useEffect(() => {
-    if (activeView === 'dashboard') {
-      window.location.hash = '#/';
-    } else if (currentSurahId && selectedAyahNum) {
-      window.location.hash = `#/${currentSurahId}/${selectedAyahNum}`;
-    }
-  }, [activeView, currentSurahId, selectedAyahNum]);
+    const desired = buildHash({
+      view: activeView,
+      surahId: currentSurahId,
+      rukuId: currentRukuId,
+      ayahNum: selectedAyahNum,
+      mode: studyMode,
+    });
+    if (window.location.hash === desired) return;
+    lastWrittenHashRef.current = desired;
+    window.location.hash = desired;
+  }, [activeView, studyMode, currentSurahId, currentRukuId, selectedAyahNum]);
 
-  // Listen for hashchange events dynamically
+  // Listen for hashchange events (browser back/forward, pasted links)
   useEffect(() => {
     const handleHashChange = () => {
-      const hash = window.location.hash.replace('#/', '').replace('#', '');
-      if (!hash) return;
-      const parts = hash.split('/');
-      const sId = parseInt(parts[0]);
-      if (!isNaN(sId) && sId >= 24 && sId <= 114) {
-        if (sId !== currentSurahId) setCurrentSurahId(sId);
-        setActiveView('study');
-        if (parts[1]) {
-          if (parts[1].startsWith('ruku-')) {
-            const rId = parseInt(parts[1].replace('ruku-', ''));
-            if (!isNaN(rId)) {
-              handleSelectRuku(rId);
-              setStudyMode('ruku');
-            }
-          } else {
-            const aId = parseInt(parts[1]);
-            if (!isNaN(aId)) {
-              setSelectedAyahNum(aId);
-              setStudyMode('ayah');
-              if (surahMeta?.rukus) {
-                const match = surahMeta.rukus.find(r => aId >= r.ayah_start && aId <= r.ayah_end);
-                if (match && match.ruku_id !== currentRukuId) {
-                  setCurrentRukuId(match.ruku_id);
-                }
-              }
-            }
+      // Echo-guard: ignore hash changes we wrote ourselves
+      if (window.location.hash === lastWrittenHashRef.current) return;
+      const route = parseHash(window.location.hash);
+      if (!route) return;
+      // Sync the guard with externally-driven navigation so a later back/forward
+      // to a hash we previously wrote is still applied instead of skipped
+      lastWrittenHashRef.current = window.location.hash;
+
+      if (route.view !== 'study') {
+        setActiveView(route.view);
+        return;
+      }
+      setActiveView('study');
+
+      const surahChanged = route.surahId !== currentSurahId;
+      if (surahChanged) {
+        setCurrentSurahId(route.surahId);
+        setCurrentRukuId(1);
+      }
+
+      if (route.mode === 'ruku' && route.rukuId) {
+        setStudyMode('ruku');
+        if (surahChanged) {
+          setCurrentRukuId(route.rukuId);
+          setExplicitRuku(true);
+          // meta-load (explicitRuku path) syncs selectedAyahNum when meta arrives
+        } else {
+          handleSelectRuku(route.rukuId); // sets explicitRuku + ayah_start
+        }
+      } else if (route.mode === 'ayah' && route.ayahNum) {
+        setStudyMode('ayah');
+        setExplicitRuku(false);
+        setSelectedAyahNum(route.ayahNum);
+        if (!surahChanged && surahMeta?.rukus) {
+          const match = surahMeta.rukus.find(
+            (r) => route.ayahNum >= r.ayah_start && route.ayahNum <= r.ayah_end
+          );
+          if (match && match.ruku_id !== currentRukuId) {
+            setCurrentRukuId(match.ruku_id);
           }
         }
+      } else if (surahChanged) {
+        // Bare #/{surahId}: keep the current mode, drop explicit ruku
+        setExplicitRuku(false);
       }
     };
     window.addEventListener('hashchange', handleHashChange);
     return () => window.removeEventListener('hashchange', handleHashChange);
-  }, [currentSurahId, currentRukuId, surahMeta]);
+  }, [currentSurahId, currentRukuId, selectedAyahNum, surahMeta]);
 
   // 5. Navigation Handlers
   const handleSelectSurah = (sId) => {
@@ -297,11 +309,13 @@ export default function App() {
       setCurrentSurahId(sId);
       setCurrentRukuId(1);
       setSelectedAyahNum(1);
+      setExplicitRuku(false);
       setActiveView('study');
     }
   };
 
   const handleSelectRuku = (rId) => {
+    setExplicitRuku(true);
     setCurrentRukuId(rId);
     if (surahMeta?.rukus) {
       const rEntry = surahMeta.rukus.find((r) => r.ruku_id === rId);
@@ -312,6 +326,7 @@ export default function App() {
   };
 
   const handleSelectAyah = (aNum) => {
+    setExplicitRuku(false);
     setSelectedAyahNum(aNum);
     // Switch to ayah study view if in another view
     if (studyMode !== 'ayah') {
@@ -335,6 +350,7 @@ export default function App() {
     setCurrentSurahId(sId);
     setCurrentRukuId(rId);
     setSelectedAyahNum(aId);
+    setExplicitRuku(false);
     setActiveView('study');
     setStudyMode('ayah');
   };
