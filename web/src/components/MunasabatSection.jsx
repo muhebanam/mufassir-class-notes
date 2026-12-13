@@ -27,16 +27,16 @@ export default function MunasabatSection({ munasabat, ayahNumber = null, prevAya
             <h4 className="font-bold text-sm sm:text-base text-gray-900 dark:text-gray-100 flex flex-wrap items-center gap-1.5">
               <span>০২. আন্তঃআয়াত সংযোগ ও মুনাসাবাত</span>
               {hasRaziOnly ? (
-                <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-indigo-50 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 border border-indigo-200/50 dark:border-indigo-800/40">
+                <span className="text-xs font-semibold px-2 py-0.5 rounded-full bg-indigo-50 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 border border-indigo-200/50 dark:border-indigo-800/40">
                   তাফসীরে কাবীর (ইমাম রাযী)
                 </span>
               ) : sourceText ? (
-                <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 border border-indigo-200/50 dark:border-indigo-800/40">
+                <span className="text-xs font-semibold px-2 py-0.5 rounded-full bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 border border-indigo-200/50 dark:border-indigo-800/40">
                   {sourceText}
                 </span>
               ) : null}
             </h4>
-            <p className="text-[11px] text-gray-500 dark:text-gray-400">
+            <p className="text-xs text-gray-500 dark:text-gray-400">
               কুরআনিক নাযম (نظم القرآن) অনুসারে পূর্বাপর আয়াতের কার্যকারণ ও বিষয়গত সম্পর্ক
             </p>
           </div>
@@ -108,7 +108,7 @@ export default function MunasabatSection({ munasabat, ayahNumber = null, prevAya
                 aria-expanded={showNazmPanel}
               >
                 <span>শাস্ত্রীয় নাযমুল কুরআন আকরগ্রন্থ ({nazmScholars.length}টি আকর উৎস: বিক্বাঈ / রাযী / ইবনে আশূর)</span>
-                <span className="text-[11px] font-mono">{showNazmPanel ? '▲' : '▼'}</span>
+                <span className="text-xs font-mono">{showNazmPanel ? '▲' : '▼'}</span>
               </button>
 
               {showNazmPanel && (
@@ -123,7 +123,7 @@ export default function MunasabatSection({ munasabat, ayahNumber = null, prevAya
                           {item.scholar} — <span className="font-semibold text-gray-700 dark:text-gray-300">{item.book}</span>
                         </span>
                         {item.citation && (
-                          <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-white dark:bg-gray-800 text-amber-800 dark:text-amber-300 border border-amber-200 dark:border-amber-800/60">
+                          <span className="text-xs font-semibold px-2 py-0.5 rounded-full bg-white dark:bg-gray-800 text-amber-800 dark:text-amber-300 border border-amber-200 dark:border-amber-800/60">
                             {item.citation}
                           </span>
                         )}
@@ -152,7 +152,7 @@ export default function MunasabatSection({ munasabat, ayahNumber = null, prevAya
           )}
 
           {/* Source Citation Footer */}
-          <div className="text-[10px] text-gray-400 dark:text-gray-500 flex items-center justify-between pt-1">
+          <div className="text-xs text-gray-400 dark:text-gray-500 flex items-center justify-between pt-1">
             <span>
               {hasRaziOnly
                 ? 'উৎস: তাফসীরে কাবীর (মাফাতীহুল গায়েব) — ইমাম ফখরুদ্দীন আর-রাযী (র.)'

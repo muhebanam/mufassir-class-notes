@@ -62,7 +62,7 @@ export default function SettingsModal({
             >
               <Sun className="w-4 h-4 text-amber-500" />
               <span>Paper Light</span>
-              <span className="text-[10px] text-gray-400 font-normal">ডিফল্ট</span>
+              <span className="text-xs text-gray-400 font-normal">ডিফল্ট</span>
             </button>
 
             <button
@@ -75,7 +75,7 @@ export default function SettingsModal({
             >
               <Sparkles className="w-4 h-4 text-amber-700" />
               <span>Warm Sepia</span>
-              <span className="text-[10px] text-amber-700/70 font-normal">উষ্ণ সেপিয়া</span>
+              <span className="text-xs text-amber-700/70 font-normal">উষ্ণ সেপিয়া</span>
             </button>
 
             <button
@@ -88,7 +88,7 @@ export default function SettingsModal({
             >
               <Moon className="w-4 h-4 text-indigo-400" />
               <span>Academic Dark</span>
-              <span className="text-[10px] text-gray-400 font-normal">নাইট মোড</span>
+              <span className="text-xs text-gray-400 font-normal">নাইট মোড</span>
             </button>
           </div>
         </div>
@@ -122,7 +122,7 @@ export default function SettingsModal({
                       className="w-5 h-5 rounded-full border border-black/10 shadow-xs"
                       style={{ backgroundColor: col.swatch }}
                     />
-                    <span className="text-[11px] text-gray-800 dark:text-gray-200 truncate w-full text-center">
+                    <span className="text-xs text-gray-800 dark:text-gray-200 truncate w-full text-center">
                       {col.label}
                     </span>
                   </button>

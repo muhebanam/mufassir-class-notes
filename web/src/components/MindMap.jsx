@@ -276,7 +276,7 @@ export default function MindMap({
                         <span className="text-emerald-600 dark:text-emerald-400 mt-0.5">•</span>
                         <span className="flex-1">{st.text}</span>
                         {st.ayahs && (
-                          <span className="text-[11px] font-mono text-gray-400 dark:text-gray-500 whitespace-nowrap">
+                          <span className="text-xs font-mono text-gray-400 dark:text-gray-500 whitespace-nowrap">
                             [{st.ayahs}]
                           </span>
                         )}
@@ -357,7 +357,7 @@ export default function MindMap({
                       <div key={sIdx} className="text-xs font-bengali text-gray-700 dark:text-gray-300 flex items-start justify-between gap-2">
                         <span>{st.text}</span>
                         {st.ayahs && (
-                          <span className="font-mono text-[11px] text-gray-400 shrink-0">
+                          <span className="font-mono text-xs text-gray-400 shrink-0">
                             (আয়াত {st.ayahs})
                           </span>
                         )}

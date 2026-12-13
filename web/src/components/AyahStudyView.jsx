@@ -219,7 +219,7 @@ export default function AyahStudyView({
               <BookOpen className="w-4 h-4 text-amber-600" />
               <span>ধারাবাহিক কিতাব মোড • রুকু {toBn(rukuInfo.ruku_id || ayah.ruku)} ({toBn(rukuInfo.ayahs.length)}টি আয়াত)</span>
             </span>
-            <span className="text-[11px] text-gray-500 dark:text-gray-400 hidden sm:inline">
+            <span className="text-xs text-gray-500 dark:text-gray-400 hidden sm:inline">
               যেকোনো আয়াতে ক্লিক করে নির্বাচিত করুন
             </span>
           </div>
@@ -256,7 +256,7 @@ export default function AyahStudyView({
           <div className="bg-emerald-50/50 dark:bg-emerald-950/30 rounded-2xl p-4 border border-emerald-100 dark:border-emerald-800/40 space-y-2">
             <div className="flex items-center justify-between text-xs font-bold text-emerald-900 dark:text-emerald-300">
               <span>নির্বাচিত আয়াত {toBn(ayah.ayah)}-এর বঙ্গানুবাদ:</span>
-              <span className="text-[10px] text-gray-500 dark:text-gray-400">নিচে শাস্ত্রীয় গবেষণা ট্যাবসমূহ দেখুন</span>
+              <span className="text-xs text-gray-500 dark:text-gray-400">নিচে শাস্ত্রীয় গবেষণা ট্যাবসমূহ দেখুন</span>
             </div>
             <p className="text-xs sm:text-sm text-gray-800 dark:text-gray-200 font-bengali leading-relaxed bn-justify">
               {ayah.translation}
@@ -274,7 +274,7 @@ export default function AyahStudyView({
               <div className="lg:col-span-7 space-y-4 lg:border-l lg:border-gray-100 dark:lg:border-gray-700/60 lg:pl-6 order-1 lg:order-2">
                 <div className="flex items-center justify-between text-xs font-bold text-gray-500 dark:text-gray-400 pb-1 border-b border-gray-100 dark:border-gray-700/50">
                   <span className="font-arabic font-bold text-emerald-800 dark:text-emerald-400">النَّصُّ الْقُرْآنِيُّ الْمُبَارَكُ</span>
-                  <span className="font-mono text-[11px] bg-emerald-50 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 px-2 py-0.5 rounded">
+                  <span className="font-mono text-xs bg-emerald-50 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 px-2 py-0.5 rounded">
                     আয়াত {toBn(ayah.ayah)}
                   </span>
                 </div>
@@ -298,7 +298,7 @@ export default function AyahStudyView({
                         <BookOpen className="w-3.5 h-3.5 text-emerald-600" />
                         <span>জালালাইনের মূল পাঠ ও ব্যাখ্যা সংক্ষেপ</span>
                       </span>
-                      <span className="text-[10px] text-emerald-700/80 dark:text-emerald-400">ইমাম মাহাল্লী / সুয়ূতী</span>
+                      <span className="text-xs text-emerald-700/80 dark:text-emerald-400">ইমাম মাহাল্লী / সুয়ূতী</span>
                     </div>
                     <div className="prose text-gray-800 dark:text-gray-200 font-bengali text-xs sm:text-sm leading-relaxed max-h-48 overflow-y-auto">
                       <MarkdownContent content={ayah.jalalayn} />
@@ -311,7 +311,7 @@ export default function AyahStudyView({
               <div className="lg:col-span-5 space-y-4 order-2 lg:order-1">
                 <div className="flex items-center justify-between text-xs font-bold text-gray-500 dark:text-gray-400 pb-1 border-b border-gray-100 dark:border-gray-700/50">
                   <span className="font-bengali text-emerald-800 dark:text-emerald-400 font-bold">সহজ ও প্রামাণিক বঙ্গানুবাদ</span>
-                  <span className="text-[11px] font-mono text-gray-400">বাংলা</span>
+                  <span className="text-xs font-mono text-gray-400">বাংলা</span>
                 </div>
 
                 {/* Fluent Bengali Translation */}
@@ -397,7 +397,7 @@ export default function AyahStudyView({
                   <Icon className="w-3.5 h-3.5" />
                   <span>{t.label}</span>
                   {t.count !== null && (
-                    <span className={`text-[10px] px-1.5 py-0.5 rounded-full font-mono ${
+                    <span className={`text-xs px-1.5 py-0.5 rounded-full font-mono ${
                       isActive ? 'bg-white/20 text-white' : 'bg-gray-100 dark:bg-gray-700 text-gray-600 dark:text-gray-300'
                     }`}>
                       {toBn(t.count)}
@@ -447,7 +447,7 @@ export default function AyahStudyView({
                   <span>শব্দার্থ, সরফ ও শাব্দিক তাহকীক ({toBn(ayah.tahqeeq?.length || ayah.mufradat?.length)}টি শব্দ)</span>
                 </div>
                 {ayah.tahqeeq && ayah.tahqeeq.length > 0 && (
-                  <span className="text-[10px] sm:text-xs font-semibold bg-emerald-100 dark:bg-emerald-950/80 text-emerald-800 dark:text-emerald-300 px-2.5 py-0.5 rounded-full border border-emerald-200 dark:border-emerald-800">
+                  <span className="text-xs font-semibold bg-emerald-100 dark:bg-emerald-950/80 text-emerald-800 dark:text-emerald-300 px-2.5 py-0.5 rounded-full border border-emerald-200 dark:border-emerald-800">
                     মুকাম্মাল লুগাতুল কুরআন মানদণ্ড
                   </span>
                 )}
@@ -467,11 +467,11 @@ export default function AyahStudyView({
                           <span className="font-amiri text-2xl font-bold text-emerald-900 dark:text-emerald-300" dir="rtl">
                             {t.word}
                           </span>
-                          <span className="px-2 py-0.5 rounded-md text-[11px] font-bold bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 font-arabic">
+                          <span className="px-2 py-0.5 rounded-md text-xs font-bold bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 font-arabic">
                             {t.word_type}
                           </span>
                           {t.prefix_suffix_note && (
-                            <span className="text-[11px] text-gray-500 dark:text-gray-400 font-bengali">
+                            <span className="text-xs text-gray-500 dark:text-gray-400 font-bengali">
                               ({t.prefix_suffix_note})
                             </span>
                           )}
@@ -486,7 +486,7 @@ export default function AyahStudyView({
                         <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
                           {t.morphology.root && (
                             <div className="bg-white dark:bg-gray-800 p-2.5 rounded-xl border border-gray-100 dark:border-gray-700">
-                              <span className="text-[10px] text-gray-400 block font-bengali">মূলবর্ণ (মাদ্দাহ):</span>
+                              <span className="text-xs text-gray-400 block font-bengali">মূলবর্ণ (মাদ্দাহ):</span>
                               <span className="font-bold text-emerald-800 dark:text-emerald-300 font-mono text-sm">
                                 {t.morphology.root}
                               </span>
@@ -494,7 +494,7 @@ export default function AyahStudyView({
                           )}
                           {t.morphology.jins && (
                             <div className="bg-white dark:bg-gray-800 p-2.5 rounded-xl border border-gray-100 dark:border-gray-700">
-                              <span className="text-[10px] text-gray-400 block font-bengali">জিনস (সাত প্রকার):</span>
+                              <span className="text-xs text-gray-400 block font-bengali">জিনস (সাত প্রকার):</span>
                               <span className="font-semibold text-gray-800 dark:text-gray-200 font-arabic text-xs" dir="rtl">
                                 {t.morphology.jins}
                               </span>
@@ -502,7 +502,7 @@ export default function AyahStudyView({
                           )}
                           {t.morphology.bab && (
                             <div className="bg-white dark:bg-gray-800 p-2.5 rounded-xl border border-gray-100 dark:border-gray-700">
-                              <span className="text-[10px] text-gray-400 block font-bengali">বাব:</span>
+                              <span className="text-xs text-gray-400 block font-bengali">বাব:</span>
                               <span className="font-semibold text-gray-800 dark:text-gray-200 font-arabic text-xs" dir="rtl">
                                 {t.morphology.bab}
                               </span>
@@ -510,7 +510,7 @@ export default function AyahStudyView({
                           )}
                           {t.morphology.sighah && (
                             <div className="bg-white dark:bg-gray-800 p-2.5 rounded-xl border border-gray-100 dark:border-gray-700">
-                              <span className="text-[10px] text-gray-400 block font-bengali">সীগাহ ও বহছ:</span>
+                              <span className="text-xs text-gray-400 block font-bengali">সীগাহ ও বহছ:</span>
                               <span className="font-semibold text-gray-800 dark:text-gray-200 font-arabic text-xs" dir="rtl">
                                 {t.morphology.sighah} • {t.morphology.bahas}
                               </span>
@@ -518,18 +518,18 @@ export default function AyahStudyView({
                           )}
                           {t.morphology.masdar && (
                             <div className="bg-white dark:bg-gray-800 p-2.5 rounded-xl border border-gray-100 dark:border-gray-700 col-span-2">
-                              <span className="text-[10px] text-gray-400 block font-bengali">মাসদার ও মৌলিক অর্থ:</span>
+                              <span className="text-xs text-gray-400 block font-bengali">মাসদার ও মৌলিক অর্থ:</span>
                               <span className="font-semibold text-gray-800 dark:text-gray-200 font-arabic" dir="rtl">
                                 {t.morphology.masdar}
                               </span>
-                              <span className="text-gray-500 dark:text-gray-400 text-[11px] ml-1.5 font-bengali">
+                              <span className="text-gray-500 dark:text-gray-400 text-xs ml-1.5 font-bengali">
                                 ({t.morphology.masdar_meaning})
                               </span>
                             </div>
                           )}
                           {t.morphology.singular_plural && (
                             <div className="bg-white dark:bg-gray-800 p-2.5 rounded-xl border border-gray-100 dark:border-gray-700 col-span-2">
-                              <span className="text-[10px] text-gray-400 block font-bengali">বচন রূপ (মুফরাদ ও জমা):</span>
+                              <span className="text-xs text-gray-400 block font-bengali">বচন রূপ (মুফরাদ ও জমা):</span>
                               <span className="font-semibold text-gray-800 dark:text-gray-200 font-arabic" dir="rtl">
                                 {t.morphology.singular_plural}
                               </span>
@@ -565,7 +565,7 @@ export default function AyahStudyView({
                       {/* Classical Notes Accordion */}
                       {t.classical_notes && t.classical_notes.length > 0 && (
                         <div className="space-y-1.5 pt-1">
-                          <span className="text-[11px] font-bold text-gray-500 dark:text-gray-400 block uppercase tracking-wide font-bengali">
+                          <span className="text-xs font-bold text-gray-500 dark:text-gray-400 block uppercase tracking-wide font-bengali">
                             ক্লাসিক্যাল ভাষাতাত্ত্বিক উদ্ধৃতি:
                           </span>
                           <div className="space-y-1.5">

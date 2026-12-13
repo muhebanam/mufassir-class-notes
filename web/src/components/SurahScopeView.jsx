@@ -117,7 +117,7 @@ export default function SurahScopeView({
             </h2>
           </div>
           {introChapters.length > 1 && (
-            <span className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800 font-bengali">
+            <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800 font-bengali">
               {toBn(introChapters.length)}টি অধ্যায়
             </span>
           )}
@@ -191,12 +191,12 @@ export default function SurahScopeView({
                       {r.ruku_id}
                     </span>
                     {r.status === 'gold' ? (
-                      <span className="inline-flex items-center gap-0.5 text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800 font-bengali">
+                      <span className="inline-flex items-center gap-0.5 text-xs font-bold px-1.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800 font-bengali">
                         <CheckCircle2 className="w-2.5 h-2.5" />
                         <span>গোল্ড</span>
                       </span>
                     ) : (
-                      <span className="inline-flex items-center gap-0.5 text-[10px] font-medium px-1.5 py-0.5 rounded-full bg-amber-100 dark:bg-amber-950 text-amber-800 dark:text-amber-300 font-bengali">
+                      <span className="inline-flex items-center gap-0.5 text-xs font-medium px-1.5 py-0.5 rounded-full bg-amber-100 dark:bg-amber-950 text-amber-800 dark:text-amber-300 font-bengali">
                         <AlertCircle className="w-2.5 h-2.5" />
                         <span>খসড়া</span>
                       </span>
@@ -217,7 +217,7 @@ export default function SurahScopeView({
                 {Array.isArray(r.subtopics) && r.subtopics.length > 0 && (
                   <div className="mt-2.5 pt-2 border-t border-gray-200/70 dark:border-gray-700/60 space-y-1">
                     {r.subtopics.slice(0, 3).map((st, sIdx) => (
-                      <div key={sIdx} className="flex items-start gap-1 text-[11px] text-gray-500 dark:text-gray-400 font-bengali leading-snug">
+                      <div key={sIdx} className="flex items-start gap-1 text-xs text-gray-500 dark:text-gray-400 font-bengali leading-snug">
                         <span className="text-emerald-600 dark:text-emerald-400">•</span>
                         <span className="flex-1 line-clamp-1">{st.text}</span>
                       </div>

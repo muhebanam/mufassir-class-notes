@@ -67,17 +67,17 @@ export default function AuthorModal({ isOpen, onClose }) {
 
           <div className="grid grid-cols-2 gap-2 pt-1">
             <div>
-              <span className="text-gray-500 dark:text-gray-400 block text-[11px]">প্রকাশনা সংস্থা:</span>
+              <span className="text-gray-500 dark:text-gray-400 block text-xs">প্রকাশনা সংস্থা:</span>
               <strong className="text-emerald-800 dark:text-emerald-300">মাকতাবাতুল ইসহাক</strong>
             </div>
             <div>
-              <span className="text-gray-500 dark:text-gray-400 block text-[11px]">প্রকাশনা কার্যালয়:</span>
+              <span className="text-gray-500 dark:text-gray-400 block text-xs">প্রকাশনা কার্যালয়:</span>
               <span>রিয়াজবাগ, রামপুরা, ঢাকা</span>
             </div>
           </div>
 
           <div className="pt-1">
-            <span className="text-gray-500 dark:text-gray-400 block text-[11px]">গবেষণা ও সম্পাদনা পরিষদ:</span>
+            <span className="text-gray-500 dark:text-gray-400 block text-xs">গবেষণা ও সম্পাদনা পরিষদ:</span>
             <strong>তা'য়াল্লূম গবেষণা ও সম্পাদনা পরিষদ</strong>
           </div>
         </div>
@@ -91,7 +91,7 @@ export default function AuthorModal({ isOpen, onClose }) {
           <p className="leading-relaxed bn-justify">
             তাফসীরুল জালালাইন বঙ্গানুবাদ ও প্রামাণ্য তাহকীক — সর্বস্বত্ব সংরক্ষিত: <strong>মুফতী মুহাম্মাদ মুহিব্বুল্লাহ</strong>।
           </p>
-          <p className="text-[11px] text-amber-900/80 dark:text-amber-300/80 leading-relaxed bn-justify">
+          <p className="text-xs text-amber-900/80 dark:text-amber-300/80 leading-relaxed bn-justify">
             দ্বীনি গবেষণা, ক্লাসে শিক্ষাদান ও দাওয়াতী প্রচারের স্বার্থে তথ্যসূত্র ও অনুবাদকের নাম উল্লেখসহ উন্মুক্ত ব্যবহার করা যাবে।
           </p>
         </div>

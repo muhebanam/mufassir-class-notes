@@ -173,7 +173,7 @@ export default function SurahSidebar({
                           {s.name_bn}
                         </span>
                         <span
-                          className={`text-[10px] px-1.5 py-0.5 rounded font-semibold shrink-0 ${
+                          className={`text-xs px-1.5 py-0.5 rounded font-semibold shrink-0 ${
                             s.type === 'মাদানী'
                               ? 'bg-teal-100 dark:bg-teal-950 text-teal-800 dark:text-teal-300'
                               : 'bg-amber-100 dark:bg-amber-950 text-amber-800 dark:text-amber-300'
@@ -182,7 +182,7 @@ export default function SurahSidebar({
                           {s.type}
                         </span>
                       </div>
-                      <p className="text-[11px] text-gray-500 dark:text-gray-400 truncate">
+                      <p className="text-xs text-gray-500 dark:text-gray-400 truncate">
                         {s.meaning ? `${s.meaning} • ` : ''}
                         {toBn(s.ayah_count)} আয়াত • {toBn(s.ruku_count)} রুকু
                       </p>
@@ -195,7 +195,7 @@ export default function SurahSidebar({
                       {s.name_ar}
                     </span>
                     {isSelected && (
-                      <span className="text-[10px] font-bold text-emerald-600 dark:text-emerald-400 flex items-center justify-end gap-0.5">
+                      <span className="text-xs font-bold text-emerald-600 dark:text-emerald-400 flex items-center justify-end gap-0.5">
                         <Check className="w-3 h-3" /> বর্তমান
                       </span>
                     )}

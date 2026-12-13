@@ -68,7 +68,7 @@ export default function AyahQuickIndex({
               <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
               সূচিপত্র:
             </span>
-            <span className="text-[11px] text-gray-500 dark:text-gray-400 hidden sm:inline">
+            <span className="text-xs text-gray-500 dark:text-gray-400 hidden sm:inline">
               (দল ১: এই আয়াতের স্বতন্ত্র অধ্যায় | দল ২: রুকুর সামগ্রিক প্রেক্ষাপট)
             </span>
           </div>
@@ -95,7 +95,7 @@ export default function AyahQuickIndex({
         >
           {/* GROUP 1: Ayah Specific Chapters */}
           <div className="flex items-center gap-1 bg-emerald-50/60 dark:bg-emerald-950/30 p-1 rounded-xl border border-emerald-200/60 dark:border-emerald-800/40 shrink-0">
-            <span className="text-[10px] font-bold text-emerald-800 dark:text-emerald-300 px-1.5 shrink-0 hidden md:inline">
+            <span className="text-xs font-bold text-emerald-800 dark:text-emerald-300 px-1.5 shrink-0 hidden md:inline">
               আয়াত {toBn(ayahNumber)}:
             </span>
             {AYAH_SECTIONS.map((sec) => {
@@ -115,7 +115,7 @@ export default function AyahQuickIndex({
                   }`}
                   title={sec.label}
                 >
-                  <span className="font-mono text-[10px] opacity-75">{sec.num}</span>
+                  <span className="font-mono text-xs opacity-75">{sec.num}</span>
                   <span className="whitespace-nowrap">{sec.label}</span>
                 </button>
               );
@@ -128,7 +128,7 @@ export default function AyahQuickIndex({
           <div className="flex items-center gap-1 bg-indigo-50/50 dark:bg-indigo-950/30 p-1 rounded-xl border border-indigo-200/60 dark:border-indigo-800/40 shrink-0">
             <button
               onClick={onToggleRukuGroup}
-              className="flex items-center gap-1 px-2 py-1 rounded-lg text-[11px] font-bold text-indigo-900 dark:text-indigo-300 hover:bg-indigo-100/60 dark:hover:bg-indigo-900/40 transition shrink-0"
+              className="flex items-center gap-1 px-2 py-1 rounded-lg text-xs font-bold text-indigo-900 dark:text-indigo-300 hover:bg-indigo-100/60 dark:hover:bg-indigo-900/40 transition shrink-0"
               title="রুকু-স্তরের সামগ্রিক অধ্যায়গুলো খুলুন/ভাঁজ করুন"
             >
               <Layers className="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400" />
@@ -157,7 +157,7 @@ export default function AyahQuickIndex({
                   }`}
                   title={`${sec.num} ${sec.label}`}
                 >
-                  <span className="font-mono text-[10px] text-indigo-500 dark:text-indigo-400 font-bold">{sec.num}</span>
+                  <span className="font-mono text-xs text-indigo-500 dark:text-indigo-400 font-bold">{sec.num}</span>
                   <span className="whitespace-nowrap">{sec.label.split(' ')[0]}</span>
                 </button>
               );

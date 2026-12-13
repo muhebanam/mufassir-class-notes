@@ -138,7 +138,7 @@ export default function BahouthTopics({ ayah }) {
             <button
               key={f}
               onClick={() => setActiveFilter(f)}
-              className={`px-2.5 py-1 rounded-md text-[11px] font-semibold font-bengali transition ${
+              className={`px-2.5 py-1 rounded-md text-xs font-semibold font-bengali transition ${
                 activeFilter === f
                   ? 'bg-amber-500 text-white shadow-xs'
                   : 'text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-gray-100'
@@ -188,7 +188,7 @@ export default function BahouthTopics({ ayah }) {
                 >
                   <div className="flex items-center gap-3 flex-1 min-w-0">
                     {/* Scope Badge */}
-                    <span className={`shrink-0 px-2 py-0.5 rounded-full text-[10px] font-bold font-mono ${
+                    <span className={`shrink-0 px-2 py-0.5 rounded-full text-xs font-bold font-mono ${
                       topic.scope === 'global' 
                         ? 'bg-emerald-100 dark:bg-emerald-950/80 text-emerald-800 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800'
                         : 'bg-blue-100 dark:bg-blue-950/80 text-blue-800 dark:text-blue-300 border border-blue-200 dark:border-blue-800'
@@ -229,7 +229,7 @@ export default function BahouthTopics({ ayah }) {
                             window.dispatchEvent(new CustomEvent('open-thematic-topic', { detail: topic.topic_id }));
                           }
                         }}
-                        className="text-[10px] font-bold bg-emerald-50 dark:bg-emerald-950/50 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 text-emerald-700 dark:text-emerald-300 px-2 py-0.5 rounded border border-emerald-200 dark:border-emerald-800 inline-flex items-center gap-1 cursor-pointer"
+                        className="text-xs font-bold bg-emerald-50 dark:bg-emerald-950/50 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 text-emerald-700 dark:text-emerald-300 px-2 py-0.5 rounded border border-emerald-200 dark:border-emerald-800 inline-flex items-center gap-1 cursor-pointer"
                         title="বিষয়ভিত্তিক কুরআন (৫০৮)-এ সব আয়াত দেখুন"
                       >
                         <span>কুরআনে {topic.global_ayah_count} আয়াত</span>
@@ -273,7 +273,7 @@ export default function BahouthTopics({ ayah }) {
                                     {v.surah >= 24 && v.surah <= 114 && (
                                       <button
                                         onClick={() => { window.location.hash = `#${v.surah}/${v.ayah}`; }}
-                                        className="inline-flex items-center gap-1 text-[10px] font-bengali text-amber-700 dark:text-amber-300 hover:underline"
+                                        className="inline-flex items-center gap-1 text-xs font-bengali text-amber-700 dark:text-amber-300 hover:underline"
                                       >
                                         <span>তাফসীর</span>
                                         <ExternalLink className="w-2.5 h-2.5" />
@@ -286,7 +286,7 @@ export default function BahouthTopics({ ayah }) {
                                 </div>
                               ))}
                               {loadedTopicData[topic.topic_id].verses.length > 12 && (
-                                <p className="text-[11px] font-bengali text-gray-500 dark:text-gray-400 text-center">
+                                <p className="text-xs font-bengali text-gray-500 dark:text-gray-400 text-center">
                                   আরও {loadedTopicData[topic.topic_id].verses.length - 12}টি আয়াত (হেডারের বিষয়সূচী বাটন থেকে সবগুলো দেখুন)
                                 </p>
                               )}
@@ -296,13 +296,13 @@ export default function BahouthTopics({ ayah }) {
                               {topic.global_ayahs.slice(0, 8).map((v, i) => (
                                 <span
                                   key={i}
-                                  className="px-2 py-0.5 rounded-full text-[10px] font-mono bg-white dark:bg-gray-800 text-emerald-800 dark:text-emerald-200 border border-emerald-200 dark:border-emerald-800 hover:bg-emerald-100 dark:hover:bg-emerald-900/50 cursor-pointer transition"
+                                  className="px-2 py-0.5 rounded-full text-xs font-mono bg-white dark:bg-gray-800 text-emerald-800 dark:text-emerald-200 border border-emerald-200 dark:border-emerald-800 hover:bg-emerald-100 dark:hover:bg-emerald-900/50 cursor-pointer transition"
                                 >
                                   {v.surah}:{v.ayah}
                                 </span>
                               ))}
                               {topic.global_ayahs.length > 8 && (
-                                <span className="px-2 py-0.5 rounded-full text-[10px] font-mono bg-gray-100 dark:bg-gray-700 text-gray-500 dark:text-gray-400">
+                                <span className="px-2 py-0.5 rounded-full text-xs font-mono bg-gray-100 dark:bg-gray-700 text-gray-500 dark:text-gray-400">
                                   +{topic.global_ayahs.length - 8} আরও
                                 </span>
                               )}
@@ -326,7 +326,7 @@ export default function BahouthTopics({ ayah }) {
                               {topic.local_ayahs.map((v, i) => (
                                 <span
                                   key={i}
-                                  className="px-2 py-0.5 rounded-full text-[10px] font-mono bg-white dark:bg-gray-800 text-blue-800 dark:text-blue-200 border border-blue-200 dark:border-blue-800"
+                                  className="px-2 py-0.5 rounded-full text-xs font-mono bg-white dark:bg-gray-800 text-blue-800 dark:text-blue-200 border border-blue-200 dark:border-blue-800"
                                 >
                                   {v}
                                 </span>
@@ -337,7 +337,7 @@ export default function BahouthTopics({ ayah }) {
                       )}
 
                       {/* Source Attribution */}
-                      <div className="text-[10px] text-gray-500 dark:text-gray-400 font-bengali flex items-center gap-1">
+                      <div className="text-xs text-gray-500 dark:text-gray-400 font-bengali flex items-center gap-1">
                         <BookOpen className="w-3 h-3" />
                         <span>সূত্র: বাহাউথ (মাদীনা মুনাওয়ারা) থিমেটিক ডেটাবেস</span>
                       </div>

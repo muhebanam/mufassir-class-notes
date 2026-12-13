@@ -287,7 +287,7 @@ export default function ThematicView({ rukuData, surahInfo, onSwitchToAyahStudy 
                       <Icon className="w-3.5 h-3.5 shrink-0" />
                       <span className="truncate">{item.label}</span>
                     </span>
-                    <span className={`text-[10px] font-mono px-1 rounded ${
+                    <span className={`text-xs font-mono px-1 rounded ${
                       isActive ? 'bg-white/20 text-white' : 'text-gray-400'
                     }`}>
                       {item.num}

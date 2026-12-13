@@ -22,7 +22,7 @@ export default function BottomNav({
           }`}
         >
           <Home className="w-4 h-4 mb-0.5" />
-          <span className="text-[10px] truncate max-w-full font-bengali">সূরা সূচি</span>
+          <span className="text-xs truncate max-w-full font-bengali">সূরা সূচি</span>
         </button>
 
         {/* 2. Surah Scope */}
@@ -38,7 +38,7 @@ export default function BottomNav({
           }`}
         >
           <Sparkles className="w-4 h-4 mb-0.5" />
-          <span className="text-[10px] truncate max-w-full font-bengali">সূরা পরিচিতি</span>
+          <span className="text-xs truncate max-w-full font-bengali">সূরা পরিচিতি</span>
         </button>
 
         {/* 3. Ruku Scope */}
@@ -54,7 +54,7 @@ export default function BottomNav({
           }`}
         >
           <Layers className="w-4 h-4 mb-0.5" />
-          <span className="text-[10px] truncate max-w-full font-bengali">রুকু আলোচনা</span>
+          <span className="text-xs truncate max-w-full font-bengali">রুকু আলোচনা</span>
         </button>
 
         {/* 4. Ayah Scope */}
@@ -70,7 +70,7 @@ export default function BottomNav({
           }`}
         >
           <BookOpen className="w-4 h-4 mb-0.5" />
-          <span className="text-[10px] truncate max-w-full font-bengali">আয়াত স্টাডি</span>
+          <span className="text-xs truncate max-w-full font-bengali">আয়াত স্টাডি</span>
         </button>
 
         {/* 5. Notes */}
@@ -79,7 +79,7 @@ export default function BottomNav({
           className="flex flex-col items-center justify-center py-1 text-gray-500 dark:text-gray-400 hover:text-gray-900 transition"
         >
           <FileText className="w-4 h-4 mb-0.5" />
-          <span className="text-[10px] truncate max-w-full font-bengali">নোটস</span>
+          <span className="text-xs truncate max-w-full font-bengali">নোটস</span>
         </button>
       </div>
     </nav>

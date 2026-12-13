@@ -56,7 +56,7 @@ export default function TahqeeqTable({ words = [], ayahNumber = null, compact = 
                 {toBn(filteredWords.length)}/{toBn(words.length)}টি শব্দ
               </span>
             </h4>
-            <p className="text-[11px] text-gray-500 dark:text-gray-400 font-bengali">
+            <p className="text-xs text-gray-500 dark:text-gray-400 font-bengali">
               দারসে নেযামী ও মুকাম্মাল লুগাতুল কুরআনের মানদণ্ডে সরফী ও লুগাভী তাহকীক
             </p>
           </div>
@@ -153,7 +153,7 @@ export default function TahqeeqTable({ words = [], ayahNumber = null, compact = 
                       {wordDisplay}
                     </span>
                     {item.word_type && (
-                      <span className="px-2 py-0.5 rounded-md text-[11px] font-bold bg-emerald-100 dark:bg-emerald-900/40 text-emerald-800 dark:text-emerald-300 font-arabic" dir="rtl">
+                      <span className="px-2 py-0.5 rounded-md text-xs font-bold bg-emerald-100 dark:bg-emerald-900/40 text-emerald-800 dark:text-emerald-300 font-arabic" dir="rtl">
                         {item.word_type}
                       </span>
                     )}
@@ -173,7 +173,7 @@ export default function TahqeeqTable({ words = [], ayahNumber = null, compact = 
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-xs">
                   {/* Box 1: Root / মাদ্দাহ */}
                   <div className="bg-white dark:bg-gray-900/60 p-2.5 rounded-xl border border-gray-200/70 dark:border-gray-700/60 space-y-1">
-                    <span className="text-[10px] text-gray-400 dark:text-gray-500 block font-bengali">
+                    <span className="text-xs text-gray-400 dark:text-gray-500 block font-bengali">
                       মূলবর্ণ (মাদ্দাহ):
                     </span>
                     <span className="font-bold text-emerald-800 dark:text-emerald-300 font-arabic text-sm block" dir="rtl">
@@ -183,7 +183,7 @@ export default function TahqeeqTable({ words = [], ayahNumber = null, compact = 
 
                   {/* Box 2: Jins / জিনস */}
                   <div className="bg-white dark:bg-gray-900/60 p-2.5 rounded-xl border border-gray-200/70 dark:border-gray-700/60 space-y-1">
-                    <span className="text-[10px] text-gray-400 dark:text-gray-500 block font-bengali">
+                    <span className="text-xs text-gray-400 dark:text-gray-500 block font-bengali">
                       জিনস (সাত প্রকার):
                     </span>
                     <span className="font-semibold text-gray-800 dark:text-gray-200 font-arabic text-xs block" dir="rtl">
@@ -193,7 +193,7 @@ export default function TahqeeqTable({ words = [], ayahNumber = null, compact = 
 
                   {/* Box 3: Bab / বাব */}
                   <div className="bg-white dark:bg-gray-900/60 p-2.5 rounded-xl border border-gray-200/70 dark:border-gray-700/60 space-y-1">
-                    <span className="text-[10px] text-gray-400 dark:text-gray-500 block font-bengali">
+                    <span className="text-xs text-gray-400 dark:text-gray-500 block font-bengali">
                       বাব / আবওয়াব:
                     </span>
                     <span className="font-semibold text-gray-800 dark:text-gray-200 font-arabic text-xs block" dir="rtl">
@@ -203,7 +203,7 @@ export default function TahqeeqTable({ words = [], ayahNumber = null, compact = 
 
                   {/* Box 4: Sighah & Bahas / ওযন */}
                   <div className="bg-white dark:bg-gray-900/60 p-2.5 rounded-xl border border-gray-200/70 dark:border-gray-700/60 space-y-1">
-                    <span className="text-[10px] text-gray-400 dark:text-gray-500 block font-bengali">
+                    <span className="text-xs text-gray-400 dark:text-gray-500 block font-bengali">
                       সীগাহ ও বহছ / ওযন:
                     </span>
                     <span className="font-semibold text-emerald-700 dark:text-emerald-300 font-arabic text-xs block leading-relaxed" dir="rtl">
@@ -219,11 +219,11 @@ export default function TahqeeqTable({ words = [], ayahNumber = null, compact = 
                       <div className="px-2.5 py-1 rounded-lg bg-emerald-50/70 dark:bg-emerald-950/30 text-emerald-900 dark:text-emerald-200 border border-emerald-200/60 dark:border-emerald-800/40">
                         <span className="text-gray-500 dark:text-gray-400">মাসদার: </span>
                         <strong className="font-arabic font-bold">{morph.masdar}</strong>
-                        {morph.masdar_meaning && <span className="ml-1 text-[11px]">({morph.masdar_meaning})</span>}
+                        {morph.masdar_meaning && <span className="ml-1 text-xs">({morph.masdar_meaning})</span>}
                       </div>
                     )}
                     {(item['কুরআনে মূলধাতুর মোট প্রয়োগ'] || item['কুরআনে পুনরাবৃত্তি (সূরা/কুরআন)']) && (
-                      <div className="px-2.5 py-1 rounded-lg bg-gray-100 dark:bg-gray-700/60 text-gray-700 dark:text-gray-300 font-mono text-[11px]">
+                      <div className="px-2.5 py-1 rounded-lg bg-gray-100 dark:bg-gray-700/60 text-gray-700 dark:text-gray-300 font-mono text-xs">
                         কুরআনে মোট প্রয়োগ: <strong>{toBn(item['কুরআনে মূলধাতুর মোট প্রয়োগ'] || item['কুরআনে পুনরাবৃত্তি (সূরা/কুরআন)'])}</strong> বার
                       </div>
                     )}
@@ -248,7 +248,7 @@ export default function TahqeeqTable({ words = [], ayahNumber = null, compact = 
                     )}
 
                     {item.classical_notes && item.classical_notes.map((cn, cIdx) => (
-                      <div key={cIdx} className="p-2.5 rounded-xl bg-amber-50/70 dark:bg-amber-950/20 border border-amber-200/50 dark:border-amber-800/30 text-[11px] leading-relaxed bn-justify">
+                      <div key={cIdx} className="p-2.5 rounded-xl bg-amber-50/70 dark:bg-amber-950/20 border border-amber-200/50 dark:border-amber-800/30 text-xs leading-relaxed bn-justify">
                         <strong className="text-amber-900 dark:text-amber-300 font-bold mr-1.5">
                           {cn.scholar_or_book}:
                         </strong>
@@ -307,7 +307,7 @@ export default function TahqeeqTable({ words = [], ayahNumber = null, compact = 
                         {meaningDisplay}
                       </div>
                       {item.word_type && (
-                        <span className="inline-block mt-1 px-2 py-0.5 rounded text-[11px] font-medium bg-emerald-100 dark:bg-emerald-900/40 text-emerald-800 dark:text-emerald-300 font-arabic" dir="rtl">
+                        <span className="inline-block mt-1 px-2 py-0.5 rounded text-xs font-medium bg-emerald-100 dark:bg-emerald-900/40 text-emerald-800 dark:text-emerald-300 font-arabic" dir="rtl">
                           {item.word_type}
                         </span>
                       )}

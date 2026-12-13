@@ -244,7 +244,7 @@ export default function ThematicQuranView({
           </button>
           <div>
             <div className="flex items-center gap-2 flex-wrap">
-              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 dark:bg-emerald-900/40 text-emerald-800 dark:text-emerald-300">
+              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-xs font-bold bg-emerald-100 dark:bg-emerald-900/40 text-emerald-800 dark:text-emerald-300">
                 <Compass className="w-3 h-3" />
                 মাদীনা মুনাওয়ারা ডেটাবেস
               </span>
@@ -361,16 +361,16 @@ export default function ThematicQuranView({
               >
                 <div className="space-y-1.5">
                   <div className="flex items-center justify-between gap-2">
-                    <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 border border-emerald-200/70 dark:border-emerald-800/60">
+                    <span className="text-xs font-bold px-2 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 border border-emerald-200/70 dark:border-emerald-800/60">
                       {t.category_bn || 'কুরআনিক বিষয়'}
                     </span>
                     <div className="flex items-center gap-1.5">
                       {t.has_essay && (
-                        <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-amber-100 dark:bg-amber-900/40 text-amber-800 dark:text-amber-300">
+                        <span className="text-xs font-bold px-1.5 py-0.5 rounded bg-amber-100 dark:bg-amber-900/40 text-amber-800 dark:text-amber-300">
                           প্রবন্ধ প্রস্তুত
                         </span>
                       )}
-                      <span className="text-[11px] font-mono text-gray-400">
+                      <span className="text-xs font-mono text-gray-400">
                         #{toBn(t.topic_id)}
                       </span>
                     </div>
@@ -396,7 +396,7 @@ export default function ThematicQuranView({
                   )}
                 </div>
 
-                <div className="pt-2 border-t border-gray-100 dark:border-gray-700/60 flex items-center justify-between text-[11px] text-gray-500 dark:text-gray-400">
+                <div className="pt-2 border-t border-gray-100 dark:border-gray-700/60 flex items-center justify-between text-xs text-gray-500 dark:text-gray-400">
                   <span>
                     <strong className="text-emerald-700 dark:text-emerald-400">
                       {toBn(t.count)}
@@ -521,7 +521,7 @@ export default function ThematicQuranView({
                   <FileText className="w-4 h-4" />
                   <span>📝 পূর্ণাঙ্গ প্রবন্ধ (মনোগ্রাফ)</span>
                   {topicDetail?.essay_words > 0 && (
-                    <span className="text-[11px] opacity-85">
+                    <span className="text-xs opacity-85">
                       ({toBn(topicDetail.essay_words)} শব্দ)
                     </span>
                   )}
@@ -641,7 +641,7 @@ export default function ThematicQuranView({
                             {getSurahName(v.surah)} : আয়াত {toBn(v.ayah)}
                           </span>
                           {v.page_number && (
-                            <span className="text-[11px] text-gray-400">
+                            <span className="text-xs text-gray-400">
                               মুসহাফ পৃ. {toBn(v.page_number)}
                             </span>
                           )}

@@ -36,20 +36,20 @@ export default function ComparativeTafsirSection({
             <div className="flex flex-wrap items-center gap-2">
               <h4 className="font-bold text-sm sm:text-base text-gray-900 dark:text-gray-100 flex items-center gap-1.5">
                 <span>০৫. তুলনামূলক তাফসীর ও বিশ্লেষণ</span>
-                <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-amber-100/70 dark:bg-amber-950 text-amber-800 dark:text-amber-300 font-bold border border-amber-300/40 dark:border-amber-800/50">
+                <span className="text-xs font-mono px-2 py-0.5 rounded-full bg-amber-100/70 dark:bg-amber-950 text-amber-800 dark:text-amber-300 font-bold border border-amber-300/40 dark:border-amber-800/50">
                   আয়াত {toBn(ayahNumber)}
                 </span>
               </h4>
 
               {/* Multi-Ayah Joint Coverage Badge */}
               {coversLabel && (
-                <span className="inline-flex items-center gap-1 text-[11px] font-semibold px-2 py-0.5 rounded-full bg-indigo-50 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800 shadow-2xs animate-fadeIn">
+                <span className="inline-flex items-center gap-1 text-xs font-semibold px-2 py-0.5 rounded-full bg-indigo-50 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800 shadow-2xs animate-fadeIn">
                   <Layers className="w-3 h-3 text-indigo-500" />
                   <span>{coversLabel}</span>
                 </span>
               )}
             </div>
-            <p className="text-[11px] text-gray-500 dark:text-gray-400">
+            <p className="text-xs text-gray-500 dark:text-gray-400">
               তাফসীরে কবীর (ইমাম রাযী), জামিউল বায়ান (তাবারী), তাফসীর ইবনে কাসীর ও কুরতুবী
             </p>
           </div>

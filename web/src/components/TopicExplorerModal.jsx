@@ -208,7 +208,7 @@ export default function TopicExplorerModal({ isOpen, onClose }) {
                     >
                       <div className="min-w-0 flex-1">
                         <div className="flex items-center gap-2 mb-0.5">
-                          <span className="text-[10px] font-mono px-1.5 py-0.5 rounded bg-gray-100 dark:bg-gray-700 text-gray-500 dark:text-gray-400">
+                          <span className="text-xs font-mono px-1.5 py-0.5 rounded bg-gray-100 dark:bg-gray-700 text-gray-500 dark:text-gray-400">
                             #{toBn(t.topic_id)}
                           </span>
                           <p className="font-semibold text-sm text-gray-900 dark:text-gray-100 font-bengali truncate group-hover:text-amber-800 dark:group-hover:text-amber-300">
@@ -280,7 +280,7 @@ export default function TopicExplorerModal({ isOpen, onClose }) {
                             সূরা {toBn(v.surah)} : আয়াত {toBn(v.ayah)}
                           </span>
                           {v.page_number && (
-                            <span className="text-[11px] font-bengali text-gray-500 dark:text-gray-400">
+                            <span className="text-xs font-bengali text-gray-500 dark:text-gray-400">
                               পৃষ্ঠা {toBn(v.page_number)}
                             </span>
                           )}
@@ -298,7 +298,7 @@ export default function TopicExplorerModal({ isOpen, onClose }) {
                             <ExternalLink className="w-3 h-3" />
                           </button>
                         ) : (
-                          <span className="text-[11px] font-bengali text-gray-400 dark:text-gray-500">
+                          <span className="text-xs font-bengali text-gray-400 dark:text-gray-500">
                             (সূরা ১–২৩ — পরবর্তী ধাপে যুক্ত হবে)
                           </span>
                         )}

@@ -23,7 +23,7 @@ export default function JalalaynView({
             <h3 className="font-bold text-sm sm:text-base text-gray-900 dark:text-gray-100">
               তাফসীরুল জালালাইন (মতন ও ব্যাখ্যা)
             </h3>
-            <span className="text-[11px] font-semibold text-emerald-700 dark:text-emerald-400">
+            <span className="text-xs font-semibold text-emerald-700 dark:text-emerald-400">
               {parsed.scholar}
             </span>
           </div>
@@ -105,7 +105,7 @@ export default function JalalaynView({
               <BookMarked className="w-4 h-4 text-amber-600 dark:text-amber-400" />
               <span>তাফসীরুল জালালাইন: মূল আরবি ইবারত (متن تفسير الجلالين)</span>
             </span>
-            <span className="text-[11px] font-bengali font-bold">
+            <span className="text-xs font-bengali font-bold">
               {parsed.scholar}
             </span>
           </div>

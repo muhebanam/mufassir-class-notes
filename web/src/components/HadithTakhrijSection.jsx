@@ -62,7 +62,7 @@ export default function HadithTakhrijSection({
       );
     }
     return (
-      <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-gray-100 dark:bg-gray-700 text-gray-600 dark:text-gray-300">
+      <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 dark:bg-gray-700 text-gray-600 dark:text-gray-300">
         <span>উৎস গ্রন্থ দ্রষ্টব্য</span>
       </span>
     );
@@ -83,7 +83,7 @@ export default function HadithTakhrijSection({
                 {dynamicTitle}
               </h3>
               {coversLabel && (
-                <span className="inline-flex items-center gap-1 text-[11px] font-semibold px-2 py-0.5 rounded-full bg-indigo-50 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800 shadow-2xs">
+                <span className="inline-flex items-center gap-1 text-xs font-semibold px-2 py-0.5 rounded-full bg-indigo-50 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800 shadow-2xs">
                   <Layers className="w-3 h-3 text-indigo-500" />
                   <span>{coversLabel}</span>
                 </span>
@@ -239,7 +239,7 @@ export default function HadithTakhrijSection({
                         <div className="font-bold text-teal-700 dark:text-teal-400">
                           {h.sourceBook || (h.sources && h.sources.length > 0 ? h.sources.join(', ') : '—')}
                         </div>
-                        <div className="text-[11px] text-gray-600 dark:text-gray-400 mt-0.5">
+                        <div className="text-xs text-gray-600 dark:text-gray-400 mt-0.5">
                           {h.cleanTitle || h.title}
                         </div>
                       </td>

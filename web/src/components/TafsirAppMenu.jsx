@@ -72,7 +72,7 @@ export default function TafsirAppMenu({ surah = 24, ayahNumber = 1, compact = fa
           <ExternalLink className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
           <span className="font-arabic font-medium" dir="rtl">الباحث القرآني</span>
           {!compact && (
-            <span className="text-[10px] font-mono text-emerald-600 dark:text-emerald-400 hidden sm:inline">(tafsir.app)</span>
+            <span className="text-xs font-mono text-emerald-600 dark:text-emerald-400 hidden sm:inline">(tafsir.app)</span>
           )}
         </a>
 
@@ -101,7 +101,7 @@ export default function TafsirAppMenu({ surah = 24, ayahNumber = 1, compact = fa
               href={`https://tafsir.app/${surah}/${ayahNumber}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[10px] text-emerald-600 dark:text-emerald-400 hover:underline flex items-center gap-0.5"
+              className="text-xs text-emerald-600 dark:text-emerald-400 hover:underline flex items-center gap-0.5"
             >
               <span>মূল সাইট</span>
               <ExternalLink className="w-2.5 h-2.5" />
@@ -110,7 +110,7 @@ export default function TafsirAppMenu({ surah = 24, ayahNumber = 1, compact = fa
 
           {TAFSIR_CATEGORIES.map((cat, idx) => (
             <div key={idx} className="space-y-1">
-              <div className="text-[11px] font-bold text-gray-500 dark:text-gray-400 px-1.5 uppercase tracking-wide">
+              <div className="text-xs font-bold text-gray-500 dark:text-gray-400 px-1.5 uppercase tracking-wide">
                 {cat.category}
               </div>
               <div className="grid grid-cols-1 gap-1">
@@ -128,7 +128,7 @@ export default function TafsirAppMenu({ surah = 24, ayahNumber = 1, compact = fa
                         {b.name}
                       </div>
                     </div>
-                    <span className="text-[10px] text-gray-400 dark:text-gray-500 font-mono ml-2 shrink-0">
+                    <span className="text-xs text-gray-400 dark:text-gray-500 font-mono ml-2 shrink-0">
                       {b.year}
                     </span>
                   </a>

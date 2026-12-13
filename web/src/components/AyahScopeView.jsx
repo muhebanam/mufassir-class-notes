@@ -151,12 +151,12 @@ export default function AyahScopeView({
 
   const isGoldStatus = rukuInfo.status === 'gold';
   const statusBadge = isGoldStatus ? (
-    <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-800 text-[11px] font-bold">
+    <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-800 text-xs font-bold">
       <CheckCircle2 className="w-3 h-3 text-emerald-600 dark:text-emerald-400" />
       <span>গোল্ড স্ট্যান্ডার্ড</span>
     </span>
   ) : (
-    <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-amber-100 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 border border-amber-300 dark:border-amber-800 text-[11px] font-medium">
+    <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-amber-100 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 border border-amber-300 dark:border-amber-800 text-xs font-medium">
       <AlertCircle className="w-3 h-3 text-amber-600 dark:text-amber-400" />
       <span>কাজ চলমান (খসড়া)</span>
     </span>
@@ -166,7 +166,7 @@ export default function AyahScopeView({
   const renderCoversBadge = (covers) => {
     if (Array.isArray(covers) && covers.length === 2 && covers[0] !== covers[1]) {
       return (
-        <span className="inline-flex items-center gap-1 text-[11px] font-semibold px-2 py-0.5 rounded-full bg-indigo-50 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800 shadow-2xs">
+        <span className="inline-flex items-center gap-1 text-xs font-semibold px-2 py-0.5 rounded-full bg-indigo-50 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800 shadow-2xs">
           <Layers className="w-3 h-3 text-indigo-500" />
           <span>আয়াত {toBn(covers[0])}–{toBn(covers[1])}-এর যৌথ আলোচনা</span>
         </span>
@@ -479,7 +479,7 @@ export default function AyahScopeView({
                         <h4 className="font-bold text-sm sm:text-base text-gray-900 dark:text-gray-100">
                           ০০. বিশেষ আয়াতের ফযীলত ও মহাত্ব
                         </h4>
-                        <p className="text-[11px] text-gray-500 dark:text-gray-400">
+                        <p className="text-xs text-gray-500 dark:text-gray-400">
                           সূরার পরিচিতি §৫.২ — প্রামাণ্য হাদীস ও আসার (হুকুম-লেবেলসহ)
                         </p>
                       </div>
@@ -541,7 +541,7 @@ export default function AyahScopeView({
                         </h4>
                         {renderCoversBadge(ayah.irab_covers)}
                       </div>
-                      <p className="text-[11px] text-gray-500 dark:text-gray-400">
+                      <p className="text-xs text-gray-500 dark:text-gray-400">
                         তারকীব, বাক্যরীতি ও পদমর্যাদা বিশ্লেষণ
                       </p>
                     </div>
@@ -606,7 +606,7 @@ export default function AyahScopeView({
                     <h4 className="font-bold text-sm sm:text-base text-gray-900 dark:text-gray-100">
                       এই আয়াতের সংশ্লিষ্ট ফিকহী বিধান ও ৪ মাযহাবের সিদ্ধান্ত
                     </h4>
-                    <p className="text-[11px] text-gray-500 dark:text-gray-400">
+                    <p className="text-xs text-gray-500 dark:text-gray-400">
                       সূত্র: রুকুর অধ্যায় ০৮ • আয়াত {toBn(ayah.ayah)}-এর সাথে সম্পর্কিত {toBn(matchingMasalas.length)}টি ফিকহী মাসআলা
                     </p>
                   </div>

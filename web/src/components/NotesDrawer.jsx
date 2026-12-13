@@ -126,7 +126,7 @@ export default function NotesDrawer({ isOpen, onClose, onSelectAyahFromNote }) {
               <div className="text-center py-12 text-gray-400 text-xs space-y-2">
                 <FileText className="w-8 h-8 mx-auto opacity-40" />
                 <p>এখনো কোনো ক্লাস নোট লেখা হয়নি।</p>
-                <p className="text-[11px]">যেকোনো আয়াত খুলে "আমার ক্লাস নোট" বক্সে লিখলেই তা এখানে জমা হবে।</p>
+                <p className="text-xs">যেকোনো আয়াত খুলে "আমার ক্লাস নোট" বক্সে লিখলেই তা এখানে জমা হবে।</p>
               </div>
             ) : (
               notes.map((n) => (
@@ -176,13 +176,13 @@ export default function NotesDrawer({ isOpen, onClose, onSelectAyahFromNote }) {
                       <div className="flex justify-end gap-1.5">
                         <button
                           onClick={() => setEditingNoteId(null)}
-                          className="px-2.5 py-1 text-[11px] rounded bg-gray-200 dark:bg-gray-600 text-gray-700 dark:text-gray-300"
+                          className="px-2.5 py-1 text-xs rounded bg-gray-200 dark:bg-gray-600 text-gray-700 dark:text-gray-300"
                         >
                           বাতিল
                         </button>
                         <button
                           onClick={() => handleSaveEdit(n)}
-                          className="px-2.5 py-1 text-[11px] rounded bg-emerald-600 text-white font-semibold flex items-center gap-1"
+                          className="px-2.5 py-1 text-xs rounded bg-emerald-600 text-white font-semibold flex items-center gap-1"
                         >
                           <Save className="w-3 h-3" /> সংরক্ষণ
                         </button>
@@ -197,14 +197,14 @@ export default function NotesDrawer({ isOpen, onClose, onSelectAyahFromNote }) {
                   {n.tags && n.tags.length > 0 && (
                     <div className="flex flex-wrap gap-1 pt-1">
                       {n.tags.map((t, i) => (
-                        <span key={i} className="px-1.5 py-0.5 rounded bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 text-[10px]">
+                        <span key={i} className="px-1.5 py-0.5 rounded bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 text-xs">
                           #{t}
                         </span>
                       ))}
                     </div>
                   )}
 
-                  <div className="text-[10px] text-gray-400 pt-1">
+                  <div className="text-xs text-gray-400 pt-1">
                     হালনাগাদ: {new Date(n.updatedAt).toLocaleDateString('bn-BD')}
                   </div>
                 </div>
@@ -229,7 +229,7 @@ export default function NotesDrawer({ isOpen, onClose, onSelectAyahFromNote }) {
                   <div className="font-bold text-gray-900 dark:text-gray-100">
                     সূরা {toBn(b.surah)}: আয়াত {toBn(b.ayah)}
                   </div>
-                  <div className="text-[10px] text-gray-400 mt-0.5">
+                  <div className="text-xs text-gray-400 mt-0.5">
                     রুকু {toBn(b.ruku)}
                   </div>
                 </div>

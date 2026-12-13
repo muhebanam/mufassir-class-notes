@@ -73,7 +73,7 @@ export default function WordByWordSection({
         <p className="font-semibold text-gray-700 dark:text-gray-300">
           এই আয়াতের পূর্ণাঙ্গ বঙ্গানুবাদ উপরে প্রদর্শিত হয়েছে।
         </p>
-        <p className="text-[11px] text-gray-400">
+        <p className="text-xs text-gray-400">
           শব্দে শব্দে ইন্টারলিনিয়ার ম্যাপিং পরবর্তী সংস্করণে ক্রমান্বয়ে যুক্ত হবে।
         </p>
       </div>
@@ -112,7 +112,7 @@ export default function WordByWordSection({
             <h4 className="font-bold text-sm sm:text-base text-gray-900 dark:text-gray-100">
               শব্দানুগ অনুবাদ (শব্দে শব্দে অর্থ)
             </h4>
-            <span className="text-[11px] text-gray-500 dark:text-gray-400 font-mono">
+            <span className="text-xs text-gray-500 dark:text-gray-400 font-mono">
               মোট {toBn(words.length)}টি শব্দ • শব্দে ক্লিক করে বিস্তারিত তাহকীক দেখুন
             </span>
           </div>
@@ -237,13 +237,13 @@ export default function WordByWordSection({
                 {rootToShow && (
                   <div className="mt-1.5 flex items-center justify-center gap-1">
                     {primaryRoot && (
-                      <span className="px-1.5 py-0.5 rounded text-[10px] font-bold bg-emerald-100 dark:bg-emerald-900/40 text-emerald-800 dark:text-emerald-200 font-arabic" dir="rtl" title="তাহকীক/মুফরদাত মূল">
+                      <span className="px-1.5 py-0.5 rounded text-xs font-bold bg-emerald-100 dark:bg-emerald-900/40 text-emerald-800 dark:text-emerald-200 font-arabic" dir="rtl" title="তাহকীক/মুফরদাত মূল">
                         {primaryRoot}
                       </span>
                     )}
                     {showBahouthRoot && (
                       <span 
-                        className="px-1.5 py-0.5 rounded text-[10px] font-bold bg-amber-100 dark:bg-amber-900/40 text-amber-800 dark:text-amber-200 font-arabic cursor-pointer hover:bg-amber-200 transition" 
+                        className="px-1.5 py-0.5 rounded text-xs font-bold bg-amber-100 dark:bg-amber-900/40 text-amber-800 dark:text-amber-200 font-arabic cursor-pointer hover:bg-amber-200 transition" 
                         dir="rtl" 
                         title={`বাহাউথ মূল: ${bahouthRoot}`}
                         onClick={(e) => {

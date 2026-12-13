@@ -85,7 +85,7 @@ export default function WordInspectorModal({ word, ayahNumber, onClose, onOpenRo
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 text-xs">
                 {morph.root && (
                   <div className="p-2.5 rounded-xl bg-gray-50 dark:bg-gray-800 border border-gray-200/70 dark:border-gray-700">
-                    <span className="text-gray-500 dark:text-gray-400 block text-[11px]">মূলবর্ণ (মাদ্দাহ)</span>
+                    <span className="text-gray-500 dark:text-gray-400 block text-xs">মূলবর্ণ (মাদ্দাহ)</span>
                     <strong className="font-arabic text-sm text-emerald-700 dark:text-emerald-300 block mt-0.5" dir="rtl">
                       {morph.root}
                     </strong>
@@ -93,7 +93,7 @@ export default function WordInspectorModal({ word, ayahNumber, onClose, onOpenRo
                 )}
                 {hasBahouthRoot && (
                   <div className="p-2.5 rounded-xl bg-amber-50/70 dark:bg-amber-950/20 border border-amber-200/60 dark:border-amber-800/40">
-                    <span className="text-amber-600 dark:text-amber-400 block text-[11px] flex items-center gap-1">
+                    <span className="text-amber-600 dark:text-amber-400 block text-xs flex items-center gap-1">
                       বাহাউথ মূল
                       <Database className="w-2.5 h-2.5" />
                     </span>
@@ -104,7 +104,7 @@ export default function WordInspectorModal({ word, ayahNumber, onClose, onOpenRo
                 )}
                 {morph.bab && (
                   <div className="p-2.5 rounded-xl bg-gray-50 dark:bg-gray-800 border border-gray-200/70 dark:border-gray-700">
-                    <span className="text-gray-500 dark:text-gray-400 block text-[11px]">বাব (باب)</span>
+                    <span className="text-gray-500 dark:text-gray-400 block text-xs">বাব (باب)</span>
                     <strong className="font-arabic text-sm text-gray-800 dark:text-gray-200 block mt-0.5" dir="rtl">
                       {morph.bab}
                     </strong>
@@ -112,7 +112,7 @@ export default function WordInspectorModal({ word, ayahNumber, onClose, onOpenRo
                 )}
                 {morph.jins && (
                   <div className="p-2.5 rounded-xl bg-gray-50 dark:bg-gray-800 border border-gray-200/70 dark:border-gray-700">
-                    <span className="text-gray-500 dark:text-gray-400 block text-[11px]">জিনস (جنس)</span>
+                    <span className="text-gray-500 dark:text-gray-400 block text-xs">জিনস (جنس)</span>
                     <strong className="font-arabic text-sm text-gray-800 dark:text-gray-200 block mt-0.5" dir="rtl">
                       {morph.jins}
                     </strong>
@@ -191,7 +191,7 @@ export default function WordInspectorModal({ word, ayahNumber, onClose, onOpenRo
             <div className="space-y-3 text-xs">
               {m['মূলধাতু'] && (
                 <div className="p-2.5 rounded-xl bg-gray-50 dark:bg-gray-800 border border-gray-200/70 dark:border-gray-700">
-                  <span className="text-gray-500 dark:text-gray-400 block text-[11px]">মূলধাতু</span>
+                  <span className="text-gray-500 dark:text-gray-400 block text-xs">মূলধাতু</span>
                   <strong className="font-arabic text-sm text-emerald-700 dark:text-emerald-300 block mt-0.5" dir="rtl">
                     {m['মূলধাতু']}
                   </strong>
@@ -199,7 +199,7 @@ export default function WordInspectorModal({ word, ayahNumber, onClose, onOpenRo
               )}
               {m['সীগা / ওযন'] && (
                 <div className="p-2.5 rounded-xl bg-gray-50 dark:bg-gray-800 border border-gray-200/70 dark:border-gray-700">
-                  <span className="text-gray-500 dark:text-gray-400 block text-[11px]">সীগা / ওযন</span>
+                  <span className="text-gray-500 dark:text-gray-400 block text-xs">সীগা / ওযন</span>
                   <strong className="font-arabic text-sm block mt-0.5" dir="rtl">
                     {m['সীগা / ওযন']}
                   </strong>
@@ -207,7 +207,7 @@ export default function WordInspectorModal({ word, ayahNumber, onClose, onOpenRo
               )}
               {m['আভিধানিক অর্থ ও ভাষাতাত্ত্বিক সূত্র'] && (
                 <div className="p-3 rounded-xl bg-gray-50 dark:bg-gray-800 border border-gray-200/70 dark:border-gray-700">
-                  <span className="text-gray-500 dark:text-gray-400 block text-[11px] mb-1">ভাষাতাত্ত্বিক ব্যাখ্যা:</span>
+                  <span className="text-gray-500 dark:text-gray-400 block text-xs mb-1">ভাষাতাত্ত্বিক ব্যাখ্যা:</span>
                   <p className="leading-relaxed text-gray-700 dark:text-gray-300 bn-justify">
                     {m['আভিধানিক অর্থ ও ভাষাতাত্ত্বিক সূত্র']}
                   </p>
@@ -218,7 +218,7 @@ export default function WordInspectorModal({ word, ayahNumber, onClose, onOpenRo
             /* Simple Word Fallback */
             <div className="p-4 rounded-xl bg-gray-50 dark:bg-gray-800 text-center text-xs text-gray-500 dark:text-gray-400 space-y-1">
               <p>এই শব্দের প্রাথমিক শব্দানুগ অর্থ ও প্রয়োগ উপরে উল্লেখ করা হয়েছে।</p>
-              <p className="text-[11px] italic text-gray-400">
+              <p className="text-xs italic text-gray-400">
                 কুরআনিক সরফ ও নাহু অনুসারে এটি সাধারণ শব্দ হিসেবে ব্যবহৃত হয়েছে।
               </p>
             </div>

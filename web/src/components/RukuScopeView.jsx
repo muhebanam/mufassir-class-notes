@@ -248,7 +248,7 @@ export default function RukuScopeView({
                     <Icon className={`w-4 h-4 ${isActive ? 'text-white' : 'text-emerald-600 dark:text-emerald-400'}`} />
                     <span>{tab.label}</span>
                     {tab.count !== undefined && tab.count > 0 && (
-                      <span className={`px-1.5 py-0.5 rounded-full text-[10px] font-mono ${
+                      <span className={`px-1.5 py-0.5 rounded-full text-xs font-mono ${
                         isActive ? 'bg-white/20 text-white' : 'bg-emerald-100 dark:bg-emerald-900/60 text-emerald-700 dark:text-emerald-300'
                       }`}>
                         {toBn(tab.count)}
@@ -308,7 +308,7 @@ export default function RukuScopeView({
                 }`}
               >
                 <span className="truncate">{sec.label}</span>
-                <span className="font-mono text-[10px] text-gray-400">{sec.num}</span>
+                <span className="font-mono text-xs text-gray-400">{sec.num}</span>
               </button>
             ))}
           </aside>

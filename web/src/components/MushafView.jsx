@@ -78,7 +78,7 @@ export default function MushafView({
         </div>
 
         {/* Page Footer decoration */}
-        <div className="mt-8 pt-3 border-t border-amber-200/50 dark:border-gray-700/50 flex items-center justify-between text-[11px] text-gray-400 font-bengali">
+        <div className="mt-8 pt-3 border-t border-amber-200/50 dark:border-gray-700/50 flex items-center justify-between text-xs text-gray-400 font-bengali">
           <span>পবিত্র কুরআনুল কারীম • উসমানী রসম</span>
           <span className="font-mono">রুকু {toBn(rukuData.ruku_id)} সমাপ্তি চিহ্নিত (ع)</span>
         </div>
