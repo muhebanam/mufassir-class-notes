@@ -59,7 +59,7 @@ export default function SearchModal({ isOpen, onClose, onSelectAyah }) {
 
   return (
     <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-start justify-center p-3 sm:p-6 animate-in fade-in duration-150">
-      <div className="bg-white dark:bg-gray-800 rounded-2xl max-w-2xl w-full max-h-[85vh] shadow-2xl flex flex-col border border-gray-200 dark:border-gray-700 overflow-hidden mt-6 sm:mt-12">
+      <div role="dialog" aria-modal="true" aria-label="কুরআন সার্চ" className="bg-white dark:bg-gray-800 rounded-2xl max-w-2xl w-full max-h-[85vh] shadow-2xl flex flex-col border border-gray-200 dark:border-gray-700 overflow-hidden mt-6 sm:mt-12">
         {/* Search Input Bar */}
         <div className="p-3.5 sm:p-4 border-b border-gray-200 dark:border-gray-700 flex items-center gap-3">
           <Search className="w-5 h-5 text-emerald-600 dark:text-emerald-400 shrink-0" />
@@ -115,13 +115,14 @@ export default function SearchModal({ isOpen, onClose, onSelectAyah }) {
             </div>
           ) : (
             searchResults.map((item, idx) => (
-              <div
+              <button
+                type="button"
                 key={idx}
                 onClick={() => {
                   onSelectAyah(item.surah, item.ruku, item.ayah);
                   onClose();
                 }}
-                className="bg-gray-50 dark:bg-gray-700/50 p-3 rounded-xl border border-gray-200 dark:border-gray-600 hover:border-emerald-500 cursor-pointer transition space-y-1.5"
+                className="w-full text-left bg-gray-50 dark:bg-gray-700/50 p-3 rounded-xl border border-gray-200 dark:border-gray-600 hover:border-emerald-500 cursor-pointer transition space-y-1.5"
               >
                 <div className="flex items-center justify-between">
                   <span className="font-bold text-xs text-emerald-800 dark:text-emerald-300">
@@ -135,7 +136,7 @@ export default function SearchModal({ isOpen, onClose, onSelectAyah }) {
                 <div className="text-xs text-gray-600 dark:text-gray-300 line-clamp-2 leading-relaxed">
                   <HighlightText text={item.translation} query={query} />
                 </div>
-              </div>
+              </button>
             ))
           )}
         </div>

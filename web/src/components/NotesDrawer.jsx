@@ -71,7 +71,7 @@ export default function NotesDrawer({ isOpen, onClose, onSelectAyahFromNote }) {
 
   return (
     <div className="fixed inset-0 z-50 bg-black/50 backdrop-blur-xs flex justify-end animate-in fade-in duration-200">
-      <div className="bg-white dark:bg-gray-800 w-full max-w-md h-full shadow-2xl flex flex-col border-l border-gray-200 dark:border-gray-700">
+      <div role="dialog" aria-modal="true" aria-label="ব্যক্তিগত ক্লাস নোট ও বুকমার্ক" className="bg-white dark:bg-gray-800 w-full max-w-md h-full shadow-2xl flex flex-col border-l border-gray-200 dark:border-gray-700">
         {/* Drawer Header */}
         <div className="p-4 border-b border-gray-200 dark:border-gray-700 flex items-center justify-between">
           <div className="flex items-center gap-2">

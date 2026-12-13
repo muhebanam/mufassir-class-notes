@@ -53,7 +53,7 @@ export default function SurahSidebar({
   return (
     <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex animate-in fade-in duration-200">
       {/* Sidebar Panel */}
-      <div className="bg-white dark:bg-gray-800 w-full max-w-sm sm:max-w-md h-full shadow-2xl flex flex-col border-r border-gray-200 dark:border-gray-700 animate-in slide-in-from-left-4 duration-200">
+      <div role="dialog" aria-modal="true" aria-label="সূরা ক্যাটালগ সূচিপত্র" className="bg-white dark:bg-gray-800 w-full max-w-sm sm:max-w-md h-full shadow-2xl flex flex-col border-r border-gray-200 dark:border-gray-700 animate-in slide-in-from-left-4 duration-200">
         {/* Header */}
         <div className="p-4 border-b border-gray-200 dark:border-gray-700 flex items-center justify-between">
           <div className="flex items-center gap-2">

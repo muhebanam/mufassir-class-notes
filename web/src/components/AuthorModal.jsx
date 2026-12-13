@@ -6,7 +6,7 @@ export default function AuthorModal({ isOpen, onClose }) {
 
   return (
     <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4 animate-in fade-in duration-200">
-      <div className="bg-white dark:bg-gray-800 rounded-3xl max-w-lg w-full max-h-[90vh] overflow-y-auto shadow-2xl p-6 sm:p-8 border border-gray-200 dark:border-gray-700 space-y-5">
+      <div role="dialog" aria-modal="true" aria-label="অনুবাদক ও প্রকাশনা স্বত্বাধিকার" className="bg-white dark:bg-gray-800 rounded-3xl max-w-lg w-full max-h-[90vh] overflow-y-auto shadow-2xl p-6 sm:p-8 border border-gray-200 dark:border-gray-700 space-y-5">
         {/* Header */}
         <div className="flex items-center justify-between pb-3 border-b border-gray-200 dark:border-gray-700">
           <div className="flex items-center gap-2 text-emerald-700 dark:text-emerald-400 font-bold">
@@ -14,8 +14,10 @@ export default function AuthorModal({ isOpen, onClose }) {
             <h3 className="text-base sm:text-lg">অনুবাদ ও প্রকাশনা স্বত্বাধিকার</h3>
           </div>
           <button
+            autoFocus
             onClick={onClose}
             className="p-1 rounded-full text-gray-500 hover:bg-gray-100 dark:hover:bg-gray-700"
+            aria-label="মোডাল বন্ধ করুন"
           >
             <X className="w-5 h-5" />
           </button>

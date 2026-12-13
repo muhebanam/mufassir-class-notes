@@ -29,7 +29,7 @@ export default function SettingsModal({
 
   return (
     <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4 animate-in fade-in duration-150">
-      <div className="bg-white dark:bg-gray-800 rounded-2xl max-w-md w-full shadow-2xl p-5 sm:p-6 border border-gray-200 dark:border-gray-700 space-y-4 max-h-[90vh] overflow-y-auto">
+      <div role="dialog" aria-modal="true" aria-label="পাঠ ও টাইপোগ্রাফি সেটিংস" className="bg-white dark:bg-gray-800 rounded-2xl max-w-md w-full shadow-2xl p-5 sm:p-6 border border-gray-200 dark:border-gray-700 space-y-4 max-h-[90vh] overflow-y-auto">
         {/* Header */}
         <div className="flex items-center justify-between pb-3 border-b border-gray-200 dark:border-gray-700">
           <div className="flex items-center gap-2">
@@ -39,8 +39,10 @@ export default function SettingsModal({
             </h3>
           </div>
           <button
+            autoFocus
             onClick={onClose}
             className="p-1 rounded-full text-gray-500 hover:bg-gray-100 dark:hover:bg-gray-700 transition"
+            aria-label="সেটিংস বন্ধ করুন"
           >
             <X className="w-5 h-5" />
           </button>
