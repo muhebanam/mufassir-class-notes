@@ -59,7 +59,7 @@ export default function AyahScopeView({
         }
       },
       {
-        rootMargin: '-120px 0px -60% 0px',
+        rootMargin: `${window.innerWidth >= 640 ? '-120px' : '-160px'} 0px -60% 0px`,
         threshold: 0.1
       }
     );
@@ -84,7 +84,7 @@ export default function AyahScopeView({
       setTimeout(() => {
         const el = document.getElementById(sectionId);
         if (el) {
-          const offset = window.innerWidth >= 640 ? 195 : 185;
+          const offset = window.innerWidth >= 640 ? 195 : 205;
           const top = el.getBoundingClientRect().top + window.scrollY - offset;
           window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
         }

@@ -134,7 +134,7 @@ export default function RukuScopeView({
     if (readingLayout !== 'continuous') return;
     const el = document.getElementById(`ruku-sec-${id}`);
     if (el) {
-      const topOffset = el.getBoundingClientRect().top + window.pageYOffset - 90;
+      const topOffset = el.getBoundingClientRect().top + window.pageYOffset - (window.innerWidth >= 640 ? 90 : 105);
       window.scrollTo({ top: topOffset, behavior: 'smooth' });
     }
   };

@@ -57,7 +57,7 @@ export default function AyahQuickIndex({
   const ayahRange = rukuInfo ? `${toBn(rukuInfo.ayah_start || 1)}–${toBn(rukuInfo.ayah_end || 1)}` : '';
 
   return (
-    <div className="sticky top-[92px] sm:top-[102px] z-10 bg-white/95 dark:bg-gray-900/95 backdrop-blur-md border-b border-gray-200 dark:border-gray-800 shadow-2xs font-bengali transition-all">
+    <div className="sticky top-[124px] sm:top-[107px] z-10 bg-white/95 dark:bg-gray-900/95 backdrop-blur-md border-b border-gray-200 dark:border-gray-800 shadow-2xs font-bengali transition-all">
       <div className="max-w-7xl mx-auto px-2 sm:px-4 py-2 space-y-1.5">
         
         {/* Top Control Bar: Mode Toggle + Group Indicators */}
