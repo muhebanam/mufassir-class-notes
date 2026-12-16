@@ -64,23 +64,6 @@ export default function App() {
   const [isAuthorOpen, setIsAuthorOpen] = useState(false);
   const [isMethodologyOpen, setIsMethodologyOpen] = useState(false);
 
-  // Dynamic academic document title
-  useEffect(() => {
-    const base = 'মুফাস্সির ক্লাস নোট — তাফসীরুল জালালাইন';
-    if (!currentSurah) {
-      document.title = studyMode === 'thematic' ? `বিষয়ভিত্তিক কুরআন সূচী | ${base}` : base;
-      return;
-    }
-    const sName = currentSurah.name_bn ? `সূরা ${currentSurah.name_bn}` : `সূরা ${currentSurah.id}`;
-    if (studyMode === 'ayah' && currentAyah) {
-      document.title = `${sName} (${currentSurah.id}:${currentAyah}) | ${base}`;
-    } else if (studyMode === 'ruku' && currentRuku) {
-      document.title = `${sName} — রুকু ${currentRuku} | ${base}`;
-    } else {
-      document.title = `${sName} | ${base}`;
-    }
-  }, [currentSurah, currentAyah, currentRuku, studyMode]);
-
   // Typography & Theme Settings (Paper Light, Warm Sepia, Academic Dark)
   const [theme, setTheme] = useState(() => {
     const saved = localStorage.getItem('theme');
@@ -454,6 +437,7 @@ export default function App() {
         setIsSettingsOpen(false);
         setIsNotesOpen(false);
         setIsAuthorOpen(false);
+        setIsMethodologyOpen(false);
       }
     };
     window.addEventListener('keydown', handleKeyDown);
@@ -462,6 +446,27 @@ export default function App() {
 
   const currentSurah = surahs.find((s) => s.id === currentSurahId);
   const currentAyah = rukuData?.ayahs?.find((a) => a.ayah === selectedAyahNum);
+
+  // Dynamic academic document title
+  useEffect(() => {
+    const base = 'মুফাস্সির ক্লাস নোট — তাফসীরুল জালালাইন';
+    if (activeView === 'topics') {
+      document.title = `বিষয়ভিত্তিক কুরআন সূচী | ${base}`;
+      return;
+    }
+    if (activeView === 'dashboard' || !currentSurah) {
+      document.title = base;
+      return;
+    }
+    const sName = currentSurah.name_bn ? `সূরা ${currentSurah.name_bn}` : `সূরা ${currentSurah.id}`;
+    if (studyMode === 'ayah' && selectedAyahNum) {
+      document.title = `${sName} (${currentSurah.id}:${selectedAyahNum}) | ${base}`;
+    } else if (studyMode === 'ruku' && currentRukuId) {
+      document.title = `${sName} — রুকু ${currentRukuId} | ${base}`;
+    } else {
+      document.title = `${sName} | ${base}`;
+    }
+  }, [activeView, currentSurah, selectedAyahNum, currentRukuId, studyMode]);
 
   return (
     <div className="min-h-screen flex flex-col pb-16 md:pb-6 transition-colors">
